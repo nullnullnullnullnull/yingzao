@@ -3028,9 +3028,9 @@
       "b": "Ang1",
       "face_a": 15,
       "face_b": 6,
-      "status": "supported_planar_transverse_wall",
-      "male": "Ang1",
-      "female": "D2O",
+      "status": "pending_native_boolean_limit",
+      "male": null,
+      "female": null,
       "male_face": 6,
       "female_face": 15,
       "normal": [
@@ -3055,7 +3055,10 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 1,
-      "gap_definition": "single wall: full total"
+      "gap_definition": "single wall: full total",
+      "candidate_male": "Ang1",
+      "candidate_female": "D2O",
+      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
     },
     {
       "id": "J0074",
@@ -4108,9 +4111,9 @@
       "b": "Shua",
       "face_a": 4,
       "face_b": 14,
-      "status": "supported_planar_transverse_wall",
-      "male": "Ang1",
-      "female": "Shua",
+      "status": "pending_native_boolean_limit",
+      "male": null,
+      "female": null,
       "male_face": 4,
       "female_face": 14,
       "normal": [
@@ -4135,7 +4138,10 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 1,
-      "gap_definition": "single wall: full total"
+      "gap_definition": "single wall: full total",
+      "candidate_male": "Ang1",
+      "candidate_female": "Shua",
+      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
     },
     {
       "id": "J0106",
@@ -4209,9 +4215,9 @@
       "b": "Ang2",
       "face_a": 14,
       "face_b": 8,
-      "status": "supported_planar_transverse_wall",
-      "male": "Ang2",
-      "female": "DAng1",
+      "status": "pending_native_boolean_limit",
+      "male": null,
+      "female": null,
       "male_face": 8,
       "female_face": 14,
       "normal": [
@@ -4236,7 +4242,10 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "candidate_male": "Ang2",
+      "candidate_female": "DAng1",
+      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
     },
     {
       "id": "J0109",
@@ -4244,9 +4253,9 @@
       "b": "Ang2",
       "face_a": 15,
       "face_b": 6,
-      "status": "supported_planar_transverse_wall",
-      "male": "Ang2",
-      "female": "DAng1",
+      "status": "pending_native_boolean_limit",
+      "male": null,
+      "female": null,
       "male_face": 6,
       "female_face": 15,
       "normal": [
@@ -4271,7 +4280,10 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "candidate_male": "Ang2",
+      "candidate_female": "DAng1",
+      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
     },
     {
       "id": "J0110",
@@ -4279,9 +4291,9 @@
       "b": "Ang2",
       "face_a": 18,
       "face_b": 6,
-      "status": "supported_planar_transverse_wall",
-      "male": "Ang2",
-      "female": "DAng1",
+      "status": "pending_native_boolean_limit",
+      "male": null,
+      "female": null,
       "male_face": 6,
       "female_face": 18,
       "normal": [
@@ -4306,7 +4318,10 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "candidate_male": "Ang2",
+      "candidate_female": "DAng1",
+      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
     },
     {
       "id": "J0111",
@@ -4314,9 +4329,9 @@
       "b": "Ang2",
       "face_a": 19,
       "face_b": 8,
-      "status": "supported_planar_transverse_wall",
-      "male": "Ang2",
-      "female": "DAng1",
+      "status": "pending_native_boolean_limit",
+      "male": null,
+      "female": null,
       "male_face": 8,
       "female_face": 19,
       "normal": [
@@ -4341,7 +4356,10 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "candidate_male": "Ang2",
+      "candidate_female": "DAng1",
+      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
     },
     {
       "id": "J0112",
@@ -4382,9 +4400,9 @@
       "b": "Shua",
       "face_a": 15,
       "face_b": 4,
-      "status": "supported_planar_transverse_wall",
-      "male": "Shua",
-      "female": "DAng1",
+      "status": "pending_native_boolean_limit",
+      "male": null,
+      "female": null,
       "male_face": 4,
       "female_face": 15,
       "normal": [
@@ -4409,7 +4427,10 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "candidate_male": "Shua",
+      "candidate_female": "DAng1",
+      "reason": "总间隙0.3mm时耍头局部斜边附近的有效间隙不足；保留研究形状，待均匀边缘让位专项建模"
     },
     {
       "id": "J0114",
@@ -4417,9 +4438,9 @@
       "b": "Shua",
       "face_a": 18,
       "face_b": 4,
-      "status": "supported_planar_transverse_wall",
-      "male": "Shua",
-      "female": "DAng1",
+      "status": "pending_native_boolean_limit",
+      "male": null,
+      "female": null,
       "male_face": 4,
       "female_face": 18,
       "normal": [
@@ -4444,7 +4465,10 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "candidate_male": "Shua",
+      "candidate_female": "DAng1",
+      "reason": "总间隙0.3mm时耍头局部斜边附近的有效间隙不足；保留研究形状，待均匀边缘让位专项建模"
     },
     {
       "id": "J0115",
@@ -4452,9 +4476,9 @@
       "b": "Shua",
       "face_a": 19,
       "face_b": 12,
-      "status": "supported_planar_transverse_wall",
-      "male": "Shua",
-      "female": "DAng1",
+      "status": "pending_native_boolean_limit",
+      "male": null,
+      "female": null,
       "male_face": 12,
       "female_face": 19,
       "normal": [
@@ -4479,7 +4503,10 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "candidate_male": "Shua",
+      "candidate_female": "DAng1",
+      "reason": "总间隙0.3mm时耍头局部斜边附近的有效间隙不足；保留研究形状，待均匀边缘让位专项建模"
     },
     {
       "id": "J0116",
@@ -4619,9 +4646,9 @@
       "b": "Shua",
       "face_a": 4,
       "face_b": 10,
-      "status": "supported_planar_transverse_wall",
-      "male": "Ang2",
-      "female": "Shua",
+      "status": "pending_native_boolean_limit",
+      "male": null,
+      "female": null,
       "male_face": 4,
       "female_face": 10,
       "normal": [
@@ -4646,7 +4673,10 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 1,
-      "gap_definition": "single wall: full total"
+      "gap_definition": "single wall: full total",
+      "candidate_male": "Ang2",
+      "candidate_female": "Shua",
+      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
     },
     {
       "id": "J0121",
@@ -5326,9 +5356,10 @@
     }
   ],
   "summary": {
-    "supported_planar_transverse_wall": 77,
+    "supported_planar_transverse_wall": 67,
     "protected_bearing_or_inclined_seat": 59,
-    "protected_axial_stop_or_unclassified": 4
+    "protected_axial_stop_or_unclassified": 4,
+    "pending_native_boolean_limit": 10
   },
   "fit_clearance_default_mm": 0,
   "blind_interfaces": [],

@@ -1,0 +1,311 @@
+{
+  "fixtures": [
+    {
+      "id": "CAL-SLOT-gap000",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0,
+          "measured_male_width_mm": 10.0,
+          "expected_male_width_mm": 10
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0,
+          "measured_male_width_mm": 5.0,
+          "expected_male_width_mm": 5.0
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0
+    },
+    {
+      "id": "CAL-SLOT-gap100",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.1,
+          "measured_male_width_mm": 9.900000200000001,
+          "expected_male_width_mm": 9.9
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.1,
+          "measured_male_width_mm": 4.9000002,
+          "expected_male_width_mm": 4.9
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0.1
+    },
+    {
+      "id": "CAL-SLOT-gap200",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.2,
+          "measured_male_width_mm": 9.800000200000001,
+          "expected_male_width_mm": 9.8
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.2,
+          "measured_male_width_mm": 4.8000001999999995,
+          "expected_male_width_mm": 4.8
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0.2
+    },
+    {
+      "id": "CAL-SLOT-gap300",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.3,
+          "measured_male_width_mm": 9.7000002,
+          "expected_male_width_mm": 9.7
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.3,
+          "measured_male_width_mm": 4.7000002,
+          "expected_male_width_mm": 4.7
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0.3
+    },
+    {
+      "id": "CAL-LAP-gap000",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0,
+          "measured_male_width_mm": 8.0,
+          "expected_male_width_mm": 8
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0,
+          "measured_male_width_mm": 4.0,
+          "expected_male_width_mm": 4.0
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0
+    },
+    {
+      "id": "CAL-LAP-gap100",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.1,
+          "measured_male_width_mm": 7.9000002,
+          "expected_male_width_mm": 7.9
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.1,
+          "measured_male_width_mm": 3.9000002,
+          "expected_male_width_mm": 3.9
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0.1
+    },
+    {
+      "id": "CAL-LAP-gap200",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.2,
+          "measured_male_width_mm": 7.8000001999999995,
+          "expected_male_width_mm": 7.8
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.2,
+          "measured_male_width_mm": 3.8000002,
+          "expected_male_width_mm": 3.8
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0.2
+    },
+    {
+      "id": "CAL-LAP-gap300",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.3,
+          "measured_male_width_mm": 7.7000002,
+          "expected_male_width_mm": 7.7
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.3,
+          "measured_male_width_mm": 3.7000002000000003,
+          "expected_male_width_mm": 3.7
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0.3
+    },
+    {
+      "id": "CAL-PIN-gap000",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0,
+          "measured_male_width_mm": 6.0,
+          "expected_male_width_mm": 6
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0,
+          "measured_male_width_mm": 3.0,
+          "expected_male_width_mm": 3.0
+        }
+      ],
+      "blind_depth_independent": true,
+      "saved_gap_mm": 0
+    },
+    {
+      "id": "CAL-PIN-gap100",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.1,
+          "measured_male_width_mm": 5.900001426777778,
+          "expected_male_width_mm": 5.9
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.1,
+          "measured_male_width_mm": 2.9000014537777776,
+          "expected_male_width_mm": 2.9
+        }
+      ],
+      "blind_depth_independent": true,
+      "saved_gap_mm": 0.1
+    },
+    {
+      "id": "CAL-PIN-gap200",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.2,
+          "measured_male_width_mm": 5.800001453777782,
+          "expected_male_width_mm": 5.8
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.2,
+          "measured_male_width_mm": 2.8000015084444825,
+          "expected_male_width_mm": 2.8
+        }
+      ],
+      "blind_depth_independent": true,
+      "saved_gap_mm": 0.2
+    },
+    {
+      "id": "CAL-PIN-gap300",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.3,
+          "measured_male_width_mm": 5.70000148100006,
+          "expected_male_width_mm": 5.7
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.3,
+          "measured_male_width_mm": 2.700001564000006,
+          "expected_male_width_mm": 2.7
+        }
+      ],
+      "blind_depth_independent": true,
+      "saved_gap_mm": 0.3
+    },
+    {
+      "id": "CAL-SLOPE-gap000",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0,
+          "measured_male_width_mm": 8.000000000000004,
+          "expected_male_width_mm": 8
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0,
+          "measured_male_width_mm": 4.000000000000002,
+          "expected_male_width_mm": 4.0
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0
+    },
+    {
+      "id": "CAL-SLOPE-gap100",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.1,
+          "measured_male_width_mm": 7.9000002000000045,
+          "expected_male_width_mm": 7.9
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.1,
+          "measured_male_width_mm": 3.9000002000000022,
+          "expected_male_width_mm": 3.9
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0.1
+    },
+    {
+      "id": "CAL-SLOPE-gap200",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.2,
+          "measured_male_width_mm": 7.800000200000004,
+          "expected_male_width_mm": 7.8
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.2,
+          "measured_male_width_mm": 3.800000200000002,
+          "expected_male_width_mm": 3.8
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0.2
+    },
+    {
+      "id": "CAL-SLOPE-gap300",
+      "cases": [
+        {
+          "OutputScaleFactor": 1,
+          "total_gap_mm": 0.3,
+          "measured_male_width_mm": 7.700000200000004,
+          "expected_male_width_mm": 7.7
+        },
+        {
+          "OutputScaleFactor": 0.5,
+          "total_gap_mm": 0.3,
+          "measured_male_width_mm": 3.7000002000000025,
+          "expected_male_width_mm": 3.7
+        }
+      ],
+      "blind_depth_independent": false,
+      "saved_gap_mm": 0.3
+    }
+  ],
+  "original_files_unchanged": 646,
+  "printed": false,
+  "calibrated": false
+}

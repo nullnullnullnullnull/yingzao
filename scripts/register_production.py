@@ -75,9 +75,21 @@ def register(ident):
  summary=dict(Counter(r['status'] for r in records));result=dict(assembly=ident,version=1,source_files=source_files,default_source_scale=cfg['mm_per_fen'],instances=cfg['instances'],contacts=records,summary=summary,fit_clearance_default_mm=0,blind_interfaces=[],blind_status='No concealed blind hole identified; depth allowance needs explicit registration',scope='Candidate planar wall compensation; not full historic joint certification or global assembly sequence')
  dump(OUT/'interfaces'/f'{ident}.json',result);close_all();print('REGISTERED',ident,summary,flush=True);return result
 
+def apply_policy(reg):
+ disabled=json.loads((OUT/'policy.json').read_text())['disabled_males'].get(reg['assembly'],{})
+ for r in reg['contacts']:
+  candidate=r.get('candidate_male',r['male'])
+  if candidate in disabled:
+   r['candidate_male']=candidate;r['candidate_female']=r.get('candidate_female',r['female']);r['male']=None;r['female']=None;r['status']='pending_native_boolean_limit';r['reason']=disabled[candidate]
+ reg['summary']=dict(Counter(r['status'] for r in reg['contacts']))
+ return reg
+
 def main():
- p=argparse.ArgumentParser();p.add_argument('--only',nargs='*');args=p.parse_args();assert_research_unchanged()
- for ident in args.only or [f'ASM-{i:03}' for i in range(1,10)]:register(ident)
+ p=argparse.ArgumentParser();p.add_argument('--only',nargs='*');p.add_argument('--refresh-policy',action='store_true');args=p.parse_args();assert_research_unchanged()
+ if not args.refresh_policy:
+  for ident in args.only or [f'ASM-{i:03}' for i in range(1,10)]:register(ident)
+ for path in sorted((OUT/'interfaces').glob('ASM-*.json')):
+  dump(path,apply_policy(json.loads(path.read_text())))
  cat=json.loads((ROOT/'web/generated/catalog.json').read_text());regs=[json.loads(p.read_text()) for p in sorted((OUT/'interfaces').glob('ASM-*.json'))]
  usage={p['id']:[] for p in cat['parts']}
  for r in regs:

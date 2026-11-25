@@ -1,0 +1,1231 @@
+{
+  "assembly": "ASM-005",
+  "cases": [
+    {
+      "FitClearanceMm": 0,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": true,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0,
+      "additional_relief_regions": [],
+      "instance_count": 90
+    },
+    {
+      "FitClearanceMm": 0.1,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.04999999999998295,
+      "additional_relief_regions": [],
+      "instance_count": 90
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0999999999999801,
+      "additional_relief_regions": [],
+      "instance_count": 90
+    },
+    {
+      "FitClearanceMm": 0.3,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.14999999999999147,
+      "additional_relief_regions": [],
+      "instance_count": 90
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 0.5,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.09999999999999432,
+      "additional_relief_regions": [],
+      "instance_count": 90
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 2,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.09999999999999076,
+      "additional_relief_regions": [],
+      "instance_count": 90
+    }
+  ],
+  "default_saved_gap_mm": 0,
+  "exported_trial_gap_mm": 0.2,
+  "positive_volume_interferences": [],
+  "all_instance_stls_manifold": true,
+  "step_solids": 90,
+  "step_volume_matches": true,
+  "explosion_preserves_compensation": true,
+  "pairwise_insertion_checks": [
+    {
+      "male": "RootHua",
+      "female": "LuDou",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Nidao",
+      "female": "LuDou",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Nidao",
+      "female": "RootHua",
+      "status": "pending_no_straight_pair_path_found",
+      "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "RootHua",
+      "female": "Nidao",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "WallMan",
+      "female": "WallSanA",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "WallMan",
+      "female": "WallSanB",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "SecondHua",
+      "female": "WallQi",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "WallFangR",
+      "female": "WallSanC",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "WallFangL",
+      "female": "WallSanD",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "WallFangL",
+      "female": "EyeQiM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "WallFangR",
+      "female": "EyeQi1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer1Man",
+      "female": "SecondHua",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "SecondHua",
+      "female": "Outer1Man",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "SecondHua",
+      "female": "Outer1Qi",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner1Man",
+      "female": "SecondHua",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "SecondHua",
+      "female": "Inner1Man",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "SecondHua",
+      "female": "Inner1Qi",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinL",
+      "female": "Composite",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinR",
+      "female": "Composite",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer2Man",
+      "female": "Composite",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Composite",
+      "female": "Outer2Man",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Composite",
+      "female": "Outer2Qi",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner2Man",
+      "female": "Composite",
+      "status": "pending_no_straight_pair_path_found",
+      "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Composite",
+      "female": "Inner2Man",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Composite",
+      "female": "Inner2Qi",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinL",
+      "female": "Ang1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinR",
+      "female": "Ang1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer2Man",
+      "female": "Ang1",
+      "status": "pending_no_straight_pair_path_found",
+      "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Ang1",
+      "female": "Outer2Man",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Ang1",
+      "female": "ChenFang",
+      "status": "pending_no_straight_pair_path_found",
+      "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinL",
+      "female": "Ang2",
+      "status": "pending_no_straight_pair_path_found",
+      "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinR",
+      "female": "Ang2",
+      "status": "pending_no_straight_pair_path_found",
+      "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer3Man",
+      "female": "Ang2",
+      "status": "pending_no_straight_pair_path_found",
+      "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Ang2",
+      "female": "Outer3Man",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Ang2",
+      "female": "OuterShua",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinL",
+      "female": "Inner2Man",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinL",
+      "female": "Inner2Qi",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinL",
+      "female": "ChenFang",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinR",
+      "female": "Inner2Man",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinR",
+      "female": "Inner2Qi",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "PinR",
+      "female": "ChenFang",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer1Guazi",
+      "female": "Outer1Jiao",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer1Man",
+      "female": "Outer1LowerSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer1Man",
+      "female": "Outer1LowerSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer1FangM1",
+      "female": "Outer1UpperSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer1Fang1",
+      "female": "Outer1UpperSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer2Guazi",
+      "female": "Outer2Jiao",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer2Man",
+      "female": "Outer2LowerSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer2Man",
+      "female": "Outer2LowerSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer2FangM1",
+      "female": "Outer2UpperSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer2Fang1",
+      "female": "Outer2UpperSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer3Guazi",
+      "female": "Outer3Jiao",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer3Man",
+      "female": "Outer3LowerSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer3Man",
+      "female": "Outer3LowerSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer3FangM1",
+      "female": "Outer3UpperSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer3Fang1",
+      "female": "Outer3UpperSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "OuterLing",
+      "female": "Outer4Jiao",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "OuterShua",
+      "female": "Outer4Jiao",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "OuterLing",
+      "female": "OuterShua",
+      "status": "pending_no_straight_pair_path_found",
+      "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "OuterShua",
+      "female": "OuterLing",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer4FangM1",
+      "female": "OuterTopQi",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer4Fang1",
+      "female": "OuterTopQi",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer4FangM1",
+      "female": "OuterFinalSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Outer4Fang1",
+      "female": "OuterFinalSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner1Guazi",
+      "female": "Inner1Jiao",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner1Man",
+      "female": "Inner1LowerSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner1Man",
+      "female": "Inner1LowerSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner1FangM1",
+      "female": "Inner1UpperSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner1Fang1",
+      "female": "Inner1UpperSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner2Guazi",
+      "female": "Inner2Jiao",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner2Man",
+      "female": "Inner2LowerSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner2Man",
+      "female": "Inner2LowerSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner2FangM1",
+      "female": "Inner2UpperSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner2Fang1",
+      "female": "Inner2UpperSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "InnerLing",
+      "female": "Inner3Jiao",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "InnerShua",
+      "female": "Inner3Jiao",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "InnerLing",
+      "female": "InnerShua",
+      "status": "pending_no_straight_pair_path_found",
+      "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "InnerShua",
+      "female": "InnerLing",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner3FangM1",
+      "female": "InnerTopQi",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner3Fang1",
+      "female": "InnerTopQi",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner3FangM1",
+      "female": "InnerFinalSanM1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Inner3Fang1",
+      "female": "InnerFinalSan1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    }
+  ],
+  "pending_pair_paths": 9,
+  "parallel_planar_material_span_mm": {
+    "LuDou": 22.0,
+    "RootHua": 13.999999999999993,
+    "Nidao": 2.0,
+    "WallMan": 2.0,
+    "WallQi": 4.0,
+    "WallSanA": 6.0,
+    "WallSanB": 6.0,
+    "WallSanC": 6.0,
+    "WallSanD": 6.0,
+    "WallFangL": 20.0,
+    "WallFangR": 20.0,
+    "Dark46": 6.0,
+    "Dark76": 5.999999999999986,
+    "SecondHua": 2.000000000000014,
+    "EyeQiM1": 6.0,
+    "ExtraDarkM1": 8.0,
+    "EyeQi1": 6.0,
+    "ExtraDark1": 8.0,
+    "Composite": 3.9999999999999982,
+    "Ang1": 2.0,
+    "Ang2": 3.999999999999986,
+    "PinL": 3.999999999999999,
+    "PinR": 4.0,
+    "Outer1Jiao": 6.0,
+    "Outer1Guazi": 2.0,
+    "Outer1Man": 2.0,
+    "Outer1Qi": 6.0,
+    "Outer1LowerSanM1": 6.0,
+    "Outer1LowerSan1": 6.0,
+    "Outer1UpperSanM1": 6.0,
+    "Outer1UpperSan1": 6.0,
+    "Outer1FangM1": 20.0,
+    "Outer1Fang1": 20.0,
+    "Outer2Jiao": 6.0,
+    "Outer2Guazi": 2.0,
+    "Outer2Man": 2.0,
+    "Outer2Qi": 6.0,
+    "Outer2LowerSanM1": 6.0,
+    "Outer2LowerSan1": 6.0,
+    "Outer2UpperSanM1": 6.0,
+    "Outer2UpperSan1": 6.0,
+    "Outer2FangM1": 20.0,
+    "Outer2Fang1": 20.0,
+    "Outer3Jiao": 6.0,
+    "Outer3Guazi": 2.0,
+    "Outer3Man": 2.0,
+    "Outer3Qi": 6.0,
+    "Outer3LowerSanM1": 6.0,
+    "Outer3LowerSan1": 6.0,
+    "Outer3UpperSanM1": 6.0,
+    "Outer3UpperSan1": 6.0,
+    "Outer3FangM1": 20.0,
+    "Outer3Fang1": 20.0,
+    "Outer4Jiao": 6.0,
+    "OuterLing": 2.0,
+    "OuterShua": 1.9999999999999947,
+    "OuterTopQi": 6.0,
+    "OuterFinalSanM1": 6.0,
+    "OuterFinalSan1": 6.0,
+    "Outer4FangM1": 20.0,
+    "Outer4Fang1": 20.0,
+    "Inner1Jiao": 6.0,
+    "Inner1Guazi": 2.0,
+    "Inner1Man": 2.0,
+    "Inner1Qi": 6.0,
+    "Inner1LowerSanM1": 6.0,
+    "Inner1LowerSan1": 6.0,
+    "Inner1UpperSanM1": 6.0,
+    "Inner1UpperSan1": 6.0,
+    "Inner1FangM1": 20.0,
+    "Inner1Fang1": 20.0,
+    "Inner2Jiao": 6.0,
+    "Inner2Guazi": 2.0,
+    "Inner2Man": 2.0,
+    "Inner2Qi": 4.0,
+    "Inner2LowerSanM1": 6.0,
+    "Inner2LowerSan1": 6.0,
+    "Inner2UpperSanM1": 6.0,
+    "Inner2UpperSan1": 6.0,
+    "Inner2FangM1": 20.0,
+    "Inner2Fang1": 20.0,
+    "Inner3Jiao": 6.0,
+    "InnerLing": 2.0,
+    "InnerShua": 20.0,
+    "InnerTopQi": 6.0,
+    "InnerFinalSanM1": 6.0,
+    "InnerFinalSan1": 6.0,
+    "Inner3FangM1": 20.0,
+    "Inner3Fang1": 20.0,
+    "ChenFang": 2.0
+  },
+  "wall_assessment": "Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.",
+  "original_files_unchanged": 646,
+  "source_files": {
+    "assemblies/ASM-005/ASM-005.FCStd": "f8afec2aa136b1fa94742fd6657337f25491fed1bdf75b5aed3f86c91d32847e",
+    "models/DOU-004/DOU-004.FCStd": "4383c14b65541030a9cc6adcd3d70b708a80815230cf64d4efa3ede5e295ddf4",
+    "models/GONG-101/GONG-101.FCStd": "189eba6ccabdc50ae2adeeed071207e9558237d1c29399f442ea857a59c024bc",
+    "models/GONG-002/GONG-002.FCStd": "0cc43af6f00f3e19dac699ff93a43d8518c57985282510d617b3e384596a06c9",
+    "models/GONG-005/GONG-005.FCStd": "0be8e92e9e2839d8f98455e235c0d9487600fb0b3fee6357e4843e9e375a35e4",
+    "models/DOU-002/DOU-002.FCStd": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
+    "models/DOU-001/DOU-001.FCStd": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
+    "models/FANG-101/FANG-101.FCStd": "937221ff4f6814786c66c8929a79a12aa193581fc4e7996463ec23a718871aee",
+    "models/TIE-101/TIE-101.FCStd": "5170d1a1e4db57d768c9c49cbaf3f9c509894b4d6203bd8d7097ea653d1f4ced",
+    "models/TIE-102/TIE-102.FCStd": "865d8ce483aa8528abf2bc5c2e841335cd9f72e77b89d649b6b158bda533b5e6",
+    "models/GONG-102/GONG-102.FCStd": "812a64f961e420161ebe3f3be6c5206dd14480f884483d9628035505d6a763f5",
+    "models/TIE-103/TIE-103.FCStd": "df0d9a81a7049d91163b612451eaa93dd66fa93a457ddc526e28c25de5fe807b",
+    "models/COM-002/COM-002.FCStd": "1705aade4f252f54e5a6afd6597a0a60b2a01149f9e4992014c657a324c0b408",
+    "models/ANG-107A/ANG-107A.FCStd": "34fc46c1653e15080b383d49a6cd452aedda5701c41c35d715e30cfee3e9162c",
+    "models/ANG-107B/ANG-107B.FCStd": "db230903ecdd071a95736387f1d69d3fe7defdeb2488dd38ac273cc1f546ab1d",
+    "models/PIN-107/PIN-107.FCStd": "cea66257dffc3a4a1827afcb811afbb0045b65c9bad58151f82818aac19e67ce",
+    "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
+    "models/GONG-003/GONG-003.FCStd": "d7d81c9f1cf822a663dda1735a68d0c5b16fe97ccc1f4c89ccbda84675222541",
+    "models/GONG-004/GONG-004.FCStd": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31",
+    "models/ACC-101/ACC-101.FCStd": "8ad444bf5b383bcc5e78638d7fc7ebc3bb9fa7b1a6c5aa62e4dad817da702b95",
+    "models/CHEN-102/CHEN-102.FCStd": "99873b6efc82944b0a39390f91f3b963f5f72bf59dfbec924eba47d2957b5aa3"
+  },
+  "native_production_file": true,
+  "printed": false,
+  "calibrated": false
+}

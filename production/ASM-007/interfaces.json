@@ -1,0 +1,3307 @@
+{
+  "assembly": "ASM-007",
+  "version": 1,
+  "source_files": {
+    "assemblies/ASM-007/ASM-007.FCStd": "a3d8426ea41f0d6dda618446427a54d5b9be2dd90867868519839138a5ad4bec",
+    "models/DL-ROOT/DL-ROOT.FCStd": "f4c9fdeff159af324de8826b899a1db54f72ef764d7e7b3ea4ef3b0dca41e28a",
+    "models/DL-HUA1/DL-HUA1.FCStd": "fb509d51139902850ed8e2b41827f1eec86a8ac21c277173398b3dabb134a61a",
+    "models/DL-MUD/DL-MUD.FCStd": "339652e6f6a5dbe8b57b7ba8e6840606799efd15e99889d32a5cf98c701147f5",
+    "models/DL-SMALL/DL-SMALL.FCStd": "68678a03b263f273a487dac203f7c19e491ab8f28edbf913053717954f329020",
+    "models/DL-HUA2/DL-HUA2.FCStd": "7836b68771cae2aec2cc0b514363fc9d83ef07ccfd7460d0d47562fa73648553",
+    "models/DL-SLOW/DL-SLOW.FCStd": "10bfb4d29a2d5fae6f4419f6139e5a77c18d6de51e6b0038d590199d215a4ecf",
+    "models/DL-FANG/DL-FANG.FCStd": "37927d2f5917781d2cda9d5d4e2b036e2c33f0c595ab2edff438710795d48414",
+    "models/DL-LING/DL-LING.FCStd": "caa861dded641d073e6e7edcd2f2b6fad345eab2c889e914f68324a42bb3053e",
+    "models/DL-SHUA/DL-SHUA.FCStd": "73f8ec4f3731b00e9ed81bc5c8768c05c2d48c1da395bc97638909b2384bd891",
+    "models/DL-TI/DL-TI.FCStd": "acf83d9e3e180b7ce11687e0e356a7e7cc4fb58842389fe980bc50946db5b65a"
+  },
+  "default_source_scale": 0.05,
+  "instances": [
+    {
+      "id": "LuDou",
+      "part": "DL-ROOT",
+      "name": "柱头栌斗",
+      "x": "0",
+      "y": "0",
+      "z": "0",
+      "rotation_z": 0,
+      "layer": 0,
+      "priority": 5,
+      "role": "柱头栌斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "Hua1",
+      "part": "DL-HUA1",
+      "name": "第一跳华栱",
+      "x": "0",
+      "y": "0",
+      "z": "190",
+      "rotation_z": 0,
+      "layer": 1,
+      "priority": 30,
+      "role": "第一跳华栱",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "Mud",
+      "part": "DL-MUD",
+      "name": "泥道栱",
+      "x": "0",
+      "y": "0",
+      "z": "310",
+      "rotation_z": 90,
+      "layer": 1,
+      "priority": 20,
+      "role": "泥道栱",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "D1I",
+      "part": "DL-SMALL",
+      "name": "一跳小斗",
+      "x": "-435",
+      "y": "0",
+      "z": "430",
+      "rotation_z": 0,
+      "layer": 2,
+      "priority": 40,
+      "role": "一跳小斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "D1O",
+      "part": "DL-SMALL",
+      "name": "一跳小斗",
+      "x": "435",
+      "y": "0",
+      "z": "430",
+      "rotation_z": 0,
+      "layer": 2,
+      "priority": 40,
+      "role": "一跳小斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "Hua2",
+      "part": "DL-HUA2",
+      "name": "第二跳华栱",
+      "x": "0",
+      "y": "0",
+      "z": "550",
+      "rotation_z": 0,
+      "layer": 3,
+      "priority": 60,
+      "role": "第二跳华栱",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "Slow",
+      "part": "DL-SLOW",
+      "name": "正心慢栱展示段",
+      "x": "0",
+      "y": "0",
+      "z": "670",
+      "rotation_z": 90,
+      "layer": 3,
+      "priority": 50,
+      "role": "正心慢栱展示段",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "DMudN1",
+      "part": "DL-SMALL",
+      "name": "泥道栱上散斗",
+      "x": "0",
+      "y": "-422.5",
+      "z": "550",
+      "rotation_z": 90,
+      "layer": 2,
+      "priority": 45,
+      "role": "泥道栱上散斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "DSlowN1",
+      "part": "DL-SMALL",
+      "name": "慢栱上散斗",
+      "x": "0",
+      "y": "-772.5",
+      "z": "910",
+      "rotation_z": 90,
+      "layer": 4,
+      "priority": 65,
+      "role": "慢栱上散斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "DMud1",
+      "part": "DL-SMALL",
+      "name": "泥道栱上散斗",
+      "x": "0",
+      "y": "422.5",
+      "z": "550",
+      "rotation_z": 90,
+      "layer": 2,
+      "priority": 45,
+      "role": "泥道栱上散斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "DSlow1",
+      "part": "DL-SMALL",
+      "name": "慢栱上散斗",
+      "x": "0",
+      "y": "772.5",
+      "z": "910",
+      "rotation_z": 90,
+      "layer": 4,
+      "priority": 65,
+      "role": "慢栱上散斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "RootFang",
+      "part": "DL-FANG",
+      "name": "柱头枋截段",
+      "x": "0",
+      "y": "0",
+      "z": "1030",
+      "rotation_z": 90,
+      "layer": 5,
+      "priority": 70,
+      "role": "柱头枋截段",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "D2I",
+      "part": "DL-SMALL",
+      "name": "二跳小斗",
+      "x": "-870",
+      "y": "0",
+      "z": "790",
+      "rotation_z": 0,
+      "layer": 4,
+      "priority": 65,
+      "role": "二跳小斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "D2O",
+      "part": "DL-SMALL",
+      "name": "二跳小斗",
+      "x": "870",
+      "y": "0",
+      "z": "790",
+      "rotation_z": 0,
+      "layer": 4,
+      "priority": 65,
+      "role": "二跳小斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "Cross2I",
+      "part": "DL-LING",
+      "name": "二跳横栱",
+      "x": "-870",
+      "y": "0",
+      "z": "910",
+      "rotation_z": 90,
+      "layer": 5,
+      "priority": 75,
+      "role": "二跳横栱",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "DCrossN1N1",
+      "part": "DL-SMALL",
+      "name": "横栱端散斗",
+      "x": "-870",
+      "y": "-422.5",
+      "z": "1150",
+      "rotation_z": 90,
+      "layer": 6,
+      "priority": 80,
+      "role": "横栱端散斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "DCrossN11",
+      "part": "DL-SMALL",
+      "name": "横栱端散斗",
+      "x": "-870",
+      "y": "422.5",
+      "z": "1150",
+      "rotation_z": 90,
+      "layer": 6,
+      "priority": 80,
+      "role": "横栱端散斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "Cross2O",
+      "part": "DL-LING",
+      "name": "二跳横栱",
+      "x": "870",
+      "y": "0",
+      "z": "910",
+      "rotation_z": 90,
+      "layer": 5,
+      "priority": 75,
+      "role": "二跳横栱",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "DCross1N1",
+      "part": "DL-SMALL",
+      "name": "横栱端散斗",
+      "x": "870",
+      "y": "-422.5",
+      "z": "1150",
+      "rotation_z": 90,
+      "layer": 6,
+      "priority": 80,
+      "role": "横栱端散斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "DCross11",
+      "part": "DL-SMALL",
+      "name": "横栱端散斗",
+      "x": "870",
+      "y": "422.5",
+      "z": "1150",
+      "rotation_z": 90,
+      "layer": 6,
+      "priority": 80,
+      "role": "横栱端散斗",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "Shua",
+      "part": "DL-SHUA",
+      "name": "耍头—里转横材包络",
+      "x": "0.0",
+      "y": "0",
+      "z": "1030",
+      "rotation_z": 0,
+      "layer": 5,
+      "priority": 85,
+      "role": "耍头—里转横材包络",
+      "context": false,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "BearingI",
+      "part": "DL-TI",
+      "name": "替木支承展示段",
+      "x": "-870",
+      "y": "0",
+      "z": "1270",
+      "rotation_z": 90,
+      "layer": 12,
+      "priority": 180,
+      "role": "替木支承展示段",
+      "context": true,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    },
+    {
+      "id": "BearingO",
+      "part": "DL-TI",
+      "name": "替木支承展示段",
+      "x": "870",
+      "y": "0",
+      "z": "1270",
+      "rotation_z": 90,
+      "layer": 12,
+      "priority": 180,
+      "role": "替木支承展示段",
+      "context": true,
+      "machined": true,
+      "evidence_grade": "D",
+      "placement_basis": "层位与连接为本轮研究布置；详见尺寸和缺口表"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "J0001",
+      "a": "LuDou",
+      "b": "Hua1",
+      "face_a": 14,
+      "face_b": 5,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua1",
+      "female": "LuDou",
+      "male_face": 5,
+      "female_face": 14,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        7.1666666667,
+        -4.25,
+        13.5
+      ],
+      "area_mm2": 52.5,
+      "patch_bounds": [
+        4.249999999999998,
+        -4.25,
+        9.5,
+        13.0,
+        -4.25,
+        15.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0002",
+      "a": "LuDou",
+      "b": "Hua1",
+      "face_a": 15,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua1",
+      "female": "LuDou",
+      "male_face": 4,
+      "female_face": 15,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        7.1666666667,
+        4.25,
+        13.5
+      ],
+      "area_mm2": 52.5,
+      "patch_bounds": [
+        4.249999999999998,
+        4.25,
+        9.5,
+        13.0,
+        4.25,
+        15.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0003",
+      "a": "LuDou",
+      "b": "Hua1",
+      "face_a": 18,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua1",
+      "female": "LuDou",
+      "male_face": 4,
+      "female_face": 18,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -7.1666666667,
+        4.25,
+        11.5
+      ],
+      "area_mm2": 52.5,
+      "patch_bounds": [
+        -13.0,
+        4.25,
+        9.5,
+        -4.25,
+        4.25,
+        15.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0004",
+      "a": "LuDou",
+      "b": "Hua1",
+      "face_a": 19,
+      "face_b": 5,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua1",
+      "female": "LuDou",
+      "male_face": 5,
+      "female_face": 19,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -7.1666666667,
+        -4.25,
+        11.5
+      ],
+      "area_mm2": 52.5,
+      "patch_bounds": [
+        -13.0,
+        -4.25,
+        9.5,
+        -4.25,
+        -4.25,
+        15.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0005",
+      "a": "LuDou",
+      "b": "Hua1",
+      "face_a": 22,
+      "face_b": 3,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        -10.0833333333,
+        -1.4166666667,
+        9.5
+      ],
+      "area_mm2": 221.0,
+      "patch_bounds": [
+        -13.0,
+        -4.25,
+        9.5,
+        13.0,
+        4.25,
+        9.500000000000002
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0006",
+      "a": "Hua1",
+      "b": "Mud",
+      "face_a": 10,
+      "face_b": 8,
+      "status": "supported_planar_transverse_wall",
+      "male": "Mud",
+      "female": "Hua1",
+      "male_face": 8,
+      "female_face": 10,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        4.25,
+        1.4166666667,
+        17.5
+      ],
+      "area_mm2": 50.99999999999999,
+      "patch_bounds": [
+        4.25,
+        -4.25,
+        15.5,
+        4.250000000000003,
+        4.250000000000003,
+        21.500000000000004
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0007",
+      "a": "Hua1",
+      "b": "Mud",
+      "face_a": 11,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        -1.4166666667,
+        -1.4166666667,
+        15.5
+      ],
+      "area_mm2": 72.25000000000001,
+      "patch_bounds": [
+        -4.250000000000002,
+        -4.25,
+        15.5,
+        4.250000000000002,
+        4.25,
+        15.500000000000002
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0008",
+      "a": "Hua1",
+      "b": "Mud",
+      "face_a": 12,
+      "face_b": 7,
+      "status": "supported_planar_transverse_wall",
+      "male": "Mud",
+      "female": "Hua1",
+      "male_face": 7,
+      "female_face": 12,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -4.25,
+        -1.4166666667,
+        19.5
+      ],
+      "area_mm2": 51.00000000000001,
+      "patch_bounds": [
+        -4.25,
+        -4.25,
+        15.5,
+        -4.249999999999997,
+        4.250000000000003,
+        21.500000000000004
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0009",
+      "a": "Hua1",
+      "b": "D1I",
+      "face_a": 6,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -20.125,
+        -1.4166666667,
+        21.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        -26.625,
+        -4.25,
+        21.5,
+        -16.875,
+        4.250000000000003,
+        21.500000000000004
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0010",
+      "a": "Hua1",
+      "b": "D1O",
+      "face_a": 9,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        23.375,
+        1.4166666667,
+        21.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        16.875,
+        -4.25,
+        21.5,
+        26.625,
+        4.250000000000003,
+        21.500000000000004
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0011",
+      "a": "Mud",
+      "b": "Hua2",
+      "face_a": 5,
+      "face_b": 3,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        -1.4166666667,
+        -1.4166666667,
+        27.5
+      ],
+      "area_mm2": 72.25,
+      "patch_bounds": [
+        -4.250000000000002,
+        -4.25,
+        27.5,
+        4.250000000000001,
+        4.25,
+        27.500000000000007
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0012",
+      "a": "Mud",
+      "b": "DMudN1",
+      "face_a": 5,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        1.4166666667,
+        -19.5,
+        27.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        -4.250000000000009,
+        -26.000000000000004,
+        27.5,
+        4.249999999999996,
+        -16.249999999999996,
+        27.500000000000004
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0013",
+      "a": "Mud",
+      "b": "DMud1",
+      "face_a": 5,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -1.4166666667,
+        22.75,
+        27.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        -4.2499999999999964,
+        16.249999999999996,
+        27.5,
+        4.250000000000005,
+        26.0,
+        27.500000000000004
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0014",
+      "a": "D1I",
+      "b": "Hua2",
+      "face_a": 14,
+      "face_b": 5,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua2",
+      "female": "D1I",
+      "male_face": 5,
+      "female_face": 14,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -15.6666666667,
+        -4.25,
+        28.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -17.5,
+        -4.25,
+        27.5,
+        -14.749999999999998,
+        -4.25,
+        30.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0015",
+      "a": "D1I",
+      "b": "Hua2",
+      "face_a": 15,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua2",
+      "female": "D1I",
+      "male_face": 4,
+      "female_face": 15,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -15.6666666667,
+        4.25,
+        28.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -17.5,
+        4.25,
+        27.5,
+        -14.749999999999998,
+        4.25,
+        30.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0016",
+      "a": "D1I",
+      "b": "Hua2",
+      "face_a": 18,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua2",
+      "female": "D1I",
+      "male_face": 4,
+      "female_face": 18,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -26.9166666667,
+        4.25,
+        28.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -28.75,
+        4.25,
+        27.5,
+        -26.0,
+        4.25,
+        30.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0017",
+      "a": "D1I",
+      "b": "Hua2",
+      "face_a": 19,
+      "face_b": 5,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua2",
+      "female": "D1I",
+      "male_face": 5,
+      "female_face": 19,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -26.9166666667,
+        -4.25,
+        28.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -28.75,
+        -4.25,
+        27.5,
+        -26.0,
+        -4.25,
+        30.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0018",
+      "a": "D1I",
+      "b": "Hua2",
+      "face_a": 22,
+      "face_b": 3,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        -20.3333333333,
+        -1.4166666667,
+        27.5
+      ],
+      "area_mm2": 118.99999999999997,
+      "patch_bounds": [
+        -28.75,
+        -4.25,
+        27.5,
+        -14.75,
+        4.25,
+        27.500000000000007
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0019",
+      "a": "D1O",
+      "b": "Hua2",
+      "face_a": 14,
+      "face_b": 5,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua2",
+      "female": "D1O",
+      "male_face": 5,
+      "female_face": 14,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        27.8333333333,
+        -4.25,
+        28.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        26.0,
+        -4.25,
+        27.5,
+        28.75,
+        -4.25,
+        30.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0020",
+      "a": "D1O",
+      "b": "Hua2",
+      "face_a": 15,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua2",
+      "female": "D1O",
+      "male_face": 4,
+      "female_face": 15,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        27.8333333333,
+        4.25,
+        28.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        26.0,
+        4.25,
+        27.5,
+        28.75,
+        4.25,
+        30.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0021",
+      "a": "D1O",
+      "b": "Hua2",
+      "face_a": 18,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua2",
+      "female": "D1O",
+      "male_face": 4,
+      "female_face": 18,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        16.5833333333,
+        4.25,
+        28.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        14.75,
+        4.25,
+        27.5,
+        17.5,
+        4.25,
+        30.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0022",
+      "a": "D1O",
+      "b": "Hua2",
+      "face_a": 19,
+      "face_b": 5,
+      "status": "supported_planar_transverse_wall",
+      "male": "Hua2",
+      "female": "D1O",
+      "male_face": 5,
+      "female_face": 19,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        16.5833333333,
+        -4.25,
+        28.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        14.75,
+        -4.25,
+        27.5,
+        17.5,
+        -4.25,
+        30.5
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0023",
+      "a": "D1O",
+      "b": "Hua2",
+      "face_a": 22,
+      "face_b": 3,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        23.1666666667,
+        -1.4166666667,
+        27.5
+      ],
+      "area_mm2": 118.99999999999997,
+      "patch_bounds": [
+        14.75,
+        -4.25,
+        27.5,
+        28.75,
+        4.25,
+        27.500000000000007
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0024",
+      "a": "Hua2",
+      "b": "Slow",
+      "face_a": 10,
+      "face_b": 8,
+      "status": "supported_planar_transverse_wall",
+      "male": "Slow",
+      "female": "Hua2",
+      "male_face": 8,
+      "female_face": 10,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        4.25,
+        1.4166666667,
+        35.5
+      ],
+      "area_mm2": 51.00000000000001,
+      "patch_bounds": [
+        4.249999999999997,
+        -4.25,
+        33.5,
+        4.250000000000001,
+        4.250000000000003,
+        39.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0025",
+      "a": "Hua2",
+      "b": "Slow",
+      "face_a": 11,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        1.4166666667,
+        -1.4166666667,
+        33.5
+      ],
+      "area_mm2": 72.25,
+      "patch_bounds": [
+        -4.25,
+        -4.25,
+        33.5,
+        4.250000000000001,
+        4.25,
+        33.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0026",
+      "a": "Hua2",
+      "b": "Slow",
+      "face_a": 12,
+      "face_b": 7,
+      "status": "supported_planar_transverse_wall",
+      "male": "Slow",
+      "female": "Hua2",
+      "male_face": 7,
+      "female_face": 12,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -4.25,
+        -1.4166666667,
+        37.5
+      ],
+      "area_mm2": 51.00000000000001,
+      "patch_bounds": [
+        -4.250000000000003,
+        -4.25,
+        33.5,
+        -4.249999999999999,
+        4.250000000000003,
+        39.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0027",
+      "a": "Hua2",
+      "b": "D2I",
+      "face_a": 6,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -41.875,
+        -1.4166666667,
+        39.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        -48.375,
+        -4.25,
+        39.5,
+        -38.625,
+        4.250000000000003,
+        39.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0028",
+      "a": "Hua2",
+      "b": "D2O",
+      "face_a": 9,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        45.125,
+        1.4166666667,
+        39.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        38.625,
+        -4.25,
+        39.5,
+        48.375,
+        4.250000000000003,
+        39.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0029",
+      "a": "Slow",
+      "b": "DMudN1",
+      "face_a": 2,
+      "face_b": 22,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "sample": [
+        1.4166666667,
+        -22.5416666667,
+        33.5
+      ],
+      "area_mm2": 118.99999999999997,
+      "patch_bounds": [
+        -4.250000000000006,
+        -28.125,
+        33.5,
+        4.250000000000002,
+        -14.124999999999998,
+        33.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0030",
+      "a": "Slow",
+      "b": "DMudN1",
+      "face_a": 7,
+      "face_b": 15,
+      "status": "supported_planar_transverse_wall",
+      "male": "Slow",
+      "female": "DMudN1",
+      "male_face": 7,
+      "female_face": 15,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -4.25,
+        -15.0416666667,
+        34.5
+      ],
+      "area_mm2": 8.249999999999998,
+      "patch_bounds": [
+        -4.2500000000000036,
+        -16.875,
+        33.5,
+        -4.249999999999998,
+        -14.124999999999998,
+        36.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0031",
+      "a": "Slow",
+      "b": "DMudN1",
+      "face_a": 7,
+      "face_b": 18,
+      "status": "supported_planar_transverse_wall",
+      "male": "Slow",
+      "female": "DMudN1",
+      "male_face": 7,
+      "female_face": 18,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -4.25,
+        -26.2916666667,
+        34.5
+      ],
+      "area_mm2": 8.249999999999998,
+      "patch_bounds": [
+        -4.250000000000006,
+        -28.125,
+        33.5,
+        -4.250000000000001,
+        -25.375,
+        36.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0032",
+      "a": "Slow",
+      "b": "DMudN1",
+      "face_a": 8,
+      "face_b": 14,
+      "status": "supported_planar_transverse_wall",
+      "male": "Slow",
+      "female": "DMudN1",
+      "male_face": 8,
+      "female_face": 14,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        4.25,
+        -15.0416666667,
+        34.5
+      ],
+      "area_mm2": 8.249999999999998,
+      "patch_bounds": [
+        4.2499999999999964,
+        -16.875,
+        33.5,
+        4.250000000000002,
+        -14.125,
+        36.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0033",
+      "a": "Slow",
+      "b": "DMudN1",
+      "face_a": 8,
+      "face_b": 19,
+      "status": "supported_planar_transverse_wall",
+      "male": "Slow",
+      "female": "DMudN1",
+      "male_face": 8,
+      "female_face": 19,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        4.25,
+        -26.2916666667,
+        34.5
+      ],
+      "area_mm2": 8.249999999999998,
+      "patch_bounds": [
+        4.249999999999994,
+        -28.125000000000004,
+        33.5,
+        4.249999999999999,
+        -25.375,
+        36.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0034",
+      "a": "Slow",
+      "b": "DSlowN1",
+      "face_a": 5,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        1.4166666667,
+        -37.0,
+        45.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        -4.250000000000012,
+        -43.5,
+        45.5,
+        4.249999999999993,
+        -33.75,
+        45.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0035",
+      "a": "Slow",
+      "b": "DMud1",
+      "face_a": 2,
+      "face_b": 22,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "sample": [
+        1.4166666667,
+        22.5416666667,
+        33.5
+      ],
+      "area_mm2": 118.99999999999997,
+      "patch_bounds": [
+        -4.250000000000002,
+        14.124999999999998,
+        33.5,
+        4.250000000000006,
+        28.125000000000004,
+        33.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0036",
+      "a": "Slow",
+      "b": "DMud1",
+      "face_a": 7,
+      "face_b": 15,
+      "status": "supported_planar_transverse_wall",
+      "male": "Slow",
+      "female": "DMud1",
+      "male_face": 7,
+      "female_face": 15,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -4.25,
+        27.2083333333,
+        34.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -4.249999999999999,
+        25.375,
+        33.5,
+        -4.249999999999994,
+        28.125,
+        36.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0037",
+      "a": "Slow",
+      "b": "DMud1",
+      "face_a": 7,
+      "face_b": 18,
+      "status": "supported_planar_transverse_wall",
+      "male": "Slow",
+      "female": "DMud1",
+      "male_face": 7,
+      "female_face": 18,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -4.25,
+        15.9583333333,
+        34.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -4.250000000000002,
+        14.125,
+        33.5,
+        -4.2499999999999964,
+        16.875,
+        36.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0038",
+      "a": "Slow",
+      "b": "DMud1",
+      "face_a": 8,
+      "face_b": 14,
+      "status": "supported_planar_transverse_wall",
+      "male": "Slow",
+      "female": "DMud1",
+      "male_face": 8,
+      "female_face": 14,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        4.25,
+        27.2083333333,
+        34.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        4.250000000000001,
+        25.375,
+        33.5,
+        4.250000000000006,
+        28.125,
+        36.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0039",
+      "a": "Slow",
+      "b": "DMud1",
+      "face_a": 8,
+      "face_b": 19,
+      "status": "supported_planar_transverse_wall",
+      "male": "Slow",
+      "female": "DMud1",
+      "male_face": 8,
+      "female_face": 19,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        4.25,
+        15.9583333333,
+        34.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        4.249999999999998,
+        14.124999999999998,
+        33.5,
+        4.2500000000000036,
+        16.875,
+        36.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0040",
+      "a": "Slow",
+      "b": "DSlow1",
+      "face_a": 5,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        1.4166666667,
+        37.0,
+        45.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        -4.249999999999993,
+        33.75,
+        45.5,
+        4.25000000000001,
+        43.5,
+        45.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0041",
+      "a": "DSlowN1",
+      "b": "RootFang",
+      "face_a": 14,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "RootFang",
+      "female": "DSlowN1",
+      "male_face": 3,
+      "female_face": 14,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        4.25,
+        -32.5416666667,
+        52.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        4.250000000000001,
+        -34.375,
+        51.5,
+        4.250000000000002,
+        -31.625,
+        54.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0042",
+      "a": "DSlowN1",
+      "b": "RootFang",
+      "face_a": 15,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "RootFang",
+      "female": "DSlowN1",
+      "male_face": 4,
+      "female_face": 15,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -4.25,
+        -32.5416666667,
+        52.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -4.249999999999999,
+        -34.375,
+        51.5,
+        -4.249999999999998,
+        -31.625,
+        54.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0043",
+      "a": "DSlowN1",
+      "b": "RootFang",
+      "face_a": 18,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "RootFang",
+      "female": "DSlowN1",
+      "male_face": 4,
+      "female_face": 18,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -4.25,
+        -43.0833333333,
+        52.5
+      ],
+      "area_mm2": 1.875000000000004,
+      "patch_bounds": [
+        -4.25000000000001,
+        -43.5,
+        51.5,
+        -4.250000000000001,
+        -42.875,
+        54.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0044",
+      "a": "DSlowN1",
+      "b": "RootFang",
+      "face_a": 19,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "RootFang",
+      "female": "DSlowN1",
+      "male_face": 3,
+      "female_face": 19,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        4.25,
+        -43.0833333333,
+        52.5
+      ],
+      "area_mm2": 1.875000000000004,
+      "patch_bounds": [
+        4.24999999999999,
+        -43.5,
+        51.5,
+        4.249999999999999,
+        -42.875,
+        54.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0045",
+      "a": "DSlowN1",
+      "b": "RootFang",
+      "face_a": 22,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        1.4166666667,
+        -40.0416666667,
+        51.5
+      ],
+      "area_mm2": 100.9375,
+      "patch_bounds": [
+        -4.25000000000001,
+        -43.5,
+        51.5,
+        4.250000000000002,
+        -31.624999999999996,
+        51.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0046",
+      "a": "DSlow1",
+      "b": "RootFang",
+      "face_a": 14,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "RootFang",
+      "female": "DSlow1",
+      "male_face": 3,
+      "female_face": 14,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        4.25,
+        43.2916666667,
+        52.5
+      ],
+      "area_mm2": 1.8750000000000053,
+      "patch_bounds": [
+        4.250000000000001,
+        42.875,
+        51.5,
+        4.25000000000001,
+        43.5,
+        54.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0047",
+      "a": "DSlow1",
+      "b": "RootFang",
+      "face_a": 15,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "RootFang",
+      "female": "DSlow1",
+      "male_face": 4,
+      "female_face": 15,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -4.25,
+        43.2916666667,
+        52.5
+      ],
+      "area_mm2": 1.8749999999999947,
+      "patch_bounds": [
+        -4.249999999999999,
+        42.875,
+        51.5,
+        -4.24999999999999,
+        43.5,
+        54.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0048",
+      "a": "DSlow1",
+      "b": "RootFang",
+      "face_a": 18,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "RootFang",
+      "female": "DSlow1",
+      "male_face": 4,
+      "female_face": 18,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -4.25,
+        33.4583333333,
+        52.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -4.250000000000002,
+        31.625,
+        51.5,
+        -4.250000000000001,
+        34.37500000000001,
+        54.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0049",
+      "a": "DSlow1",
+      "b": "RootFang",
+      "face_a": 19,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "RootFang",
+      "female": "DSlow1",
+      "male_face": 3,
+      "female_face": 19,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        4.25,
+        33.4583333333,
+        52.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        4.249999999999998,
+        31.624999999999996,
+        51.5,
+        4.249999999999999,
+        34.375,
+        54.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0050",
+      "a": "DSlow1",
+      "b": "RootFang",
+      "face_a": 22,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        1.4166666667,
+        40.0416666667,
+        51.5
+      ],
+      "area_mm2": 100.9375,
+      "patch_bounds": [
+        -4.250000000000002,
+        31.625,
+        51.5,
+        4.25000000000001,
+        43.5,
+        51.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0051",
+      "a": "RootFang",
+      "b": "Shua",
+      "face_a": 3,
+      "face_b": 9,
+      "status": "supported_planar_transverse_wall",
+      "male": "RootFang",
+      "female": "Shua",
+      "male_face": 3,
+      "female_face": 9,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        4.25,
+        1.4166666667,
+        53.5
+      ],
+      "area_mm2": 51.0,
+      "patch_bounds": [
+        4.249999999999999,
+        -4.25,
+        51.5,
+        4.250000000000001,
+        4.25,
+        57.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0052",
+      "a": "RootFang",
+      "b": "Shua",
+      "face_a": 4,
+      "face_b": 7,
+      "status": "supported_planar_transverse_wall",
+      "male": "RootFang",
+      "female": "Shua",
+      "male_face": 4,
+      "female_face": 7,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -4.25,
+        1.4166666667,
+        53.5
+      ],
+      "area_mm2": 51.0,
+      "patch_bounds": [
+        -4.250000000000001,
+        -4.25,
+        51.5,
+        -4.249999999999999,
+        4.25,
+        57.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0053",
+      "a": "RootFang",
+      "b": "Shua",
+      "face_a": 6,
+      "face_b": 8,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -1.4166666667,
+        -1.4166666667,
+        57.5
+      ],
+      "area_mm2": 72.25,
+      "patch_bounds": [
+        -4.2500000000000036,
+        -4.25,
+        57.5,
+        4.250000000000001,
+        4.25,
+        57.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0054",
+      "a": "D2I",
+      "b": "Cross2I",
+      "face_a": 10,
+      "face_b": 7,
+      "status": "supported_planar_transverse_wall",
+      "male": "Cross2I",
+      "female": "D2I",
+      "male_face": 7,
+      "female_face": 10,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -47.75,
+        -5.0,
+        46.5
+      ],
+      "area_mm2": 6.75,
+      "patch_bounds": [
+        -47.75,
+        -6.5,
+        45.5,
+        -47.75,
+        -4.25,
+        48.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0055",
+      "a": "D2I",
+      "b": "Cross2I",
+      "face_a": 11,
+      "face_b": 8,
+      "status": "supported_planar_transverse_wall",
+      "male": "Cross2I",
+      "female": "D2I",
+      "male_face": 8,
+      "female_face": 11,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -39.25,
+        -5.0,
+        46.5
+      ],
+      "area_mm2": 6.75,
+      "patch_bounds": [
+        -39.25,
+        -6.5,
+        45.5,
+        -39.25,
+        -4.25,
+        48.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0056",
+      "a": "D2I",
+      "b": "Cross2I",
+      "face_a": 20,
+      "face_b": 8,
+      "status": "supported_planar_transverse_wall",
+      "male": "Cross2I",
+      "female": "D2I",
+      "male_face": 8,
+      "female_face": 20,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -39.25,
+        5.0,
+        46.5
+      ],
+      "area_mm2": 6.75,
+      "patch_bounds": [
+        -39.25,
+        4.25,
+        45.5,
+        -39.25,
+        6.5,
+        48.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0057",
+      "a": "D2I",
+      "b": "Cross2I",
+      "face_a": 21,
+      "face_b": 7,
+      "status": "supported_planar_transverse_wall",
+      "male": "Cross2I",
+      "female": "D2I",
+      "male_face": 7,
+      "female_face": 21,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -47.75,
+        5.0,
+        46.5
+      ],
+      "area_mm2": 6.75,
+      "patch_bounds": [
+        -47.75,
+        4.25,
+        45.5,
+        -47.75,
+        6.5,
+        48.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0058",
+      "a": "D2I",
+      "b": "Cross2I",
+      "face_a": 22,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        -44.9166666667,
+        -1.4166666667,
+        45.5
+      ],
+      "area_mm2": 110.49999999999999,
+      "patch_bounds": [
+        -47.75000000000001,
+        -6.5,
+        45.5,
+        -39.25,
+        6.5,
+        45.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0059",
+      "a": "D2O",
+      "b": "Cross2O",
+      "face_a": 10,
+      "face_b": 7,
+      "status": "supported_planar_transverse_wall",
+      "male": "Cross2O",
+      "female": "D2O",
+      "male_face": 7,
+      "female_face": 10,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        39.25,
+        -5.0,
+        46.5
+      ],
+      "area_mm2": 6.75,
+      "patch_bounds": [
+        39.25,
+        -6.5,
+        45.5,
+        39.25,
+        -4.25,
+        48.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0060",
+      "a": "D2O",
+      "b": "Cross2O",
+      "face_a": 11,
+      "face_b": 8,
+      "status": "supported_planar_transverse_wall",
+      "male": "Cross2O",
+      "female": "D2O",
+      "male_face": 8,
+      "female_face": 11,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        47.75,
+        -5.0,
+        46.5
+      ],
+      "area_mm2": 6.75,
+      "patch_bounds": [
+        47.75,
+        -6.5,
+        45.5,
+        47.75,
+        -4.25,
+        48.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0061",
+      "a": "D2O",
+      "b": "Cross2O",
+      "face_a": 20,
+      "face_b": 8,
+      "status": "supported_planar_transverse_wall",
+      "male": "Cross2O",
+      "female": "D2O",
+      "male_face": 8,
+      "female_face": 20,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        47.75,
+        5.0,
+        46.5
+      ],
+      "area_mm2": 6.75,
+      "patch_bounds": [
+        47.75,
+        4.25,
+        45.5,
+        47.75,
+        6.5,
+        48.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0062",
+      "a": "D2O",
+      "b": "Cross2O",
+      "face_a": 21,
+      "face_b": 7,
+      "status": "supported_planar_transverse_wall",
+      "male": "Cross2O",
+      "female": "D2O",
+      "male_face": 7,
+      "female_face": 21,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        39.25,
+        5.0,
+        46.5
+      ],
+      "area_mm2": 6.75,
+      "patch_bounds": [
+        39.25,
+        4.25,
+        45.5,
+        39.25,
+        6.5,
+        48.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0063",
+      "a": "D2O",
+      "b": "Cross2O",
+      "face_a": 22,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        42.0833333333,
+        -1.4166666667,
+        45.5
+      ],
+      "area_mm2": 110.49999999999999,
+      "patch_bounds": [
+        39.24999999999999,
+        -6.5,
+        45.5,
+        47.75,
+        6.5,
+        45.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0064",
+      "a": "Cross2I",
+      "b": "DCrossN1N1",
+      "face_a": 5,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -42.0833333333,
+        -19.5,
+        57.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        -47.75000000000001,
+        -26.000000000000004,
+        57.5,
+        -39.25,
+        -16.249999999999996,
+        57.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0065",
+      "a": "Cross2I",
+      "b": "DCrossN11",
+      "face_a": 5,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -44.9166666667,
+        22.75,
+        57.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        -47.75,
+        16.249999999999996,
+        57.5,
+        -39.24999999999999,
+        26.0,
+        57.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0066",
+      "a": "Cross2I",
+      "b": "Shua",
+      "face_a": 5,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -42.0833333333,
+        1.4166666667,
+        57.5
+      ],
+      "area_mm2": 72.24999999999997,
+      "patch_bounds": [
+        -47.75,
+        -4.25,
+        57.5,
+        -39.25,
+        4.25,
+        57.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0067",
+      "a": "Cross2I",
+      "b": "Shua",
+      "face_a": 8,
+      "face_b": 14,
+      "status": "supported_planar_transverse_wall",
+      "male": "Cross2I",
+      "female": "Shua",
+      "male_face": 8,
+      "female_face": 14,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -39.25,
+        -1.4166666667,
+        55.5
+      ],
+      "area_mm2": 50.99999999999999,
+      "patch_bounds": [
+        -39.25,
+        -4.25,
+        51.5,
+        -39.25,
+        4.25,
+        57.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 1,
+      "gap_definition": "single wall: full total"
+    },
+    {
+      "id": "J0068",
+      "a": "DCrossN1N1",
+      "b": "BearingI",
+      "face_a": 14,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "BearingI",
+      "female": "DCrossN1N1",
+      "male_face": 3,
+      "female_face": 14,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        -39.25,
+        -15.0416666667,
+        64.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -39.25,
+        -16.875,
+        63.5,
+        -39.25,
+        -14.125,
+        66.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0069",
+      "a": "DCrossN1N1",
+      "b": "BearingI",
+      "face_a": 15,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "BearingI",
+      "female": "DCrossN1N1",
+      "male_face": 4,
+      "female_face": 15,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -47.75,
+        -15.0416666667,
+        64.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -47.75,
+        -16.875,
+        63.5,
+        -47.75,
+        -14.124999999999996,
+        66.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0070",
+      "a": "DCrossN1N1",
+      "b": "BearingI",
+      "face_a": 22,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -42.0833333333,
+        -18.1833333333,
+        63.5
+      ],
+      "area_mm2": 56.737499999999976,
+      "patch_bounds": [
+        -47.75000000000001,
+        -20.8,
+        63.5,
+        -39.25,
+        -14.124999999999996,
+        63.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0071",
+      "a": "DCrossN11",
+      "b": "BearingI",
+      "face_a": 18,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "BearingI",
+      "female": "DCrossN11",
+      "male_face": 4,
+      "female_face": 18,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -47.75,
+        15.9583333333,
+        64.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -47.75,
+        14.125,
+        63.5,
+        -47.75,
+        16.875000000000004,
+        66.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0072",
+      "a": "DCrossN11",
+      "b": "BearingI",
+      "face_a": 19,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "BearingI",
+      "female": "DCrossN11",
+      "male_face": 3,
+      "female_face": 19,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        -39.25,
+        15.9583333333,
+        64.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        -39.25,
+        14.124999999999998,
+        63.5,
+        -39.25,
+        16.875,
+        66.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0073",
+      "a": "DCrossN11",
+      "b": "BearingI",
+      "face_a": 22,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -42.0833333333,
+        19.4916666667,
+        63.5
+      ],
+      "area_mm2": 56.73750000000004,
+      "patch_bounds": [
+        -47.75,
+        14.124999999999998,
+        63.5,
+        -39.25,
+        20.800000000000004,
+        63.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0074",
+      "a": "Cross2O",
+      "b": "DCross1N1",
+      "face_a": 5,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        44.9166666667,
+        -19.5,
+        57.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        39.24999999999999,
+        -26.000000000000004,
+        57.5,
+        47.75,
+        -16.249999999999996,
+        57.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0075",
+      "a": "Cross2O",
+      "b": "DCross11",
+      "face_a": 5,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        42.0833333333,
+        22.75,
+        57.5
+      ],
+      "area_mm2": 82.875,
+      "patch_bounds": [
+        39.25,
+        16.249999999999996,
+        57.5,
+        47.75000000000001,
+        26.0,
+        57.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0076",
+      "a": "Cross2O",
+      "b": "Shua",
+      "face_a": 5,
+      "face_b": 12,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        44.9166666667,
+        1.4166666667,
+        57.5
+      ],
+      "area_mm2": 72.25000000000006,
+      "patch_bounds": [
+        39.24999999999999,
+        -4.25,
+        57.5,
+        47.75,
+        4.25,
+        57.50000000000001
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0077",
+      "a": "Cross2O",
+      "b": "Shua",
+      "face_a": 7,
+      "face_b": 11,
+      "status": "supported_planar_transverse_wall",
+      "male": "Cross2O",
+      "female": "Shua",
+      "male_face": 7,
+      "female_face": 11,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        39.25,
+        -1.4166666667,
+        55.5
+      ],
+      "area_mm2": 51.0,
+      "patch_bounds": [
+        39.25,
+        -4.25,
+        51.5,
+        39.25,
+        4.25,
+        57.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 1,
+      "gap_definition": "single wall: full total"
+    },
+    {
+      "id": "J0078",
+      "a": "DCross1N1",
+      "b": "BearingO",
+      "face_a": 14,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "BearingO",
+      "female": "DCross1N1",
+      "male_face": 3,
+      "female_face": 14,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        47.75,
+        -15.0416666667,
+        64.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        47.75,
+        -16.875,
+        63.5,
+        47.75,
+        -14.125,
+        66.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0079",
+      "a": "DCross1N1",
+      "b": "BearingO",
+      "face_a": 15,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "BearingO",
+      "female": "DCross1N1",
+      "male_face": 4,
+      "female_face": 15,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        39.25,
+        -15.0416666667,
+        64.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        39.25,
+        -16.875,
+        63.5,
+        39.25,
+        -14.124999999999996,
+        66.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0080",
+      "a": "DCross1N1",
+      "b": "BearingO",
+      "face_a": 22,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        44.9166666667,
+        -18.1833333333,
+        63.5
+      ],
+      "area_mm2": 56.737500000000004,
+      "patch_bounds": [
+        39.24999999999999,
+        -20.8,
+        63.5,
+        47.75,
+        -14.124999999999996,
+        63.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0081",
+      "a": "DCross11",
+      "b": "BearingO",
+      "face_a": 18,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "BearingO",
+      "female": "DCross11",
+      "male_face": 4,
+      "female_face": 18,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        39.25,
+        15.9583333333,
+        64.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        39.25,
+        14.125,
+        63.5,
+        39.25,
+        16.875000000000004,
+        66.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0082",
+      "a": "DCross11",
+      "b": "BearingO",
+      "face_a": 19,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "BearingO",
+      "female": "DCross11",
+      "male_face": 3,
+      "female_face": 19,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        47.75,
+        15.9583333333,
+        64.5
+      ],
+      "area_mm2": 8.25,
+      "patch_bounds": [
+        47.75,
+        14.124999999999998,
+        63.5,
+        47.75,
+        16.875,
+        66.5
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0083",
+      "a": "DCross11",
+      "b": "BearingO",
+      "face_a": 22,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        44.9166666667,
+        19.4916666667,
+        63.5
+      ],
+      "area_mm2": 56.73750000000004,
+      "patch_bounds": [
+        39.25,
+        14.124999999999998,
+        63.5,
+        47.75,
+        20.800000000000004,
+        63.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0084",
+      "a": "Shua",
+      "b": "BearingI",
+      "face_a": 3,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -44.9166666667,
+        -1.4166666667,
+        63.5
+      ],
+      "area_mm2": 72.24999999999999,
+      "patch_bounds": [
+        -47.75,
+        -4.25,
+        63.5,
+        -39.25,
+        4.25,
+        63.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0085",
+      "a": "Shua",
+      "b": "BearingO",
+      "face_a": 3,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        42.0833333333,
+        1.4166666667,
+        63.5
+      ],
+      "area_mm2": 72.25,
+      "patch_bounds": [
+        39.25,
+        -4.25,
+        63.5,
+        47.75,
+        4.25,
+        63.5
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    }
+  ],
+  "summary": {
+    "supported_planar_transverse_wall": 52,
+    "protected_bearing_or_inclined_seat": 33
+  },
+  "fit_clearance_default_mm": 0,
+  "blind_interfaces": [],
+  "blind_status": "No concealed blind hole identified; depth allowance needs explicit registration",
+  "scope": "Candidate planar wall compensation; not full historic joint certification or global assembly sequence"
+}

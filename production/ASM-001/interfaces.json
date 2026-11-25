@@ -1,0 +1,1326 @@
+{
+  "assembly": "ASM-001",
+  "version": 1,
+  "source_files": {
+    "assemblies/ASM-001/ASM-001.FCStd": "1dfb08883a17c2fee3f941bd5cd283aede3162775d1318e5304cf2f5c599511e",
+    "models/DOU-004/DOU-004.FCStd": "4383c14b65541030a9cc6adcd3d70b708a80815230cf64d4efa3ede5e295ddf4",
+    "models/GONG-004/GONG-004.FCStd": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31",
+    "models/SP-001/SP-001.FCStd": "3b099fec51736e2cbed8b1425a117b0318fa6a0d2fc04b3285cf6bf5b61e6296",
+    "models/SP-002/SP-002.FCStd": "c1d929ab8feeb1a2b58f6905370c0b598301111f78fa1b3dbae9bd819c262ea6",
+    "models/DOU-001/DOU-001.FCStd": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
+    "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
+    "models/SP-003/SP-003.FCStd": "ff8f3b6445dd357b392a788443a309e9f14ce058c5aff9e635297f3e5cb36150"
+  },
+  "default_source_scale": 2,
+  "instances": [
+    {
+      "id": "LuDou",
+      "part": "DOU-004",
+      "name": "栌枓",
+      "x": "0",
+      "y": "0",
+      "z": "0",
+      "rotation_z": 0,
+      "layer": 0
+    },
+    {
+      "id": "WallGong",
+      "part": "GONG-004",
+      "name": "横令栱（替代泥道栱）",
+      "x": "0",
+      "y": "0",
+      "z": "Layout.LuSeatFen",
+      "rotation_z": 90,
+      "layer": 1
+    },
+    {
+      "id": "HuaHead",
+      "part": "SP-001",
+      "name": "向外单头华栱",
+      "x": "0",
+      "y": "0",
+      "z": "Layout.LuSeatFen",
+      "rotation_z": 0,
+      "layer": 1
+    },
+    {
+      "id": "SpacerA",
+      "part": "SP-002",
+      "name": "暗栔左样段",
+      "x": "0",
+      "y": "-Layout.SpacerYFen",
+      "z": "Layout.GongTopFen-Layout.GongEyeDepthFen",
+      "rotation_z": 90,
+      "layer": 2
+    },
+    {
+      "id": "SpacerB",
+      "part": "SP-002",
+      "name": "暗栔右样段",
+      "x": "0",
+      "y": "Layout.SpacerYFen",
+      "z": "Layout.GongTopFen-Layout.GongEyeDepthFen",
+      "rotation_z": 90,
+      "layer": 2
+    },
+    {
+      "id": "SanDouA",
+      "part": "DOU-001",
+      "name": "左散枓",
+      "x": "0",
+      "y": "-Layout.WallDouYFen",
+      "z": "Layout.GongTopFen",
+      "rotation_z": 0,
+      "layer": 3
+    },
+    {
+      "id": "SanDouB",
+      "part": "DOU-001",
+      "name": "右散枓",
+      "x": "0",
+      "y": "Layout.WallDouYFen",
+      "z": "Layout.GongTopFen",
+      "rotation_z": 0,
+      "layer": 3
+    },
+    {
+      "id": "JiaoDou",
+      "part": "DOU-003",
+      "name": "外跳交互枓",
+      "x": "Layout.OuterJumpFen",
+      "y": "0",
+      "z": "Layout.HeadTopFen",
+      "rotation_z": 0,
+      "layer": 3
+    },
+    {
+      "id": "WallFang",
+      "part": "SP-003",
+      "name": "柱头方展示样段",
+      "x": "0",
+      "y": "0",
+      "z": "Layout.GongTopFen+Layout.SanEffectiveHeightFen",
+      "rotation_z": 90,
+      "layer": 4
+    },
+    {
+      "id": "EaveFang",
+      "part": "SP-003",
+      "name": "撩檐方展示样段",
+      "x": "Layout.OuterJumpFen",
+      "y": "0",
+      "z": "Layout.HeadTopFen+Layout.JiaoEffectiveHeightFen",
+      "rotation_z": 90,
+      "layer": 4
+    }
+  ],
+  "contacts": [
+    {
+      "id": "J0001",
+      "a": "LuDou",
+      "b": "WallGong",
+      "face_a": 9,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallGong",
+      "female": "LuDou",
+      "male_face": 4,
+      "female_face": 9,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        10.0,
+        -17.3333333333,
+        29.3333333333
+      ],
+      "area_mm2": 352.0,
+      "patch_bounds": [
+        10.0,
+        -32.0,
+        24.0,
+        10.0,
+        -10.0,
+        40.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0002",
+      "a": "LuDou",
+      "b": "WallGong",
+      "face_a": 10,
+      "face_b": 2,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallGong",
+      "female": "LuDou",
+      "male_face": 2,
+      "female_face": 10,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -10.0,
+        -17.3333333333,
+        29.3333333333
+      ],
+      "area_mm2": 352.0,
+      "patch_bounds": [
+        -10.0,
+        -32.0,
+        24.0,
+        -10.0,
+        -10.0,
+        40.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0003",
+      "a": "LuDou",
+      "b": "WallGong",
+      "face_a": 20,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallGong",
+      "female": "LuDou",
+      "male_face": 4,
+      "female_face": 20,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        10.0,
+        17.3333333333,
+        29.3333333333
+      ],
+      "area_mm2": 352.0,
+      "patch_bounds": [
+        10.0,
+        10.0,
+        24.0,
+        10.0,
+        32.0,
+        40.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0004",
+      "a": "LuDou",
+      "b": "WallGong",
+      "face_a": 21,
+      "face_b": 2,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallGong",
+      "female": "LuDou",
+      "male_face": 2,
+      "female_face": 21,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -10.0,
+        17.3333333333,
+        29.3333333333
+      ],
+      "area_mm2": 352.0,
+      "patch_bounds": [
+        -10.0,
+        10.0,
+        24.0,
+        -10.0,
+        32.0,
+        40.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0005",
+      "a": "LuDou",
+      "b": "WallGong",
+      "face_a": 22,
+      "face_b": 10,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        3.3333333333,
+        -24.6666666667,
+        24.0
+      ],
+      "area_mm2": 1279.9999999999998,
+      "patch_bounds": [
+        -10.000000000000002,
+        -32.0,
+        24.0,
+        10.000000000000002,
+        32.0,
+        24.000000000000004
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0006",
+      "a": "LuDou",
+      "b": "HuaHead",
+      "face_a": 14,
+      "face_b": 13,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "LuDou",
+      "male_face": 13,
+      "female_face": 14,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        28.0,
+        -10.0,
+        32.6666666667
+      ],
+      "area_mm2": 252.0,
+      "patch_bounds": [
+        10.0,
+        -10.0,
+        24.0,
+        32.0,
+        -9.999999999999998,
+        40.0
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0007",
+      "a": "LuDou",
+      "b": "HuaHead",
+      "face_a": 15,
+      "face_b": 11,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "LuDou",
+      "male_face": 11,
+      "female_face": 15,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        28.0,
+        10.0,
+        32.6666666667
+      ],
+      "area_mm2": 252.0,
+      "patch_bounds": [
+        10.0,
+        10.0,
+        24.0,
+        32.0,
+        10.0,
+        40.0
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0008",
+      "a": "LuDou",
+      "b": "HuaHead",
+      "face_a": 17,
+      "face_b": 8,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "LuDou",
+      "male_face": 8,
+      "female_face": 17,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -28.0,
+        -10.0,
+        32.6666666667
+      ],
+      "area_mm2": 252.0,
+      "patch_bounds": [
+        -32.0,
+        -10.0,
+        24.0,
+        -10.0,
+        -9.999999999999998,
+        40.0
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0009",
+      "a": "LuDou",
+      "b": "HuaHead",
+      "face_a": 18,
+      "face_b": 1,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "LuDou",
+      "male_face": 1,
+      "female_face": 18,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -28.0,
+        10.0,
+        32.6666666667
+      ],
+      "area_mm2": 252.0,
+      "patch_bounds": [
+        -32.0,
+        10.0,
+        24.0,
+        -10.0,
+        10.0,
+        40.0
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0010",
+      "a": "LuDou",
+      "b": "HuaHead",
+      "face_a": 22,
+      "face_b": 7,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        -24.0,
+        -3.3333333333,
+        24.0
+      ],
+      "area_mm2": 240.0,
+      "patch_bounds": [
+        -32.0,
+        -10.0,
+        24.0,
+        -20.0,
+        10.0,
+        24.000000000000007
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0011",
+      "a": "LuDou",
+      "b": "HuaHead",
+      "face_a": 22,
+      "face_b": 21,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        24.0,
+        3.3333333333,
+        24.0
+      ],
+      "area_mm2": 240.0,
+      "patch_bounds": [
+        20.0,
+        -10.0,
+        24.0,
+        32.0,
+        10.0,
+        24.000000000000007
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0012",
+      "a": "WallGong",
+      "b": "HuaHead",
+      "face_a": 2,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallGong",
+      "female": "HuaHead",
+      "male_face": 2,
+      "female_face": 4,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -10.0,
+        8.6666666667,
+        43.3333333333
+      ],
+      "area_mm2": 27.999999999999993,
+      "patch_bounds": [
+        -10.000000000000007,
+        8.0,
+        34.0,
+        -10.0,
+        10.0,
+        48.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0013",
+      "a": "WallGong",
+      "b": "HuaHead",
+      "face_a": 2,
+      "face_b": 16,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallGong",
+      "female": "HuaHead",
+      "male_face": 2,
+      "female_face": 16,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -10.0,
+        -9.3333333333,
+        38.6666666667
+      ],
+      "area_mm2": 27.99999999999996,
+      "patch_bounds": [
+        -10.00000000000001,
+        -10.0,
+        34.0,
+        -10.0,
+        -7.999999999999997,
+        48.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0014",
+      "a": "WallGong",
+      "b": "HuaHead",
+      "face_a": 4,
+      "face_b": 10,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallGong",
+      "female": "HuaHead",
+      "male_face": 4,
+      "female_face": 10,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        10.0,
+        9.3333333333,
+        38.6666666667
+      ],
+      "area_mm2": 27.999999999999993,
+      "patch_bounds": [
+        9.999999999999993,
+        7.999999999999998,
+        34.0,
+        10.0,
+        10.0,
+        48.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0015",
+      "a": "WallGong",
+      "b": "HuaHead",
+      "face_a": 4,
+      "face_b": 14,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallGong",
+      "female": "HuaHead",
+      "male_face": 4,
+      "female_face": 14,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        10.0,
+        -9.3333333333,
+        43.3333333333
+      ],
+      "area_mm2": 27.99999999999996,
+      "patch_bounds": [
+        9.99999999999999,
+        -10.0,
+        34.0,
+        10.0,
+        -8.0,
+        48.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0016",
+      "a": "WallGong",
+      "b": "HuaHead",
+      "face_a": 22,
+      "face_b": 9,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "WallGong",
+      "male_face": 9,
+      "female_face": 22,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -3.3333333333,
+        8.0,
+        43.3333333333
+      ],
+      "area_mm2": 400.00000000000006,
+      "patch_bounds": [
+        -10.000000000000009,
+        7.999999999999997,
+        34.0,
+        9.999999999999996,
+        8.000000000000002,
+        54.00000000000001
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0017",
+      "a": "WallGong",
+      "b": "HuaHead",
+      "face_a": 23,
+      "face_b": 3,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        -3.3333333333,
+        -2.6666666667,
+        34.0
+      ],
+      "area_mm2": 320.00000000000006,
+      "patch_bounds": [
+        -10.000000000000009,
+        -8.000000000000004,
+        34.0,
+        9.999999999999996,
+        8.000000000000004,
+        34.0
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0018",
+      "a": "WallGong",
+      "b": "HuaHead",
+      "face_a": 24,
+      "face_b": 15,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "WallGong",
+      "male_face": 15,
+      "female_face": 24,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        3.3333333333,
+        -8.0,
+        38.6666666667
+      ],
+      "area_mm2": 400.00000000000006,
+      "patch_bounds": [
+        -10.000000000000012,
+        -8.000000000000004,
+        34.0,
+        9.999999999999993,
+        -7.999999999999997,
+        54.00000000000001
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0019",
+      "a": "WallGong",
+      "b": "SpacerA",
+      "face_a": 27,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        1.3333333333,
+        -37.3333333333,
+        48.0
+      ],
+      "area_mm2": 256.0,
+      "patch_bounds": [
+        -4.0000000000000036,
+        -48.0,
+        48.0,
+        4.0000000000000036,
+        -15.999999999999998,
+        48.0
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0020",
+      "a": "WallGong",
+      "b": "SpacerB",
+      "face_a": 19,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        1.3333333333,
+        26.6666666667,
+        48.0
+      ],
+      "area_mm2": 256.0,
+      "patch_bounds": [
+        -4.0000000000000036,
+        16.0,
+        48.0,
+        4.0000000000000036,
+        48.0,
+        48.0
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0021",
+      "a": "WallGong",
+      "b": "SanDouA",
+      "face_a": 1,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        3.3333333333,
+        -65.3333333333,
+        54.0
+      ],
+      "area_mm2": 399.99999999999994,
+      "patch_bounds": [
+        -10.000000000000023,
+        -72.0,
+        54.0,
+        9.99999999999999,
+        -52.0,
+        54.00000000000001
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0022",
+      "a": "WallGong",
+      "b": "SanDouB",
+      "face_a": 17,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        3.3333333333,
+        58.6666666667,
+        54.0
+      ],
+      "area_mm2": 399.99999999999994,
+      "patch_bounds": [
+        -9.999999999999996,
+        52.0,
+        54.0,
+        10.000000000000016,
+        72.0,
+        54.00000000000001
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0023",
+      "a": "HuaHead",
+      "b": "JiaoDou",
+      "face_a": 27,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        58.6666666667,
+        -3.3333333333,
+        66.0
+      ],
+      "area_mm2": 399.99999999999994,
+      "patch_bounds": [
+        52.0,
+        -10.0,
+        66.0,
+        72.0,
+        10.00000000000001,
+        66.0
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0024",
+      "a": "HuaHead",
+      "b": "WallFang",
+      "face_a": 19,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -3.3333333333,
+        2.6666666667,
+        66.0
+      ],
+      "area_mm2": 319.99999999999994,
+      "patch_bounds": [
+        -10.0,
+        -8.0,
+        66.0,
+        10.0,
+        8.0,
+        66.0
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0025",
+      "a": "SanDouA",
+      "b": "WallFang",
+      "face_a": 9,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallFang",
+      "female": "SanDouA",
+      "male_face": 3,
+      "female_face": 9,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        10.0,
+        -57.3333333333,
+        68.6666666667
+      ],
+      "area_mm2": 224.0,
+      "patch_bounds": [
+        10.0,
+        -76.0,
+        66.0,
+        10.0,
+        -48.0,
+        74.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0026",
+      "a": "SanDouA",
+      "b": "WallFang",
+      "face_a": 10,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -3.3333333333,
+        -57.3333333333,
+        66.0
+      ],
+      "area_mm2": 559.9999999999999,
+      "patch_bounds": [
+        -10.0,
+        -76.0,
+        66.0,
+        10.0,
+        -48.0,
+        66.0
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0027",
+      "a": "SanDouA",
+      "b": "WallFang",
+      "face_a": 11,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallFang",
+      "female": "SanDouA",
+      "male_face": 4,
+      "female_face": 11,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -10.0,
+        -57.3333333333,
+        68.6666666667
+      ],
+      "area_mm2": 224.0,
+      "patch_bounds": [
+        -10.0,
+        -76.0,
+        66.0,
+        -10.0,
+        -48.0,
+        74.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0028",
+      "a": "SanDouB",
+      "b": "WallFang",
+      "face_a": 9,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallFang",
+      "female": "SanDouB",
+      "male_face": 3,
+      "female_face": 9,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        10.0,
+        66.6666666667,
+        68.6666666667
+      ],
+      "area_mm2": 224.0,
+      "patch_bounds": [
+        10.0,
+        48.0,
+        66.0,
+        10.0,
+        76.0,
+        74.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0029",
+      "a": "SanDouB",
+      "b": "WallFang",
+      "face_a": 10,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        -3.3333333333,
+        66.6666666667,
+        66.0
+      ],
+      "area_mm2": 559.9999999999999,
+      "patch_bounds": [
+        -10.0,
+        48.0,
+        66.0,
+        10.0,
+        76.0,
+        66.0
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0030",
+      "a": "SanDouB",
+      "b": "WallFang",
+      "face_a": 11,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "WallFang",
+      "female": "SanDouB",
+      "male_face": 4,
+      "female_face": 11,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -10.0,
+        66.6666666667,
+        68.6666666667
+      ],
+      "area_mm2": 224.0,
+      "patch_bounds": [
+        -10.0,
+        48.0,
+        66.0,
+        -10.0,
+        76.0,
+        74.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0031",
+      "a": "JiaoDou",
+      "b": "EaveFang",
+      "face_a": 9,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "EaveFang",
+      "female": "JiaoDou",
+      "male_face": 3,
+      "female_face": 9,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        70.0,
+        -14.0,
+        80.6666666667
+      ],
+      "area_mm2": 48.0,
+      "patch_bounds": [
+        70.0,
+        -16.0,
+        78.0,
+        70.0,
+        -10.0,
+        86.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0032",
+      "a": "JiaoDou",
+      "b": "EaveFang",
+      "face_a": 10,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "EaveFang",
+      "female": "JiaoDou",
+      "male_face": 4,
+      "female_face": 10,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        50.0,
+        -14.0,
+        80.6666666667
+      ],
+      "area_mm2": 48.0,
+      "patch_bounds": [
+        50.0,
+        -16.0,
+        78.0,
+        50.0,
+        -10.0,
+        86.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0033",
+      "a": "JiaoDou",
+      "b": "EaveFang",
+      "face_a": 20,
+      "face_b": 3,
+      "status": "supported_planar_transverse_wall",
+      "male": "EaveFang",
+      "female": "JiaoDou",
+      "male_face": 3,
+      "female_face": 20,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        70.0,
+        12.0,
+        80.6666666667
+      ],
+      "area_mm2": 48.0,
+      "patch_bounds": [
+        70.0,
+        10.0,
+        78.0,
+        70.0,
+        16.0,
+        86.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0034",
+      "a": "JiaoDou",
+      "b": "EaveFang",
+      "face_a": 21,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "EaveFang",
+      "female": "JiaoDou",
+      "male_face": 4,
+      "female_face": 21,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        50.0,
+        12.0,
+        80.6666666667
+      ],
+      "area_mm2": 48.0,
+      "patch_bounds": [
+        50.0,
+        10.0,
+        78.0,
+        50.0,
+        16.0,
+        86.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0035",
+      "a": "JiaoDou",
+      "b": "EaveFang",
+      "face_a": 22,
+      "face_b": 5,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        56.6666666667,
+        -3.3333333333,
+        78.0
+      ],
+      "area_mm2": 639.9999999999999,
+      "patch_bounds": [
+        49.99999999999999,
+        -16.0,
+        78.0,
+        70.0,
+        16.0,
+        78.0
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    }
+  ],
+  "summary": {
+    "supported_planar_transverse_wall": 22,
+    "protected_bearing_or_inclined_seat": 13
+  },
+  "fit_clearance_default_mm": 0,
+  "blind_interfaces": [],
+  "blind_status": "No concealed blind hole identified; depth allowance needs explicit registration",
+  "scope": "Candidate planar wall compensation; not full historic joint certification or global assembly sequence"
+}

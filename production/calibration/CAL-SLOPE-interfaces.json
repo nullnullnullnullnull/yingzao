@@ -1,0 +1,147 @@
+{
+  "contacts": [
+    {
+      "id": "J0001",
+      "a": "Male",
+      "b": "Female",
+      "face_a": 1,
+      "face_b": 11,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        -0.4472135955,
+        0.0,
+        0.894427191
+      ],
+      "sample": [
+        -3.3333333333,
+        1.3333333333,
+        5.3333333333
+      ],
+      "area_mm2": 178.88543819998318,
+      "patch_bounds": [
+        -10.0,
+        -4.0,
+        2.0,
+        10.000000000000004,
+        4.000000000000003,
+        12.000000000000004
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0002",
+      "a": "Male",
+      "b": "Female",
+      "face_a": 5,
+      "face_b": 7,
+      "status": "supported_planar_transverse_wall",
+      "male": "Male",
+      "female": "Female",
+      "male_face": 5,
+      "female_face": 7,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        -3.3333333333,
+        4.0,
+        6.6666666667
+      ],
+      "area_mm2": 79.99999999999997,
+      "patch_bounds": [
+        -10.000000000000004,
+        4.0,
+        2.0,
+        10.000000000000004,
+        4.0000000000000036,
+        16.0
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0003",
+      "a": "Male",
+      "b": "Female",
+      "face_a": 6,
+      "face_b": 9,
+      "status": "supported_planar_transverse_wall",
+      "male": "Male",
+      "female": "Female",
+      "male_face": 6,
+      "female_face": 9,
+      "normal": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        -3.3333333333,
+        -4.0,
+        6.6666666667
+      ],
+      "area_mm2": 79.99999999999997,
+      "patch_bounds": [
+        -10.000000000000004,
+        -3.9999999999999996,
+        2.0000000000000018,
+        10.000000000000004,
+        -3.9999999999999964,
+        16.0
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    }
+  ],
+  "operations": [
+    {
+      "interface": "J0002",
+      "male": "Male",
+      "female": "Female",
+      "feature": "Fit_Male",
+      "tool": "GapTool_J0002",
+      "patch": "Contact_J0002",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        -3.3333333333,
+        4.0,
+        6.6666666667
+      ]
+    },
+    {
+      "interface": "J0003",
+      "male": "Male",
+      "female": "Female",
+      "feature": "Fit_Male",
+      "tool": "GapTool_J0003",
+      "patch": "Contact_J0003",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        -3.3333333333,
+        -4.0,
+        6.6666666667
+      ]
+    }
+  ]
+}

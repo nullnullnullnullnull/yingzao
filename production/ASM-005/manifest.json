@@ -1,0 +1,4262 @@
+{
+  "assembly": "ASM-005",
+  "profile": "gap020",
+  "FitClearanceMm": 0.2,
+  "BlindDepthAllowanceMm": 0,
+  "OutputScaleFactor": 1,
+  "operations": [
+    {
+      "interface": "J0001",
+      "male": "RootHua",
+      "female": "LuDou",
+      "feature": "Fit_RootHua",
+      "tool": "GapTool_J0001",
+      "patch": "Contact_J0001",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        28.0,
+        -10.0,
+        32.6666666667
+      ]
+    },
+    {
+      "interface": "J0002",
+      "male": "RootHua",
+      "female": "LuDou",
+      "feature": "Fit_RootHua",
+      "tool": "GapTool_J0002",
+      "patch": "Contact_J0002",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        28.0,
+        10.0,
+        32.6666666667
+      ]
+    },
+    {
+      "interface": "J0003",
+      "male": "RootHua",
+      "female": "LuDou",
+      "feature": "Fit_RootHua",
+      "tool": "GapTool_J0003",
+      "patch": "Contact_J0003",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        -28.0,
+        -10.0,
+        32.6666666667
+      ]
+    },
+    {
+      "interface": "J0004",
+      "male": "RootHua",
+      "female": "LuDou",
+      "feature": "Fit_RootHua",
+      "tool": "GapTool_J0004",
+      "patch": "Contact_J0004",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        -28.0,
+        10.0,
+        32.6666666667
+      ]
+    },
+    {
+      "interface": "J0007",
+      "male": "Nidao",
+      "female": "LuDou",
+      "feature": "Fit_Nidao",
+      "tool": "GapTool_J0007",
+      "patch": "Contact_J0007",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        10.0,
+        -17.3333333333,
+        29.3333333333
+      ]
+    },
+    {
+      "interface": "J0008",
+      "male": "Nidao",
+      "female": "LuDou",
+      "feature": "Fit_Nidao",
+      "tool": "GapTool_J0008",
+      "patch": "Contact_J0008",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -10.0,
+        -17.3333333333,
+        29.3333333333
+      ]
+    },
+    {
+      "interface": "J0009",
+      "male": "Nidao",
+      "female": "LuDou",
+      "feature": "Fit_Nidao",
+      "tool": "GapTool_J0009",
+      "patch": "Contact_J0009",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        10.0,
+        17.3333333333,
+        29.3333333333
+      ]
+    },
+    {
+      "interface": "J0010",
+      "male": "Nidao",
+      "female": "LuDou",
+      "feature": "Fit_Nidao",
+      "tool": "GapTool_J0010",
+      "patch": "Contact_J0010",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -10.0,
+        17.3333333333,
+        29.3333333333
+      ]
+    },
+    {
+      "interface": "J0012",
+      "male": "Nidao",
+      "female": "RootHua",
+      "feature": "Fit_Nidao",
+      "tool": "GapTool_J0012",
+      "patch": "Contact_J0012",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -10.0,
+        8.6666666667,
+        43.3333333333
+      ]
+    },
+    {
+      "interface": "J0013",
+      "male": "Nidao",
+      "female": "RootHua",
+      "feature": "Fit_Nidao",
+      "tool": "GapTool_J0013",
+      "patch": "Contact_J0013",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -10.0,
+        -9.3333333333,
+        38.6666666667
+      ]
+    },
+    {
+      "interface": "J0014",
+      "male": "RootHua",
+      "female": "Nidao",
+      "feature": "Fit_RootHua",
+      "tool": "GapTool_J0014",
+      "patch": "Contact_J0014",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        3.3333333333,
+        8.0,
+        38.6666666667
+      ]
+    },
+    {
+      "interface": "J0015",
+      "male": "RootHua",
+      "female": "Nidao",
+      "feature": "Fit_RootHua",
+      "tool": "GapTool_J0015",
+      "patch": "Contact_J0015",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        3.3333333333,
+        -8.0,
+        38.6666666667
+      ]
+    },
+    {
+      "interface": "J0016",
+      "male": "Nidao",
+      "female": "RootHua",
+      "feature": "Fit_Nidao",
+      "tool": "GapTool_J0016",
+      "patch": "Contact_J0016",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        10.0,
+        9.3333333333,
+        43.3333333333
+      ]
+    },
+    {
+      "interface": "J0017",
+      "male": "Nidao",
+      "female": "RootHua",
+      "feature": "Fit_Nidao",
+      "tool": "GapTool_J0017",
+      "patch": "Contact_J0017",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        10.0,
+        -9.3333333333,
+        38.6666666667
+      ]
+    },
+    {
+      "interface": "J0030",
+      "male": "WallMan",
+      "female": "WallSanA",
+      "feature": "Fit_WallMan",
+      "tool": "GapTool_J0030",
+      "patch": "Contact_J0030",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -10.0,
+        47.3333333333,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0031",
+      "male": "WallMan",
+      "female": "WallSanA",
+      "feature": "Fit_WallMan",
+      "tool": "GapTool_J0031",
+      "patch": "Contact_J0031",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        10.0,
+        47.3333333333,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0033",
+      "male": "WallMan",
+      "female": "WallSanB",
+      "feature": "Fit_WallMan",
+      "tool": "GapTool_J0033",
+      "patch": "Contact_J0033",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -10.0,
+        -47.3333333333,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0034",
+      "male": "WallMan",
+      "female": "WallSanB",
+      "feature": "Fit_WallMan",
+      "tool": "GapTool_J0034",
+      "patch": "Contact_J0034",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        10.0,
+        -47.3333333333,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0047",
+      "male": "SecondHua",
+      "female": "WallQi",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0047",
+      "patch": "Contact_J0047",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        5.3333333333,
+        -10.0,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0049",
+      "male": "SecondHua",
+      "female": "WallQi",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0049",
+      "patch": "Contact_J0049",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        5.3333333333,
+        10.0,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0062",
+      "male": "WallFangR",
+      "female": "WallSanC",
+      "feature": "Fit_WallFangR",
+      "tool": "GapTool_J0062",
+      "patch": "Contact_J0062",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        10.0,
+        76.0,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0064",
+      "male": "WallFangR",
+      "female": "WallSanC",
+      "feature": "Fit_WallFangR",
+      "tool": "GapTool_J0064",
+      "patch": "Contact_J0064",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -10.0,
+        76.0,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0065",
+      "male": "WallFangL",
+      "female": "WallSanD",
+      "feature": "Fit_WallFangL",
+      "tool": "GapTool_J0065",
+      "patch": "Contact_J0065",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        10.0,
+        -84.0,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0067",
+      "male": "WallFangL",
+      "female": "WallSanD",
+      "feature": "Fit_WallFangL",
+      "tool": "GapTool_J0067",
+      "patch": "Contact_J0067",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -10.0,
+        -84.0,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0068",
+      "male": "WallFangL",
+      "female": "EyeQiM1",
+      "feature": "Fit_WallFangL",
+      "tool": "GapTool_J0068",
+      "patch": "Contact_J0068",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        10.0,
+        -36.0,
+        108.6666666667
+      ]
+    },
+    {
+      "interface": "J0069",
+      "male": "WallFangL",
+      "female": "EyeQiM1",
+      "feature": "Fit_WallFangL",
+      "tool": "GapTool_J0069",
+      "patch": "Contact_J0069",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -10.0,
+        -36.0,
+        108.6666666667
+      ]
+    },
+    {
+      "interface": "J0073",
+      "male": "WallFangR",
+      "female": "EyeQi1",
+      "feature": "Fit_WallFangR",
+      "tool": "GapTool_J0073",
+      "patch": "Contact_J0073",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        10.0,
+        26.0,
+        108.6666666667
+      ]
+    },
+    {
+      "interface": "J0074",
+      "male": "WallFangR",
+      "female": "EyeQi1",
+      "feature": "Fit_WallFangR",
+      "tool": "GapTool_J0074",
+      "patch": "Contact_J0074",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -10.0,
+        26.0,
+        108.6666666667
+      ]
+    },
+    {
+      "interface": "J0086",
+      "male": "Outer1Man",
+      "female": "SecondHua",
+      "feature": "Fit_Outer1Man",
+      "tool": "GapTool_J0086",
+      "patch": "Contact_J0086",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        50.0,
+        2.6666666667,
+        111.3333333333
+      ]
+    },
+    {
+      "interface": "J0087",
+      "male": "SecondHua",
+      "female": "Outer1Man",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0087",
+      "patch": "Contact_J0087",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        63.3333333333,
+        8.0,
+        118.6666666667
+      ]
+    },
+    {
+      "interface": "J0089",
+      "male": "SecondHua",
+      "female": "Outer1Man",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0089",
+      "patch": "Contact_J0089",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        63.3333333333,
+        -8.0,
+        118.6666666667
+      ]
+    },
+    {
+      "interface": "J0090",
+      "male": "Outer1Man",
+      "female": "SecondHua",
+      "feature": "Fit_Outer1Man",
+      "tool": "GapTool_J0090",
+      "patch": "Contact_J0090",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        70.0,
+        2.6666666667,
+        111.3333333333
+      ]
+    },
+    {
+      "interface": "J0091",
+      "male": "SecondHua",
+      "female": "Outer1Qi",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0091",
+      "patch": "Contact_J0091",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        48.0,
+        10.0,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0092",
+      "male": "SecondHua",
+      "female": "Outer1Qi",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0092",
+      "patch": "Contact_J0092",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        48.0,
+        -10.0,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0095",
+      "male": "SecondHua",
+      "female": "Outer1Qi",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0095",
+      "patch": "Contact_J0095",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        72.0,
+        10.0,
+        113.3333333333
+      ]
+    },
+    {
+      "interface": "J0096",
+      "male": "SecondHua",
+      "female": "Outer1Qi",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0096",
+      "patch": "Contact_J0096",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        74.0,
+        -10.0,
+        113.3333333333
+      ]
+    },
+    {
+      "interface": "J0100",
+      "male": "Inner1Man",
+      "female": "SecondHua",
+      "feature": "Fit_Inner1Man",
+      "tool": "GapTool_J0100",
+      "patch": "Contact_J0100",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -70.0,
+        2.6666666667,
+        111.3333333333
+      ]
+    },
+    {
+      "interface": "J0101",
+      "male": "SecondHua",
+      "female": "Inner1Man",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0101",
+      "patch": "Contact_J0101",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -56.6666666667,
+        8.0,
+        118.6666666667
+      ]
+    },
+    {
+      "interface": "J0103",
+      "male": "SecondHua",
+      "female": "Inner1Man",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0103",
+      "patch": "Contact_J0103",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -63.3333333333,
+        -8.0,
+        119.3333333333
+      ]
+    },
+    {
+      "interface": "J0104",
+      "male": "Inner1Man",
+      "female": "SecondHua",
+      "feature": "Fit_Inner1Man",
+      "tool": "GapTool_J0104",
+      "patch": "Contact_J0104",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -50.0,
+        2.6666666667,
+        111.3333333333
+      ]
+    },
+    {
+      "interface": "J0105",
+      "male": "SecondHua",
+      "female": "Inner1Qi",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0105",
+      "patch": "Contact_J0105",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -72.0,
+        10.0,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0106",
+      "male": "SecondHua",
+      "female": "Inner1Qi",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0106",
+      "patch": "Contact_J0106",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        -74.0,
+        -10.0,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0109",
+      "male": "SecondHua",
+      "female": "Inner1Qi",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0109",
+      "patch": "Contact_J0109",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -48.0,
+        10.0,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0110",
+      "male": "SecondHua",
+      "female": "Inner1Qi",
+      "feature": "Fit_SecondHua",
+      "tool": "GapTool_J0110",
+      "patch": "Contact_J0110",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        -48.0,
+        -10.0,
+        113.3333333333
+      ]
+    },
+    {
+      "interface": "J0115",
+      "male": "PinL",
+      "female": "Composite",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0115",
+      "patch": "Contact_J0115",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -103.3333333333,
+        -2.0,
+        215.3333333333
+      ]
+    },
+    {
+      "interface": "J0116",
+      "male": "PinL",
+      "female": "Composite",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0116",
+      "patch": "Contact_J0116",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -108.0,
+        -3.3333333333,
+        208.6666666667
+      ]
+    },
+    {
+      "interface": "J0117",
+      "male": "PinL",
+      "female": "Composite",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0117",
+      "patch": "Contact_J0117",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -100.0,
+        -4.6666666667,
+        202.0
+      ]
+    },
+    {
+      "interface": "J0118",
+      "male": "PinL",
+      "female": "Composite",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0118",
+      "patch": "Contact_J0118",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -103.3333333333,
+        -6.0,
+        215.3333333333
+      ]
+    },
+    {
+      "interface": "J0119",
+      "male": "PinR",
+      "female": "Composite",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0119",
+      "patch": "Contact_J0119",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -103.3333333333,
+        6.0,
+        215.3333333333
+      ]
+    },
+    {
+      "interface": "J0120",
+      "male": "PinR",
+      "female": "Composite",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0120",
+      "patch": "Contact_J0120",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -108.0,
+        4.6666666667,
+        208.6666666667
+      ]
+    },
+    {
+      "interface": "J0121",
+      "male": "PinR",
+      "female": "Composite",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0121",
+      "patch": "Contact_J0121",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -100.0,
+        3.3333333333,
+        202.0
+      ]
+    },
+    {
+      "interface": "J0122",
+      "male": "PinR",
+      "female": "Composite",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0122",
+      "patch": "Contact_J0122",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -103.3333333333,
+        2.0,
+        215.3333333333
+      ]
+    },
+    {
+      "interface": "J0123",
+      "male": "Outer2Man",
+      "female": "Composite",
+      "feature": "Fit_Outer2Man",
+      "tool": "GapTool_J0123",
+      "patch": "Contact_J0123",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        102.0,
+        2.6666666667,
+        195.3333333333
+      ]
+    },
+    {
+      "interface": "J0124",
+      "male": "Composite",
+      "female": "Outer2Man",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0124",
+      "patch": "Contact_J0124",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        108.6666666667,
+        8.0,
+        211.3333333333
+      ]
+    },
+    {
+      "interface": "J0125",
+      "male": "Outer2Man",
+      "female": "Composite",
+      "feature": "Fit_Outer2Man",
+      "tool": "GapTool_J0125",
+      "patch": "Contact_J0125",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        122.0,
+        -2.6666666667,
+        195.3333333333
+      ]
+    },
+    {
+      "interface": "J0126",
+      "male": "Composite",
+      "female": "Outer2Man",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0126",
+      "patch": "Contact_J0126",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        108.6666666667,
+        -8.0,
+        211.3333333333
+      ]
+    },
+    {
+      "interface": "J0128",
+      "male": "Composite",
+      "female": "Outer2Qi",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0128",
+      "patch": "Contact_J0128",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        100.0,
+        10.0,
+        194.6666666667
+      ]
+    },
+    {
+      "interface": "J0129",
+      "male": "Composite",
+      "female": "Outer2Qi",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0129",
+      "patch": "Contact_J0129",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        100.0,
+        -10.0,
+        197.3333333333
+      ]
+    },
+    {
+      "interface": "J0132",
+      "male": "Composite",
+      "female": "Outer2Qi",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0132",
+      "patch": "Contact_J0132",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        124.0,
+        10.0,
+        197.3333333333
+      ]
+    },
+    {
+      "interface": "J0133",
+      "male": "Composite",
+      "female": "Outer2Qi",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0133",
+      "patch": "Contact_J0133",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        126.0,
+        -10.0,
+        197.3333333333
+      ]
+    },
+    {
+      "interface": "J0136",
+      "male": "Inner2Man",
+      "female": "Composite",
+      "feature": "Fit_Inner2Man",
+      "tool": "GapTool_J0136",
+      "patch": "Contact_J0136",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -102.0,
+        7.3333333333,
+        198.0
+      ]
+    },
+    {
+      "interface": "J0137",
+      "male": "Composite",
+      "female": "Inner2Man",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0137",
+      "patch": "Contact_J0137",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -115.3333333333,
+        8.0,
+        208.6666666667
+      ]
+    },
+    {
+      "interface": "J0138",
+      "male": "Inner2Man",
+      "female": "Composite",
+      "feature": "Fit_Inner2Man",
+      "tool": "GapTool_J0138",
+      "patch": "Contact_J0138",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -122.0,
+        2.6666666667,
+        195.3333333333
+      ]
+    },
+    {
+      "interface": "J0139",
+      "male": "Composite",
+      "female": "Inner2Man",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0139",
+      "patch": "Contact_J0139",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -115.3333333333,
+        -8.0,
+        208.6666666667
+      ]
+    },
+    {
+      "interface": "J0140",
+      "male": "Inner2Man",
+      "female": "Composite",
+      "feature": "Fit_Inner2Man",
+      "tool": "GapTool_J0140",
+      "patch": "Contact_J0140",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -102.0,
+        -8.6666666667,
+        213.3333333333
+      ]
+    },
+    {
+      "interface": "J0142",
+      "male": "Inner2Man",
+      "female": "Composite",
+      "feature": "Fit_Inner2Man",
+      "tool": "GapTool_J0142",
+      "patch": "Contact_J0142",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -102.0,
+        0.6666666667,
+        195.3333333333
+      ]
+    },
+    {
+      "interface": "J0143",
+      "male": "Composite",
+      "female": "Inner2Qi",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0143",
+      "patch": "Contact_J0143",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -124.0,
+        10.0,
+        194.6666666667
+      ]
+    },
+    {
+      "interface": "J0144",
+      "male": "Composite",
+      "female": "Inner2Qi",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0144",
+      "patch": "Contact_J0144",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        -124.0,
+        -10.0,
+        197.3333333333
+      ]
+    },
+    {
+      "interface": "J0145",
+      "male": "Composite",
+      "female": "Inner2Qi",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0145",
+      "patch": "Contact_J0145",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -100.0,
+        10.0,
+        197.3333333333
+      ]
+    },
+    {
+      "interface": "J0146",
+      "male": "Composite",
+      "female": "Inner2Qi",
+      "feature": "Fit_Composite",
+      "tool": "GapTool_J0146",
+      "patch": "Contact_J0146",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        -98.0,
+        -10.0,
+        197.3333333333
+      ]
+    },
+    {
+      "interface": "J0152",
+      "male": "PinL",
+      "female": "Ang1",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0152",
+      "patch": "Contact_J0152",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        -6.0,
+        311.8666666667
+      ]
+    },
+    {
+      "interface": "J0153",
+      "male": "PinL",
+      "female": "Ang1",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0153",
+      "patch": "Contact_J0153",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -100.0,
+        -3.3333333333,
+        310.8
+      ]
+    },
+    {
+      "interface": "J0154",
+      "male": "PinL",
+      "female": "Ang1",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0154",
+      "patch": "Contact_J0154",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -108.0,
+        -4.6666666667,
+        314.0
+      ]
+    },
+    {
+      "interface": "J0155",
+      "male": "PinL",
+      "female": "Ang1",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0155",
+      "patch": "Contact_J0155",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        -2.0,
+        311.8666666667
+      ]
+    },
+    {
+      "interface": "J0156",
+      "male": "PinR",
+      "female": "Ang1",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0156",
+      "patch": "Contact_J0156",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        2.0,
+        311.8666666667
+      ]
+    },
+    {
+      "interface": "J0157",
+      "male": "PinR",
+      "female": "Ang1",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0157",
+      "patch": "Contact_J0157",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -100.0,
+        4.6666666667,
+        310.8
+      ]
+    },
+    {
+      "interface": "J0158",
+      "male": "PinR",
+      "female": "Ang1",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0158",
+      "patch": "Contact_J0158",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -108.0,
+        3.3333333333,
+        314.0
+      ]
+    },
+    {
+      "interface": "J0159",
+      "male": "PinR",
+      "female": "Ang1",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0159",
+      "patch": "Contact_J0159",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        6.0,
+        311.8666666667
+      ]
+    },
+    {
+      "interface": "J0160",
+      "male": "Outer2Man",
+      "female": "Ang1",
+      "feature": "Fit_Outer2Man",
+      "tool": "GapTool_J0160",
+      "patch": "Contact_J0160",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        102.0,
+        9.3333333333,
+        220.6666666667
+      ]
+    },
+    {
+      "interface": "J0161",
+      "male": "Ang1",
+      "female": "Outer2Man",
+      "feature": "Fit_Ang1",
+      "tool": "GapTool_J0161",
+      "patch": "Contact_J0161",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        115.3333333333,
+        8.0,
+        218.0
+      ]
+    },
+    {
+      "interface": "J0162",
+      "male": "Outer2Man",
+      "female": "Ang1",
+      "feature": "Fit_Outer2Man",
+      "tool": "GapTool_J0162",
+      "patch": "Contact_J0162",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        122.0,
+        8.6666666667,
+        216.6666666667
+      ]
+    },
+    {
+      "interface": "J0163",
+      "male": "Outer2Man",
+      "female": "Ang1",
+      "feature": "Fit_Outer2Man",
+      "tool": "GapTool_J0163",
+      "patch": "Contact_J0163",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        122.0,
+        -8.6666666667,
+        216.6666666667
+      ]
+    },
+    {
+      "interface": "J0164",
+      "male": "Ang1",
+      "female": "Outer2Man",
+      "feature": "Fit_Ang1",
+      "tool": "GapTool_J0164",
+      "patch": "Contact_J0164",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        115.3333333333,
+        -8.0,
+        218.0
+      ]
+    },
+    {
+      "interface": "J0165",
+      "male": "Outer2Man",
+      "female": "Ang1",
+      "feature": "Fit_Outer2Man",
+      "tool": "GapTool_J0165",
+      "patch": "Contact_J0165",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        102.0,
+        -9.3333333333,
+        220.6666666667
+      ]
+    },
+    {
+      "interface": "J0171",
+      "male": "Ang1",
+      "female": "ChenFang",
+      "feature": "Fit_Ang1",
+      "tool": "GapTool_J0171",
+      "patch": "Contact_J0171",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -53.0,
+        8.0,
+        292.0
+      ]
+    },
+    {
+      "interface": "J0174",
+      "male": "Ang1",
+      "female": "ChenFang",
+      "feature": "Fit_Ang1",
+      "tool": "GapTool_J0174",
+      "patch": "Contact_J0174",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -53.0,
+        -8.0,
+        292.0
+      ]
+    },
+    {
+      "interface": "J0179",
+      "male": "PinL",
+      "female": "Ang2",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0179",
+      "patch": "Contact_J0179",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        -6.0,
+        386.4
+      ]
+    },
+    {
+      "interface": "J0180",
+      "male": "PinL",
+      "female": "Ang2",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0180",
+      "patch": "Contact_J0180",
+      "fraction": 1,
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -100.0,
+        -4.6666666667,
+        385.6
+      ]
+    },
+    {
+      "interface": "J0181",
+      "male": "PinL",
+      "female": "Ang2",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0181",
+      "patch": "Contact_J0181",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        -2.0,
+        386.4
+      ]
+    },
+    {
+      "interface": "J0183",
+      "male": "PinR",
+      "female": "Ang2",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0183",
+      "patch": "Contact_J0183",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        2.0,
+        386.4
+      ]
+    },
+    {
+      "interface": "J0184",
+      "male": "PinR",
+      "female": "Ang2",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0184",
+      "patch": "Contact_J0184",
+      "fraction": 1,
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -100.0,
+        3.3333333333,
+        385.6
+      ]
+    },
+    {
+      "interface": "J0185",
+      "male": "PinR",
+      "female": "Ang2",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0185",
+      "patch": "Contact_J0185",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        6.0,
+        386.4
+      ]
+    },
+    {
+      "interface": "J0187",
+      "male": "Outer3Man",
+      "female": "Ang2",
+      "feature": "Fit_Outer3Man",
+      "tool": "GapTool_J0187",
+      "patch": "Contact_J0187",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        162.0,
+        8.6666666667,
+        301.0
+      ]
+    },
+    {
+      "interface": "J0188",
+      "male": "Ang2",
+      "female": "Outer3Man",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0188",
+      "patch": "Contact_J0188",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        175.3333333333,
+        8.0,
+        298.0
+      ]
+    },
+    {
+      "interface": "J0189",
+      "male": "Outer3Man",
+      "female": "Ang2",
+      "feature": "Fit_Outer3Man",
+      "tool": "GapTool_J0189",
+      "patch": "Contact_J0189",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        182.0,
+        8.6666666667,
+        299.0
+      ]
+    },
+    {
+      "interface": "J0190",
+      "male": "Outer3Man",
+      "female": "Ang2",
+      "feature": "Fit_Outer3Man",
+      "tool": "GapTool_J0190",
+      "patch": "Contact_J0190",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        182.0,
+        -8.6666666667,
+        299.0
+      ]
+    },
+    {
+      "interface": "J0191",
+      "male": "Ang2",
+      "female": "Outer3Man",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0191",
+      "patch": "Contact_J0191",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        175.3333333333,
+        -8.0,
+        298.0
+      ]
+    },
+    {
+      "interface": "J0192",
+      "male": "Outer3Man",
+      "female": "Ang2",
+      "feature": "Fit_Outer3Man",
+      "tool": "GapTool_J0192",
+      "patch": "Contact_J0192",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        162.0,
+        -8.6666666667,
+        301.0
+      ]
+    },
+    {
+      "interface": "J0201",
+      "male": "Ang2",
+      "female": "OuterShua",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0201",
+      "patch": "Contact_J0201",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        178.6666666667,
+        8.0,
+        320.0
+      ]
+    },
+    {
+      "interface": "J0202",
+      "male": "Ang2",
+      "female": "OuterShua",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0202",
+      "patch": "Contact_J0202",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        178.6666666667,
+        -8.0,
+        320.0
+      ]
+    },
+    {
+      "interface": "J0203",
+      "male": "PinL",
+      "female": "Inner2Man",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0203",
+      "patch": "Contact_J0203",
+      "fraction": 1,
+      "normal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -108.0,
+        -3.3333333333,
+        195.3333333333
+      ]
+    },
+    {
+      "interface": "J0204",
+      "male": "PinL",
+      "female": "Inner2Man",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0204",
+      "patch": "Contact_J0204",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -106.0,
+        -6.0,
+        195.3333333333
+      ]
+    },
+    {
+      "interface": "J0205",
+      "male": "PinL",
+      "female": "Inner2Man",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0205",
+      "patch": "Contact_J0205",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -106.0,
+        -2.0,
+        195.3333333333
+      ]
+    },
+    {
+      "interface": "J0206",
+      "male": "PinL",
+      "female": "Inner2Qi",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0206",
+      "patch": "Contact_J0206",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -108.0,
+        -4.6666666667,
+        184.0
+      ]
+    },
+    {
+      "interface": "J0207",
+      "male": "PinL",
+      "female": "Inner2Qi",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0207",
+      "patch": "Contact_J0207",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -100.0,
+        -4.6666666667,
+        184.0
+      ]
+    },
+    {
+      "interface": "J0208",
+      "male": "PinL",
+      "female": "Inner2Qi",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0208",
+      "patch": "Contact_J0208",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        -6.0,
+        184.0
+      ]
+    },
+    {
+      "interface": "J0209",
+      "male": "PinL",
+      "female": "Inner2Qi",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0209",
+      "patch": "Contact_J0209",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        -2.0,
+        184.0
+      ]
+    },
+    {
+      "interface": "J0210",
+      "male": "PinL",
+      "female": "ChenFang",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0210",
+      "patch": "Contact_J0210",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -108.0,
+        -3.3333333333,
+        277.3333333333
+      ]
+    },
+    {
+      "interface": "J0211",
+      "male": "PinL",
+      "female": "ChenFang",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0211",
+      "patch": "Contact_J0211",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -100.0,
+        -4.6666666667,
+        276.2666666667
+      ]
+    },
+    {
+      "interface": "J0212",
+      "male": "PinL",
+      "female": "ChenFang",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0212",
+      "patch": "Contact_J0212",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -105.3333333333,
+        -6.0,
+        289.6
+      ]
+    },
+    {
+      "interface": "J0213",
+      "male": "PinL",
+      "female": "ChenFang",
+      "feature": "Fit_PinL",
+      "tool": "GapTool_J0213",
+      "patch": "Contact_J0213",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -105.3333333333,
+        -2.0,
+        289.6
+      ]
+    },
+    {
+      "interface": "J0214",
+      "male": "PinR",
+      "female": "Inner2Man",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0214",
+      "patch": "Contact_J0214",
+      "fraction": 1,
+      "normal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -108.0,
+        4.6666666667,
+        195.3333333333
+      ]
+    },
+    {
+      "interface": "J0215",
+      "male": "PinR",
+      "female": "Inner2Man",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0215",
+      "patch": "Contact_J0215",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -106.0,
+        2.0,
+        195.3333333333
+      ]
+    },
+    {
+      "interface": "J0216",
+      "male": "PinR",
+      "female": "Inner2Man",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0216",
+      "patch": "Contact_J0216",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -106.0,
+        6.0,
+        195.3333333333
+      ]
+    },
+    {
+      "interface": "J0217",
+      "male": "PinR",
+      "female": "Inner2Qi",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0217",
+      "patch": "Contact_J0217",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -108.0,
+        3.3333333333,
+        184.0
+      ]
+    },
+    {
+      "interface": "J0218",
+      "male": "PinR",
+      "female": "Inner2Qi",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0218",
+      "patch": "Contact_J0218",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -100.0,
+        3.3333333333,
+        184.0
+      ]
+    },
+    {
+      "interface": "J0219",
+      "male": "PinR",
+      "female": "Inner2Qi",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0219",
+      "patch": "Contact_J0219",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        2.0,
+        184.0
+      ]
+    },
+    {
+      "interface": "J0220",
+      "male": "PinR",
+      "female": "Inner2Qi",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0220",
+      "patch": "Contact_J0220",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -102.6666666667,
+        6.0,
+        184.0
+      ]
+    },
+    {
+      "interface": "J0221",
+      "male": "PinR",
+      "female": "ChenFang",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0221",
+      "patch": "Contact_J0221",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -108.0,
+        4.6666666667,
+        277.3333333333
+      ]
+    },
+    {
+      "interface": "J0222",
+      "male": "PinR",
+      "female": "ChenFang",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0222",
+      "patch": "Contact_J0222",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -100.0,
+        3.3333333333,
+        276.2666666667
+      ]
+    },
+    {
+      "interface": "J0223",
+      "male": "PinR",
+      "female": "ChenFang",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0223",
+      "patch": "Contact_J0223",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -105.3333333333,
+        2.0,
+        289.6
+      ]
+    },
+    {
+      "interface": "J0224",
+      "male": "PinR",
+      "female": "ChenFang",
+      "feature": "Fit_PinR",
+      "tool": "GapTool_J0224",
+      "patch": "Contact_J0224",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -105.3333333333,
+        6.0,
+        289.6
+      ]
+    },
+    {
+      "interface": "J0225",
+      "male": "Outer1Guazi",
+      "female": "Outer1Jiao",
+      "feature": "Fit_Outer1Guazi",
+      "tool": "GapTool_J0225",
+      "patch": "Contact_J0225",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        70.0,
+        -14.0,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0226",
+      "male": "Outer1Guazi",
+      "female": "Outer1Jiao",
+      "feature": "Fit_Outer1Guazi",
+      "tool": "GapTool_J0226",
+      "patch": "Contact_J0226",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        50.0,
+        -14.0,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0227",
+      "male": "Outer1Guazi",
+      "female": "Outer1Jiao",
+      "feature": "Fit_Outer1Guazi",
+      "tool": "GapTool_J0227",
+      "patch": "Contact_J0227",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        70.0,
+        12.0,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0228",
+      "male": "Outer1Guazi",
+      "female": "Outer1Jiao",
+      "feature": "Fit_Outer1Guazi",
+      "tool": "GapTool_J0228",
+      "patch": "Contact_J0228",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        50.0,
+        12.0,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0241",
+      "male": "Outer1Man",
+      "female": "Outer1LowerSanM1",
+      "feature": "Fit_Outer1Man",
+      "tool": "GapTool_J0241",
+      "patch": "Contact_J0241",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        50.0,
+        -47.3333333333,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0242",
+      "male": "Outer1Man",
+      "female": "Outer1LowerSanM1",
+      "feature": "Fit_Outer1Man",
+      "tool": "GapTool_J0242",
+      "patch": "Contact_J0242",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        70.0,
+        -47.3333333333,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0244",
+      "male": "Outer1Man",
+      "female": "Outer1LowerSan1",
+      "feature": "Fit_Outer1Man",
+      "tool": "GapTool_J0244",
+      "patch": "Contact_J0244",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        50.0,
+        47.3333333333,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0245",
+      "male": "Outer1Man",
+      "female": "Outer1LowerSan1",
+      "feature": "Fit_Outer1Man",
+      "tool": "GapTool_J0245",
+      "patch": "Contact_J0245",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        70.0,
+        47.3333333333,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0249",
+      "male": "Outer1FangM1",
+      "female": "Outer1UpperSanM1",
+      "feature": "Fit_Outer1FangM1",
+      "tool": "GapTool_J0249",
+      "patch": "Contact_J0249",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        70.0,
+        -84.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0251",
+      "male": "Outer1FangM1",
+      "female": "Outer1UpperSanM1",
+      "feature": "Fit_Outer1FangM1",
+      "tool": "GapTool_J0251",
+      "patch": "Contact_J0251",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        50.0,
+        -84.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0252",
+      "male": "Outer1Fang1",
+      "female": "Outer1UpperSan1",
+      "feature": "Fit_Outer1Fang1",
+      "tool": "GapTool_J0252",
+      "patch": "Contact_J0252",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        70.0,
+        76.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0254",
+      "male": "Outer1Fang1",
+      "female": "Outer1UpperSan1",
+      "feature": "Fit_Outer1Fang1",
+      "tool": "GapTool_J0254",
+      "patch": "Contact_J0254",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        50.0,
+        76.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0255",
+      "male": "Outer2Guazi",
+      "female": "Outer2Jiao",
+      "feature": "Fit_Outer2Guazi",
+      "tool": "GapTool_J0255",
+      "patch": "Contact_J0255",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        122.0,
+        -14.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0256",
+      "male": "Outer2Guazi",
+      "female": "Outer2Jiao",
+      "feature": "Fit_Outer2Guazi",
+      "tool": "GapTool_J0256",
+      "patch": "Contact_J0256",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        102.0,
+        -14.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0257",
+      "male": "Outer2Guazi",
+      "female": "Outer2Jiao",
+      "feature": "Fit_Outer2Guazi",
+      "tool": "GapTool_J0257",
+      "patch": "Contact_J0257",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        122.0,
+        12.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0258",
+      "male": "Outer2Guazi",
+      "female": "Outer2Jiao",
+      "feature": "Fit_Outer2Guazi",
+      "tool": "GapTool_J0258",
+      "patch": "Contact_J0258",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        102.0,
+        12.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0271",
+      "male": "Outer2Man",
+      "female": "Outer2LowerSanM1",
+      "feature": "Fit_Outer2Man",
+      "tool": "GapTool_J0271",
+      "patch": "Contact_J0271",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        102.0,
+        -47.3333333333,
+        194.6666666667
+      ]
+    },
+    {
+      "interface": "J0272",
+      "male": "Outer2Man",
+      "female": "Outer2LowerSanM1",
+      "feature": "Fit_Outer2Man",
+      "tool": "GapTool_J0272",
+      "patch": "Contact_J0272",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        122.0,
+        -47.3333333333,
+        194.6666666667
+      ]
+    },
+    {
+      "interface": "J0274",
+      "male": "Outer2Man",
+      "female": "Outer2LowerSan1",
+      "feature": "Fit_Outer2Man",
+      "tool": "GapTool_J0274",
+      "patch": "Contact_J0274",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        102.0,
+        47.3333333333,
+        194.6666666667
+      ]
+    },
+    {
+      "interface": "J0275",
+      "male": "Outer2Man",
+      "female": "Outer2LowerSan1",
+      "feature": "Fit_Outer2Man",
+      "tool": "GapTool_J0275",
+      "patch": "Contact_J0275",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        122.0,
+        47.3333333333,
+        194.6666666667
+      ]
+    },
+    {
+      "interface": "J0279",
+      "male": "Outer2FangM1",
+      "female": "Outer2UpperSanM1",
+      "feature": "Fit_Outer2FangM1",
+      "tool": "GapTool_J0279",
+      "patch": "Contact_J0279",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        122.0,
+        -84.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0281",
+      "male": "Outer2FangM1",
+      "female": "Outer2UpperSanM1",
+      "feature": "Fit_Outer2FangM1",
+      "tool": "GapTool_J0281",
+      "patch": "Contact_J0281",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        102.0,
+        -84.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0282",
+      "male": "Outer2Fang1",
+      "female": "Outer2UpperSan1",
+      "feature": "Fit_Outer2Fang1",
+      "tool": "GapTool_J0282",
+      "patch": "Contact_J0282",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        122.0,
+        76.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0284",
+      "male": "Outer2Fang1",
+      "female": "Outer2UpperSan1",
+      "feature": "Fit_Outer2Fang1",
+      "tool": "GapTool_J0284",
+      "patch": "Contact_J0284",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        102.0,
+        76.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0285",
+      "male": "Outer3Guazi",
+      "female": "Outer3Jiao",
+      "feature": "Fit_Outer3Guazi",
+      "tool": "GapTool_J0285",
+      "patch": "Contact_J0285",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        182.0,
+        -14.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0286",
+      "male": "Outer3Guazi",
+      "female": "Outer3Jiao",
+      "feature": "Fit_Outer3Guazi",
+      "tool": "GapTool_J0286",
+      "patch": "Contact_J0286",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        162.0,
+        -14.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0287",
+      "male": "Outer3Guazi",
+      "female": "Outer3Jiao",
+      "feature": "Fit_Outer3Guazi",
+      "tool": "GapTool_J0287",
+      "patch": "Contact_J0287",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        182.0,
+        12.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0288",
+      "male": "Outer3Guazi",
+      "female": "Outer3Jiao",
+      "feature": "Fit_Outer3Guazi",
+      "tool": "GapTool_J0288",
+      "patch": "Contact_J0288",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        162.0,
+        12.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0301",
+      "male": "Outer3Man",
+      "female": "Outer3LowerSanM1",
+      "feature": "Fit_Outer3Man",
+      "tool": "GapTool_J0301",
+      "patch": "Contact_J0301",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        162.0,
+        -47.3333333333,
+        278.6666666667
+      ]
+    },
+    {
+      "interface": "J0302",
+      "male": "Outer3Man",
+      "female": "Outer3LowerSanM1",
+      "feature": "Fit_Outer3Man",
+      "tool": "GapTool_J0302",
+      "patch": "Contact_J0302",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        182.0,
+        -47.3333333333,
+        278.6666666667
+      ]
+    },
+    {
+      "interface": "J0304",
+      "male": "Outer3Man",
+      "female": "Outer3LowerSan1",
+      "feature": "Fit_Outer3Man",
+      "tool": "GapTool_J0304",
+      "patch": "Contact_J0304",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        162.0,
+        47.3333333333,
+        278.6666666667
+      ]
+    },
+    {
+      "interface": "J0305",
+      "male": "Outer3Man",
+      "female": "Outer3LowerSan1",
+      "feature": "Fit_Outer3Man",
+      "tool": "GapTool_J0305",
+      "patch": "Contact_J0305",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        182.0,
+        47.3333333333,
+        278.6666666667
+      ]
+    },
+    {
+      "interface": "J0309",
+      "male": "Outer3FangM1",
+      "female": "Outer3UpperSanM1",
+      "feature": "Fit_Outer3FangM1",
+      "tool": "GapTool_J0309",
+      "patch": "Contact_J0309",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        182.0,
+        -84.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0311",
+      "male": "Outer3FangM1",
+      "female": "Outer3UpperSanM1",
+      "feature": "Fit_Outer3FangM1",
+      "tool": "GapTool_J0311",
+      "patch": "Contact_J0311",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        162.0,
+        -84.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0312",
+      "male": "Outer3Fang1",
+      "female": "Outer3UpperSan1",
+      "feature": "Fit_Outer3Fang1",
+      "tool": "GapTool_J0312",
+      "patch": "Contact_J0312",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        182.0,
+        76.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0314",
+      "male": "Outer3Fang1",
+      "female": "Outer3UpperSan1",
+      "feature": "Fit_Outer3Fang1",
+      "tool": "GapTool_J0314",
+      "patch": "Contact_J0314",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        162.0,
+        76.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0315",
+      "male": "OuterLing",
+      "female": "Outer4Jiao",
+      "feature": "Fit_OuterLing",
+      "tool": "GapTool_J0315",
+      "patch": "Contact_J0315",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        242.0,
+        -14.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0316",
+      "male": "OuterLing",
+      "female": "Outer4Jiao",
+      "feature": "Fit_OuterLing",
+      "tool": "GapTool_J0316",
+      "patch": "Contact_J0316",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        222.0,
+        -14.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0317",
+      "male": "OuterLing",
+      "female": "Outer4Jiao",
+      "feature": "Fit_OuterLing",
+      "tool": "GapTool_J0317",
+      "patch": "Contact_J0317",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        242.0,
+        12.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0318",
+      "male": "OuterLing",
+      "female": "Outer4Jiao",
+      "feature": "Fit_OuterLing",
+      "tool": "GapTool_J0318",
+      "patch": "Contact_J0318",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        222.0,
+        12.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0320",
+      "male": "OuterShua",
+      "female": "Outer4Jiao",
+      "feature": "Fit_OuterShua",
+      "tool": "GapTool_J0320",
+      "patch": "Contact_J0320",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        247.3333333333,
+        -10.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0321",
+      "male": "OuterShua",
+      "female": "Outer4Jiao",
+      "feature": "Fit_OuterShua",
+      "tool": "GapTool_J0321",
+      "patch": "Contact_J0321",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        247.3333333333,
+        10.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0322",
+      "male": "OuterShua",
+      "female": "Outer4Jiao",
+      "feature": "Fit_OuterShua",
+      "tool": "GapTool_J0322",
+      "patch": "Contact_J0322",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        219.3333333333,
+        -10.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0323",
+      "male": "OuterShua",
+      "female": "Outer4Jiao",
+      "feature": "Fit_OuterShua",
+      "tool": "GapTool_J0323",
+      "patch": "Contact_J0323",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        219.3333333333,
+        10.0,
+        320.6666666667
+      ]
+    },
+    {
+      "interface": "J0326",
+      "male": "OuterLing",
+      "female": "OuterShua",
+      "feature": "Fit_OuterLing",
+      "tool": "GapTool_J0326",
+      "patch": "Contact_J0326",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        222.0,
+        2.6666666667,
+        321.3333333333
+      ]
+    },
+    {
+      "interface": "J0327",
+      "male": "OuterLing",
+      "female": "OuterShua",
+      "feature": "Fit_OuterLing",
+      "tool": "GapTool_J0327",
+      "patch": "Contact_J0327",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        242.0,
+        2.6666666667,
+        321.3333333333
+      ]
+    },
+    {
+      "interface": "J0328",
+      "male": "OuterShua",
+      "female": "OuterLing",
+      "feature": "Fit_OuterShua",
+      "tool": "GapTool_J0328",
+      "patch": "Contact_J0328",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        228.6666666667,
+        8.0,
+        334.6666666667
+      ]
+    },
+    {
+      "interface": "J0330",
+      "male": "OuterShua",
+      "female": "OuterLing",
+      "feature": "Fit_OuterShua",
+      "tool": "GapTool_J0330",
+      "patch": "Contact_J0330",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        228.6666666667,
+        -8.0,
+        334.6666666667
+      ]
+    },
+    {
+      "interface": "J0337",
+      "male": "Outer4FangM1",
+      "female": "OuterTopQi",
+      "feature": "Fit_Outer4FangM1",
+      "tool": "GapTool_J0337",
+      "patch": "Contact_J0337",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        242.0,
+        -13.3333333333,
+        362.6666666667
+      ]
+    },
+    {
+      "interface": "J0339",
+      "male": "Outer4FangM1",
+      "female": "OuterTopQi",
+      "feature": "Fit_Outer4FangM1",
+      "tool": "GapTool_J0339",
+      "patch": "Contact_J0339",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        222.0,
+        -13.3333333333,
+        362.6666666667
+      ]
+    },
+    {
+      "interface": "J0340",
+      "male": "Outer4Fang1",
+      "female": "OuterTopQi",
+      "feature": "Fit_Outer4Fang1",
+      "tool": "GapTool_J0340",
+      "patch": "Contact_J0340",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        242.0,
+        14.6666666667,
+        362.6666666667
+      ]
+    },
+    {
+      "interface": "J0342",
+      "male": "Outer4Fang1",
+      "female": "OuterTopQi",
+      "feature": "Fit_Outer4Fang1",
+      "tool": "GapTool_J0342",
+      "patch": "Contact_J0342",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        222.0,
+        14.6666666667,
+        362.6666666667
+      ]
+    },
+    {
+      "interface": "J0343",
+      "male": "Outer4FangM1",
+      "female": "OuterFinalSanM1",
+      "feature": "Fit_Outer4FangM1",
+      "tool": "GapTool_J0343",
+      "patch": "Contact_J0343",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        242.0,
+        -57.3333333333,
+        362.6666666667
+      ]
+    },
+    {
+      "interface": "J0345",
+      "male": "Outer4FangM1",
+      "female": "OuterFinalSanM1",
+      "feature": "Fit_Outer4FangM1",
+      "tool": "GapTool_J0345",
+      "patch": "Contact_J0345",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        222.0,
+        -57.3333333333,
+        362.6666666667
+      ]
+    },
+    {
+      "interface": "J0346",
+      "male": "Outer4Fang1",
+      "female": "OuterFinalSan1",
+      "feature": "Fit_Outer4Fang1",
+      "tool": "GapTool_J0346",
+      "patch": "Contact_J0346",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        242.0,
+        66.6666666667,
+        362.6666666667
+      ]
+    },
+    {
+      "interface": "J0348",
+      "male": "Outer4Fang1",
+      "female": "OuterFinalSan1",
+      "feature": "Fit_Outer4Fang1",
+      "tool": "GapTool_J0348",
+      "patch": "Contact_J0348",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        222.0,
+        66.6666666667,
+        362.6666666667
+      ]
+    },
+    {
+      "interface": "J0349",
+      "male": "Inner1Guazi",
+      "female": "Inner1Jiao",
+      "feature": "Fit_Inner1Guazi",
+      "tool": "GapTool_J0349",
+      "patch": "Contact_J0349",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -50.0,
+        -14.0,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0350",
+      "male": "Inner1Guazi",
+      "female": "Inner1Jiao",
+      "feature": "Fit_Inner1Guazi",
+      "tool": "GapTool_J0350",
+      "patch": "Contact_J0350",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -70.0,
+        -14.0,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0351",
+      "male": "Inner1Guazi",
+      "female": "Inner1Jiao",
+      "feature": "Fit_Inner1Guazi",
+      "tool": "GapTool_J0351",
+      "patch": "Contact_J0351",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -50.0,
+        12.0,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0352",
+      "male": "Inner1Guazi",
+      "female": "Inner1Jiao",
+      "feature": "Fit_Inner1Guazi",
+      "tool": "GapTool_J0352",
+      "patch": "Contact_J0352",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -70.0,
+        12.0,
+        68.6666666667
+      ]
+    },
+    {
+      "interface": "J0365",
+      "male": "Inner1Man",
+      "female": "Inner1LowerSanM1",
+      "feature": "Fit_Inner1Man",
+      "tool": "GapTool_J0365",
+      "patch": "Contact_J0365",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -70.0,
+        -47.3333333333,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0366",
+      "male": "Inner1Man",
+      "female": "Inner1LowerSanM1",
+      "feature": "Fit_Inner1Man",
+      "tool": "GapTool_J0366",
+      "patch": "Contact_J0366",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -50.0,
+        -47.3333333333,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0368",
+      "male": "Inner1Man",
+      "female": "Inner1LowerSan1",
+      "feature": "Fit_Inner1Man",
+      "tool": "GapTool_J0368",
+      "patch": "Contact_J0368",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -70.0,
+        47.3333333333,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0369",
+      "male": "Inner1Man",
+      "female": "Inner1LowerSan1",
+      "feature": "Fit_Inner1Man",
+      "tool": "GapTool_J0369",
+      "patch": "Contact_J0369",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -50.0,
+        47.3333333333,
+        110.6666666667
+      ]
+    },
+    {
+      "interface": "J0373",
+      "male": "Inner1FangM1",
+      "female": "Inner1UpperSanM1",
+      "feature": "Fit_Inner1FangM1",
+      "tool": "GapTool_J0373",
+      "patch": "Contact_J0373",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        -50.0,
+        -84.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0375",
+      "male": "Inner1FangM1",
+      "female": "Inner1UpperSanM1",
+      "feature": "Fit_Inner1FangM1",
+      "tool": "GapTool_J0375",
+      "patch": "Contact_J0375",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -70.0,
+        -84.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0376",
+      "male": "Inner1Fang1",
+      "female": "Inner1UpperSan1",
+      "feature": "Fit_Inner1Fang1",
+      "tool": "GapTool_J0376",
+      "patch": "Contact_J0376",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        -50.0,
+        76.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0378",
+      "male": "Inner1Fang1",
+      "female": "Inner1UpperSan1",
+      "feature": "Fit_Inner1Fang1",
+      "tool": "GapTool_J0378",
+      "patch": "Contact_J0378",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -70.0,
+        76.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0379",
+      "male": "Inner2Guazi",
+      "female": "Inner2Jiao",
+      "feature": "Fit_Inner2Guazi",
+      "tool": "GapTool_J0379",
+      "patch": "Contact_J0379",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -102.0,
+        -14.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0380",
+      "male": "Inner2Guazi",
+      "female": "Inner2Jiao",
+      "feature": "Fit_Inner2Guazi",
+      "tool": "GapTool_J0380",
+      "patch": "Contact_J0380",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -122.0,
+        -14.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0381",
+      "male": "Inner2Guazi",
+      "female": "Inner2Jiao",
+      "feature": "Fit_Inner2Guazi",
+      "tool": "GapTool_J0381",
+      "patch": "Contact_J0381",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -102.0,
+        12.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0382",
+      "male": "Inner2Guazi",
+      "female": "Inner2Jiao",
+      "feature": "Fit_Inner2Guazi",
+      "tool": "GapTool_J0382",
+      "patch": "Contact_J0382",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -122.0,
+        12.0,
+        152.6666666667
+      ]
+    },
+    {
+      "interface": "J0395",
+      "male": "Inner2Man",
+      "female": "Inner2LowerSanM1",
+      "feature": "Fit_Inner2Man",
+      "tool": "GapTool_J0395",
+      "patch": "Contact_J0395",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -122.0,
+        -47.3333333333,
+        194.6666666667
+      ]
+    },
+    {
+      "interface": "J0396",
+      "male": "Inner2Man",
+      "female": "Inner2LowerSanM1",
+      "feature": "Fit_Inner2Man",
+      "tool": "GapTool_J0396",
+      "patch": "Contact_J0396",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -102.0,
+        -47.3333333333,
+        194.6666666667
+      ]
+    },
+    {
+      "interface": "J0398",
+      "male": "Inner2Man",
+      "female": "Inner2LowerSan1",
+      "feature": "Fit_Inner2Man",
+      "tool": "GapTool_J0398",
+      "patch": "Contact_J0398",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -122.0,
+        47.3333333333,
+        194.6666666667
+      ]
+    },
+    {
+      "interface": "J0400",
+      "male": "Inner2Man",
+      "female": "Inner2LowerSan1",
+      "feature": "Fit_Inner2Man",
+      "tool": "GapTool_J0400",
+      "patch": "Contact_J0400",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -102.0,
+        47.3333333333,
+        194.6666666667
+      ]
+    },
+    {
+      "interface": "J0403",
+      "male": "Inner2FangM1",
+      "female": "Inner2UpperSanM1",
+      "feature": "Fit_Inner2FangM1",
+      "tool": "GapTool_J0403",
+      "patch": "Contact_J0403",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        -102.0,
+        -84.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0405",
+      "male": "Inner2FangM1",
+      "female": "Inner2UpperSanM1",
+      "feature": "Fit_Inner2FangM1",
+      "tool": "GapTool_J0405",
+      "patch": "Contact_J0405",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -122.0,
+        -84.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0406",
+      "male": "Inner2Fang1",
+      "female": "Inner2UpperSan1",
+      "feature": "Fit_Inner2Fang1",
+      "tool": "GapTool_J0406",
+      "patch": "Contact_J0406",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        -102.0,
+        76.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0408",
+      "male": "Inner2Fang1",
+      "female": "Inner2UpperSan1",
+      "feature": "Fit_Inner2Fang1",
+      "tool": "GapTool_J0408",
+      "patch": "Contact_J0408",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -122.0,
+        76.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0409",
+      "male": "InnerLing",
+      "female": "Inner3Jiao",
+      "feature": "Fit_InnerLing",
+      "tool": "GapTool_J0409",
+      "patch": "Contact_J0409",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -162.0,
+        -14.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0410",
+      "male": "InnerLing",
+      "female": "Inner3Jiao",
+      "feature": "Fit_InnerLing",
+      "tool": "GapTool_J0410",
+      "patch": "Contact_J0410",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -182.0,
+        -14.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0411",
+      "male": "InnerLing",
+      "female": "Inner3Jiao",
+      "feature": "Fit_InnerLing",
+      "tool": "GapTool_J0411",
+      "patch": "Contact_J0411",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -162.0,
+        12.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0412",
+      "male": "InnerLing",
+      "female": "Inner3Jiao",
+      "feature": "Fit_InnerLing",
+      "tool": "GapTool_J0412",
+      "patch": "Contact_J0412",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -182.0,
+        12.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0414",
+      "male": "InnerShua",
+      "female": "Inner3Jiao",
+      "feature": "Fit_InnerShua",
+      "tool": "GapTool_J0414",
+      "patch": "Contact_J0414",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        -156.6666666667,
+        -10.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0415",
+      "male": "InnerShua",
+      "female": "Inner3Jiao",
+      "feature": "Fit_InnerShua",
+      "tool": "GapTool_J0415",
+      "patch": "Contact_J0415",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        -156.6666666667,
+        10.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0416",
+      "male": "InnerShua",
+      "female": "Inner3Jiao",
+      "feature": "Fit_InnerShua",
+      "tool": "GapTool_J0416",
+      "patch": "Contact_J0416",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        -184.6666666667,
+        -10.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0417",
+      "male": "InnerShua",
+      "female": "Inner3Jiao",
+      "feature": "Fit_InnerShua",
+      "tool": "GapTool_J0417",
+      "patch": "Contact_J0417",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        -184.6666666667,
+        10.0,
+        236.6666666667
+      ]
+    },
+    {
+      "interface": "J0420",
+      "male": "InnerLing",
+      "female": "InnerShua",
+      "feature": "Fit_InnerLing",
+      "tool": "GapTool_J0420",
+      "patch": "Contact_J0420",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        -182.0,
+        2.6666666667,
+        237.3333333333
+      ]
+    },
+    {
+      "interface": "J0421",
+      "male": "InnerLing",
+      "female": "InnerShua",
+      "feature": "Fit_InnerLing",
+      "tool": "GapTool_J0421",
+      "patch": "Contact_J0421",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -162.0,
+        -2.6666666667,
+        237.3333333333
+      ]
+    },
+    {
+      "interface": "J0422",
+      "male": "InnerShua",
+      "female": "InnerLing",
+      "feature": "Fit_InnerShua",
+      "tool": "GapTool_J0422",
+      "patch": "Contact_J0422",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sample": [
+        -175.3333333333,
+        8.0,
+        250.6666666667
+      ]
+    },
+    {
+      "interface": "J0424",
+      "male": "InnerShua",
+      "female": "InnerLing",
+      "feature": "Fit_InnerShua",
+      "tool": "GapTool_J0424",
+      "patch": "Contact_J0424",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "sample": [
+        -175.3333333333,
+        -8.0,
+        250.6666666667
+      ]
+    },
+    {
+      "interface": "J0432",
+      "male": "Inner3FangM1",
+      "female": "InnerTopQi",
+      "feature": "Fit_Inner3FangM1",
+      "tool": "GapTool_J0432",
+      "patch": "Contact_J0432",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        -162.0,
+        -13.3333333333,
+        278.6666666667
+      ]
+    },
+    {
+      "interface": "J0434",
+      "male": "Inner3FangM1",
+      "female": "InnerTopQi",
+      "feature": "Fit_Inner3FangM1",
+      "tool": "GapTool_J0434",
+      "patch": "Contact_J0434",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -182.0,
+        -13.3333333333,
+        278.6666666667
+      ]
+    },
+    {
+      "interface": "J0435",
+      "male": "Inner3Fang1",
+      "female": "InnerTopQi",
+      "feature": "Fit_Inner3Fang1",
+      "tool": "GapTool_J0435",
+      "patch": "Contact_J0435",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        -162.0,
+        14.6666666667,
+        278.6666666667
+      ]
+    },
+    {
+      "interface": "J0437",
+      "male": "Inner3Fang1",
+      "female": "InnerTopQi",
+      "feature": "Fit_Inner3Fang1",
+      "tool": "GapTool_J0437",
+      "patch": "Contact_J0437",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -182.0,
+        14.6666666667,
+        278.6666666667
+      ]
+    },
+    {
+      "interface": "J0445",
+      "male": "Inner3FangM1",
+      "female": "InnerFinalSanM1",
+      "feature": "Fit_Inner3FangM1",
+      "tool": "GapTool_J0445",
+      "patch": "Contact_J0445",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        -162.0,
+        -57.3333333333,
+        278.6666666667
+      ]
+    },
+    {
+      "interface": "J0447",
+      "male": "Inner3FangM1",
+      "female": "InnerFinalSanM1",
+      "feature": "Fit_Inner3FangM1",
+      "tool": "GapTool_J0447",
+      "patch": "Contact_J0447",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -182.0,
+        -57.3333333333,
+        278.6666666667
+      ]
+    },
+    {
+      "interface": "J0448",
+      "male": "Inner3Fang1",
+      "female": "InnerFinalSan1",
+      "feature": "Fit_Inner3Fang1",
+      "tool": "GapTool_J0448",
+      "patch": "Contact_J0448",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        -162.0,
+        66.6666666667,
+        278.6666666667
+      ]
+    },
+    {
+      "interface": "J0450",
+      "male": "Inner3Fang1",
+      "female": "InnerFinalSan1",
+      "feature": "Fit_Inner3Fang1",
+      "tool": "GapTool_J0450",
+      "patch": "Contact_J0450",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -182.0,
+        66.6666666667,
+        278.6666666667
+      ]
+    }
+  ],
+  "interface_summary": {
+    "supported_planar_transverse_wall": 222,
+    "protected_bearing_or_inclined_seat": 177,
+    "protected_axial_stop_or_unclassified": 51
+  },
+  "original_instance_count": 90,
+  "supported_wall_regions": 222,
+  "source_files": {
+    "assemblies/ASM-005/ASM-005.FCStd": "f8afec2aa136b1fa94742fd6657337f25491fed1bdf75b5aed3f86c91d32847e",
+    "models/DOU-004/DOU-004.FCStd": "4383c14b65541030a9cc6adcd3d70b708a80815230cf64d4efa3ede5e295ddf4",
+    "models/GONG-101/GONG-101.FCStd": "189eba6ccabdc50ae2adeeed071207e9558237d1c29399f442ea857a59c024bc",
+    "models/GONG-002/GONG-002.FCStd": "0cc43af6f00f3e19dac699ff93a43d8518c57985282510d617b3e384596a06c9",
+    "models/GONG-005/GONG-005.FCStd": "0be8e92e9e2839d8f98455e235c0d9487600fb0b3fee6357e4843e9e375a35e4",
+    "models/DOU-002/DOU-002.FCStd": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
+    "models/DOU-001/DOU-001.FCStd": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
+    "models/FANG-101/FANG-101.FCStd": "937221ff4f6814786c66c8929a79a12aa193581fc4e7996463ec23a718871aee",
+    "models/TIE-101/TIE-101.FCStd": "5170d1a1e4db57d768c9c49cbaf3f9c509894b4d6203bd8d7097ea653d1f4ced",
+    "models/TIE-102/TIE-102.FCStd": "865d8ce483aa8528abf2bc5c2e841335cd9f72e77b89d649b6b158bda533b5e6",
+    "models/GONG-102/GONG-102.FCStd": "812a64f961e420161ebe3f3be6c5206dd14480f884483d9628035505d6a763f5",
+    "models/TIE-103/TIE-103.FCStd": "df0d9a81a7049d91163b612451eaa93dd66fa93a457ddc526e28c25de5fe807b",
+    "models/COM-002/COM-002.FCStd": "1705aade4f252f54e5a6afd6597a0a60b2a01149f9e4992014c657a324c0b408",
+    "models/ANG-107A/ANG-107A.FCStd": "34fc46c1653e15080b383d49a6cd452aedda5701c41c35d715e30cfee3e9162c",
+    "models/ANG-107B/ANG-107B.FCStd": "db230903ecdd071a95736387f1d69d3fe7defdeb2488dd38ac273cc1f546ab1d",
+    "models/PIN-107/PIN-107.FCStd": "cea66257dffc3a4a1827afcb811afbb0045b65c9bad58151f82818aac19e67ce",
+    "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
+    "models/GONG-003/GONG-003.FCStd": "d7d81c9f1cf822a663dda1735a68d0c5b16fe97ccc1f4c89ccbda84675222541",
+    "models/GONG-004/GONG-004.FCStd": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31",
+    "models/ACC-101/ACC-101.FCStd": "8ad444bf5b383bcc5e78638d7fc7ebc3bb9fa7b1a6c5aa62e4dad817da702b95",
+    "models/CHEN-102/CHEN-102.FCStd": "99873b6efc82944b0a39390f91f3b963f5f72bf59dfbec924eba47d2957b5aa3"
+  },
+  "registry_sha256": "680e1fa14d793ad9851dd7e1f00f82244c03c4a30eeaa51ad5d4a26cb34177e1",
+  "calibrated": false,
+  "printed": false,
+  "blind_interfaces_registered": 0,
+  "scope": "Local fit-wall trial; bearing/stop datum protected; full assembly sequence unverified"
+}

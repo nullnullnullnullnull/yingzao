@@ -1,0 +1,185 @@
+{
+  "fixtures": [
+    {
+      "id": "CAL-SLOT-gap000",
+      "kind": "SLOT",
+      "gap_mm": 0,
+      "source": "production/calibration/CAL-SLOT-gap000/CAL-SLOT-gap000.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    },
+    {
+      "id": "CAL-SLOT-gap100",
+      "kind": "SLOT",
+      "gap_mm": 0.1,
+      "source": "production/calibration/CAL-SLOT-gap100/CAL-SLOT-gap100.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    },
+    {
+      "id": "CAL-SLOT-gap200",
+      "kind": "SLOT",
+      "gap_mm": 0.2,
+      "source": "production/calibration/CAL-SLOT-gap200/CAL-SLOT-gap200.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    },
+    {
+      "id": "CAL-SLOT-gap300",
+      "kind": "SLOT",
+      "gap_mm": 0.3,
+      "source": "production/calibration/CAL-SLOT-gap300/CAL-SLOT-gap300.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    },
+    {
+      "id": "CAL-LAP-gap000",
+      "kind": "LAP",
+      "gap_mm": 0,
+      "source": "production/calibration/CAL-LAP-gap000/CAL-LAP-gap000.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    },
+    {
+      "id": "CAL-LAP-gap100",
+      "kind": "LAP",
+      "gap_mm": 0.1,
+      "source": "production/calibration/CAL-LAP-gap100/CAL-LAP-gap100.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    },
+    {
+      "id": "CAL-LAP-gap200",
+      "kind": "LAP",
+      "gap_mm": 0.2,
+      "source": "production/calibration/CAL-LAP-gap200/CAL-LAP-gap200.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    },
+    {
+      "id": "CAL-LAP-gap300",
+      "kind": "LAP",
+      "gap_mm": 0.3,
+      "source": "production/calibration/CAL-LAP-gap300/CAL-LAP-gap300.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    },
+    {
+      "id": "CAL-PIN-gap000",
+      "kind": "PIN",
+      "gap_mm": 0,
+      "source": "production/calibration/CAL-PIN-gap000/CAL-PIN-gap000.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": true
+    },
+    {
+      "id": "CAL-PIN-gap100",
+      "kind": "PIN",
+      "gap_mm": 0.1,
+      "source": "production/calibration/CAL-PIN-gap100/CAL-PIN-gap100.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": true
+    },
+    {
+      "id": "CAL-PIN-gap200",
+      "kind": "PIN",
+      "gap_mm": 0.2,
+      "source": "production/calibration/CAL-PIN-gap200/CAL-PIN-gap200.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": true
+    },
+    {
+      "id": "CAL-PIN-gap300",
+      "kind": "PIN",
+      "gap_mm": 0.3,
+      "source": "production/calibration/CAL-PIN-gap300/CAL-PIN-gap300.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": true
+    },
+    {
+      "id": "CAL-SLOPE-gap000",
+      "kind": "SLOPE",
+      "gap_mm": 0,
+      "source": "production/calibration/CAL-SLOPE-gap000/CAL-SLOPE-gap000.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    },
+    {
+      "id": "CAL-SLOPE-gap100",
+      "kind": "SLOPE",
+      "gap_mm": 0.1,
+      "source": "production/calibration/CAL-SLOPE-gap100/CAL-SLOPE-gap100.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    },
+    {
+      "id": "CAL-SLOPE-gap200",
+      "kind": "SLOPE",
+      "gap_mm": 0.2,
+      "source": "production/calibration/CAL-SLOPE-gap200/CAL-SLOPE-gap200.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    },
+    {
+      "id": "CAL-SLOPE-gap300",
+      "kind": "SLOPE",
+      "gap_mm": 0.3,
+      "source": "production/calibration/CAL-SLOPE-gap300/CAL-SLOPE-gap300.FCStd",
+      "parts": [
+        "Male",
+        "Female"
+      ],
+      "blind_depth_supported": false
+    }
+  ],
+  "units": "mm",
+  "calibrated": false,
+  "printed": false,
+  "labeling": "Print each named pair separately; label the physical parts by filename before mixing.",
+  "definition": "total gap; paired walls half each; blind allowance independently set in PIN PrintProfile"
+}

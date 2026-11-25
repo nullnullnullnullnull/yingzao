@@ -1,0 +1,372 @@
+{
+  "assembly": "ASM-006",
+  "cases": [
+    {
+      "FitClearanceMm": 0,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": true,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0,
+      "additional_relief_regions": [],
+      "instance_count": 33
+    },
+    {
+      "FitClearanceMm": 0.1,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.049999999999968736,
+      "additional_relief_regions": [],
+      "instance_count": 33
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0999999999999659,
+      "additional_relief_regions": [],
+      "instance_count": 33
+    },
+    {
+      "FitClearanceMm": 0.3,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.14999999999997726,
+      "additional_relief_regions": [],
+      "instance_count": 33
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 0.5,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.09999999999998721,
+      "additional_relief_regions": [],
+      "instance_count": 33
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 2,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.09999999999993747,
+      "additional_relief_regions": [],
+      "instance_count": 33
+    }
+  ],
+  "default_saved_gap_mm": 0,
+  "exported_trial_gap_mm": 0.2,
+  "positive_volume_interferences": [],
+  "all_instance_stls_manifold": true,
+  "step_solids": 33,
+  "step_volume_matches": true,
+  "explosion_preserves_compensation": true,
+  "pairwise_insertion_checks": [
+    {
+      "male": "Hua1",
+      "female": "LuDou",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Mud",
+      "female": "LuDou",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Mud",
+      "female": "Hua1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Hua2",
+      "female": "D1I",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Hua2",
+      "female": "D1O",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Slow",
+      "female": "Hua2",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Slow",
+      "female": "DMudN1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Slow",
+      "female": "DMud1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "RootFang",
+      "female": "DSlowN1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "RootFang",
+      "female": "DSlow1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Cross2I",
+      "female": "D2I",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Cross2O",
+      "female": "D2O",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "BearingI",
+      "female": "DCrossN1N1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "BearingI",
+      "female": "DCrossN11",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Cross2O",
+      "female": "Ang1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "OuterLing",
+      "female": "DAng2",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "BearingO",
+      "female": "DOuterN1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "BearingO",
+      "female": "DOuter1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    }
+  ],
+  "pending_pair_paths": 0,
+  "parallel_planar_material_span_mm": {
+    "LuDou": 7.409999999999999,
+    "Hua1": 5.349999999999998,
+    "Mud": 7.65,
+    "D1I": 2.1937500000000005,
+    "D1O": 2.1937500000000005,
+    "Hua2": 5.350000000000005,
+    "Slow": 7.65,
+    "DMudN1": 2.19375,
+    "DSlowN1": 2.19375,
+    "DMud1": 2.19375,
+    "DSlow1": 2.19375,
+    "RootFang": 5.350000000000001,
+    "D2I": 2.1937500000000005,
+    "D2O": 2.1937500000000005,
+    "Cross2I": 7.649999999999999,
+    "DCrossN1N1": 2.19375,
+    "DCrossN11": 2.19375,
+    "Cross2O": 5.3500000000000085,
+    "DCross1N1": 2.1937499999999965,
+    "DCross11": 2.1937499999999965,
+    "HuaHead": 3.210000000000008,
+    "Ang1": 2.675000000000002,
+    "DAng1": 2.1937500000000005,
+    "Ang2": 2.6750000000000043,
+    "DAng2": 2.1937500000000005,
+    "OuterLing": 7.650000000000006,
+    "DOuterN1": 2.193749999999993,
+    "DOuter1": 2.193749999999993,
+    "TailSeat1": 5.349999999999994,
+    "TailSeat2": 5.349999999999994,
+    "Shua": 2.674999999999997,
+    "BearingI": 5.350000000000001,
+    "BearingO": 5.349999999999994
+  },
+  "wall_assessment": "Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.",
+  "original_files_unchanged": 646,
+  "source_files": {
+    "assemblies/ASM-006/ASM-006.FCStd": "b8ae7d9ca4b3fdd6d2afe0097469a0dfbcd3ca7ba327f26f730080d52cfabc91",
+    "models/ZG-ROOT/ZG-ROOT.FCStd": "3b5ff8bb9ffac6840bfb307869e499c2dc07eacd6cf715985b33c0e7a028c0b6",
+    "models/ZG-HUA1/ZG-HUA1.FCStd": "b91556a0c41ae8fd66ae6e1247a8ce38cbeaec2c076818ffca8af026eb4fa04b",
+    "models/ZG-MUD/ZG-MUD.FCStd": "0ebe14139449ecfdf91c01278b804f66f9b9bfe65b5edd0bf1d127ddcd264ad2",
+    "models/ZG-SMALL/ZG-SMALL.FCStd": "509bf5920db866b2c0e7eddde007a5fcbd086fc8a02a21be2b9a40a4b09fe4bd",
+    "models/ZG-HUA2/ZG-HUA2.FCStd": "3b133cddb24d97b1c61f2d091ae7e34bfcd2b1ff76ba2655fa2ba1d375f884fa",
+    "models/ZG-SLOW/ZG-SLOW.FCStd": "d09e547bf5fa33e674364912050d829f12d0ab43db98877f70eaa47b0259dece",
+    "models/ZG-FANG/ZG-FANG.FCStd": "c38218705d4ebda5d4370a148db85a052d239d43dc99b16f0aa758c2019158b5",
+    "models/ZG-LING/ZG-LING.FCStd": "d50e69bfb28694afbfe06a2d50ac04ea538e9d38285061aab8468286cb3223e2",
+    "models/ZG-HUAHEAD/ZG-HUAHEAD.FCStd": "04bb6ea7345c427628f14bc99a48d77a3c9ee7b45dbd55e71c89ea99d772a223",
+    "models/ZG-ANG1/ZG-ANG1.FCStd": "f5c8e20669e0367f989499d24ea03786c7ad0b5cef080b9eae25a8fefb90a78b",
+    "models/ZG-ANG2/ZG-ANG2.FCStd": "9c7bb65e2a55f0c08f0f5e60aff49c249eb7d970330800ea6018f4210ad7387f",
+    "models/ZG-SUPPORT/ZG-SUPPORT.FCStd": "0bdc3f21dc803af29c3dc780a78187ad8fb4ebcd02298077625b66fb9fd7b9cf",
+    "models/ZG-SHUA/ZG-SHUA.FCStd": "014a46fb27a6525194eefee6b3161b0f5e9fc4680ebf65603ceb58a2fe5a4788",
+    "models/ZG-TI/ZG-TI.FCStd": "85705bd523f172c3728dbc5dd76ca82017580f8e741e30e8a8a219ce94bcbb83"
+  },
+  "native_production_file": true,
+  "printed": false,
+  "calibrated": false
+}
