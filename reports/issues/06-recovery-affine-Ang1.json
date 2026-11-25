@@ -1,0 +1,27 @@
+{
+  "attempts": [
+    {
+      "assembly": "ASM-009",
+      "edge_relief": 0.5,
+      "method": "affine",
+      "restored_males": [
+        "Ang1"
+      ],
+      "regions": 2,
+      "accepted": true
+    }
+  ],
+  "accepted": [
+    {
+      "assembly": "ASM-009",
+      "edge_relief": 0.5,
+      "method": "affine",
+      "restored_males": [
+        "Ang1"
+      ],
+      "regions": 2
+    }
+  ],
+  "nominal_research_modified": false,
+  "promoted": false
+}

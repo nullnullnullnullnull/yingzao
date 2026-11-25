@@ -24,8 +24,10 @@ def context(ident,root=ROOT):
  included,_=split_instances(cfg['instances'],root)
  assert included==reg['instances'],'Instance placement or metadata changed; re-register and rebuild'
  for path,digest in reg['source_files'].items():assert sha(root/path)==digest,('Stale research source',path)
+ policy=read(root/'data/production/policy.json');local_policy=policy.get('disabled_males',{}).get(ident,{})
+ if policy.get('disabled_interfaces',{}).get(ident):local_policy=dict(disabled_males=local_policy,disabled_interfaces=policy['disabled_interfaces'][ident],regional_source_files=policy.get('regional_source_files',{}).get(ident))
  roles=[dict(id=i['id'],part=i['part'],role=specs.get(i['part'],{}).get('object_role','component_research'),manufacturing_role=specs.get(i['part'],{}).get('manufacturing_role','component_trial')) for i in cfg['instances']]
- return dict(schema=SCHEMA,assembly=ident,policy=read(root/'data/production/policy.json').get('disabled_males',{}).get(ident,{}),registry_sha256=sha(regpath),base_cad_sha256=sha(folder/f'{ident}-production.FCStd'),source_files=reg['source_files'],roles=roles,eligible_instances=[i['id'] for i in reg['instances']],excluded_instances=reg.get('excluded_instances',[]))
+ return dict(schema=SCHEMA,assembly=ident,policy=local_policy,registry_sha256=sha(regpath),base_cad_sha256=sha(folder/f'{ident}-production.FCStd'),source_files=reg['source_files'],roles=roles,eligible_instances=[i['id'] for i in reg['instances']],excluded_instances=reg.get('excluded_instances',[]))
 
 def seal(folder,ident,root=ROOT):
  folder=Path(folder);return dict(context=context(ident,root),outputs={p.relative_to(folder).as_posix():sha(p) for p in sorted(folder.rglob('*')) if p.is_file() and p.suffix in ['.FCStd','.step','.stl','.png']})

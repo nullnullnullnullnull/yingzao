@@ -1,0 +1,115 @@
+{
+  "attempts": [
+    {
+      "assembly": "ASM-006",
+      "edge_relief": 0.5,
+      "method": "planar_offset",
+      "restored_males": [
+        "Ang2",
+        "HuaHead"
+      ],
+      "regions": 13,
+      "accepted": false,
+      "error": "('HuaHead', 'combined compensation invalid')"
+    },
+    {
+      "assembly": "ASM-006",
+      "edge_relief": 1,
+      "method": "planar_offset",
+      "restored_males": [
+        "Ang2",
+        "HuaHead"
+      ],
+      "regions": 13,
+      "accepted": false,
+      "error": "('HuaHead', 'combined compensation invalid')"
+    },
+    {
+      "assembly": "ASM-006",
+      "edge_relief": 2,
+      "method": "planar_offset",
+      "restored_males": [
+        "Ang2",
+        "HuaHead"
+      ],
+      "regions": 13,
+      "accepted": false,
+      "error": "('HuaHead', 'combined compensation invalid')"
+    },
+    {
+      "assembly": "ASM-008",
+      "edge_relief": 0.5,
+      "method": "planar_offset",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 5,
+      "accepted": false,
+      "error": "('Cross2O', 'combined compensation invalid')"
+    },
+    {
+      "assembly": "ASM-008",
+      "edge_relief": 1,
+      "method": "planar_offset",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 5,
+      "accepted": false,
+      "error": "('Cross2O', 'combined compensation invalid')"
+    },
+    {
+      "assembly": "ASM-008",
+      "edge_relief": 2,
+      "method": "planar_offset",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 5,
+      "accepted": false,
+      "error": "('Cross2O', 'combined compensation invalid')"
+    },
+    {
+      "assembly": "ASM-009",
+      "edge_relief": 0.5,
+      "method": "planar_offset",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 7,
+      "accepted": false,
+      "error": "('Mud', 'combined compensation invalid')"
+    },
+    {
+      "assembly": "ASM-009",
+      "edge_relief": 1,
+      "method": "planar_offset",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 7,
+      "accepted": false,
+      "error": "('Mud', 'combined compensation invalid')"
+    },
+    {
+      "assembly": "ASM-009",
+      "edge_relief": 2,
+      "method": "planar_offset",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 7,
+      "accepted": false,
+      "error": "('Mud', 'combined compensation invalid')"
+    }
+  ],
+  "accepted": [],
+  "nominal_research_modified": false,
+  "promoted": false
+}

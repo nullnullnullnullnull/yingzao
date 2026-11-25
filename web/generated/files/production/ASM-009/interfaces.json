@@ -3007,9 +3007,9 @@
       "b": "Ang1",
       "face_a": 15,
       "face_b": 6,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "Ang1",
+      "female": "D2O",
       "male_face": 6,
       "female_face": 15,
       "normal": [
@@ -3036,8 +3036,7 @@
       "clearance_fraction": 0.5,
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "Ang1",
-      "candidate_female": "D2O",
-      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
+      "candidate_female": "D2O"
     },
     {
       "id": "J0074",
@@ -3045,9 +3044,9 @@
       "b": "Ang1",
       "face_a": 18,
       "face_b": 6,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "Ang1",
+      "female": "D2O",
       "male_face": 6,
       "female_face": 18,
       "normal": [
@@ -3074,8 +3073,7 @@
       "clearance_fraction": 0.5,
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "Ang1",
-      "candidate_female": "D2O",
-      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
+      "candidate_female": "D2O"
     },
     {
       "id": "J0075",
@@ -3113,7 +3111,7 @@
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "Ang1",
       "candidate_female": "D2O",
-      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
+      "reason": "0.3mm时最近材料间隙0.13691mm小于要求0.15mm；微小斜边接触区需专门切口，不认定补偿完成"
     },
     {
       "id": "J0076",
@@ -4067,9 +4065,9 @@
       "b": "Ang2",
       "face_a": 14,
       "face_b": 8,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "Ang2",
+      "female": "DAng1",
       "male_face": 8,
       "female_face": 14,
       "normal": [
@@ -4096,8 +4094,7 @@
       "clearance_fraction": 0.5,
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "Ang2",
-      "candidate_female": "DAng1",
-      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
+      "candidate_female": "DAng1"
     },
     {
       "id": "J0105",
@@ -4105,9 +4102,9 @@
       "b": "Ang2",
       "face_a": 15,
       "face_b": 6,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "Ang2",
+      "female": "DAng1",
       "male_face": 6,
       "female_face": 15,
       "normal": [
@@ -4134,8 +4131,7 @@
       "clearance_fraction": 0.5,
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "Ang2",
-      "candidate_female": "DAng1",
-      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
+      "candidate_female": "DAng1"
     },
     {
       "id": "J0106",
@@ -4143,9 +4139,9 @@
       "b": "Ang2",
       "face_a": 18,
       "face_b": 6,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "Ang2",
+      "female": "DAng1",
       "male_face": 6,
       "female_face": 18,
       "normal": [
@@ -4172,8 +4168,7 @@
       "clearance_fraction": 0.5,
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "Ang2",
-      "candidate_female": "DAng1",
-      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
+      "candidate_female": "DAng1"
     },
     {
       "id": "J0107",
@@ -4181,9 +4176,9 @@
       "b": "Ang2",
       "face_a": 19,
       "face_b": 8,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "Ang2",
+      "female": "DAng1",
       "male_face": 8,
       "female_face": 19,
       "normal": [
@@ -4210,8 +4205,7 @@
       "clearance_fraction": 0.5,
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "Ang2",
-      "candidate_female": "DAng1",
-      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
+      "candidate_female": "DAng1"
     },
     {
       "id": "J0108",
@@ -4726,10 +4720,10 @@
     }
   ],
   "summary": {
-    "supported_planar_transverse_wall": 67,
+    "supported_planar_transverse_wall": 73,
     "protected_bearing_or_inclined_seat": 45,
     "protected_axial_stop_or_unclassified": 3,
-    "pending_native_boolean_limit": 7
+    "pending_native_boolean_limit": 1
   },
   "fit_clearance_default_mm": 0,
   "blind_interfaces": [],

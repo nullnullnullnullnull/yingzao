@@ -182,7 +182,7 @@ test('production profiles are separate CAD exports with complete assets and expl
       }
     }
   }
-  assert.equal(walls,875);assert.equal(pending,25);
+  const status=JSON.parse(await readFile(resolve(root,'../data/status/current.json'),'utf8'));assert.equal(walls,status.interface_summary.supported_planar_transverse_wall);assert.equal(pending,status.interface_summary.pending_native_boolean_limit);
   const custom=catalog.assemblies.find(a=>a.id==='ASM-001').production.profiles.find(p=>p.id==='trial015');
   assert.equal(custom.gapMm,.15);
   for (const path of paths) { const target=resolve(root,path);assert.ok(target.startsWith(root+sep));await access(target); }

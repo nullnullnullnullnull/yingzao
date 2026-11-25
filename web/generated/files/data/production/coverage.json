@@ -1951,10 +1951,10 @@
     {
       "id": "ASM-006",
       "summary": {
-        "supported_planar_transverse_wall": 58,
+        "supported_planar_transverse_wall": 62,
         "protected_bearing_or_inclined_seat": 34,
         "protected_axial_stop_or_unclassified": 2,
-        "pending_native_boolean_limit": 13
+        "pending_native_boolean_limit": 9
       }
     },
     {
@@ -1967,19 +1967,19 @@
     {
       "id": "ASM-008",
       "summary": {
-        "supported_planar_transverse_wall": 67,
+        "supported_planar_transverse_wall": 71,
         "protected_bearing_or_inclined_seat": 45,
         "protected_axial_stop_or_unclassified": 3,
-        "pending_native_boolean_limit": 5
+        "pending_native_boolean_limit": 1
       }
     },
     {
       "id": "ASM-009",
       "summary": {
-        "supported_planar_transverse_wall": 67,
+        "supported_planar_transverse_wall": 73,
         "protected_bearing_or_inclined_seat": 45,
         "protected_axial_stop_or_unclassified": 3,
-        "pending_native_boolean_limit": 7
+        "pending_native_boolean_limit": 1
       }
     }
   ],

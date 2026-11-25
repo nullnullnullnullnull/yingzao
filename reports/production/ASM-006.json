@@ -272,6 +272,19 @@
       "global_assembly_order_proven": false
     },
     {
+      "male": "Ang2",
+      "female": "DAng1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
       "male": "OuterLing",
       "female": "DAng2",
       "status": "sampled_pair_path_clear",
@@ -336,7 +349,7 @@
     "HuaHead": 3.210000000000022,
     "Ang1": 2.675000000000002,
     "DAng1": 2.1937500000000005,
-    "Ang2": 2.674999999999997,
+    "Ang2": 2.674999999999983,
     "DAng2": 2.1937500000000005,
     "OuterLing": 7.650000000000006,
     "DOuterN1": 2.193749999999993,

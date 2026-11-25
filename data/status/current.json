@@ -10,10 +10,10 @@
   "shared_specs": 47,
   "candidate_versions": 8,
   "interface_summary": {
-    "supported_planar_transverse_wall": 875,
+    "supported_planar_transverse_wall": 889,
     "protected_bearing_or_inclined_seat": 594,
     "protected_axial_stop_or_unclassified": 113,
-    "pending_native_boolean_limit": 25
+    "pending_native_boolean_limit": 11
   },
   "pending_paths_by_assembly": {
     "ASM-001": 1,
@@ -49,19 +49,19 @@
     "data/production/interfaces/ASM-003.json": "a3d5a0ee38007965b69b5766b7f0589c3a3f45bcf964dcf5650d6a2d27028889",
     "data/production/interfaces/ASM-004.json": "92c59a41a2156f8d562b469483caf23de646ac4e3de9124d0effe475bb1d3a50",
     "data/production/interfaces/ASM-005.json": "cf9f0d82bd455af1fdeaa03394e15d2a4d1c40153d4d166d7cdc1c948c1af87f",
-    "data/production/interfaces/ASM-006.json": "b0dd0eae142fa3955722cd6485536ede381601c5291c66d4bf09ab05484dcc5e",
+    "data/production/interfaces/ASM-006.json": "463441f9dc9719e7610f93397bcdaa1df84ace7365218ddf42e87bc8fe28d56c",
     "data/production/interfaces/ASM-007.json": "23e539f017b4d607db6cbc77634445f1f3db0b95aa9144f560d7abb33c5ae267",
-    "data/production/interfaces/ASM-008.json": "d2f06bb7f42960f255eafc530dcf1767b8c7ac4352ce924f299b768d5ef7dd99",
-    "data/production/interfaces/ASM-009.json": "b7c28dce40ebd79174019b7a6b98868eadd33795ea739f299a4ea43bc1d5a5e2",
+    "data/production/interfaces/ASM-008.json": "aa4455607b7d03a647984fb54458e281be52a750f2ccd226e2dbb5ee3dafc4df",
+    "data/production/interfaces/ASM-009.json": "076a694ad2e88e5e3c1bddea13b8d94022617811c09fb3e7e1fbdc75e2057db6",
     "reports/production/ASM-001.json": "d79d98ac0c9e1d36d981c68d39bc0d571dc6ae3e89a6b53eec98e53fc3e4bb17",
     "reports/production/ASM-002.json": "d260e0ca19e42cb97fe35c86e726f61074a93f9fa058c4bf17381049f6194db8",
     "reports/production/ASM-003.json": "bb9b7bb7c072e890bd5128b66ff6ebfc4fd573592b9caf88db920aadb90487c2",
     "reports/production/ASM-004.json": "21fc68a82ce21b721cac89592dec354530cc6ac16429a643a62ba4012ab28059",
     "reports/production/ASM-005.json": "2f373680d9c67ed1f0dc6ab376956da6ca19376347176436d09f5668bebe1883",
-    "reports/production/ASM-006.json": "1e9d8c44fd0c75d487af89e0858a859fdc01beaa6e94d12cce7911cb386ccdd0",
+    "reports/production/ASM-006.json": "ec247047554564228307dd5b6d0d8317f16dc4fc4cfe19a61b47ad2c069e5199",
     "reports/production/ASM-007.json": "b41339389dc24e1627034d09d4b7261a104dd52c83dd91f0a5e98b3754c5e0f3",
-    "reports/production/ASM-008.json": "e124bd6288881de73bfac7843b8144df4f781239c6d43424b0e5ec99ae345767",
-    "reports/production/ASM-009.json": "ffc8a1be4e12b2fe804d0af3073e220cb0f4c5d7b33bc386c4d219f1f479373a",
+    "reports/production/ASM-008.json": "42e543796312789bcd88cf35f55843950682972ff723a3fe6e6ca32932036f47",
+    "reports/production/ASM-009.json": "6ab0dae6cf0e5dae040b749b39e50c3a3b00e2807490abb6cc63e612bc95853b",
     "reports/envelopes/candidates.json": "4331be5502c5db13b208f68e4576afadb623496f4c30b30debd726b8a989a451",
     "production/ASM-001/profiles/trial015/profile.json": "f32f3d6f4aa3ccb82bcc622c553c2b4b10ef834768fdeafd04a8c305054cb2f2"
   }

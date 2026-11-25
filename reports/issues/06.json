@@ -1,0 +1,29 @@
+{
+  "issue": "06",
+  "status": "partial",
+  "restored_regions": 14,
+  "remaining_regions": 11,
+  "validated_states_per_affected_assembly": 6,
+  "remaining": [
+    {
+      "assembly": "ASM-006",
+      "instance": "HuaHead",
+      "regions": 9,
+      "reason": "Disconnected microscopic offcuts at factor .5"
+    },
+    {
+      "assembly": "ASM-008",
+      "instance": "Ang1",
+      "regions": 1,
+      "reason": "Native cut stability"
+    },
+    {
+      "assembly": "ASM-009",
+      "instance": "Ang1",
+      "regions": 1,
+      "reason": "0.13691 mm < 0.15 mm requested"
+    }
+  ],
+  "nominal_research_modified": false,
+  "checks": "All six parameter states passed in isolated copies; promoted native CAD, interface registry and source stamps verified"
+}

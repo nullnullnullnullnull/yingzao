@@ -10,6 +10,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0,
       "additional_relief_regions": [],
+      "disconnected_offcuts": [],
       "instance_count": 30
     },
     {
@@ -21,6 +22,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.04999999999998295,
       "additional_relief_regions": [],
+      "disconnected_offcuts": [],
       "instance_count": 30
     },
     {
@@ -32,6 +34,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0999999999999801,
       "additional_relief_regions": [],
+      "disconnected_offcuts": [],
       "instance_count": 30
     },
     {
@@ -43,6 +46,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.14999999999998792,
       "additional_relief_regions": [],
+      "disconnected_offcuts": [],
       "instance_count": 30
     },
     {
@@ -54,6 +58,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.09999999999999387,
       "additional_relief_regions": [],
+      "disconnected_offcuts": [],
       "instance_count": 30
     },
     {
@@ -65,6 +70,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0999999999999659,
       "additional_relief_regions": [],
+      "disconnected_offcuts": [],
       "instance_count": 30
     }
   ],
@@ -246,6 +252,19 @@
       "global_assembly_order_proven": false
     },
     {
+      "male": "Ang1",
+      "female": "D2O",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
       "male": "BearingI",
       "female": "DCrossN1N1",
       "status": "sampled_pair_path_clear",
@@ -298,6 +317,19 @@
       "female": "Ang1",
       "status": "pending_no_straight_pair_path_found",
       "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Ang2",
+      "female": "DAng1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
       "samples": 12,
       "continuous_path_proven": false,
       "global_assembly_order_proven": false

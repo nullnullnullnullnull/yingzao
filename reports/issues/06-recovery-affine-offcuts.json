@@ -1,0 +1,94 @@
+{
+  "attempts": [
+    {
+      "diagnostics": [
+        {
+          "instance": "HuaHead",
+          "gap": 0.2,
+          "scale": 0.5,
+          "valid": true,
+          "solids": [
+            {
+              "volume": 194.83643940952356,
+              "bounds": "BoundBox (15.7494, -3.00938, 17.7085, 30.3944, 3.00938, 23.1585)"
+            },
+            {
+              "volume": 0.034896620750757903,
+              "bounds": "BoundBox (19.8687, 0.01, 21.621, 30.3944, 1.9125, 23.1585)"
+            }
+          ]
+        }
+      ],
+      "assembly": "ASM-006",
+      "edge_relief": 0.5,
+      "method": "affine",
+      "restored_males": [
+        "HuaHead"
+      ],
+      "regions": 9,
+      "accepted": false,
+      "error": "HuaHead"
+    },
+    {
+      "diagnostics": [
+        {
+          "instance": "HuaHead",
+          "gap": 0.2,
+          "scale": 1.0,
+          "valid": true,
+          "solids": [
+            {
+              "volume": 1581.8761600922976,
+              "bounds": "BoundBox (31.4988, -6.01875, 35.417, 60.7888, 6.01875, 46.317)"
+            },
+            {
+              "volume": 0.2799066663109553,
+              "bounds": "BoundBox (39.7375, 0.01, 43.242, 60.7888, 3.825, 46.317)"
+            }
+          ]
+        }
+      ],
+      "assembly": "ASM-006",
+      "edge_relief": 1,
+      "method": "affine",
+      "restored_males": [
+        "HuaHead"
+      ],
+      "regions": 9,
+      "accepted": false,
+      "error": "('ASM-006', 'HuaHead', 'gap .2 invalid')"
+    },
+    {
+      "diagnostics": [
+        {
+          "instance": "HuaHead",
+          "gap": 0.2,
+          "scale": 1.0,
+          "valid": true,
+          "solids": [
+            {
+              "volume": 1580.1006697677722,
+              "bounds": "BoundBox (31.2988, -6.01875, 35.417, 60.9888, 6.01875, 46.517)"
+            },
+            {
+              "volume": 0.27990666631095645,
+              "bounds": "BoundBox (39.5375, 0.01, 43.042, 60.9888, 3.825, 46.517)"
+            }
+          ]
+        }
+      ],
+      "assembly": "ASM-006",
+      "edge_relief": 2,
+      "method": "affine",
+      "restored_males": [
+        "HuaHead"
+      ],
+      "regions": 9,
+      "accepted": false,
+      "error": "('ASM-006', 'HuaHead', 'gap .2 invalid')"
+    }
+  ],
+  "accepted": [],
+  "nominal_research_modified": false,
+  "promoted": false
+}

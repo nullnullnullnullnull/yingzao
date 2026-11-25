@@ -1,6 +1,8 @@
 {
   "assembly": "ASM-006",
   "profile": "gap020",
+  "patch_method": "affine",
+  "edge_relief_factor": 0.5,
   "FitClearanceMm": 0.2,
   "BlindDepthAllowanceMm": 0,
   "OutputScaleFactor": 1,
@@ -956,6 +958,82 @@
       ]
     },
     {
+      "interface": "J0091",
+      "male": "Ang2",
+      "female": "DAng1",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0091",
+      "patch": "Contact_J0091",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        60.865,
+        -3.825,
+        61.2753333333
+      ]
+    },
+    {
+      "interface": "J0092",
+      "male": "Ang2",
+      "female": "DAng1",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0092",
+      "patch": "Contact_J0092",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        60.865,
+        3.825,
+        61.2753333333
+      ]
+    },
+    {
+      "interface": "J0093",
+      "male": "Ang2",
+      "female": "DAng1",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0093",
+      "patch": "Contact_J0093",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        51.485,
+        3.825,
+        61.7496666667
+      ]
+    },
+    {
+      "interface": "J0094",
+      "male": "Ang2",
+      "female": "DAng1",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0094",
+      "patch": "Contact_J0094",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        51.485,
+        -3.825,
+        61.7496666667
+      ]
+    },
+    {
       "interface": "J0096",
       "male": "OuterLing",
       "female": "DAng2",
@@ -1109,10 +1187,10 @@
     }
   ],
   "interface_summary": {
-    "supported_planar_transverse_wall": 58,
+    "supported_planar_transverse_wall": 62,
     "protected_bearing_or_inclined_seat": 34,
     "protected_axial_stop_or_unclassified": 2,
-    "pending_native_boolean_limit": 13
+    "pending_native_boolean_limit": 9
   },
   "original_instance_count": 30,
   "research_scene_instance_count": 33,
@@ -1136,7 +1214,7 @@
       "reason": "未核完整形制的包络不进入默认生产"
     }
   ],
-  "supported_wall_regions": 58,
+  "supported_wall_regions": 62,
   "source_files": {
     "assemblies/ASM-006/ASM-006.FCStd": "853fe5a6a243efe235dbfb092da96867f2ecbba81993f65d2784c5159625a81e",
     "models/ZG-ANG1/ZG-ANG1.FCStd": "4323cedb19fafe19a0b88aa7265612a5e69674c6095125446ddb00e11ba92b63",
@@ -1160,7 +1238,7 @@
     "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd": "3ac2ad592c2770f3bc3d1892be2d23e90fdd4fbcde5ba9847264d6ed226cc478",
     "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
   },
-  "registry_sha256": "b0dd0eae142fa3955722cd6485536ede381601c5291c66d4bf09ab05484dcc5e",
+  "registry_sha256": "463441f9dc9719e7610f93397bcdaa1df84ace7365218ddf42e87bc8fe28d56c",
   "calibrated": false,
   "printed": false,
   "blind_interfaces_registered": 0,

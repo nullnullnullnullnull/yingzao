@@ -1,18 +1,41 @@
 {
   "disabled_males": {
     "ASM-006": {
-      "Ang1": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿",
-      "Ang2": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿",
       "HuaHead": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
     },
     "ASM-008": {
-      "Ang1": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿",
-      "Ang2": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿",
-      "Shua": "总间隙0.3mm时耍头局部斜边附近的有效间隙不足；保留研究形状，待均匀边缘让位专项建模"
+      "Ang1": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
     },
+    "ASM-009": {}
+  },
+  "disabled_interfaces": {
     "ASM-009": {
-      "Ang1": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿",
-      "Ang2": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
+      "J0075": "0.3mm时最近材料间隙0.13691mm小于要求0.15mm；微小斜边接触区需专门切口，不认定补偿完成"
+    }
+  },
+  "regional_source_files": {
+    "ASM-009": {
+      "assemblies/ASM-009/ASM-009.FCStd": "7415e5f1e02cc8a59d7b16cca4b3cceda138e72d04cdd2142bcb1e5011f9342a",
+      "models/FG-ANG1/FG-ANG1.FCStd": "c90aa3969f456c1b0b99c3d841b42ab97711ec2a395cfb2bebe4d5af0b5f2956",
+      "models/FG-ANG2/FG-ANG2.FCStd": "6788767da217eb7e7a78e9312dd86869fc7b6cff8a8fae4b98c20d1f67c8c053",
+      "models/FG-FANG/FG-FANG.FCStd": "f4b20435056132c30adb294f98329ef0b6b1e72cef135b828d44dd0268641304",
+      "models/FG-HUA1/FG-HUA1.FCStd": "41a319bc9fb2eb593ecfcf2faa7195b9c961b150c0c001bcb92c2960d8f95c71",
+      "models/FG-HUA2/FG-HUA2.FCStd": "e8ea99894c104b2d7cc41a4a0a3f8c68cab8949e4d957ae15a71d7a307d5997a",
+      "models/FG-HUAHEAD/FG-HUAHEAD.FCStd": "ef78d9a7d63ff103ed31cce68b06d466746c13cc175f652e68123e173fb2cafd",
+      "models/FG-LING/FG-LING.FCStd": "3df83720dcf7cb8649bc067a53360b0e739cf592e9e9d59b7213a0114cbde878",
+      "models/FG-MUD/FG-MUD.FCStd": "9504fe22fda0bd0e453132e169857e87ddfc4729420ae652de45760e5ebf2485",
+      "models/FG-ROOT/FG-ROOT.FCStd": "b0a47b292997a725821abee950414c908e6f2b0bc6a610ef84d7dc90ed8cc154",
+      "models/FG-SHUA/FG-SHUA.FCStd": "0d6766b52d688684f54448a70ce4ba9badf0f2cdf7c3739fb685272a3bf3a0dd",
+      "models/FG-SLOW/FG-SLOW.FCStd": "d61671ac747ad02bc50f4c72572526c863817f9a9548e8bfaaa9bfdd57bbc37d",
+      "models/FG-SMALL/FG-SMALL.FCStd": "2f25889997695cf155b271e42ba0a1d9e560e74c14fca2d7855c9d5b828112ac",
+      "models/FG-SUPPORT/FG-SUPPORT.FCStd": "1df77aec324c18ce922aa915aaa5c05db74d69d532a1b1b9ec88ebe85bc8f037",
+      "models/FG-TI/FG-TI.FCStd": "8d29aed90b8861cf6e67c2ee7317a8c4735dc283542adfbb7c01216817c9cf1c",
+      "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd": "a053e405207174a67afd6831d7df5681f1359c639b091ac4f89d4b3906b54707",
+      "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "2c9e5fbc4f8e48e76fa5ce2b7c1f98eac68df84ddf171c58c9155431c9263cb2",
+      "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd": "52bf1240c212e10e2c4a017790e99f0da827d09a844960add890d2fd57cd6b65",
+      "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd": "2fdc4a9e1491a308aecb47d920b4c76a93f39796d85672650fe51fe8a95a36e9",
+      "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd": "3ac2ad592c2770f3bc3d1892be2d23e90fdd4fbcde5ba9847264d6ed226cc478",
+      "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
     }
   }
 }

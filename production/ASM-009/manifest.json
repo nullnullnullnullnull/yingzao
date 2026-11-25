@@ -918,6 +918,44 @@
       ]
     },
     {
+      "interface": "J0073",
+      "male": "Ang1",
+      "female": "D2O",
+      "feature": "Fit_Ang1",
+      "tool": "GapTool_J0073",
+      "patch": "Contact_J0073",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        56.7,
+        5.25,
+        60.9
+      ]
+    },
+    {
+      "interface": "J0074",
+      "male": "Ang1",
+      "female": "D2O",
+      "feature": "Fit_Ang1",
+      "tool": "GapTool_J0074",
+      "patch": "Contact_J0074",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        43.5,
+        5.25,
+        62.7319148936
+      ]
+    },
+    {
       "interface": "J0078",
       "male": "BearingI",
       "female": "DCrossN1N1",
@@ -1127,6 +1165,82 @@
       ]
     },
     {
+      "interface": "J0104",
+      "male": "Ang2",
+      "female": "DAng1",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0104",
+      "patch": "Contact_J0104",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        82.95,
+        -5.25,
+        84.0
+      ]
+    },
+    {
+      "interface": "J0105",
+      "male": "Ang2",
+      "female": "DAng1",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0105",
+      "patch": "Contact_J0105",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        84.0,
+        5.25,
+        82.95
+      ]
+    },
+    {
+      "interface": "J0106",
+      "male": "Ang2",
+      "female": "DAng1",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0106",
+      "patch": "Contact_J0106",
+      "fraction": 0.5,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        70.8,
+        5.25,
+        84.7819148936
+      ]
+    },
+    {
+      "interface": "J0107",
+      "male": "Ang2",
+      "female": "DAng1",
+      "feature": "Fit_Ang2",
+      "tool": "GapTool_J0107",
+      "patch": "Contact_J0107",
+      "fraction": 0.5,
+      "normal": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        70.35,
+        -5.25,
+        86.0329787234
+      ]
+    },
+    {
       "interface": "J0110",
       "male": "OuterLing",
       "female": "DAng2",
@@ -1280,10 +1394,10 @@
     }
   ],
   "interface_summary": {
-    "supported_planar_transverse_wall": 67,
+    "supported_planar_transverse_wall": 73,
     "protected_bearing_or_inclined_seat": 45,
     "protected_axial_stop_or_unclassified": 3,
-    "pending_native_boolean_limit": 7
+    "pending_native_boolean_limit": 1
   },
   "original_instance_count": 30,
   "research_scene_instance_count": 33,
@@ -1307,7 +1421,7 @@
       "reason": "未核完整形制的包络不进入默认生产"
     }
   ],
-  "supported_wall_regions": 67,
+  "supported_wall_regions": 73,
   "source_files": {
     "assemblies/ASM-009/ASM-009.FCStd": "7415e5f1e02cc8a59d7b16cca4b3cceda138e72d04cdd2142bcb1e5011f9342a",
     "models/FG-ANG1/FG-ANG1.FCStd": "c90aa3969f456c1b0b99c3d841b42ab97711ec2a395cfb2bebe4d5af0b5f2956",
@@ -1331,7 +1445,7 @@
     "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd": "3ac2ad592c2770f3bc3d1892be2d23e90fdd4fbcde5ba9847264d6ed226cc478",
     "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
   },
-  "registry_sha256": "b7c28dce40ebd79174019b7a6b98868eadd33795ea739f299a4ea43bc1d5a5e2",
+  "registry_sha256": "076a694ad2e88e5e3c1bddea13b8d94022617811c09fb3e7e1fbdc75e2057db6",
   "calibrated": false,
   "printed": false,
   "blind_interfaces_registered": 0,

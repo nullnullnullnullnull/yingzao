@@ -54,7 +54,7 @@ def rebind_nominal(doc,source,reg):
   link=doc.getObject('Nominal_'+item['id']);link.setLink(None);link.setLink(source.getObject(item['id']));link.LinkTransform=True;link.setExpression('Scale','PrintProfile.OutputScaleFactor')
  doc.recompute()
 
-def build(ident):
+def build(ident,edge_relief=.5):
  assert_research_unchanged();registry=ROOT/'data/production/interfaces'/f'{ident}.json';reg=json.loads(registry.read_text())
  for p,h in reg['source_files'].items():assert sha(ROOT/p)==h,('source changed; re-register interfaces',p)
  cfg=json.loads((ROOT/'data/assemblies'/f'{ident}.json').read_text())
@@ -63,7 +63,7 @@ def build(ident):
  source=App.openDocument(str(ROOT/'assemblies'/ident/f'{ident}.FCStd'));source.recompute()
  folder=ROOT/'production'/ident;folder.mkdir(parents=True,exist_ok=True);doc=App.newDocument('Production_'+ident.replace('-','_'));doc.Label=ident+' 打印配合试样';doc.saveAs(str(folder/f'.{ident}-staging.FCStd'))
  p=doc.addObject('App::FeaturePython','PrintProfile');p.Label='打印参数 · 最终毫米总间隙'
- for name,val,note in [('FitClearanceMm',0,'总间隙毫米；双侧各一半，单侧全部；先缩尺后补偿'),('BlindDepthAllowanceMm',0,'盲孔深度余量；本装配没有已登记盲孔，非零值不会自动修改未知接口'),('OutputScaleFactor',1,'相对于研究装配保存尺寸的倍数；间隙不随此参数缩放'),('ExplodeStepMm',0,'最终毫米分层间距；只移动最终显示实例'),('EdgeReliefFactor',.5,'配合区切口边缘让位量=总间隙×此比例，仅扩大切口足迹，不整体缩小零件'),('ToolOutwardMm',.01,'布尔工具外伸量，不是配合间隙')]:prop(p,name,val,description=note)
+ for name,val,note in [('FitClearanceMm',0,'总间隙毫米；双侧各一半，单侧全部；先缩尺后补偿'),('BlindDepthAllowanceMm',0,'盲孔深度余量；本装配没有已登记盲孔，非零值不会自动修改未知接口'),('OutputScaleFactor',1,'相对于研究装配保存尺寸的倍数；间隙不随此参数缩放'),('ExplodeStepMm',0,'最终毫米分层间距；只移动最终显示实例'),('EdgeReliefFactor',edge_relief,'配合区切口边缘让位量=总间隙×此比例，仅扩大切口足迹，不整体缩小零件'),('ToolOutwardMm',.01,'布尔工具外伸量，不是配合间隙')]:prop(p,name,val,description=note)
  p.setEditorMode('ToolOutwardMm',1);p.setEditorMode('BlindDepthAllowanceMm',1)
  for name,val in [('SourceAssembly',ident),('InterfaceRegistrySHA256',sha(registry)),('ProfileStatus','未校准试样；不代表整组可装配'),('GapDefinition','total final millimetres; symmetric walls half each, single wall full')]:p.addProperty('App::PropertyString',name,'Evidence');setattr(p,name,val)
  group=doc.addObject('App::DocumentObjectGroup','Compensation');group.Label='来源外链、配合面及原生补偿树'

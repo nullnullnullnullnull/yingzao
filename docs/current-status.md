@@ -14,10 +14,10 @@
 | 共享规格 | 47 |
 | 独立候选版本 | 8 |
 | 未找到原离散直线插入路径的零件对 | 35 |
-| 接口状态：supported_planar_transverse_wall | 875 |
+| 接口状态：supported_planar_transverse_wall | 889 |
 | 接口状态：protected_bearing_or_inclined_seat | 594 |
 | 接口状态：protected_axial_stop_or_unclassified | 113 |
-| 接口状态：pending_native_boolean_limit | 25 |
+| 接口状态：pending_native_boolean_limit | 11 |
 
 物理打印、设备材料校准、整组锁定及承载均未验证。路径数量是原检查口径，连续路径与整组顺序另行记录。
 

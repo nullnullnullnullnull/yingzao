@@ -1,0 +1,43 @@
+{
+  "attempts": [
+    {
+      "diagnostics": [],
+      "assembly": "ASM-009",
+      "edge_relief": 0.5,
+      "method": "affine",
+      "restored_males": [
+        "Ang1"
+      ],
+      "regions": 1,
+      "accepted": false,
+      "error": "('Mud', 'combined compensation invalid')"
+    },
+    {
+      "diagnostics": [],
+      "assembly": "ASM-009",
+      "edge_relief": 1,
+      "method": "affine",
+      "restored_males": [
+        "Ang1"
+      ],
+      "regions": 1,
+      "accepted": false,
+      "error": "('Mud', 'combined compensation invalid')"
+    },
+    {
+      "diagnostics": [],
+      "assembly": "ASM-009",
+      "edge_relief": 2,
+      "method": "affine",
+      "restored_males": [
+        "Ang1"
+      ],
+      "regions": 1,
+      "accepted": false,
+      "error": "('Mud', 'combined compensation invalid')"
+    }
+  ],
+  "accepted": [],
+  "nominal_research_modified": false,
+  "promoted": false
+}

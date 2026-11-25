@@ -1,0 +1,99 @@
+{
+  "attempts": [
+    {
+      "assembly": "ASM-006",
+      "edge_relief": 0.5,
+      "method": "affine",
+      "restored_males": [
+        "Ang2"
+      ],
+      "regions": 4,
+      "accepted": true
+    },
+    {
+      "assembly": "ASM-008",
+      "edge_relief": 0.5,
+      "method": "affine",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 5,
+      "accepted": false,
+      "error": "('Ang1', 'combined compensation invalid')"
+    },
+    {
+      "assembly": "ASM-008",
+      "edge_relief": 1,
+      "method": "affine",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 5,
+      "accepted": false,
+      "error": "('Ang1', 'combined compensation invalid')"
+    },
+    {
+      "assembly": "ASM-008",
+      "edge_relief": 2,
+      "method": "affine",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 5,
+      "accepted": false,
+      "error": "('Ang1', 'combined compensation invalid')"
+    },
+    {
+      "assembly": "ASM-009",
+      "edge_relief": 0.5,
+      "method": "affine",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 7,
+      "accepted": false,
+      "error": "('J0075', 'insufficient gap', 0.13690997526259285, 0.15)"
+    },
+    {
+      "assembly": "ASM-009",
+      "edge_relief": 1,
+      "method": "affine",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 7,
+      "accepted": false,
+      "error": "('J0075', 'insufficient gap', 0.13690997526264972, 0.15)"
+    },
+    {
+      "assembly": "ASM-009",
+      "edge_relief": 2,
+      "method": "affine",
+      "restored_males": [
+        "Ang1",
+        "Ang2"
+      ],
+      "regions": 7,
+      "accepted": false,
+      "error": "('ASM-009', 'HuaHead', 'gap .2 invalid')"
+    }
+  ],
+  "accepted": [
+    {
+      "assembly": "ASM-006",
+      "edge_relief": 0.5,
+      "method": "affine",
+      "restored_males": [
+        "Ang2"
+      ],
+      "regions": 4
+    }
+  ],
+  "nominal_research_modified": false,
+  "promoted": false
+}
