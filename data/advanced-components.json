@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ANG-001",
+    "name": "批竹下昂头段",
+    "english": "Pizhu lower-ang head",
+    "version": "0.1.0",
+    "kind": "ang",
+    "geometry": "flat_ang",
+    "asset_class": "标准构件",
+    "status": "局部研究件",
+    "tradition": "宋式条文研究 / 营造法式",
+    "geometry_scope": "头段局部，非完整构件",
+    "evidence": "EV-012",
+    "source_pages": "SRC-003 卷四·飞昂、爵头文字页；SRC-004录文",
+    "source_references": [
+      {
+        "title": "《营造法式》卷四·飞昂、爵头",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺；非历史尺寸换算",
+        "unit": "mm/材分",
+        "validated_values": [
+          1,
+          2
+        ]
+      },
+      "LengthFen": {
+        "value": 23,
+        "label": "投影长",
+        "description": "枓底心垂线至尖的局部投影",
+        "unit": "材分",
+        "validated_values": [
+          23
+        ]
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚度",
+        "description": "材厚；仅厚度变化试验，不定义新历史形制",
+        "unit": "材分",
+        "validated_values": [
+          8,
+          10
+        ]
+      },
+      "HeightFen": {
+        "value": 15,
+        "label": "根部包络高",
+        "description": "按一材截面作头段解释",
+        "unit": "材分",
+        "validated_values": [
+          15
+        ]
+      },
+      "TipFen": {
+        "value": 2,
+        "label": "昂尖留厚",
+        "description": "飞昂条文",
+        "unit": "材分",
+        "validated_values": [
+          2
+        ]
+      }
+    },
+    "assumptions": [
+      "仅23材分局部投影，根部为研究截断面，未建通向屋内的昂身与昂尾。",
+      "平直昂面以直线连接；未建坐枓斜口、子荫、昂栓孔，不可据此判断整件装配。"
+    ],
+    "scale_note": "展示规格 S=1、M=2 mm/材分；不是历史材等。",
+    "axes": "X由尖向截断面，Y厚度居中，Z向上。"
+  },
+  {
+    "id": "ANG-002",
+    "name": "琴面下昂头段",
+    "english": "Qinmian lower-ang head",
+    "version": "0.1.0",
+    "kind": "ang",
+    "geometry": "ridged_ang",
+    "asset_class": "标准构件",
+    "status": "局部研究件",
+    "tradition": "宋式条文研究 / 营造法式",
+    "geometry_scope": "头段局部，非完整构件",
+    "evidence": "EV-012",
+    "source_pages": "SRC-003 卷四·飞昂、爵头文字页；SRC-004录文",
+    "source_references": [
+      {
+        "title": "《营造法式》卷四·飞昂、爵头",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺；非历史尺寸换算",
+        "unit": "mm/材分",
+        "validated_values": [
+          1,
+          2
+        ]
+      },
+      "LengthFen": {
+        "value": 23,
+        "label": "投影长",
+        "description": "枓底心垂线至尖的局部投影",
+        "unit": "材分",
+        "validated_values": [
+          23
+        ]
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚度",
+        "description": "材厚；仅厚度变化试验，不定义新历史形制",
+        "unit": "材分",
+        "validated_values": [
+          8,
+          10
+        ]
+      },
+      "HeightFen": {
+        "value": 15,
+        "label": "根部包络高",
+        "description": "按一材截面作头段解释",
+        "unit": "材分",
+        "validated_values": [
+          15
+        ]
+      },
+      "TipFen": {
+        "value": 2,
+        "label": "昂尖留厚",
+        "description": "飞昂条文",
+        "unit": "材分",
+        "validated_values": [
+          2
+        ]
+      },
+      "ConcavityFen": {
+        "value": 2,
+        "label": "中段凹量",
+        "description": "卷四凹面2；8等分折线为数字近似",
+        "unit": "材分",
+        "validated_values": [
+          2
+        ]
+      },
+      "RidgeFen": {
+        "value": 1,
+        "label": "根部棱高",
+        "description": "卷四加一分；向尖渐消的规律为推定",
+        "unit": "材分",
+        "validated_values": [
+          0.5,
+          1
+        ]
+      }
+    },
+    "assumptions": [
+      "仅23材分投影的头段，无完整昂身及昂尾。",
+      "凹线采用8等分折线；棱向尖端线性渐消。具体曲线与棱线交接是数字解释，尚非图样复原。",
+      "根部包络15，棱高从两边面扣出；下承口、子荫和孔未建。"
+    ],
+    "scale_note": "展示规格 S=1、M=2 mm/材分；不是历史材等。",
+    "axes": "X由尖向截断面，Y厚度居中，Z向上。"
+  },
+  {
+    "id": "ACC-001",
+    "name": "耍头出头段",
+    "english": "Shuatou projecting head",
+    "version": "0.1.0",
+    "kind": "accessory",
+    "geometry": "shuatou",
+    "asset_class": "标准构件",
+    "status": "局部研究件",
+    "tradition": "宋式条文研究 / 营造法式",
+    "geometry_scope": "头段局部，非完整构件",
+    "evidence": "EV-012",
+    "source_pages": "SRC-003 卷四·飞昂、爵头文字页；SRC-004录文",
+    "source_references": [
+      {
+        "title": "《营造法式》卷四·飞昂、爵头",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺；非历史尺寸换算",
+        "unit": "mm/材分",
+        "validated_values": [
+          1,
+          2
+        ]
+      },
+      "LengthFen": {
+        "value": 25,
+        "label": "出头投影",
+        "description": "枓心至出头25",
+        "unit": "材分",
+        "validated_values": [
+          25
+        ]
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚度",
+        "description": "足材厚10",
+        "unit": "材分",
+        "validated_values": [
+          8,
+          10
+        ]
+      },
+      "HeightFen": {
+        "value": 21,
+        "label": "根部高",
+        "description": "足材15+6",
+        "unit": "材分",
+        "validated_values": [
+          21
+        ]
+      },
+      "TopDropFen": {
+        "value": 6,
+        "label": "上棱下杀",
+        "description": "爵头条文",
+        "unit": "材分",
+        "validated_values": [
+          6
+        ]
+      },
+      "PlatformFen": {
+        "value": 5,
+        "label": "鹊台长",
+        "description": "头上量5",
+        "unit": "材分",
+        "validated_values": [
+          5
+        ]
+      },
+      "PlatformDropFen": {
+        "value": 2,
+        "label": "鹊台落差",
+        "description": "斜杀向下2",
+        "unit": "材分",
+        "validated_values": [
+          2
+        ]
+      },
+      "BevelFen": {
+        "value": 5,
+        "label": "下尖斜杀长",
+        "description": "下部斜杀长5",
+        "unit": "材分",
+        "validated_values": [
+          5
+        ]
+      },
+      "BottomLiftFen": {
+        "value": 2,
+        "label": "下尖上杀",
+        "description": "下尖上杀2",
+        "unit": "材分",
+        "validated_values": [
+          2
+        ]
+      },
+      "CoreWidthFen": {
+        "value": 5,
+        "label": "尖部中芯宽",
+        "description": "两面留心无宽度明数；本轮推定",
+        "unit": "材分",
+        "validated_values": [
+          5
+        ]
+      }
+    },
+    "assumptions": [
+      "只建从枓心向外的25材分；截断处不代表完整后尾。",
+      "中芯宽5是推定；横向削尖沿末端5材分展开也是本轮解释。",
+      "龙牙口、底面中心交口、子荫未建；与令栱和齐心枓的完整配合未验证。"
+    ],
+    "scale_note": "展示规格 S=1、M=2 mm/材分；不是历史材等。",
+    "axes": "X由尖向截断面，Y厚度居中，Z向上。"
+  },
+  {
+    "id": "ACC-002",
+    "name": "华头子前端",
+    "english": "Huatozi two-petal head",
+    "version": "0.1.0",
+    "kind": "accessory",
+    "geometry": "huatozi",
+    "asset_class": "标准构件",
+    "status": "局部研究件",
+    "tradition": "宋式条文研究 / 营造法式",
+    "geometry_scope": "头段局部，非完整构件",
+    "evidence": "EV-012",
+    "source_pages": "SRC-003 卷四·飞昂、爵头文字页；SRC-004录文",
+    "source_references": [
+      {
+        "title": "《营造法式》卷四·飞昂、爵头",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺；非历史尺寸换算",
+        "unit": "mm/材分",
+        "validated_values": [
+          1,
+          2
+        ]
+      },
+      "LengthFen": {
+        "value": 9,
+        "label": "枓口外长",
+        "description": "飞昂条文枓口外9",
+        "unit": "材分",
+        "validated_values": [
+          9
+        ]
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚度",
+        "description": "按材厚解释",
+        "unit": "材分",
+        "validated_values": [
+          8,
+          10
+        ]
+      },
+      "HeightFen": {
+        "value": 15,
+        "label": "包络高",
+        "description": "展示推定；须随承昂节点核定",
+        "unit": "材分",
+        "validated_values": [
+          15
+        ]
+      },
+      "PetalFen": {
+        "value": 4,
+        "label": "每瓣投影长",
+        "description": "两卷瓣各4",
+        "unit": "材分",
+        "validated_values": [
+          4
+        ]
+      },
+      "RollDropFen": {
+        "value": 9,
+        "label": "卷杀总落差",
+        "description": "展示推定，不是条文数值",
+        "unit": "材分",
+        "validated_values": [
+          9
+        ]
+      }
+    },
+    "assumptions": [
+      "局部前端，两卷瓣以折线显示。高度15、总落差9及首瓣落差分配为展示假设。",
+      "未建尾段、承昂斜面与具体节点榫卯，不是可直接替换的完整华头子。"
+    ],
+    "scale_note": "展示规格 S=1、M=2 mm/材分；不是历史材等。",
+    "axes": "X由尖向截断面，Y厚度居中，Z向上。"
+  },
+  {
+    "id": "ACC-003",
+    "name": "昂栓·四铺作长度选例",
+    "english": "Ang pin four-puzuo example",
+    "version": "0.1.0",
+    "kind": "accessory",
+    "geometry": "pin",
+    "asset_class": "标准构件",
+    "status": "研究草模",
+    "tradition": "宋式条文研究 / 营造法式",
+    "geometry_scope": "四铺作长度选例",
+    "evidence": "EV-012 / EV-013",
+    "source_pages": "卷四飞昂；卷十七四铺作，昂栓长度录文",
+    "source_references": [
+      {
+        "title": "《营造法式》卷四·飞昂、爵头",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      },
+      {
+        "title": "《营造法式》卷十七·四铺作",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      }
+    ],
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺；非历史尺寸换算",
+        "unit": "mm/材分",
+        "validated_values": [
+          1,
+          2
+        ]
+      },
+      "LengthFen": {
+        "value": 50,
+        "label": "栓长",
+        "description": "卷十七四铺作昂栓长度；本轮依据录文",
+        "unit": "材分",
+        "validated_values": [
+          50
+        ]
+      },
+      "WidthFen": {
+        "value": 4,
+        "label": "栓宽",
+        "description": "卷四4至5",
+        "unit": "材分",
+        "validated_values": [
+          4,
+          5
+        ]
+      },
+      "ThicknessFen": {
+        "value": 2,
+        "label": "栓厚",
+        "description": "卷四2",
+        "unit": "材分",
+        "validated_values": [
+          2
+        ]
+      }
+    },
+    "assumptions": [
+      "栓宽4、5为明确的两种研究规格；长50只选卷十七四铺作清单。",
+      "直棱方栓，未加装配余量、锥收或倒角。没有验证对应昂背与栱身的孔位及插入深度。"
+    ],
+    "scale_note": "展示规格 S=1、M=2 mm/材分；不是历史材等。",
+    "axes": "X为栓宽、Y为厚、Z为长；尚未定位到昂背孔。"
+  },
+  {
+    "id": "FG-001",
+    "name": "奉国寺补间下层华头子·主体轮廓",
+    "english": "Fengguosi lower huatozi outline",
+    "version": "0.1.0",
+    "kind": "accessory",
+    "geometry": "fengguosi",
+    "asset_class": "专用模型",
+    "status": "专用轮廓研究",
+    "tradition": "辽代建筑实测 / 奉国寺",
+    "geometry_scope": "特定建筑主体轮廓，缺少细部",
+    "evidence": "EV-014",
+    "source_pages": "SRC-009，PDF 6 / 077，图三",
+    "source_references": [
+      {
+        "title": "奉国寺实测研究，PDF 6 / 077，图三",
+        "url": "https://www.dpm.org.cn/Uploads/File/2018/06/15/u5b23645d4749d.pdf"
+      }
+    ],
+    "parameters": {
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出比例",
+        "description": "实测毫米乘此比例；默认1:20",
+        "unit": "倍",
+        "validated_values": [
+          0.05,
+          0.1
+        ]
+      },
+      "LengthMm": {
+        "value": 2030,
+        "label": "主体总长",
+        "description": "图三实测",
+        "unit": "mm",
+        "validated_values": [
+          2030
+        ]
+      },
+      "ThicknessMm": {
+        "value": 200,
+        "label": "厚度",
+        "description": "图三实测",
+        "unit": "mm",
+        "validated_values": [
+          200
+        ]
+      },
+      "HeightMm": {
+        "value": 420,
+        "label": "主体高",
+        "description": "图三实测",
+        "unit": "mm",
+        "validated_values": [
+          420
+        ]
+      },
+      "TenonLengthMm": {
+        "value": 130,
+        "label": "后榫伸出",
+        "description": "图三水平尺寸链",
+        "unit": "mm",
+        "validated_values": [
+          130
+        ]
+      },
+      "ShoulderMm": {
+        "value": 70,
+        "label": "后肩长",
+        "description": "图三水平尺寸链",
+        "unit": "mm",
+        "validated_values": [
+          70
+        ]
+      },
+      "RearBodyMm": {
+        "value": 715,
+        "label": "后段长",
+        "description": "图三水平尺寸链",
+        "unit": "mm",
+        "validated_values": [
+          715
+        ]
+      },
+      "NotchWidthMm": {
+        "value": 195,
+        "label": "下缺口宽",
+        "description": "图三水平尺寸链",
+        "unit": "mm",
+        "validated_values": [
+          195
+        ]
+      },
+      "NotchHeightMm": {
+        "value": 170,
+        "label": "缺口解释高",
+        "description": "读图解释，非已确认缺口标高",
+        "unit": "mm",
+        "validated_values": [
+          170
+        ]
+      },
+      "TenonHeightMm": {
+        "value": 100,
+        "label": "后榫解释高",
+        "description": "未标注，读图解释",
+        "unit": "mm",
+        "validated_values": [
+          100,
+          110
+        ]
+      }
+    },
+    "assumptions": [
+      "专用于奉国寺补间铺作下层华头子的测绘研究，不能当作营造法式标准件。",
+      "主体包络2030×200×420及水平分段为图三尺寸；其余局部轮廓位置以图示比例近似。",
+      "缺口标高170、后榫高100及主体转折高度为读图解释；上皮小榫、槽、孔、磨损与细曲折均省略。",
+      "主体包络不含未建上凸小榫；尚不具备完整榫卯或承昂接触面验证条件。"
+    ],
+    "scale_note": "毫米测绘尺寸 × OutputScale；默认1:20，另验证1:10。",
+    "axes": "X由尖向截断面，Y厚度居中，Z向上。"
+  }
+]

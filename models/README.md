@@ -69,3 +69,20 @@
 当前构建走纯 FreeCAD App 接口，避开本机离屏 GUI 的退出崩溃；可见性通过原生 `Visibility` 属性保存。图像绘制使用随 FreeCAD 提供的 Matplotlib，只读取 FreeCAD 的几何数据。
 
 验证报告见 [生成验证](../reports/validation.json) 与 [独立重开验证](../reports/independent-validation.json)。后者另外检查长度参数修改、最终对象可见性及 STEP/STL 一致性。报告记录实际运行版本，不把几何有效性检查等同于历史复原或实物验证。
+
+## 第二批：昂、耍头与附属构件
+
+以下6件均有参数、FreeCAD原生特征、STEP/STL及四视图。头段为局部研究件；FG-001为特定建筑专用轮廓，不能视为完整榫卯复原。
+
+| ID | 名称 | 体系与范围 |
+| --- | --- | --- |
+| [ANG-001](ANG-001/README.md) | 批竹下昂头段 | 宋式条文研究 / 营造法式；头段局部，非完整构件 |
+| [ANG-002](ANG-002/README.md) | 琴面下昂头段 | 宋式条文研究 / 营造法式；头段局部，非完整构件 |
+| [ACC-001](ACC-001/README.md) | 耍头出头段 | 宋式条文研究 / 营造法式；头段局部，非完整构件 |
+| [ACC-002](ACC-002/README.md) | 华头子前端 | 宋式条文研究 / 营造法式；头段局部，非完整构件 |
+| [ACC-003](ACC-003/README.md) | 昂栓·四铺作长度选例 | 宋式条文研究 / 营造法式；四铺作长度选例 |
+| [FG-001](FG-001/README.md) | 奉国寺补间下层华头子·主体轮廓 | 辽代建筑实测 / 奉国寺；特定建筑主体轮廓，缺少细部 |
+
+![第二批研究总览](../previews/advanced-overview.png)
+
+复现：用 FreeCAD 内置 Python 运行 `scripts/build_advanced.py`，再运行 `scripts/validate_advanced.py`。验证只在内存修改参数，不覆盖保存的默认规格。可用参数检查点见各构件卡与 [独立报告](../reports/advanced-independent-validation.json)。昂栓提供宽4与5材分两规格；其余头段形制参数变化属于研究检查，不认定为新的历史规格。上昂与靴楔的整件待建原因见 [研究记录](../docs/advanced-components.md)。
