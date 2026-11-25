@@ -25,5 +25,5 @@
     0.2,
     0.3
   ],
-  "technology": "unspecified; no printer or material calibration assumed"
+  "technology": "FDM provisional; nozzle 0.4mm, layer 0.2mm; printer/material unknown; not calibrated"
 }
