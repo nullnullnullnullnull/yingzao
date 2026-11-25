@@ -123,22 +123,23 @@ def build_assembly(ident):
             # cheeks. This explicit partial-depth joint avoids severing either
             # longitudinal member with a full-width subtraction.
             ref=f'{source.Name}#Params'
-            for side in [-1,1]:
-                band=doc.addObject('Part::Box',f'SideBand_{i}_{"L" if side<0 else "R"}');group.addObject(band)
-                dimensions={'Length':f'({ref}.BodyProjectionFen+{ref}.HeadFen+2)*Layout.MmPerFen',
-                            'Width':'Layout.SideReliefFen*Layout.MmPerFen',
-                            'Height':f'({ref}.HeightFen+{ref}.SlopeRatio*{ref}.BodyProjectionFen+2)*Layout.MmPerFen',
-                            'Placement.Base.x':f'({item["x"]}-{ref}.BodyProjectionFen-1)*Layout.MmPerFen',
-                            'Placement.Base.y':f'(-{ref}.ThicknessFen/2)*Layout.MmPerFen' if side<0 else f'({ref}.ThicknessFen/2-Layout.SideReliefFen)*Layout.MmPerFen',
-                            'Placement.Base.z':f'({item["z"]}-1)*Layout.MmPerFen'}
-                for key,e in dimensions.items():band.setExpression(key,e)
-                doc.recompute()
-                tool=doc.addObject('Part::Common',f'SideReliefTool_{i}_{"L" if side<0 else "R"}');tool.Base=raws['ChenFang'];tool.Tool=band;tool.Refine=True;group.addObject(tool);doc.recompute()
-                overlap=current.Shape.common(tool.Shape).Volume
-                if overlap>1e-6:
-                    candidate=current.Shape.cut(tool.Shape);assert valid(candidate),(i,'side relief')
-                    cut=doc.addObject('Part::Cut',f'SideRelief_{i}_{"L" if side<0 else "R"}');cut.Base=current;cut.Tool=tool;cut.Refine=True;group.addObject(cut);doc.recompute()
-                    joints.append(dict(instance=i,partner='ChenFang / opposed one-fen relief',feature=cut.Name,removed_volume_mm3=overlap));current=cut;cut_count+=1
+            for target in cfg.get('relief_targets',['ChenFang']):
+                for side in [-1,1]:
+                    band=doc.addObject('Part::Box',f'SideBand_{i}_{target}_{"L" if side<0 else "R"}');group.addObject(band)
+                    dimensions={'Length':f'({ref}.BodyProjectionFen+{ref}.HeadFen+2)*Layout.MmPerFen',
+                                'Width':'Layout.SideReliefFen*Layout.MmPerFen',
+                                'Height':f'({ref}.HeightFen+{ref}.SlopeRatio*{ref}.BodyProjectionFen+2)*Layout.MmPerFen',
+                                'Placement.Base.x':f'({item["x"]}-{ref}.BodyProjectionFen-1)*Layout.MmPerFen',
+                                'Placement.Base.y':f'(-{ref}.ThicknessFen/2)*Layout.MmPerFen' if side<0 else f'({ref}.ThicknessFen/2-Layout.SideReliefFen)*Layout.MmPerFen',
+                                'Placement.Base.z':f'({item["z"]}-1)*Layout.MmPerFen'}
+                    for key,e in dimensions.items():band.setExpression(key,e)
+                    doc.recompute()
+                    tool=doc.addObject('Part::Common',f'SideReliefTool_{i}_{target}_{"L" if side<0 else "R"}');tool.Base=raws[target];tool.Tool=band;tool.Refine=True;group.addObject(tool);doc.recompute()
+                    overlap=current.Shape.common(tool.Shape).Volume
+                    if overlap>1e-6:
+                        candidate=current.Shape.cut(tool.Shape);assert valid(candidate),(i,'side relief')
+                        cut=doc.addObject('Part::Cut',f'SideRelief_{i}_{target}_{"L" if side<0 else "R"}');cut.Base=current;cut.Tool=tool;cut.Refine=True;group.addObject(cut);doc.recompute()
+                        joints.append(dict(instance=i,partner=target+' / opposed one-fen relief',feature=cut.Name,removed_volume_mm3=overlap));current=cut;cut_count+=1
         fixed=doc.addObject('Part::Compound','Machined_'+i);fixed.Links=[current];fixed.Label=item['name']+' 加工结果';group.addObject(fixed);doc.recompute();assert valid(fixed.Shape),i
         if fixed.Shape.Volume<.12*start_volume:raise RuntimeError(f'{i}: excessive removal')
         finals[i]=fixed
