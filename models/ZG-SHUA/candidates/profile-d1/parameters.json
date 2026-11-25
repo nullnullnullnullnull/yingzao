@@ -1,0 +1,26 @@
+{
+  "values": {
+    "Length": 2319.75,
+    "Thickness": 153,
+    "Height": 214,
+    "OutputScale": 0.05,
+    "HeadLength": 183.6,
+    "HeadDrop": 64.2,
+    "RearLength": 579.9375,
+    "RearLift": 17.12
+  },
+  "units": "physical mm except OutputScale",
+  "rules": [
+    "Length>0; Thickness>0; Height>0; OutputScale>0",
+    "0<HeadLength<Length/4",
+    "0<RearLength<Length-HeadLength",
+    "0<HeadDrop<Height/2; 0<RearLift<Height/2"
+  ],
+  "evidence": "D; every added shape value is a hypothesis, not traced measurement",
+  "descriptions": {
+    "HeadLength": "前端收杀长；D级假设，0<值<Length/4",
+    "HeadDrop": "前端底部抬升；D级假设，0<值<Height/2",
+    "RearLength": "后尾逻辑区段长；D级假设，HeadLength<Length-RearLength",
+    "RearLift": "后端底部收杀；D级假设，0<值<Height/2"
+  }
+}

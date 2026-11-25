@@ -1,0 +1,514 @@
+[
+  {
+    "part": "ZG-SHUA",
+    "assembly": "ASM-006",
+    "id": "profile-d1",
+    "grade": "D",
+    "historical_shape_verified": false,
+    "default_replaced": false,
+    "production_eligible": false,
+    "cad": "models/ZG-SHUA/candidates/profile-d1/ZG-SHUA-candidate.FCStd",
+    "assembly_cad": "assemblies/ASM-006/candidates/profile-d1/ASM-006-candidate.FCStd",
+    "parameter_tests": [
+      "Length",
+      "Thickness",
+      "Height",
+      "HeadLength",
+      "HeadDrop",
+      "RearLength",
+      "RearLift",
+      "OutputScale"
+    ],
+    "scale_volume_ratio": 8,
+    "stock_delta": {
+      "old_volume_mm3": 9494.156812500001,
+      "new_volume_mm3": 9286.500909375003,
+      "removed_mm3": 207.6559031250003,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -57.993750000000006,
+        -3.825,
+        0.0,
+        57.993750000000006,
+        3.825,
+        10.700000000000001
+      ],
+      "new_bounds": [
+        -57.993750000000006,
+        -3.825,
+        2.2981719947948304e-33,
+        57.993750000000006,
+        3.825000000000003,
+        10.700000000000003
+      ]
+    },
+    "assembly_delta": {
+      "old_volume_mm3": 6837.959742474569,
+      "new_volume_mm3": 6685.323699718751,
+      "removed_mm3": 152.63604275226965,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -39.9375001,
+        -3.8250001000000005,
+        62.1669999,
+        76.0500001,
+        3.8250001,
+        72.86700010000001
+      ],
+      "new_bounds": [
+        -39.9375001,
+        -3.8250001000000005,
+        62.1669999,
+        76.0500001,
+        3.8250001000000022,
+        72.86700010000001
+      ]
+    },
+    "unchanged_other_instances": [
+      "LuDou",
+      "Hua1",
+      "Mud",
+      "D1I",
+      "D1O",
+      "Hua2",
+      "Slow",
+      "DMudN1",
+      "DSlowN1",
+      "DMud1",
+      "DSlow1",
+      "RootFang",
+      "D2I",
+      "D2O",
+      "Cross2I",
+      "DCrossN1N1",
+      "DCrossN11",
+      "Cross2O",
+      "DCross1N1",
+      "DCross11",
+      "HuaHead",
+      "Ang1",
+      "DAng1",
+      "Ang2",
+      "DAng2",
+      "OuterLing",
+      "DOuterN1",
+      "DOuter1",
+      "TailSeat1",
+      "TailSeat2",
+      "BearingI",
+      "BearingO"
+    ],
+    "contacts": [
+      {
+        "instance": "Ang1",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "DAng1",
+        "old_distance_mm": 7.105427357601002e-15,
+        "new_distance_mm": 7.105427357601002e-15,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "Ang2",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "DAng2",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "part": "DL-SHUA",
+    "assembly": "ASM-007",
+    "id": "profile-d1",
+    "grade": "D",
+    "historical_shape_verified": false,
+    "default_replaced": false,
+    "production_eligible": false,
+    "cad": "models/DL-SHUA/candidates/profile-d1/DL-SHUA-candidate.FCStd",
+    "assembly_cad": "assemblies/ASM-007/candidates/profile-d1/ASM-007-candidate.FCStd",
+    "parameter_tests": [
+      "Length",
+      "Thickness",
+      "Height",
+      "HeadLength",
+      "HeadDrop",
+      "RearLength",
+      "RearLift",
+      "OutputScale"
+    ],
+    "scale_volume_ratio": 8,
+    "stock_delta": {
+      "old_volume_mm3": 9741.0,
+      "new_volume_mm3": 9487.53,
+      "removed_mm3": 253.47000000000043,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -47.75,
+        -4.25,
+        0.0,
+        47.75,
+        4.25,
+        12.0
+      ],
+      "new_bounds": [
+        -47.75,
+        -4.25,
+        -4.340002736160447e-33,
+        47.75,
+        4.250000000000003,
+        12.000000000000002
+      ]
+    },
+    "assembly_delta": {
+      "old_volume_mm3": 8440.5,
+      "new_volume_mm3": 8395.768193717277,
+      "removed_mm3": 44.73180628272199,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -47.75,
+        -4.25,
+        51.5,
+        47.75,
+        4.25,
+        63.5
+      ],
+      "new_bounds": [
+        -47.75,
+        -4.25,
+        51.5,
+        47.75,
+        4.250000000000003,
+        63.5
+      ]
+    },
+    "unchanged_other_instances": [
+      "LuDou",
+      "Hua1",
+      "Mud",
+      "D1I",
+      "D1O",
+      "Hua2",
+      "Slow",
+      "DMudN1",
+      "DSlowN1",
+      "DMud1",
+      "DSlow1",
+      "RootFang",
+      "D2I",
+      "D2O",
+      "Cross2I",
+      "DCrossN1N1",
+      "DCrossN11",
+      "Cross2O",
+      "DCross1N1",
+      "DCross11",
+      "BearingI",
+      "BearingO"
+    ],
+    "contacts": [
+      {
+        "instance": "RootFang",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "Cross2I",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "Cross2O",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "BearingI",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 8.881784197001252e-16,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "BearingO",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 8.881784197001252e-16,
+        "new_overlap_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "part": "BG-SHUA",
+    "assembly": "ASM-008",
+    "id": "profile-d1",
+    "grade": "D",
+    "historical_shape_verified": false,
+    "default_replaced": false,
+    "production_eligible": false,
+    "cad": "models/BG-SHUA/candidates/profile-d1/BG-SHUA-candidate.FCStd",
+    "assembly_cad": "assemblies/ASM-008/candidates/profile-d1/ASM-008-candidate.FCStd",
+    "parameter_tests": [
+      "Length",
+      "Thickness",
+      "Height",
+      "HeadLength",
+      "HeadDrop",
+      "RearLength",
+      "RearLift",
+      "OutputScale"
+    ],
+    "scale_volume_ratio": 8,
+    "stock_delta": {
+      "old_volume_mm3": 12255.671875,
+      "new_volume_mm3": 12031.40671875,
+      "removed_mm3": 224.2651562500006,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -78.625,
+        -3.625,
+        0.0,
+        78.625,
+        3.625,
+        10.75
+      ],
+      "new_bounds": [
+        -78.625,
+        -3.625,
+        2.1677457117073052e-33,
+        78.625,
+        3.6250000000000027,
+        10.750000000000002
+      ]
+    },
+    "assembly_delta": {
+      "old_volume_mm3": 9273.759486037818,
+      "new_volume_mm3": 9100.348548105936,
+      "removed_mm3": 173.41093750000036,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -53.6250001,
+        -3.6250001000000003,
+        59.149999900000005,
+        103.6250001,
+        3.6250001,
+        69.90000010000001
+      ],
+      "new_bounds": [
+        -53.6250001,
+        -3.6250001000000003,
+        59.149999900000005,
+        103.6250001,
+        3.625000100000002,
+        69.90000010000001
+      ]
+    },
+    "unchanged_other_instances": [
+      "LuDou",
+      "Hua1",
+      "Mud",
+      "D1I",
+      "D1O",
+      "Hua2",
+      "Slow",
+      "DMudN1",
+      "DSlowN1",
+      "DMud1",
+      "DSlow1",
+      "RootFang",
+      "D2I",
+      "D2O",
+      "Cross2I",
+      "DCrossN1N1",
+      "DCrossN11",
+      "Cross2O",
+      "DCross1N1",
+      "DCross11",
+      "HuaHead",
+      "Ang1",
+      "DAng1",
+      "Ang2",
+      "DAng2",
+      "OuterLing",
+      "DOuterN1",
+      "DOuter1",
+      "TailSeat1",
+      "TailSeat2",
+      "BearingI",
+      "BearingO"
+    ],
+    "contacts": [
+      {
+        "instance": "Ang1",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "DAng1",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "Ang2",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "DAng2",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "BearingI",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.7012312758711634,
+        "new_overlap_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "part": "FG-SHUA",
+    "assembly": "ASM-009",
+    "id": "profile-d1",
+    "grade": "D",
+    "historical_shape_verified": false,
+    "default_replaced": false,
+    "production_eligible": false,
+    "cad": "models/FG-SHUA/candidates/profile-d1/FG-SHUA-candidate.FCStd",
+    "assembly_cad": "assemblies/ASM-009/candidates/profile-d1/ASM-009-candidate.FCStd",
+    "parameter_tests": [
+      "Length",
+      "Thickness",
+      "Height",
+      "HeadLength",
+      "HeadDrop",
+      "RearLength",
+      "RearLift",
+      "OutputScale"
+    ],
+    "scale_volume_ratio": 8,
+    "stock_delta": {
+      "old_volume_mm3": 26220.20625,
+      "new_volume_mm3": 25645.445437500002,
+      "removed_mm3": 574.7608125000013,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -79.275,
+        -5.25,
+        0.0,
+        79.275,
+        5.25,
+        15.75
+      ],
+      "new_bounds": [
+        -79.275,
+        -5.25,
+        -4.524670093324245e-16,
+        79.275,
+        5.2500000000000036,
+        15.750000000000002
+      ]
+    },
+    "assembly_delta": {
+      "old_volume_mm3": 19161.29840422725,
+      "new_volume_mm3": 18742.500074925592,
+      "removed_mm3": 418.7983292597782,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -54.60000010000001,
+        -5.2500001,
+        85.04999990000002,
+        103.95000010000001,
+        5.2500001,
+        100.8000001
+      ],
+      "new_bounds": [
+        -54.60000010000001,
+        -5.2500001,
+        85.04999990000002,
+        103.95000010000001,
+        5.250000100000004,
+        100.8000001
+      ]
+    },
+    "unchanged_other_instances": [
+      "LuDou",
+      "Hua1",
+      "Mud",
+      "D1I",
+      "D1O",
+      "Hua2",
+      "Slow",
+      "DMudN1",
+      "DSlowN1",
+      "DMud1",
+      "DSlow1",
+      "RootFang",
+      "D2I",
+      "D2O",
+      "Cross2I",
+      "DCrossN1N1",
+      "DCrossN11",
+      "Cross2O",
+      "DCross1N1",
+      "DCross11",
+      "HuaHead",
+      "Ang1",
+      "DAng1",
+      "Ang2",
+      "DAng2",
+      "OuterLing",
+      "DOuterN1",
+      "DOuter1",
+      "TailSeat1",
+      "TailSeat2",
+      "BearingI",
+      "BearingO"
+    ],
+    "contacts": [
+      {
+        "instance": "Ang1",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "DAng1",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "Ang2",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "DAng2",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "BearingI",
+        "old_distance_mm": 1.4210854715202004e-14,
+        "new_distance_mm": 0.9257575529914661,
+        "new_overlap_mm3": 0.0
+      }
+    ]
+  }
+]
