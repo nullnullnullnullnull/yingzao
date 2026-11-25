@@ -16,10 +16,10 @@
     "data/production/interfaces/ASM-003.json": "a3d5a0ee38007965b69b5766b7f0589c3a3f45bcf964dcf5650d6a2d27028889",
     "data/production/interfaces/ASM-004.json": "92c59a41a2156f8d562b469483caf23de646ac4e3de9124d0effe475bb1d3a50",
     "data/production/interfaces/ASM-005.json": "cf9f0d82bd455af1fdeaa03394e15d2a4d1c40153d4d166d7cdc1c948c1af87f",
-    "data/production/interfaces/ASM-006.json": "463441f9dc9719e7610f93397bcdaa1df84ace7365218ddf42e87bc8fe28d56c",
+    "data/production/interfaces/ASM-006.json": "cf1bb3a76309cbb642d003fc9b1407778040148104199c3d1dafb26ca3c4b153",
     "data/production/interfaces/ASM-007.json": "23e539f017b4d607db6cbc77634445f1f3db0b95aa9144f560d7abb33c5ae267",
-    "data/production/interfaces/ASM-008.json": "aa4455607b7d03a647984fb54458e281be52a750f2ccd226e2dbb5ee3dafc4df",
-    "data/production/interfaces/ASM-009.json": "076a694ad2e88e5e3c1bddea13b8d94022617811c09fb3e7e1fbdc75e2057db6",
+    "data/production/interfaces/ASM-008.json": "1356ca2ac54f3caff0cfd7db6ed741a4afbd4ecdf52d0fd7d27b428f49097ffc",
+    "data/production/interfaces/ASM-009.json": "3bb8bc10e59a29c68a73460822d9df444bceda3b8a71ea6de103cf1ff67e82e5",
     "models/ACC-004/ACC-004.FCStd": "e74c083dabb558db989fac855becd2ae4f455666781b77680916a14dcf31c8f6",
     "models/ACC-101/ACC-101.FCStd": "8ad444bf5b383bcc5e78638d7fc7ebc3bb9fa7b1a6c5aa62e4dad817da702b95",
     "models/ANG-003/ANG-003.FCStd": "d4170c11e4f0646f2f3a08b6bf491619fbe29ec8a93fc30fc8593d3664410588",
@@ -116,10 +116,10 @@
     "production/ASM-003/ASM-003-gap020.FCStd": "33f71797b45afd81156ddabbe01de2d597d1ff282a99fc4a4b9782eec3e7398d",
     "production/ASM-004/ASM-004-gap020.FCStd": "07c9dbd969fad24b0a536b655f77877e0a8a37c1fd3bd8b80e044cdb59f7848a",
     "production/ASM-005/ASM-005-gap020.FCStd": "5874134a7424ec429de7bbca15193a0681eb81896948c623f096f335b23a8cce",
-    "production/ASM-006/ASM-006-gap020.FCStd": "92ed684f2e7a637fc05c2b05968ab38db03f31af2fff36886b4352540bee21da",
+    "production/ASM-006/ASM-006-gap020.FCStd": "69a548fb8665b341af153160b4275f35fa1ae85b6c5b4752f90cc92e35a1ca04",
     "production/ASM-007/ASM-007-gap020.FCStd": "d5eb880cdc2e3bb58c141109519b001c34bddbcd046ddc9fe4399fe51262d0a4",
-    "production/ASM-008/ASM-008-gap020.FCStd": "6a64075b727c66b11f3552b28549fe70bc40e8d1bd7bb4bda0bad7da0ff4f517",
-    "production/ASM-009/ASM-009-gap020.FCStd": "4e4e5d9773c9982f1d35f8ffc6c42cf66c862fde704c05242e484a4426e70a9f"
+    "production/ASM-008/ASM-008-gap020.FCStd": "10e8bfd328018335a6cac4000782058822512bd86db42b52bb8f7bdcede32040",
+    "production/ASM-009/ASM-009-gap020.FCStd": "58a1929fc12e67f1fc7abd64c6023f8e915f25da94baa5026dcc994b4465ecdc"
   },
   "parts": [
     {
@@ -189,7 +189,7 @@
       "assembly_axes_envelope_mm": [
         344.75,
         7.2500000000000275,
-        124.15000000000005
+        124.15000000000003
       ],
       "longest_axis_mm": 344.75,
       "fits_device": null
@@ -765,7 +765,7 @@
       "assembly_axes_envelope_mm": [
         140.83875,
         7.650000000000013,
-        57.24500000000005
+        57.245000000000026
       ],
       "longest_axis_mm": 140.83875,
       "fits_device": null
@@ -2335,11 +2335,11 @@
       "instance": "HuaHead",
       "part": "BG-HUAHEAD",
       "assembly_axes_envelope_mm": [
-        34.50000020000001,
+        34.500000100000015,
         7.250000200000002,
-        10.750000200000017
+        10.750000200000002
       ],
-      "longest_axis_mm": 34.50000020000001,
+      "longest_axis_mm": 34.500000100000015,
       "fits_device": null
     },
     {
@@ -3427,11 +3427,11 @@
       "instance": "HuaHead",
       "part": "ZG-HUAHEAD",
       "assembly_axes_envelope_mm": [
-        28.890000200000003,
-        7.650000200000001,
+        28.890000100000055,
+        7.650000200000003,
         10.700000200000005
       ],
-      "longest_axis_mm": 28.890000200000003,
+      "longest_axis_mm": 28.890000100000055,
       "fits_device": null
     },
     {

@@ -7,8 +7,8 @@
     },
     {
       "file": "ASM-001-production-FreeCAD.zip",
-      "sha256": "b9e0bee0a0b6c566ba0c93f27d697020e9e35c2b1267e59e0823078dfdbcc3ce",
-      "source_entries_matched": 105
+      "sha256": "ef86201acf7bcc41838c5327d7beaef71ee82061b65b3fcea55c9bf83bf4fab5",
+      "source_entries_matched": 106
     },
     {
       "file": "ASM-001-production-gap020-STL.zip",
@@ -27,8 +27,8 @@
     },
     {
       "file": "ASM-002-production-FreeCAD.zip",
-      "sha256": "1b94c7f23d5b297c659c0d2511763e4a15de81d190d05977e50c95dd6fed6c25",
-      "source_entries_matched": 79
+      "sha256": "82388f00c8f97ca7df117bd5ffd555a6f57d52f322b73451fcb8cb5d45fa5629",
+      "source_entries_matched": 80
     },
     {
       "file": "ASM-002-production-gap020-STL.zip",
@@ -47,8 +47,8 @@
     },
     {
       "file": "ASM-003-production-FreeCAD.zip",
-      "sha256": "7988d457e35c0013b80254be942c031a57b01a902669258f814d70329f6a8670",
-      "source_entries_matched": 157
+      "sha256": "b2f78877d1976c8f7efc81271b4948b670f6727bd60b54973fd1195f7fe752de",
+      "source_entries_matched": 158
     },
     {
       "file": "ASM-003-production-gap020-STL.zip",
@@ -67,8 +67,8 @@
     },
     {
       "file": "ASM-004-production-FreeCAD.zip",
-      "sha256": "a5ae4f07ce0ceadd5f8386da6a26e0a40a948e0122288fcbe56d93cfe303c237",
-      "source_entries_matched": 173
+      "sha256": "03cc3f77d1ad67535ddd7fd9d8115ca174a741e616d5367f0eeef1323adeb36f",
+      "source_entries_matched": 174
     },
     {
       "file": "ASM-004-production-gap020-STL.zip",
@@ -87,8 +87,8 @@
     },
     {
       "file": "ASM-005-production-FreeCAD.zip",
-      "sha256": "f18f99165b5087b3848733a057d62f234b4d7fd300a18ba71aab2b014933eb8d",
-      "source_entries_matched": 197
+      "sha256": "2f7b727700e4b632edea8725c80ed3d5f925480c0e57b447a4cafc5f908145fa",
+      "source_entries_matched": 198
     },
     {
       "file": "ASM-005-production-gap020-STL.zip",
@@ -97,12 +97,12 @@
     },
     {
       "file": "ASM-006-FreeCAD.zip",
-      "sha256": "5fc57f60c23b7834c5249c4abb1dc3a1b6013e382a0267dff99ee5597a765c30",
+      "sha256": "23aae27e595e9e8320f6db8a8719ba6cd08acb52f52e05d78c375cacd043ff31",
       "source_entries_matched": 59
     },
     {
       "file": "ASM-006-candidate-FreeCAD.zip",
-      "sha256": "7589c89a6001182d9b2e0ca42c0e73bb862a77159a9452f12b0c69995151fac4",
+      "sha256": "a23c828153ec03ca9d214797d3d7fd8eb59dab048248d5101655a67f67d01e2a",
       "source_entries_matched": 55
     },
     {
@@ -112,27 +112,27 @@
     },
     {
       "file": "ASM-006-production-FreeCAD.zip",
-      "sha256": "09ee9723c9f516dda4ae6c34a914439b1bcb87c881a4b4155712b390b23dd65a",
-      "source_entries_matched": 139
+      "sha256": "4160975d013c2fb7af6e923a07610fe6fbb9dadb93518cc9036225130758aca2",
+      "source_entries_matched": 140
     },
     {
       "file": "ASM-006-production-gap020-STL.zip",
-      "sha256": "e5a4f5d0dc335af52bfb0b6aeaadc58b62b63dd510586e67718d441b36ee0c1d",
+      "sha256": "9a937990797c26b421cdea5bb20be70e1340ff9a611959feb934bdb247f794da",
       "source_entries_matched": 0
     },
     {
       "file": "ASM-006-profile-d2-candidate-FreeCAD.zip",
-      "sha256": "833b422ea42d3b21a89be2cdc37d2c2d6413b8f8814048d8debc1de8276b325f",
+      "sha256": "5ac29808a71730fdcde0e3f7f60b9762c8534d08206f4261813db0e678efbc5a",
       "source_entries_matched": 55
     },
     {
       "file": "ASM-007-FreeCAD.zip",
-      "sha256": "6b4c39d9c70cbfcc6b044c9288facfdcd4677795f3f7445545eefe07b8a15c4d",
+      "sha256": "06761f96f338087facb980e2181ad3fb6b5794aa0a8609f24b67c2fd250acb61",
       "source_entries_matched": 45
     },
     {
       "file": "ASM-007-candidate-FreeCAD.zip",
-      "sha256": "214a8b83dfb5a834a9f25d6a05f537edbc15e9bc6e1883639411c50222a288e9",
+      "sha256": "138499ce9f051fda223f1346996d84a7cb94f2b4a0f6a22f6074456f199c524f",
       "source_entries_matched": 41
     },
     {
@@ -142,8 +142,8 @@
     },
     {
       "file": "ASM-007-production-FreeCAD.zip",
-      "sha256": "fce5bcd0ba50e411e30808c6a62f5ff5dd9a989c38a737e039571b322d24c025",
-      "source_entries_matched": 117
+      "sha256": "b39ea46f4970bc2e1ea08df58984a53480d34a7a117aff90e73e4cc10ca4ce91",
+      "source_entries_matched": 118
     },
     {
       "file": "ASM-007-production-gap020-STL.zip",
@@ -152,17 +152,17 @@
     },
     {
       "file": "ASM-007-profile-d2-candidate-FreeCAD.zip",
-      "sha256": "fb82f97e8105c1b890eac1868bac567c513b4f6596f11403a43ac248d0331ae3",
+      "sha256": "d788d8e3ffe9c30a1ab3b3d2b2db56b2274c4e01ef8a41c9ed7ff4ae1faf80d9",
       "source_entries_matched": 41
     },
     {
       "file": "ASM-008-FreeCAD.zip",
-      "sha256": "98a11a4f1b401afba8721a25c7c319b0c520ef7fd0f58523ec35cdab1450f995",
+      "sha256": "ed9acd641cdef5adbfcc6cd10f096847c0fbb93f9af4fd34472702156509a004",
       "source_entries_matched": 62
     },
     {
       "file": "ASM-008-candidate-FreeCAD.zip",
-      "sha256": "a570570511e062ef6e5ab73cba1f63401de7f39b2be85a08e19c4bf85dcbca4f",
+      "sha256": "12536c8e5baeaf9968323b1471e0e17f5758662f1a7b399a2ae8e2d5d9496d7d",
       "source_entries_matched": 58
     },
     {
@@ -172,27 +172,27 @@
     },
     {
       "file": "ASM-008-production-FreeCAD.zip",
-      "sha256": "f7d044d29220ff91495f4846f400e3f57b8fe094a392494cde58651da9210a20",
-      "source_entries_matched": 142
+      "sha256": "41cb428b32fcd2d0c42e84ae793867a61a3362f984be947be7971f09d2075e57",
+      "source_entries_matched": 143
     },
     {
       "file": "ASM-008-production-gap020-STL.zip",
-      "sha256": "4a90b3b34f26d1743f98e73b39a0594cf75d4e60f208e01e87e15e244eab6112",
+      "sha256": "e8d0992787245fc43c6ad08f308d92ae1eb99fde696236926cbcad31a78c09a7",
       "source_entries_matched": 0
     },
     {
       "file": "ASM-008-profile-d2-candidate-FreeCAD.zip",
-      "sha256": "77ec7442f2af55f70c71e327ee7ca10c1d8f0f51d2a5d292bdbb8d2c05434868",
+      "sha256": "e06f18ffb892f4678e1bbac5d1df4037c38dfe422ab6e54d2328d19406cd6a28",
       "source_entries_matched": 58
     },
     {
       "file": "ASM-009-FreeCAD.zip",
-      "sha256": "fec52ea2577665915254256d0b3501bf6811c3910e2a806b3fc4180cd105675f",
+      "sha256": "04191452ff5be488a9e015664d4ec5ccd522d56fa771a27d4dcc1c3d1815f045",
       "source_entries_matched": 59
     },
     {
       "file": "ASM-009-candidate-FreeCAD.zip",
-      "sha256": "5c654d6c479d0c1376abaee646686e0f78ff3768c2d5c10d4aea6e3f37dff307",
+      "sha256": "f83658138104a5f9efdb5dceb14b4e777a8def9353bdade304059800bb23fce0",
       "source_entries_matched": 55
     },
     {
@@ -202,17 +202,17 @@
     },
     {
       "file": "ASM-009-production-FreeCAD.zip",
-      "sha256": "b912a6adb26cef19f06b3846958d1b56f7eb5cc6249034d58de5428c8afe204a",
-      "source_entries_matched": 139
+      "sha256": "2b4ca6189a29b37b4ed8980d65343db987bece10341a67fe1cdb5762af38fded",
+      "source_entries_matched": 140
     },
     {
       "file": "ASM-009-production-gap020-STL.zip",
-      "sha256": "2595a9762d4926c1efd3937cfb78a42aa005fbbf361a7107e1dc13bad32e8455",
+      "sha256": "480d1cd66c13eb2be1d53561774b5290f43ad047eb0a4843d2781a16c8968c28",
       "source_entries_matched": 0
     },
     {
       "file": "ASM-009-profile-d2-candidate-FreeCAD.zip",
-      "sha256": "8ad808486e3a11e17c479ff6dc816618197b935c1fc9d9b0ae2b9f080793dbe6",
+      "sha256": "72629c335be790a5da091dca29f6f26c31ec4480b08d534ddac1e164ebf4bd08",
       "source_entries_matched": 55
     },
     {
@@ -262,12 +262,12 @@
     },
     {
       "file": "BG-SHUA-candidate-FreeCAD.zip",
-      "sha256": "71d7e1f107b89d9f61a68e0afbf2d76250ec94ba0003fc54dec71c9f4e27cd3e",
+      "sha256": "ebabbd8df2d80d9885187d5ae204ce7d87390d976c7cdc291f85bea6d4127a51",
       "source_entries_matched": 9
     },
     {
       "file": "BG-SHUA-profile-d2-candidate-FreeCAD.zip",
-      "sha256": "0c77a008632f069c6ce594dfdd2c54e1888ad091c3b1801d9f20d84595eda7cd",
+      "sha256": "6eda666f5a314c18324a6de92f9f14c3e29b9ab6aea43eb368229bad2402aecd",
       "source_entries_matched": 9
     },
     {
@@ -322,12 +322,12 @@
     },
     {
       "file": "DL-SHUA-candidate-FreeCAD.zip",
-      "sha256": "4d5818d8b46395160c4ffbabf99e9c6cadaeaced428c7ca85f1a148cee04d8e6",
+      "sha256": "5b271d473ad86aad2c94895010459f64310a4126514b2ab03632064c40b161aa",
       "source_entries_matched": 9
     },
     {
       "file": "DL-SHUA-profile-d2-candidate-FreeCAD.zip",
-      "sha256": "b95af6972167388b9e3d9e0877952263e08d215bf1976db5beb7b88f3998f3d0",
+      "sha256": "1ef79452cdd56fbf81282beb37dddebf9ffe01f6df557e383bd777e4a5778aed",
       "source_entries_matched": 9
     },
     {
@@ -402,12 +402,12 @@
     },
     {
       "file": "FG-SHUA-candidate-FreeCAD.zip",
-      "sha256": "371dbdc356ad92d21ba1af221bbb39c6a6be5fad26cf4b8729f9633b3ba6fba9",
+      "sha256": "16bc7fd9a46cac431e9ddfbbc750b933fe022e36e103ea0831e4957d3da15105",
       "source_entries_matched": 9
     },
     {
       "file": "FG-SHUA-profile-d2-candidate-FreeCAD.zip",
-      "sha256": "ec6f867871badd8d92347b639b07c46b1aecd1437fbf2d68fcd9b07e3da81db0",
+      "sha256": "c3b80683c5b3450d804ff70d792efb4bed1c4928818dc39ecd51ca14a7855d22",
       "source_entries_matched": 9
     },
     {
@@ -477,12 +477,12 @@
     },
     {
       "file": "ZG-SHUA-candidate-FreeCAD.zip",
-      "sha256": "a5a6cc0da0e8416b2f277987ee861fdea3ee34b270fcaa5e904d1ea637cba2d3",
+      "sha256": "a16203e04e7519865801d25e143df745569eb339e1adf7b20ca540d2a627f455",
       "source_entries_matched": 9
     },
     {
       "file": "ZG-SHUA-profile-d2-candidate-FreeCAD.zip",
-      "sha256": "a66d3fd6b7ccdb841884c598f6794ca0a0a689ccf8f1b5079e37a45b60efa364",
+      "sha256": "099725a3bcec1553da7897b3a97647587432625e4a2afa09f287329d3425e083",
       "source_entries_matched": 9
     },
     {

@@ -79,6 +79,18 @@
       "meshes": 30
     },
     {
+      "name": "regional machining table ASM-006",
+      "regions": 9
+    },
+    {
+      "name": "regional machining table ASM-008",
+      "regions": 10
+    },
+    {
+      "name": "regional machining table ASM-009",
+      "regions": 1
+    },
+    {
       "name": "explosion moves actual meshes"
     },
     {
@@ -93,7 +105,7 @@
     {
       "name": "actual browser ZIP download",
       "file": "ASM-001-production-FreeCAD.zip",
-      "bytes": 1341620
+      "bytes": 1351788
     },
     {
       "name": "390px candidate interaction without page overflow"
@@ -117,8 +129,8 @@
   "http_errors": [],
   "physical_printing_verified": false,
   "source_sha256": {
-    "scripts/browser_operations.mjs": "bd263bd3cb753a973e11bb7539977850730cd9f384a41f1769946b73584a1c39",
-    "web/app.js": "f996dc8248fb76d28e476d5fff6d5813b46c823760f968047895935c777f7acb",
+    "scripts/browser_operations.mjs": "22958f0518dc70d33ea20198f313a54c885715f085f4c97af044a58bd2401f35",
+    "web/app.js": "f5e8c26d737418e1af7ea16cff1ebf85c7112d090bcf658c4e65eddd98d1e0ed",
     "web/viewer.js": "f5154ff7f9553edf99f468690508bd3d1532277853fbd2ae0794e377341c6eeb",
     "web/buildings.js": "d60fca601bb2e56aa6f3953b99f3b7ff5c5d8504845e121196785384177fb696",
     "web/index.html": "a3dcd60181c90bfab4627c26e7e2b330aa8e552fb626f257f2b63d2af2dd0fd4",

@@ -14,8 +14,8 @@
 | 共享规格 | 47 |
 | 独立候选版本 | 8 |
 | 未找到原离散直线插入路径的零件对 | 37 |
-| 连续平移专项复查仍待核的零件对 | 生产版本已变，待重查 |
-| 当前FDM薄特征预警实例 | 生产版本已变，待重查 |
+| 连续平移专项复查仍待核的零件对 | 35 |
+| 当前FDM薄特征预警实例 | 8 |
 | 接口状态：supported_planar_transverse_wall | 900 |
 | 接口状态：protected_bearing_or_inclined_seat | 594 |
 | 接口状态：protected_axial_stop_or_unclassified | 113 |

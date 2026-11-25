@@ -6,10 +6,10 @@
     "data/envelopes/evidence.json": "5d2d5362a98e17a9fb000f536c4b76b530cd02655c4df3000fb8ad4e74fd1c78",
     "reports/envelopes/candidates.json": "4331be5502c5db13b208f68e4576afadb623496f4c30b30debd726b8a989a451",
     "reports/envelopes/validation.json": "37e017f1c5d426950d7c2563dd89f713a3514ebc4aa999fda4028576bc0be21a",
-    "data/production/interfaces/ASM-006.json": "463441f9dc9719e7610f93397bcdaa1df84ace7365218ddf42e87bc8fe28d56c",
+    "data/production/interfaces/ASM-006.json": "cf1bb3a76309cbb642d003fc9b1407778040148104199c3d1dafb26ca3c4b153",
     "data/production/interfaces/ASM-007.json": "23e539f017b4d607db6cbc77634445f1f3db0b95aa9144f560d7abb33c5ae267",
-    "data/production/interfaces/ASM-008.json": "aa4455607b7d03a647984fb54458e281be52a750f2ccd226e2dbb5ee3dafc4df",
-    "data/production/interfaces/ASM-009.json": "076a694ad2e88e5e3c1bddea13b8d94022617811c09fb3e7e1fbdc75e2057db6"
+    "data/production/interfaces/ASM-008.json": "1356ca2ac54f3caff0cfd7db6ed741a4afbd4ecdf52d0fd7d27b428f49097ffc",
+    "data/production/interfaces/ASM-009.json": "3bb8bc10e59a29c68a73460822d9df444bceda3b8a71ea6de103cf1ff67e82e5"
   },
   "cases": [
     {

@@ -3081,9 +3081,9 @@
       "b": "Ang1",
       "face_a": 19,
       "face_b": 10,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "Ang1",
+      "female": "D2O",
       "male_face": 10,
       "female_face": 19,
       "normal": [
@@ -3111,7 +3111,19 @@
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "Ang1",
       "candidate_female": "D2O",
-      "reason": "0.3mm时最近材料间隙0.13691mm小于要求0.15mm；微小斜边接触区需专门切口，不认定补偿完成"
+      "automatic_assignment": {
+        "male": "Ang1",
+        "female": "D2O",
+        "male_face": 10,
+        "female_face": 19,
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0076",
@@ -4720,10 +4732,9 @@
     }
   ],
   "summary": {
-    "supported_planar_transverse_wall": 73,
+    "supported_planar_transverse_wall": 74,
     "protected_bearing_or_inclined_seat": 45,
-    "protected_axial_stop_or_unclassified": 3,
-    "pending_native_boolean_limit": 1
+    "protected_axial_stop_or_unclassified": 3
   },
   "fit_clearance_default_mm": 0,
   "blind_interfaces": [],

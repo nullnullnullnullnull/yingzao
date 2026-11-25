@@ -1,0 +1,173 @@
+{
+  "assembly": "ASM-008",
+  "gap": 0.15,
+  "scale": 1,
+  "profile_validated": true,
+  "regional_checks": {
+    "regions": [
+      {
+        "interface": "J0068",
+        "samples": 16,
+        "minimum_mm": 0.07499999999999574,
+        "target_mm": 0.075
+      },
+      {
+        "interface": "J0069",
+        "samples": 16,
+        "minimum_mm": 0.07499999999999929,
+        "target_mm": 0.075
+      },
+      {
+        "interface": "J0070",
+        "samples": 16,
+        "minimum_mm": 0.07499999999999574,
+        "target_mm": 0.075
+      },
+      {
+        "interface": "J0071",
+        "samples": 16,
+        "minimum_mm": 0.07499999999999574,
+        "target_mm": 0.075
+      },
+      {
+        "interface": "J0073",
+        "samples": 16,
+        "minimum_mm": 0.14999999999999813,
+        "target_mm": 0.15
+      },
+      {
+        "interface": "J0084",
+        "samples": 16,
+        "minimum_mm": 0.07499999999999574,
+        "target_mm": 0.075
+      },
+      {
+        "interface": "J0086",
+        "samples": 22,
+        "minimum_mm": 0.074999999999946,
+        "target_mm": 0.075
+      },
+      {
+        "interface": "J0088",
+        "samples": 22,
+        "minimum_mm": 0.07499999999999574,
+        "target_mm": 0.075
+      },
+      {
+        "interface": "J0094",
+        "samples": 16,
+        "minimum_mm": 0.14999999999996866,
+        "target_mm": 0.15
+      },
+      {
+        "interface": "J0095",
+        "samples": 22,
+        "minimum_mm": 0.14999999999997726,
+        "target_mm": 0.15
+      }
+    ],
+    "protected_footprints": [
+      {
+        "interface": "J0033",
+        "nominal_mm2": 7.43124999999999,
+        "remaining_mm2": 7.43124999999999,
+        "boundary_retreat_mm2": 0,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0067",
+        "nominal_mm2": 9.062500000000014,
+        "remaining_mm2": 9.051250000000014,
+        "boundary_retreat_mm2": 0.011250000000000288,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0072",
+        "nominal_mm2": 83.375,
+        "remaining_mm2": 81.65000000000002,
+        "boundary_retreat_mm2": 1.7249999999999888,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0085",
+        "nominal_mm2": 26.281249999999993,
+        "remaining_mm2": 24.666874999999074,
+        "boundary_retreat_mm2": 1.6143750000009125,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0087",
+        "nominal_mm2": 13.966203431185086,
+        "remaining_mm2": 13.106020827853264,
+        "boundary_retreat_mm2": 0.8601826033318224,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0089",
+        "nominal_mm2": 13.140624999999975,
+        "remaining_mm2": 12.336249999999579,
+        "boundary_retreat_mm2": 0.8043750000003959,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0092",
+        "nominal_mm2": 52.5625,
+        "remaining_mm2": 51.47499999999996,
+        "boundary_retreat_mm2": 1.0875000000000412,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0093",
+        "nominal_mm2": 94.703125,
+        "remaining_mm2": 90.293125,
+        "boundary_retreat_mm2": 4.409999999999997,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0096",
+        "nominal_mm2": 4.723148993731757,
+        "remaining_mm2": 4.527708345715268,
+        "boundary_retreat_mm2": 0.1954406480164891,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0097",
+        "nominal_mm2": 4.078124999999997,
+        "remaining_mm2": 3.903749999999998,
+        "boundary_retreat_mm2": 0.17437499999999956,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0098",
+        "nominal_mm2": 93.57167470221212,
+        "remaining_mm2": 89.69411833522405,
+        "boundary_retreat_mm2": 3.8775563669880975,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0099",
+        "nominal_mm2": 4.3343389958851715,
+        "remaining_mm2": 4.149362037434722,
+        "boundary_retreat_mm2": 0.1849769584504497,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0100",
+        "nominal_mm2": 5.401250000000111,
+        "remaining_mm2": 5.177750000000106,
+        "boundary_retreat_mm2": 0.22350000000000575,
+        "unexplained_loss_mm2": 0
+      },
+      {
+        "interface": "J0101",
+        "nominal_mm2": 53.10625000000002,
+        "remaining_mm2": 53.10625000000002,
+        "boundary_retreat_mm2": 0,
+        "unexplained_loss_mm2": 0
+      }
+    ],
+    "protected_cores_preserved": true,
+    "full_area_preservation_claimed": false
+  },
+  "temporary_profile_removed": true
+}

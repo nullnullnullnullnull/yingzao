@@ -1,0 +1,59 @@
+{
+  "all_passed": true,
+  "research_lock_files_unchanged": 653,
+  "baseline_files_outside_repair_scope_unchanged": 975,
+  "receipts": {
+    "ASM-006": {
+      "states": 22,
+      "outputs": 37,
+      "recovered": [
+        "J0058",
+        "J0059",
+        "J0060",
+        "J0061",
+        "J0073",
+        "J0075",
+        "J0077",
+        "J0086",
+        "J0087"
+      ],
+      "additional_existing": []
+    },
+    "ASM-008": {
+      "states": 22,
+      "outputs": 37,
+      "recovered": [
+        "J0073"
+      ],
+      "additional_existing": [
+        "J0068",
+        "J0069",
+        "J0070",
+        "J0071",
+        "J0084",
+        "J0086",
+        "J0088",
+        "J0094",
+        "J0095"
+      ]
+    },
+    "ASM-009": {
+      "states": 22,
+      "outputs": 37,
+      "recovered": [
+        "J0075"
+      ],
+      "additional_existing": []
+    }
+  },
+  "recovered_regions": 11,
+  "reworked_existing_regions": 9,
+  "supported_regions": 900,
+  "pending_native_boolean_regions": 0,
+  "export_guard_cases": 9,
+  "temporary_named_export_verified": true,
+  "continuous_paths_remaining": 35,
+  "thin_feature_warning_instances": 8,
+  "physical_printing_verified": false,
+  "continuous_parameter_domain_certified": false
+}

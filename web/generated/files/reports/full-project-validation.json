@@ -1,6 +1,74 @@
 {
+  "current_validation": true,
+  "baseline_native_checks_reused_for_unchanged_sources": true,
+  "current_production_package_reopen_report": "reports/shared-templates-package-validation.json",
+  "fit06_scope_audit": {
+    "all_passed": true,
+    "research_lock_files_unchanged": 653,
+    "baseline_files_outside_repair_scope_unchanged": 975,
+    "receipts": {
+      "ASM-006": {
+        "states": 22,
+        "outputs": 37,
+        "recovered": [
+          "J0058",
+          "J0059",
+          "J0060",
+          "J0061",
+          "J0073",
+          "J0075",
+          "J0077",
+          "J0086",
+          "J0087"
+        ],
+        "additional_existing": []
+      },
+      "ASM-008": {
+        "states": 22,
+        "outputs": 37,
+        "recovered": [
+          "J0073"
+        ],
+        "additional_existing": [
+          "J0068",
+          "J0069",
+          "J0070",
+          "J0071",
+          "J0084",
+          "J0086",
+          "J0088",
+          "J0094",
+          "J0095"
+        ]
+      },
+      "ASM-009": {
+        "states": 22,
+        "outputs": 37,
+        "recovered": [
+          "J0075"
+        ],
+        "additional_existing": []
+      }
+    },
+    "recovered_regions": 11,
+    "reworked_existing_regions": 9,
+    "supported_regions": 900,
+    "pending_native_boolean_regions": 0,
+    "export_guard_cases": 9,
+    "temporary_named_export_verified": true,
+    "continuous_paths_remaining": 35,
+    "thin_feature_warning_instances": 8,
+    "physical_printing_verified": false,
+    "continuous_parameter_domain_certified": false
+  },
+  "repair_receipts": {
+    "ASM-006": "reports/issues/06-repair/ASM-006-validation.json",
+    "ASM-008": "reports/issues/06-repair/ASM-008-validation.json",
+    "ASM-009": "reports/issues/06-repair/ASM-009-validation.json"
+  },
+  "additional_regional_states": 66,
   "all_delivered_zip_count": 101,
-  "scope": "All ledger numbers processed; automated checks passed within their stated limits. Ten issue groups remain open.",
+  "scope": "Ledger review with current fit06 repair receipts and current dependent audits; physical and historical limits remain.",
   "processed_issue_numbers": [
     1,
     2,
@@ -25,10 +93,10 @@
     3,
     4,
     5,
+    6,
     16
   ],
   "remaining_issue_numbers": [
-    6,
     7,
     8,
     9,
@@ -126,7 +194,7 @@
           "scripts/test_workflow_metadata.py"
         ],
         "exit_code": 0,
-        "elapsed_seconds": 0.33
+        "elapsed_seconds": 0.27
       },
       {
         "command": [
@@ -134,7 +202,7 @@
           "scripts/test_production_context.py"
         ],
         "exit_code": 0,
-        "elapsed_seconds": 0.45
+        "elapsed_seconds": 0.37
       },
       {
         "command": [
@@ -177,7 +245,7 @@
           "scripts"
         ],
         "exit_code": 0,
-        "elapsed_seconds": 0.05
+        "elapsed_seconds": 0.06
       },
       {
         "command": [
@@ -188,7 +256,7 @@
           "check"
         ],
         "exit_code": 0,
-        "elapsed_seconds": 0.58
+        "elapsed_seconds": 0.61
       }
     ],
     "all_passed": true,
@@ -208,7 +276,7 @@
   "production_parameter_states": 54,
   "calibration_pairs": 16,
   "calibration_scale_states": 32,
-  "browser_checks": 28,
+  "browser_checks": 31,
   "browser_errors": 0,
   "shared_specification_packages": 47,
   "research_assembly_packages": 9,
@@ -219,7 +287,7 @@
   "research_lock_files": 653,
   "retained_d1_files": 32,
   "original_research_geometry_files": 659,
-  "remaining_compensation_regions": 11,
+  "remaining_compensation_regions": 0,
   "remaining_continuous_pair_paths": 35,
   "thin_feature_warning_instances": 8,
   "whole_building_cross_member_intersections": {
