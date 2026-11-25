@@ -1,0 +1,48 @@
+{
+  "building": "BLD-FG",
+  "variants": [
+    "FG-2007",
+    "FG-TALK"
+  ],
+  "native_members_per_variant": [
+    1175,
+    1175
+  ],
+  "checks": {
+    "real_webgl_render": true,
+    "variant_selection": true,
+    "paired_views": true,
+    "linked_cameras": true,
+    "eight_layer_visibility": true,
+    "native_explode_slider": true,
+    "renderer_section": true,
+    "inference_highlight": true,
+    "version_difference_highlight": true,
+    "click_member_evidence": true,
+    "source_and_gap_links": true,
+    "downloads": true,
+    "css_viewport_width": 390,
+    "css_document_width": 378,
+    "no_horizontal_overflow": true,
+    "console_errors_observed": [],
+    "viewport_reset": true
+  },
+  "http": {
+    "http_assets": 22,
+    "all_200": true,
+    "host": "127.0.0.1",
+    "port": 4180
+  },
+  "automated_web_tests": 15,
+  "sources": {
+    "FG-2007": "f6efd27f0cdc4bf70210fc9163223f94264685aa617a836e1d4a939dc29038c5",
+    "FG-TALK": "b1a9e82fa42facf58dc1a993ea46e82a2b249aaf014e2cb61677ecd7aeb16908"
+  },
+  "changed_stable_ids": 1175,
+  "limitations": [
+    "规整研究形态，非现状点云或唐代原状认证",
+    "2011报告和2007全文尚未取得；2021论文未独立生成尺寸版",
+    "每版主要木构226对未加工交叠，检查范围详见native报告；未认证榫卯、承载或打印",
+    "示意屋面轮廓和椽列拓扑修改后需重建"
+  ]
+}

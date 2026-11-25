@@ -1,0 +1,12 @@
+{
+  "variant": "FG-TALK",
+  "source_sha256": "b1a9e82fa42facf58dc1a993ea46e82a2b249aaf014e2cb61677ecd7aeb16908",
+  "step_solids": 2043,
+  "step_volume_matches": true,
+  "mesh_member_count": 1175,
+  "actual_zip_reopened": true,
+  "self_contained": true,
+  "bundle_sha256": "b6c00c8ba4291837e374e3ec5d672044101e94c5d33d56aac79eedb7dd664ccc",
+  "stl_scope": "整殿未加工研究几何，含交叠；不是直接可装配的打印生产包",
+  "printed": false
+}

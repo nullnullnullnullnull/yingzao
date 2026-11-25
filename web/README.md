@@ -67,3 +67,22 @@ ASM-006镇国寺33实例、ASM-007独乐寺山门23实例、ASM-008保国寺33�
 ## 打印生产版本
 
 详情“打印生产”页显示装配的补偿覆盖、保护面、待处理区域、试样配置及下载，可切换研究原件、0.2毫米试样和已导出的自定义配置。单件页列出生产实例所属装配；无配合上下文的模板不自动缩小。网页不编辑几何，修改FreeCAD的PrintProfile参数并重新导出后，用FreeCAD Python运行scripts/export_web.py更新。下载的生产FreeCAD包包含原始来源依赖，解压时保留目录结构。工艺含义及限制见[生产说明](../docs/production/README.md)。
+
+## 整体建筑复原专题
+
+导航“整体建筑”进入 `buildings.html`，首例佛光寺东大殿。FG-2007采用2007论文首页明确的尺度解释，FG-TALK采用张荣完整公开讲稿；2021年ISPRS研究关联方法，未虚构独立尺寸版。每版1175个建模实例、36柱与8类铺作模板，数量不是已核历史清单。
+
+专题支持并排版本比较与同步视角、8层显隐、FreeCAD原生分层位移、南半部视图剖切、D级推断形状高亮、版本坐标/体积差异高亮、点击逐件证据与下载。默认展示主要木构，椽列、平闇门窗和围护可单独打开。比较依据与缺口始终可读；3D不可用时回退为FreeCAD导出投影。
+
+两版均含推断和简化。未加工交叠见每版报告，检查范围排除了铺作内部及其接头、椽列和平闇围护交口，不能宣称整殿零干涉或传统榫卯完成。下载STEP/STL均为研究版，不是加工生产包。完整FCStd包内置全部CAD依赖，附参数、来源与检查记录。
+
+在FreeCAD内置Python环境依次运行：
+
+```sh
+/Applications/FreeCAD.app/Contents/Resources/bin/python scripts/build_buildings.py
+/Applications/FreeCAD.app/Contents/Resources/bin/python scripts/validate_buildings.py
+/Applications/FreeCAD.app/Contents/Resources/bin/python scripts/export_web.py
+npm --prefix web run check
+```
+
+权威资产在`data/buildings/`、`docs/buildings/`和`assemblies/buildings/`。Params为实物毫米，OutputScale默认1:50，已检查1:100；不是两种历史规格。首版只验证默认解释及小幅参数扰动；更改结构跨度、屋架关系后须重建示意屋面轮廓和椽列拓扑并重新检查，不能把任意参数变化视为有史料依据的复原版本。

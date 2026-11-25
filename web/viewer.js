@@ -2,7 +2,22 @@ import * as THREE from 'three';
 import { OrbitControls } from './vendor/three/OrbitControls.js';
 
 const geometryCache = new Map();
+const bundleCache = new Map();
 async function geometryFor(url) {
+  const [resource, member] = url.split('#');
+  if (member) {
+    if (!bundleCache.has(resource)) bundleCache.set(resource, fetch(resource).then(response => {
+      if (!response.ok) throw new Error(`无法载入建筑模型 (${response.status})`);
+      return response.json();
+    }).catch(error => { bundleCache.delete(resource); throw error; }));
+    const data = (await bundleCache.get(resource))[member];
+    if (!data) throw new Error(`建筑构件不存在：${member}`);
+    const geometry = new THREE.BufferGeometry();
+    geometry.setAttribute('position', new THREE.Float32BufferAttribute(data.positions, 3));
+    geometry.setIndex(data.indices);
+    geometry.computeVertexNormals();
+    return geometry;
+  }
   if (!geometryCache.has(url)) geometryCache.set(url, fetch(url).then(response => {
     if (!response.ok) throw new Error(`无法载入模型 (${response.status})`);
     return response.json();
@@ -74,7 +89,7 @@ export class ModelViewer {
       const rect = this.renderer.domElement.getBoundingClientRect();
       this.pointer.set((event.clientX - rect.left) / rect.width * 2 - 1, -(event.clientY - rect.top) / rect.height * 2 + 1);
       this.raycaster.setFromCamera(this.pointer, this.camera);
-      const hit = this.raycaster.intersectObjects(this.meshes || [], false).find(hit => hit.object.visible);
+      const hit = this.raycaster.intersectObjects(this.meshes || [], false).find(hit => hit.object.visible && !(hit.object.material.clippingPlanes || []).some(plane => plane.distanceToPoint(hit.point) < 0));
       if (hit && this.assembly) this.onSelect(hit.object.userData.id);
     });
     this.renderer.setAnimationLoop(() => {

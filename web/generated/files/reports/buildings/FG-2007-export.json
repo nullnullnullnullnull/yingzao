@@ -1,0 +1,12 @@
+{
+  "variant": "FG-2007",
+  "source_sha256": "f6efd27f0cdc4bf70210fc9163223f94264685aa617a836e1d4a939dc29038c5",
+  "step_solids": 2043,
+  "step_volume_matches": true,
+  "mesh_member_count": 1175,
+  "actual_zip_reopened": true,
+  "self_contained": true,
+  "bundle_sha256": "c1a1c34d90eb123630f469ed22ce95694040f53948e45ac4bc006ae0a66ce07c",
+  "stl_scope": "整殿未加工研究几何，含交叠；不是直接可装配的打印生产包",
+  "printed": false
+}

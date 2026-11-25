@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9f6"><title>整体建筑复原 · 营造</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="buildings.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+</head>
+<body class="building-page">
+  <a class="skip-link" href="#building-main">跳至建筑专题</a>
+  <header class="site-header">
+    <a class="brand" href="index.html#/parts"><span class="seal" aria-hidden="true">营</span><span class="brand-name">营造<span>YINGZAO</span></span></a>
+    <nav aria-label="主导航"><a href="index.html#/parts">构件库</a><a href="index.html#/assemblies">斗拱设计</a><a href="buildings.html" class="active" aria-current="page">整体建筑</a><a href="index.html#/about">关于项目</a></nav>
+    <span class="header-note">整体建筑复原专题</span>
+  </header>
+  <main id="building-main" tabindex="-1">
+    <section class="page-intro"><div><p class="eyebrow">WHOLE BUILDING · EVIDENCE & INTERPRETATION</p><h1>循其文献，复其构架。</h1><p>以木造结构为主，保留不同资料的解释；缺失与推断，随模型一起呈现。</p></div></section>
+    <section class="building-heading"><div><p class="model-code">专题 01 / BLD-FG</p><h2>佛光寺东大殿</h2><p>七间四进 · 明栿与草栿 · 单檐四阿顶</p></div><a class="inline-link" href="index.html#/assemblies/ASM-009">关联：现有柱头铺作研究 ↗</a></section>
+    <p class="scope-note">研究复原 · 两版均为规整解释形态，含推断与简化。构件有效性检查不代表历史榫卯、承载或实物打印已验证。</p>
+    <div id="loading" role="status">正在读取专题资料与 FreeCAD 导出模型…</div>
+    <div id="building-content" hidden>
+      <section class="building-controls" aria-label="版本与观察方式">
+        <label>复原版本 <select id="variant"></select></label>
+        <label class="check-label"><input type="checkbox" id="compare">并排比较另一版本</label>
+        <label>高亮 <select id="highlight"><option value="normal">按结构层着色</option><option value="inferred">推断形状（D级）</option><option value="difference">版本差异（位置或体积）</option></select></label>
+        <label class="check-label"><input type="checkbox" id="section">剖切：隐藏南半部</label>
+      </section>
+      <div class="building-workspace">
+        <aside class="layer-panel"><h3>结构分层</h3><div id="layers"></div><div class="layer-actions"><button id="wood-only" type="button">观察木构</button><button id="all-layers" type="button">显示全部</button></div>
+          <label class="explode-label" for="building-explode">分层展开 <output id="explode-output">0%</output></label><input id="building-explode" type="range" min="0" max="100" value="0">
+          <p class="control-help">点击构件查看依据。剖切仅改变视图；分层位移读取自 FreeCAD 的保存参数。</p>
+          <p class="control-help">橙色：推断形状；紫色：版本间坐标或体积有变化。未高亮的部分仍须按具体属性查看证据。</p>
+        </aside>
+        <section class="building-view-area" aria-label="建筑三维模型">
+          <div class="building-views" id="building-views">
+            <article class="building-view"><h3 id="left-title"></h3><div id="left-view" class="building-canvas" tabindex="0" aria-label="主版本三维模型，拖动旋转，滚轮缩放"></div><img id="left-fallback" class="building-fallback" alt="FreeCAD源模型导出的木构投影" hidden><p id="left-error" class="view-error" role="status" hidden></p></article>
+            <article class="building-view" id="right-panel" hidden><h3 id="right-title"></h3><div id="right-view" class="building-canvas" tabindex="0" aria-label="对照版本三维模型"></div><img id="right-fallback" class="building-fallback" alt="对照版本FreeCAD木构投影" hidden><p id="right-error" class="view-error" role="status" hidden></p></article>
+          </div>
+          <div class="building-view-toolbar"><div class="view-buttons"><button data-building-view="iso" aria-pressed="true">透视</button><button data-building-view="front" aria-pressed="false">前檐（西）</button><button data-building-view="side" aria-pressed="false">山面</button><button data-building-view="top" aria-pressed="false">俯视</button></div><span id="building-count"></span></div>
+          <p id="version-summary" class="version-summary"></p>
+          <section class="member-evidence" aria-live="polite"><h3>构件依据</h3><div id="member-detail">点击模型中的构件，查看稳定编号、形状依据与待核项。</div></section>
+        </section>
+      </div>
+      <section class="building-section" aria-labelledby="difference-heading"><h2 id="difference-heading">资料差分与尺度解释</h2><p>比较的是所采用的研究解释。数值相同不代表已实测一致，模型变化也不代表哪一版更准确。</p><div class="table-scroll"><table class="building-table"><thead id="difference-head"></thead><tbody id="difference-body"></tbody></table></div><p class="control-help">尺寸单位为实物毫米；模型默认输出为1:50。2007版摘要未给出的关系，如借用讲稿作控制假设，在该版标为D级。</p></section>
+      <section class="building-section"><h2>缺失、未取得与推断补足</h2><p>区分文献明确报告的缺口和本项目尚未取得的资料；允许补足，但保留依据与替代解释。</p><div id="gap-list" class="gap-grid"></div></section>
+      <section class="building-section"><h2>资料来源与采用范围</h2><p>2021年研究关联数字勘察和展示方法；目前没有足够的独立几何数据，暂不建立“2021尺寸版”。</p><div id="building-sources" class="source-grid"></div></section>
+      <section class="building-section"><h2>源模型与研究导出</h2><p>FreeCAD下载包内含参数、构件清单、来源与检查记录，全部CAD依赖内置。STEP与STL保留未加工交叠；打印配合尚未处理。</p><div id="building-downloads" class="download-grid"></div></section>
+    </div>
+  </main>
+  <footer class="site-footer"><span>营造 · 整体建筑复原专题</span><span>来源、解释与几何，共同留存。</span></footer>
+  <noscript><p>请启用JavaScript以浏览；源文档位于项目docs/buildings，模型位于assemblies/buildings。</p></noscript>
+  <script type="module" src="buildings.js"></script>
+</body>
+</html>

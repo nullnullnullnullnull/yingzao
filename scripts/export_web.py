@@ -205,7 +205,9 @@ def main():
     scans=[{'name':path.stem,'url':copy_asset(path)} for path in sorted((ROOT/'references/scan-pages').glob('*.png'))]
     from export_printing import export_printing
     printing=export_printing(assemblies,parts)
-    dump(DEST/'catalog.json',{'printing':printing,'schemaVersion':1,'parts':parts,'assemblies':assemblies,'docs':docs,'sources':sources,'scans':scans,'geometrySource':'FreeCAD '+'.'.join(App.Version()[:3])})
+    from export_buildings import export_buildings
+    buildings=[export_buildings()]
+    dump(DEST/'catalog.json',{'buildings':buildings,'printing':printing,'schemaVersion':1,'parts':parts,'assemblies':assemblies,'docs':docs,'sources':sources,'scans':scans,'geometrySource':'FreeCAD '+'.'.join(App.Version()[:3])})
     for name in list(App.listDocuments()):App.closeDocument(name)
     print(f'Exported {len(parts)} parts, {len(assemblies)} assemblies, {sum(len(a["instances"]) for a in assemblies)} instances.')
 
