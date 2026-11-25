@@ -1,0 +1,343 @@
+{
+  "issue": "12",
+  "status": "external_dependency",
+  "source_sha256": {
+    "data/cases/ZG.json": "717b0d906b4609549dbe67dc4de26989c424c9364287c326d6dc28c65e27f837",
+    "data/cases/DL.json": "de7fa19259b824393014f1dc7f6049b7a57925c1b88bf35915fde2a16c912ecf",
+    "data/cases/BG.json": "3d36d455cbd9c494d7b8fd9a9d86259ecd68e721fd4338836a48de0d60169da5",
+    "data/cases/FG.json": "3fdfff52e43e4b564dfa0a40e20ee871d8601c37828c00f77c60956c9afc3aff"
+  },
+  "cases": [
+    {
+      "case": "ZG",
+      "assembly": "ASM-006",
+      "building": "镇国寺万佛殿",
+      "exact_physical_axis": null,
+      "component_date": null,
+      "restoration_state": "type study, not surveyed present condition or certified original design",
+      "adopted_dimensions": {
+        "MaterialHeight": {
+          "value": 214,
+          "grade": "B",
+          "source": "SRC-012 §2.1",
+          "note": "测绘报告研究推定值，非本项目现场测量",
+          "unit": "mm"
+        },
+        "MaterialWidth": {
+          "value": 153,
+          "grade": "B",
+          "source": "SRC-012 §2.1",
+          "note": "研究推定材厚；测量汇总另有155.7mm，不混为同一数值",
+          "unit": "mm"
+        },
+        "ModuleHeight": {
+          "value": 321,
+          "grade": "B",
+          "source": "SRC-012 §2.1",
+          "note": "作者采用的足材模数",
+          "unit": "mm"
+        },
+        "OuterReach": {
+          "value": 1444.5,
+          "grade": "B",
+          "source": "SRC-012 §4.2",
+          "note": "4.5×321；实测转引总出跳1452mm另存",
+          "unit": "mm"
+        },
+        "MeasuredOuterReach": {
+          "value": 1452,
+          "grade": "A",
+          "source": "SRC-012 §4.2",
+          "note": "732.4+719.5；论文转引测绘报告均值",
+          "unit": "mm"
+        },
+        "MeasuredRootWidth": {
+          "value": 475.1,
+          "grade": "A",
+          "source": "SRC-012 表2",
+          "note": "文献实测均值；模型采用作者厘定465.45，不能称475.1",
+          "unit": "mm"
+        },
+        "MudLength": {
+          "value": 1011.15,
+          "grade": "B",
+          "source": "SRC-012 表3",
+          "note": "3.15M；实测转引1007mm",
+          "unit": "mm"
+        },
+        "SlowLength": {
+          "value": 1621.05,
+          "grade": "B",
+          "source": "SRC-012 表3",
+          "note": "5.05M；实测转引1641mm",
+          "unit": "mm"
+        },
+        "AngSlope": {
+          "value": 0.4,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "未取得该昂逐件图；不得作现场斜率",
+          "unit": "比"
+        },
+        "AngTail": {
+          "value": 1605,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "暂取5M后尾水平投影，不是实测昂长",
+          "unit": "mm"
+        }
+      },
+      "grade_counts": {
+        "B": 6,
+        "A": 2,
+        "D": 2
+      },
+      "field_measurements_by_project": false,
+      "source_locator": "PDF7–9 / 59–61页，表2–4及表达式4"
+    },
+    {
+      "case": "DL",
+      "assembly": "ASM-007",
+      "building": "独乐寺山门",
+      "exact_physical_axis": null,
+      "component_date": null,
+      "restoration_state": "type study, not surveyed present condition or certified original design",
+      "adopted_dimensions": {
+        "MaterialHeight": {
+          "value": 240,
+          "grade": "A",
+          "source": "SRC-013 表四",
+          "note": "文献汇总的山门单材高",
+          "unit": "mm"
+        },
+        "ModuleHeight": {
+          "value": 360,
+          "grade": "A",
+          "source": "SRC-013 表四",
+          "note": "单材240+栔120",
+          "unit": "mm"
+        },
+        "MaterialWidth": {
+          "value": 170,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "表四未给该值；等待山门逐件图",
+          "unit": "mm"
+        },
+        "OuterReach": {
+          "value": 870,
+          "grade": "A",
+          "source": "SRC-013 表四",
+          "note": "总出跳；435+435分配为本轮假设",
+          "unit": "mm"
+        },
+        "Jump1": {
+          "value": 435,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "以总出跳等分，未取得单跳实测",
+          "unit": "mm"
+        },
+        "MudLength": {
+          "value": 1040,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "按435跳心及端部85估置，非实测栱长",
+          "unit": "mm"
+        },
+        "SlowLength": {
+          "value": 1740,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "扶壁展示长度，不能作实物尺寸",
+          "unit": "mm"
+        },
+        "RootWidth": {
+          "value": 520,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "栌斗包络待详图",
+          "unit": "mm"
+        },
+        "PuzuoHeight": {
+          "value": 1650,
+          "grade": "A",
+          "source": "SRC-013 表四",
+          "note": "原文铺作层高控制尺寸；本轮未含檩，不能直接对比模型总高",
+          "unit": "mm"
+        }
+      },
+      "grade_counts": {
+        "A": 4,
+        "D": 5
+      },
+      "field_measurements_by_project": false,
+      "source_locator": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九"
+    },
+    {
+      "case": "BG",
+      "assembly": "ASM-008",
+      "building": "保国寺大殿",
+      "exact_physical_axis": null,
+      "component_date": null,
+      "restoration_state": "type study, not surveyed present condition or certified original design",
+      "adopted_dimensions": {
+        "MaterialHeight": {
+          "value": 215,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "用材暂拟；未取得2012专著测绘表，待统一核实",
+          "unit": "mm"
+        },
+        "MaterialWidth": {
+          "value": 145,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "用材暂拟，不以网络概述冒充原始测绘",
+          "unit": "mm"
+        },
+        "QiHeight": {
+          "value": 87,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "暂拟栔高，待原测表",
+          "unit": "mm"
+        },
+        "OuterReach": {
+          "value": 2000,
+          "grade": "C",
+          "source": "SRC-015 图2",
+          "note": "原图3m比例尺约108px；檐柱x247至外端约175，约2m；低分辨率估读，非明数",
+          "unit": "mm"
+        },
+        "AngTail": {
+          "value": 5300,
+          "grade": "C",
+          "source": "SRC-015 图2",
+          "note": "前檐柱x247至前内柱约438，按36px/m约5.3m；轴线识别、变形和图像分辨率影响大",
+          "unit": "mm"
+        },
+        "AngSlope": {
+          "value": 0.36,
+          "grade": "C",
+          "source": "SRC-015 图2",
+          "note": "前檐长昂斜线低分辨率估读；不宣称古法固定斜率",
+          "unit": "比"
+        },
+        "RootWidth": {
+          "value": 570,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "瓜瓣栌斗包络；8瓣为展示解释，不推定每一檐柱瓣数一致",
+          "unit": "mm"
+        },
+        "MudLength": {
+          "value": 1130,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "待测绘详图",
+          "unit": "mm"
+        },
+        "SlowLength": {
+          "value": 1800,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "待测绘详图",
+          "unit": "mm"
+        }
+      },
+      "grade_counts": {
+        "D": 6,
+        "C": 3
+      },
+      "field_measurements_by_project": false,
+      "source_locator": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面"
+    },
+    {
+      "case": "FG",
+      "assembly": "ASM-009",
+      "building": "佛光寺东大殿",
+      "exact_physical_axis": null,
+      "component_date": null,
+      "restoration_state": "type study, not surveyed present condition or certified original design",
+      "adopted_dimensions": {
+        "MaterialHeight": {
+          "value": 315,
+          "grade": "B",
+          "source": "SRC-014 PDF27",
+          "note": "讲稿15分×21；未冒充每件现状实测",
+          "unit": "mm"
+        },
+        "MaterialWidth": {
+          "value": 210,
+          "grade": "B",
+          "source": "SRC-014 PDF26",
+          "note": "手工样本统计后采用210；去特异均值210.3",
+          "unit": "mm"
+        },
+        "ModuleHeight": {
+          "value": 441,
+          "grade": "B",
+          "source": "SRC-014 PDF27",
+          "note": "讲稿采用21分；实测均值431.3等另列，不混用",
+          "unit": "mm"
+        },
+        "OuterReach": {
+          "value": 1974,
+          "grade": "B",
+          "source": "SRC-014 PDF28、33",
+          "note": "94分×21；实测一二跳992.4、三四跳980.4另存",
+          "unit": "mm"
+        },
+        "Jump1": {
+          "value": 546,
+          "grade": "B",
+          "source": "SRC-014 PDF27",
+          "note": "由25.9分测量近似为26分；不是原文明确厘定的单跳",
+          "unit": "mm"
+        },
+        "MudLength": {
+          "value": 1302,
+          "grade": "B",
+          "source": "SRC-012 附表1；SRC-014 PDF27",
+          "note": "取62×21；附表抽样1300、参考1290并存",
+          "unit": "mm"
+        },
+        "SlowLength": {
+          "value": 2184,
+          "grade": "B",
+          "source": "SRC-012 附表1",
+          "note": "取104×21；附表抽样2175、参考2190，非唯一设计结论",
+          "unit": "mm"
+        },
+        "AngSlope": {
+          "value": 0.44680851063829785,
+          "grade": "B",
+          "source": "SRC-014 PDF28",
+          "note": "研究者采用的昂制斜率",
+          "unit": "比"
+        },
+        "AngTail": {
+          "value": 2205,
+          "grade": "D",
+          "source": "本轮假设",
+          "note": "105分展示尾段；未取得原件全长",
+          "unit": "mm"
+        }
+      },
+      "grade_counts": {
+        "B": 8,
+        "D": 1
+      },
+      "field_measurements_by_project": false,
+      "source_locator": "讲稿PDF17、26–28；SRC-012 PDF14附表1"
+    }
+  ],
+  "new_axes_or_dates_invented": false,
+  "dimensions_changed": false,
+  "remaining": [
+    "axis-resolved measured drawings",
+    "component replacement and repair chronology",
+    "choose measured-state versus design reconstruction before substituting values"
+  ]
+}
