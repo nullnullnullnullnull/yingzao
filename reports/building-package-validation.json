@@ -1,0 +1,16 @@
+{
+  "variants": [
+    {
+      "variant": "FG-2007",
+      "members": 1175,
+      "sha256": "1530177a4e5c55a26b0df6edc36d64b708fbfd5896cbee8a5f5870dd68dd315a"
+    },
+    {
+      "variant": "FG-TALK",
+      "members": 1175,
+      "sha256": "ffb776313761e8630630edb5e8f53d475ec12acaa367088550dc68352e3beeea"
+    }
+  ],
+  "actual_zip_reopened": true,
+  "source_payloads_match": true
+}

@@ -392,7 +392,7 @@
     "BearingI": 4.350000000000001,
     "BearingO": 4.349999999999994
   },
-  "wall_assessment": "Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.",
+  "wall_assessment": "Legacy opposed-planar material samples, not global minimum. Supplementary inward-normal FDM screening is in reports/issues/08.json; slicing and curved/pointed features still need review.",
   "original_files_unchanged": 653,
   "source_files": {
     "assemblies/ASM-008/ASM-008.FCStd": "f6effab71406657491dd7d0ec028f7195c25ea366c551f220f9b7b94dbb646f5",
@@ -420,5 +420,7 @@
   },
   "native_production_file": true,
   "printed": false,
-  "calibrated": false
+  "calibrated": false,
+  "continuous_path_report": "reports/issues/07.json",
+  "feature_screening_report": "reports/issues/08.json"
 }

@@ -1,0 +1,15 @@
+{
+  "successful_exports": [
+    {
+      "gap": 0.15,
+      "exported_and_reopened": true
+    },
+    {
+      "gap": 0.1,
+      "exported_and_reopened": true
+    }
+  ],
+  "invalid_replacement_preserved_previous": true,
+  "temporary_profile_removed": true,
+  "research_lock_files": 653
+}

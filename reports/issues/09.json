@@ -15,7 +15,8 @@
     "printed": false,
     "calibrated": false,
     "selected_fit_clearance_mm": null,
-    "basis": "User supplied nozzle and layer settings; no universal fit recommendation"
+    "basis": "User supplied nozzle and layer settings; no universal fit recommendation",
+    "build_volume_mm": null
   },
   "fixture_pairs": 16,
   "measurement_rows": 48,
@@ -25,6 +26,8 @@
     "extrusion width and orientation",
     "print and measure coupons",
     "representative node fit/retention",
-    "whole assembly sequence and load validation"
-  ]
+    "whole assembly sequence and load validation",
+    "build volume and orientation; longest saved-axis part envelope approximately 586mm"
+  ],
+  "build_envelope_report": "reports/print-envelope-screening.json"
 }

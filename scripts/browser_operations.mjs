@@ -12,7 +12,8 @@ const profile=await mkdtemp(resolve(tmpdir(),'yingzao-chrome-'));
 const downloads=resolve(profile,'downloads');await mkdir(downloads);
 const out=resolve(root,'reports/browser');await mkdir(out,{recursive:true});
 const chrome=spawn(process.env.YINGZAO_CHROME||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',['--headless=new','--remote-debugging-port=0',`--user-data-dir=${profile}`,'--no-first-run','--no-default-browser-check','--disable-background-networking','--disable-component-update','--use-angle=swiftshader','--enable-unsafe-swiftshader','about:blank'],{stdio:'ignore'});
-let socket;const checks=[],errors=[],networkErrors=[],consoleErrors=[];let next=0;const pending=new Map();let session;
+let socket;const checks=[],errors=[],networkErrors=[],consoleErrors=[];let next=0;const pending=new Map();let session;let completedReport;
+const chromeExited=new Promise(r=>chrome.once('exit',r));
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const record=(name,detail={})=>{checks.push({name,...detail});console.log('BROWSER PASS',name)};
 function send(method,params={},target=session){return new Promise((res,rej)=>{const id=++next;const timer=setTimeout(()=>{pending.delete(id);rej(new Error('CDP timeout '+method))},45000);pending.set(id,{res,rej,timer});socket.send(JSON.stringify({id,method,params,...(target?{sessionId:target}:{})}));})}
@@ -59,10 +60,22 @@ try{
  await send('Page.navigate',{url:base+'/buildings.html'});await wait(`document.querySelector('#building-content') && !document.querySelector('#building-content').hidden`,'building load');await hook();await click('[data-building-view="top"]');await wait(`window.__qaViewers.length>0 && document.querySelector('#left-view canvas')`,'building WebGL');assert(await evaluate(`document.querySelector('#left-fallback').hidden`));
  await click('#section');assert(await evaluate(`window.__qaViewers[0].meshes.every(m=>m.material.clippingPlanes?.length===1)`));record('building clipping actual materials');
  await click('#compare');await wait(`!document.querySelector('#right-panel').hidden && document.querySelector('#right-view canvas')`,'comparison');await wait(`window.__qaViewers.length===2 && window.__qaViewers[1].meshes.length===1175`,'comparison meshes');record('two building versions WebGL',{members:1175});
- await choose('#highlight','difference');await choose('#variant','FG-2007');await wait(`document.querySelector('#left-title').textContent.includes('2007')`,'version change');await capture('building');record('building version switch and difference highlight');
- await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});await sleep(300);assert(await evaluate(`document.documentElement.scrollWidth<=innerWidth+1`),'narrow building overflow');await click('#section');await capture('building-narrow');record('390px building clipping controls');
+ await choose('#highlight','difference');await choose('#variant','FG-2007');await wait(`window.__qaViewers[0].meshes.length===1175 && window.__qaViewers[0].meshes.every(m=>m.userData.mesh.includes('FG-2007-meshes')) && window.__qaViewers[1].meshes.length===1175 && window.__qaViewers[1].meshes.every(m=>m.userData.mesh.includes('FG-TALK-meshes'))`,'actual version meshes');assert(await evaluate(`window.__qaViewers[0].meshes.some(m=>m.material.color.getHexString()==='9771ad')`),'difference highlight missing');await capture('building');record('building version switch and difference highlight');
+ await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});await sleep(300);assert(await evaluate(`document.documentElement.scrollWidth<=innerWidth+1`),'narrow building overflow');await click('#section');assert(await evaluate(`window.__qaViewers[0].meshes.every(m=>m.material.clippingPlanes.length===0)`));await capture('building-narrow');record('390px building clipping controls');
  assert.equal(consoleErrors.length,0,JSON.stringify(consoleErrors));assert.equal(errors.length,0,JSON.stringify(errors));assert.equal(networkErrors.length,0,JSON.stringify(networkErrors));
  await rm(resolve(out,'failure.json'),{force:true});
- await writeFile(resolve(root,'reports/issues/16.json'),JSON.stringify({issue:'16',status:'verified',browser:version.Browser,renderer:'SwiftShader, actual WebGL',isolated_profile:true,checks,uncaught_exceptions:errors,console_errors:consoleErrors,http_errors:networkErrors,physical_printing_verified:false},null,2)+'\n');
+ completedReport={issue:'16',status:'verified',browser:version.Browser,renderer:'SwiftShader, actual WebGL',isolated_profile:true,checks,uncaught_exceptions:errors,console_errors:consoleErrors,http_errors:networkErrors,physical_printing_verified:false};
 }catch(e){await writeFile(resolve(out,'failure.json'),JSON.stringify({error:String(e.stack),checks,errors,networkErrors},null,2));throw e}
-finally{if(socket?.readyState===WebSocket.OPEN){try{await send('Browser.close',{},null)}catch{}}socket?.close();chrome.kill();await sleep(300);await rm(profile,{recursive:true,force:true})}
+finally{
+ if(socket?.readyState===WebSocket.OPEN){try{await send('Browser.close',{},null)}catch{}}
+ socket?.close();if(chrome.exitCode===null)chrome.kill();
+ await Promise.race([chromeExited,sleep(5000)]);
+ await rm(profile,{recursive:true,force:true,maxRetries:20,retryDelay:200});
+}
+if(completedReport){
+ completedReport.source_sha256={};
+ for(const file of ['scripts/browser_operations.mjs','web/app.js','web/viewer.js','web/buildings.js','web/index.html','web/buildings.html','web/styles.css','web/buildings.css'])completedReport.source_sha256[file]=createHash('sha256').update(await readFile(resolve(root,file))).digest('hex');
+ completedReport.temporary_profile_removed=true;
+ await writeFile(resolve(root,'reports/issues/16.json'),JSON.stringify(completedReport,null,2)+'\n');
+ console.log('BROWSER COMPLETE',checks.length,'checks; temporary profile removed');
+}

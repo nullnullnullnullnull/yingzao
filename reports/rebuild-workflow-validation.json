@@ -164,7 +164,7 @@
   "corrupt_metadata_rejected_before_any_write": true,
   "repeated_migration_entry_points_rejected": 4,
   "canonical_families_unchanged": true,
-  "source_data_and_geometry_files_unchanged": 1169,
+  "source_data_and_geometry_files_unchanged": 1180,
   "retained_d1_files_unchanged": 32,
   "metadata_unit_tests": 12,
   "printed": false

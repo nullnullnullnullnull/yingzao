@@ -49,9 +49,11 @@ def export_candidates(parts,assemblies):
 def sync_documents(catalog):
  from update_status import update
  update(ROOT)
- from export_printing import process_assets
- catalog['printing'].update(process_assets())
- extra_docs=[('docs/production/assembly-paths.md','连续路径复查'),('docs/production/feature-screening.md','薄壁与最小特征筛查'),('docs/production/fdm-calibration.md','FDM暂定工艺与实测校准'),('docs/production/parameter-boundaries.md','参数边界'),('docs/basic-detail-review.md','基础细部与八等材'),('docs/cases/evidence-review.md','四案例证据复核'),('docs/cases/head-and-tail-review.md','耍头与昂尾复核'),('docs/ang-joint-review.md','上昂与长昂口径')]
+ from export_printing import process_assets,calibration_package
+ catalog['printing'].update(process_assets());calibration_package()
+ extra_docs=[('docs/remaining-issues.md','本轮剩余问题完整清单'),('docs/production/assembly-paths.md','连续路径复查'),('docs/production/feature-screening.md','薄壁与最小特征筛查'),('docs/production/fdm-calibration.md','FDM暂定工艺与实测校准'),('docs/production/parameter-boundaries.md','参数边界'),('docs/basic-detail-review.md','基础细部与八等材'),('docs/cases/evidence-review.md','四案例证据复核'),('docs/cases/head-and-tail-review.md','耍头与昂尾复核'),('docs/ang-joint-review.md','上昂与长昂口径')]
+ for path,title in [('reports/full-project-validation.json','全项目检查汇总'),('reports/issues/16.json','实际浏览器检查'),('reports/print-envelope-screening.json','生产件精确包络')]:
+  if (ROOT/path).exists():extra_docs.append((path,title))
  for path,title in extra_docs:
   url=copy_asset(ROOT/path)
   if not any(d['url']==url for d in catalog['docs']):catalog['docs'].append(dict(title=title,url=url))

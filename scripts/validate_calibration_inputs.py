@@ -15,9 +15,15 @@ def validate(require_measured=False):
    if r[k] and (not math.isfinite(float(r[k])) or float(r[k])<=0):raise ValueError('Invalid '+k)
   required=['printer','material','orientation','male_measured_mm','female_measured_mm','insertion_observation','retention_observation']
   if all(r[k].strip() for k in required):complete+=1
- if require_measured:
+ if process.get('printed') and complete==0:raise ValueError('Process cannot be marked printed without measurements')
+ if require_measured or process.get('calibrated'):
+  width=process.get('extrusion_width_mm')
+  if isinstance(width,bool) or not isinstance(width,(int,float)) or not math.isfinite(width) or width<=0:raise ValueError('Calibration blocked: actual extrusion width required')
   if not process.get('printer') or not process.get('material') or complete!=len(rows) or len(rows)<len(index)*3:raise ValueError('Calibration blocked: device/material and three completed repeats per fixture required')
   if any(sum(r['fixture_id']==k for r in rows)<3 for k in index):raise ValueError('Missing fixture repeats')
+  for r in rows:
+   if r['printer']!=process['printer'] or r['material']!=process['material']:raise ValueError('Measurements belong to another printer/material')
+   if abs(float(r['nozzle_mm'])-process['nozzle_diameter_mm'])>1e-9 or abs(float(r['layer_mm'])-process['layer_height_mm'])>1e-9:raise ValueError('Measurements use another nozzle/layer profile')
  return dict(rows=len(rows),completed_rows=complete,printed=complete>0,calibration_approved=False)
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--require-measured',action='store_true');a=p.parse_args();print(json.dumps(validate(a.require_measured)))

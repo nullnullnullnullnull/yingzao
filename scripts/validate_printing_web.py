@@ -42,6 +42,6 @@ def main():
   def head(path):
    with urlopen(Request('http://127.0.0.1:4173/'+quote(path),method='HEAD'),timeout=15) as r:assert r.status==200,path
   with ThreadPoolExecutor(max_workers=8) as pool:list(pool.map(head,sorted(paths)))
- result=dict(research_models=len(catalog['parts']),assemblies=len(catalog['assemblies']),local_assets=len(paths),http_assets_checked=len(paths) if args.http else 0,production_instance_stls_payload_matched=stls,packaged_cad_payloads_matched=cad,calibration_native_files=16,research_files_sha256_unchanged=len(lock),native_zip_reopening='See reports/envelopes/validation.json for affected research, production and candidate ZIPs; unchanged packages in reports/shared-templates-package-validation.json',printed=False,calibrated=False)
+ result=dict(research_models=len(catalog['parts']),assemblies=len(catalog['assemblies']),local_assets=len(paths),http_assets_checked=len(paths) if args.http else 0,production_instance_stls_payload_matched=stls,packaged_cad_payloads_matched=cad,calibration_native_files=16,research_files_sha256_unchanged=len(lock),native_zip_reopening='Actual ZIP reopen: reports/shared-templates-package-validation.json, reports/candidate-package-validation.json and reports/building-package-validation.json',printed=False,calibrated=False)
  (ROOT/'reports/production-web-validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False))
 if __name__=='__main__':main()

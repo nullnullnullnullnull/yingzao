@@ -1117,7 +1117,7 @@
     "Inner3Fang1": 20.0,
     "ChenFang": 1.9999999999999982
   },
-  "wall_assessment": "Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.",
+  "wall_assessment": "Legacy opposed-planar material samples, not global minimum. Supplementary inward-normal FDM screening is in reports/issues/08.json; slicing and curved/pointed features still need review.",
   "original_files_unchanged": 653,
   "source_files": {
     "assemblies/ASM-004/ASM-004.FCStd": "f0d7e9438dcdcfce08271e06fc17a1b8e19edf27b081501402322d0f4ee5736b",
@@ -1144,5 +1144,7 @@
   },
   "native_production_file": true,
   "printed": false,
-  "calibrated": false
+  "calibrated": false,
+  "continuous_path_report": "reports/issues/07.json",
+  "feature_screening_report": "reports/issues/08.json"
 }

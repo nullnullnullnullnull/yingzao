@@ -1,0 +1,518 @@
+{
+  "archives": [
+    {
+      "file": "ASM-001-FreeCAD.zip",
+      "sha256": "646ba9e6220e70b5a3c8037f9e285bad54d230a2f7a05741574626e46d616a65",
+      "source_entries_matched": 24
+    },
+    {
+      "file": "ASM-001-production-FreeCAD.zip",
+      "sha256": "9666c7eaf7f3630511451e6d2abccec87c5e51a16e2731e76f7dfd5ca41bcd50",
+      "source_entries_matched": 105
+    },
+    {
+      "file": "ASM-001-production-gap020-STL.zip",
+      "sha256": "4aebd2e0871f89097628776f1e248c1bfaa0f43dc15dd403592216c25617282e",
+      "source_entries_matched": 0
+    },
+    {
+      "file": "ASM-001-production-trial015-STL.zip",
+      "sha256": "fde30c0514fde4cd3fd3b668aa679339d4e41a9d7050465713647143326f6538",
+      "source_entries_matched": 0
+    },
+    {
+      "file": "ASM-002-FreeCAD.zip",
+      "sha256": "328064786337e25fcd6d765a45e3e8dd9f945f5a650067b5282749cfa2d0c707",
+      "source_entries_matched": 14
+    },
+    {
+      "file": "ASM-002-production-FreeCAD.zip",
+      "sha256": "b5395a335dd4f2adc4ff20628580f346debc58974a0986716e674a7ba9a47af8",
+      "source_entries_matched": 79
+    },
+    {
+      "file": "ASM-002-production-gap020-STL.zip",
+      "sha256": "78ae66c7306746c3f89d780baf19fd7ddf51ac91dd29df4637b3fb8462ef861a",
+      "source_entries_matched": 0
+    },
+    {
+      "file": "ASM-003-FreeCAD.zip",
+      "sha256": "11881bd8f839bc81a8f08839652e99babf948a1bdca1eeefd1390a9a71c40f4a",
+      "source_entries_matched": 46
+    },
+    {
+      "file": "ASM-003-machined-STL.zip",
+      "sha256": "f29510780e597e9ab93af5dde254f2afd91b34f161ef1e90b9c2d6619bc3a82b",
+      "source_entries_matched": 54
+    },
+    {
+      "file": "ASM-003-production-FreeCAD.zip",
+      "sha256": "1b9289aa74108e49aa1f85e551b838f2f1d78e65b80e7cc7edbeda1f58e70541",
+      "source_entries_matched": 157
+    },
+    {
+      "file": "ASM-003-production-gap020-STL.zip",
+      "sha256": "ab6eb38f336169f1112b7b4e3686d1b754ed05be01b4375db7525aca2c9caff8",
+      "source_entries_matched": 0
+    },
+    {
+      "file": "ASM-004-FreeCAD.zip",
+      "sha256": "72f6cd92147f226afa788bd91225fbc0e229ff3bdfa72c319f619083cc88be73",
+      "source_entries_matched": 48
+    },
+    {
+      "file": "ASM-004-machined-STL.zip",
+      "sha256": "26bcf8431f01f9b047dc4ee5012c87410ecfb7c9f11828df772a505e066e67fa",
+      "source_entries_matched": 68
+    },
+    {
+      "file": "ASM-004-production-FreeCAD.zip",
+      "sha256": "81d6c7b03e8563ce8cbe5998b8757468392cbad4550163a88310c333488ca915",
+      "source_entries_matched": 173
+    },
+    {
+      "file": "ASM-004-production-gap020-STL.zip",
+      "sha256": "95d6baec60c1b7ab79a6b8d462cc3bb8dc63833aa845701a6dd4e3e292963455",
+      "source_entries_matched": 0
+    },
+    {
+      "file": "ASM-005-FreeCAD.zip",
+      "sha256": "99608e357dd986e1bd36961e71c25c2b4cdb23b42e160d3318df3bbbd68d25ee",
+      "source_entries_matched": 50
+    },
+    {
+      "file": "ASM-005-machined-STL.zip",
+      "sha256": "8194bf763ced5a2085cdc3bffd8350c89ba7637e9299c415ac3b1983248d7ff1",
+      "source_entries_matched": 90
+    },
+    {
+      "file": "ASM-005-production-FreeCAD.zip",
+      "sha256": "14c11e5c7560d0437a8d435beaf9b24fc65717f4e8b3c924ea69991d13a8b5ed",
+      "source_entries_matched": 197
+    },
+    {
+      "file": "ASM-005-production-gap020-STL.zip",
+      "sha256": "ef0907e44d96a9dee6debfb863775cab9ea09cc55ac52ff35a479b58835e58ea",
+      "source_entries_matched": 0
+    },
+    {
+      "file": "ASM-006-FreeCAD.zip",
+      "sha256": "5fc57f60c23b7834c5249c4abb1dc3a1b6013e382a0267dff99ee5597a765c30",
+      "source_entries_matched": 59
+    },
+    {
+      "file": "ASM-006-candidate-FreeCAD.zip",
+      "sha256": "7589c89a6001182d9b2e0ca42c0e73bb862a77159a9452f12b0c69995151fac4",
+      "source_entries_matched": 55
+    },
+    {
+      "file": "ASM-006-machined-STL.zip",
+      "sha256": "ad2219647125632286927477e6a3eaffdcb740fc6958584c627666a3e58c4343",
+      "source_entries_matched": 33
+    },
+    {
+      "file": "ASM-006-production-FreeCAD.zip",
+      "sha256": "3ef826b5f72967773ecd0783f9aecbb6b8c05307001753d36104266a15a2e7ed",
+      "source_entries_matched": 139
+    },
+    {
+      "file": "ASM-006-production-gap020-STL.zip",
+      "sha256": "e5a4f5d0dc335af52bfb0b6aeaadc58b62b63dd510586e67718d441b36ee0c1d",
+      "source_entries_matched": 0
+    },
+    {
+      "file": "ASM-006-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "833b422ea42d3b21a89be2cdc37d2c2d6413b8f8814048d8debc1de8276b325f",
+      "source_entries_matched": 55
+    },
+    {
+      "file": "ASM-007-FreeCAD.zip",
+      "sha256": "6b4c39d9c70cbfcc6b044c9288facfdcd4677795f3f7445545eefe07b8a15c4d",
+      "source_entries_matched": 45
+    },
+    {
+      "file": "ASM-007-candidate-FreeCAD.zip",
+      "sha256": "214a8b83dfb5a834a9f25d6a05f537edbc15e9bc6e1883639411c50222a288e9",
+      "source_entries_matched": 41
+    },
+    {
+      "file": "ASM-007-machined-STL.zip",
+      "sha256": "0c1f55d9628962bd040eb1820870d7616742b73289e08920bd6fa11ec36efac0",
+      "source_entries_matched": 23
+    },
+    {
+      "file": "ASM-007-production-FreeCAD.zip",
+      "sha256": "009ded1bb5426a9e366021d61e94c8c7191cf9f766ed2a9fb5cf74eae19881d3",
+      "source_entries_matched": 117
+    },
+    {
+      "file": "ASM-007-production-gap020-STL.zip",
+      "sha256": "01387393b00d0748f4a2ab9978a976d5ed16c12d89e895477d1b5abc14d91763",
+      "source_entries_matched": 0
+    },
+    {
+      "file": "ASM-007-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "fb82f97e8105c1b890eac1868bac567c513b4f6596f11403a43ac248d0331ae3",
+      "source_entries_matched": 41
+    },
+    {
+      "file": "ASM-008-FreeCAD.zip",
+      "sha256": "98a11a4f1b401afba8721a25c7c319b0c520ef7fd0f58523ec35cdab1450f995",
+      "source_entries_matched": 62
+    },
+    {
+      "file": "ASM-008-candidate-FreeCAD.zip",
+      "sha256": "a570570511e062ef6e5ab73cba1f63401de7f39b2be85a08e19c4bf85dcbca4f",
+      "source_entries_matched": 58
+    },
+    {
+      "file": "ASM-008-machined-STL.zip",
+      "sha256": "c677b53f821d3c75a324b5a08984a31ceff9453de92c48e9f6681cb4f3446dbf",
+      "source_entries_matched": 33
+    },
+    {
+      "file": "ASM-008-production-FreeCAD.zip",
+      "sha256": "25ccb215a157fdcd0b6fdd9aab434b0e8e11b880019a05b417c80d263acad493",
+      "source_entries_matched": 142
+    },
+    {
+      "file": "ASM-008-production-gap020-STL.zip",
+      "sha256": "4a90b3b34f26d1743f98e73b39a0594cf75d4e60f208e01e87e15e244eab6112",
+      "source_entries_matched": 0
+    },
+    {
+      "file": "ASM-008-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "77ec7442f2af55f70c71e327ee7ca10c1d8f0f51d2a5d292bdbb8d2c05434868",
+      "source_entries_matched": 58
+    },
+    {
+      "file": "ASM-009-FreeCAD.zip",
+      "sha256": "fec52ea2577665915254256d0b3501bf6811c3910e2a806b3fc4180cd105675f",
+      "source_entries_matched": 59
+    },
+    {
+      "file": "ASM-009-candidate-FreeCAD.zip",
+      "sha256": "5c654d6c479d0c1376abaee646686e0f78ff3768c2d5c10d4aea6e3f37dff307",
+      "source_entries_matched": 55
+    },
+    {
+      "file": "ASM-009-machined-STL.zip",
+      "sha256": "4d9827561e7d55959abbbd3fa2f39b3619461c961e3e54bbe9fbc4102d412997",
+      "source_entries_matched": 33
+    },
+    {
+      "file": "ASM-009-production-FreeCAD.zip",
+      "sha256": "d4159f69116c9305d6e1d567ac2e82040e62ca0c80a7fe33bd161b47d75000f1",
+      "source_entries_matched": 139
+    },
+    {
+      "file": "ASM-009-production-gap020-STL.zip",
+      "sha256": "2595a9762d4926c1efd3937cfb78a42aa005fbbf361a7107e1dc13bad32e8455",
+      "source_entries_matched": 0
+    },
+    {
+      "file": "ASM-009-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "8ad808486e3a11e17c479ff6dc816618197b935c1fc9d9b0ae2b9f080793dbe6",
+      "source_entries_matched": 55
+    },
+    {
+      "file": "BG-ANG1-FreeCAD-spec.zip",
+      "sha256": "7f6397611fd3598cb924467bef4c4208f0756aa664f0e5bcb51002b3d1c5343e",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "BG-ANG2-FreeCAD-spec.zip",
+      "sha256": "00c5f1942c7ead2d22a89f349841d3cf80bb3bcbdde673649bd260ef706f30dc",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "BG-FANG-FreeCAD-spec.zip",
+      "sha256": "51750b9a8c600a2a02de20bf03c5bb7f513c81cf0c613c8df12e04b33747f919",
+      "source_entries_matched": 7
+    },
+    {
+      "file": "BG-HUA1-FreeCAD-spec.zip",
+      "sha256": "fac867bde9fc72581458e0f9adfc8fd4b637fbbb890745706ec8eaaa980b5427",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "BG-HUA2-FreeCAD-spec.zip",
+      "sha256": "643988ed7721623d29abdf4a6ac6b900b746f1394997374f10a511ce2c2f6cd0",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "BG-HUAHEAD-FreeCAD-spec.zip",
+      "sha256": "12dab5827e6d9ec2960ca675b099ee3c133fbfa5b7e5aedfd896751236ce7307",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "BG-LING-FreeCAD-spec.zip",
+      "sha256": "11249dbb842d3465ff6e557bfc476a0d754997b4eca6a3e07d6c474c6a9f5ab8",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "BG-MUD-FreeCAD-spec.zip",
+      "sha256": "aca45687903baac25d4cfefbc9e39eae431fa90b1fddcfa524ae15a196763a3d",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "BG-ROOT-FreeCAD-spec.zip",
+      "sha256": "82d00cf59de13998c77b70cdf04a658216474ca1dc39ff71c652f28d48e9a3ed",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "BG-SHUA-candidate-FreeCAD.zip",
+      "sha256": "71d7e1f107b89d9f61a68e0afbf2d76250ec94ba0003fc54dec71c9f4e27cd3e",
+      "source_entries_matched": 9
+    },
+    {
+      "file": "BG-SHUA-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "0c77a008632f069c6ce594dfdd2c54e1888ad091c3b1801d9f20d84595eda7cd",
+      "source_entries_matched": 9
+    },
+    {
+      "file": "BG-SLOW-FreeCAD-spec.zip",
+      "sha256": "9d7453113694431964148bc39ca37226cd2ad30531cedba2daa979bc5e01d3f0",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "BG-SMALL-FreeCAD-spec.zip",
+      "sha256": "d5a0549c2e9e977eaf16de4488b2f20991d71a8aa4ad645a6b56412d7ff34565",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "BG-TI-FreeCAD-spec.zip",
+      "sha256": "fd177e2ddfce4b59f18bd1f25b8d032579c0a172df954d61371d825d9d56cd17",
+      "source_entries_matched": 7
+    },
+    {
+      "file": "CHEN-101-FreeCAD-spec.zip",
+      "sha256": "4392096e2af8e1249d8c30f6ff3f65837ff13917072f5d1505de10c3b8df6f63",
+      "source_entries_matched": 7
+    },
+    {
+      "file": "DL-FANG-FreeCAD-spec.zip",
+      "sha256": "7d077d7a93fc7bbd8e8573b993960909c01b97f7fcd00f862d99a6fa36d2a532",
+      "source_entries_matched": 7
+    },
+    {
+      "file": "DL-HUA1-FreeCAD-spec.zip",
+      "sha256": "355447855bcdd8a0ef1b054692f10dca38b9c8df3514c5f8d1e0d1463e6a7755",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "DL-HUA2-FreeCAD-spec.zip",
+      "sha256": "54b78cfcbe42050c3278477d90517ae0c7685885422cb779ad37d6b668215322",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "DL-LING-FreeCAD-spec.zip",
+      "sha256": "cd1c66845f7abe313755752a4a0ccc5695b1ceaf19f6495888b4f57626cf6f63",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "DL-MUD-FreeCAD-spec.zip",
+      "sha256": "210d1f9bbefc171ba47909b4689c096d4c3c26fcd2b03b0da03f02fd630c7c1c",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "DL-ROOT-FreeCAD-spec.zip",
+      "sha256": "0fef4cba7baf7c5512e72713e1b7afea657ea6182501bdbd044b40815b0406cb",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "DL-SHUA-candidate-FreeCAD.zip",
+      "sha256": "4d5818d8b46395160c4ffbabf99e9c6cadaeaced428c7ca85f1a148cee04d8e6",
+      "source_entries_matched": 9
+    },
+    {
+      "file": "DL-SHUA-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "b95af6972167388b9e3d9e0877952263e08d215bf1976db5beb7b88f3998f3d0",
+      "source_entries_matched": 9
+    },
+    {
+      "file": "DL-SLOW-FreeCAD-spec.zip",
+      "sha256": "13663597b1293116175490f0ae9beb24bf8e551cca467b782ba79714369a3fd5",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "DL-SMALL-FreeCAD-spec.zip",
+      "sha256": "4efe0d7d96593effeb746fc4fba4a390b47f762f0aa2c44da2a9375109067349",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "DL-TI-FreeCAD-spec.zip",
+      "sha256": "d71098672eb70fa70f858000f6eee36f7a2aa49ccbfa6a585a6cbe26d22ddf9a",
+      "source_entries_matched": 7
+    },
+    {
+      "file": "DOU-004-FreeCAD-spec.zip",
+      "sha256": "9e5706d8b0e004cd8c982d394cae508b24e36f1972b1d66984c0fb968f117a1b",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "FG-2007-FreeCAD.zip",
+      "sha256": "1530177a4e5c55a26b0df6edc36d64b708fbfd5896cbee8a5f5870dd68dd315a",
+      "source_entries_matched": 11
+    },
+    {
+      "file": "FG-ANG1-FreeCAD-spec.zip",
+      "sha256": "06653097f7ae393c6fdf08abdab3fa5d34a245f9277721cbde76fdb3308aa953",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "FG-ANG2-FreeCAD-spec.zip",
+      "sha256": "794535c25414b65440b4044ca9e7ff63433c0e8710b883e907fc2cf0fe74c240",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "FG-FANG-FreeCAD-spec.zip",
+      "sha256": "99ac791f9342d83c14885fc219af3f17347df040833f954cdf6aff2a461ca05d",
+      "source_entries_matched": 7
+    },
+    {
+      "file": "FG-HUA1-FreeCAD-spec.zip",
+      "sha256": "ca723c50aa28f78e430bcbf81ba8ec0398f7597d6216761ebc294991ee84c26f",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "FG-HUA2-FreeCAD-spec.zip",
+      "sha256": "e934a03b2dd4bf1635646d11487a796b5bf1913f5b5acc027059f1e0a6740590",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "FG-HUAHEAD-FreeCAD-spec.zip",
+      "sha256": "d7a30f8ceee19ebe69df67968ed3ee2031b0a33b3d8c12904daa194c4d174229",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "FG-LING-FreeCAD-spec.zip",
+      "sha256": "c8434b45706db1cfe19b3e7c905b9e456f9d9bf320f612d4ec83bc628a4e9d3f",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "FG-MUD-FreeCAD-spec.zip",
+      "sha256": "5dacee24949d1a408925c2e6c4097378069402db116d0f30d320b35479bff696",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "FG-ROOT-FreeCAD-spec.zip",
+      "sha256": "5ae58970888181cbe8f6596aab618c019635bc844c9429c061ccb9180c3b00bc",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "FG-SHUA-candidate-FreeCAD.zip",
+      "sha256": "371dbdc356ad92d21ba1af221bbb39c6a6be5fad26cf4b8729f9633b3ba6fba9",
+      "source_entries_matched": 9
+    },
+    {
+      "file": "FG-SHUA-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "ec6f867871badd8d92347b639b07c46b1aecd1437fbf2d68fcd9b07e3da81db0",
+      "source_entries_matched": 9
+    },
+    {
+      "file": "FG-SLOW-FreeCAD-spec.zip",
+      "sha256": "64723519beb639ee107fe1ecafbe9f934d6e3debf23f17e9d26fd122f75217c2",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "FG-SMALL-FreeCAD-spec.zip",
+      "sha256": "0860f71f63199cb44afe50a9d89699622f2a544a5cafc57ab3863241bd7ec59f",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "FG-TALK-FreeCAD.zip",
+      "sha256": "ffb776313761e8630630edb5e8f53d475ec12acaa367088550dc68352e3beeea",
+      "source_entries_matched": 11
+    },
+    {
+      "file": "FG-TI-FreeCAD-spec.zip",
+      "sha256": "04daca9f8a8fab0969e17a86f971ae6fde46f5c0c170dbc69a049c2bd5c2b700",
+      "source_entries_matched": 7
+    },
+    {
+      "file": "ZG-ANG1-FreeCAD-spec.zip",
+      "sha256": "5426c36903564c6c14040efee65f23d528a8b17ec77a14665fece0a5866c0e91",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "ZG-ANG2-FreeCAD-spec.zip",
+      "sha256": "bec2b2696ff52628d61193894c229bd8723c0258b815da5f459d896711a5e3be",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "ZG-FANG-FreeCAD-spec.zip",
+      "sha256": "4c9fde6e4518be9f99ab493e57c594f3a1c1cdd619523a6a05ae93ddc6005ee2",
+      "source_entries_matched": 7
+    },
+    {
+      "file": "ZG-HUA1-FreeCAD-spec.zip",
+      "sha256": "aba9dc2bb4f309ef2deb83384ad2df8724d68b329554f1a03a5bdea0fbb50ce6",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "ZG-HUA2-FreeCAD-spec.zip",
+      "sha256": "feb5a0a6ffd84cbd72bd286ec71d031487c48b3440944241911bc5408f8c0abc",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "ZG-HUAHEAD-FreeCAD-spec.zip",
+      "sha256": "10d0cd1b5667676e0b579cc745351dac6c887022042a3df84fde130a98dc0c29",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "ZG-LING-FreeCAD-spec.zip",
+      "sha256": "a56bcb882df44260d88bc81080bbe4b76edb603d985b5b142eb11e38bd3a5085",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "ZG-MUD-FreeCAD-spec.zip",
+      "sha256": "1d3d889c8e4f9d4e970d565c3018ce58cdf6626138cc355941bc3c01c714449b",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "ZG-ROOT-FreeCAD-spec.zip",
+      "sha256": "172bfb8f38f69bc0d4627166bd4c7ac2b11adba48a96c55f1aad00ce5862ab56",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "ZG-SHUA-candidate-FreeCAD.zip",
+      "sha256": "a5a6cc0da0e8416b2f277987ee861fdea3ee34b270fcaa5e904d1ea637cba2d3",
+      "source_entries_matched": 9
+    },
+    {
+      "file": "ZG-SHUA-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "a66d3fd6b7ccdb841884c598f6794ca0a0a689ccf8f1b5079e37a45b60efa364",
+      "source_entries_matched": 9
+    },
+    {
+      "file": "ZG-SLOW-FreeCAD-spec.zip",
+      "sha256": "078c397ef896a3f648aa83596796573d4249272a801c103c12aafce8fd9319d6",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "ZG-SMALL-FreeCAD-spec.zip",
+      "sha256": "1ebe1d784630c6ec07d396401fe47f1514b65e6f952b22f4c32015f319e9a33d",
+      "source_entries_matched": 8
+    },
+    {
+      "file": "ZG-TI-FreeCAD-spec.zip",
+      "sha256": "0d0fbeee3e992ddc9369e4e2c01578e56eda495d163a99e521e6833c79bab281",
+      "source_entries_matched": 7
+    },
+    {
+      "file": "fit-calibration-FreeCAD-STL.zip",
+      "sha256": "0d124d0b9dcb9360f1ff7b0a689a17052e89d3889dbee8f3d319176baca5f5ca",
+      "source_entries_matched": 77
+    }
+  ],
+  "total": 101,
+  "crc_all_passed": true,
+  "safe_paths_and_unique_names": true,
+  "source_payloads_match": true,
+  "native_reopen_reports": [
+    "reports/shared-templates-package-validation.json",
+    "reports/candidate-package-validation.json",
+    "reports/building-package-validation.json"
+  ]
+}

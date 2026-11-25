@@ -12,5 +12,6 @@
   "printed": false,
   "calibrated": false,
   "selected_fit_clearance_mm": null,
-  "basis": "User supplied nozzle and layer settings; no universal fit recommendation"
+  "basis": "User supplied nozzle and layer settings; no universal fit recommendation",
+  "build_volume_mm": null
 }

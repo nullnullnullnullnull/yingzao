@@ -93,7 +93,7 @@
     {
       "name": "actual browser ZIP download",
       "file": "ASM-001-production-FreeCAD.zip",
-      "bytes": 1341119
+      "bytes": 1341620
     },
     {
       "name": "390px candidate interaction without page overflow"
@@ -115,5 +115,16 @@
   "uncaught_exceptions": [],
   "console_errors": [],
   "http_errors": [],
-  "physical_printing_verified": false
+  "physical_printing_verified": false,
+  "source_sha256": {
+    "scripts/browser_operations.mjs": "bd263bd3cb753a973e11bb7539977850730cd9f384a41f1769946b73584a1c39",
+    "web/app.js": "f996dc8248fb76d28e476d5fff6d5813b46c823760f968047895935c777f7acb",
+    "web/viewer.js": "f5154ff7f9553edf99f468690508bd3d1532277853fbd2ae0794e377341c6eeb",
+    "web/buildings.js": "d60fca601bb2e56aa6f3953b99f3b7ff5c5d8504845e121196785384177fb696",
+    "web/index.html": "a3dcd60181c90bfab4627c26e7e2b330aa8e552fb626f257f2b63d2af2dd0fd4",
+    "web/buildings.html": "17b0693d89e437151d00106075fc08be78246bc176fa84f448a9c976aeb675a2",
+    "web/styles.css": "072cc38c5cc03d2d0178506ec733b17672b74998aca63e58624490ba921c2bcd",
+    "web/buildings.css": "bfe6b5bf6b895278b942e8f1aa9c9b684d25c72ccb3af473a95a64a5f2d81c63"
+  },
+  "temporary_profile_removed": true
 }
