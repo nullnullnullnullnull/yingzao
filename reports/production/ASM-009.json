@@ -402,6 +402,8 @@
     "BearingO": 6.300000000000011
   },
   "wall_assessment": "Legacy opposed-planar material samples, not global minimum. Supplementary inward-normal FDM screening is in reports/issues/08.json; slicing and curved/pointed features still need review.",
+  "continuous_path_report": "reports/issues/07.json",
+  "feature_screening_report": "reports/issues/08.json",
   "original_files_unchanged": 653,
   "source_files": {
     "assemblies/ASM-009/ASM-009.FCStd": "7415e5f1e02cc8a59d7b16cca4b3cceda138e72d04cdd2142bcb1e5011f9342a",
@@ -428,7 +430,5 @@
   },
   "native_production_file": true,
   "printed": false,
-  "calibrated": false,
-  "continuous_path_report": "reports/issues/07.json",
-  "feature_screening_report": "reports/issues/08.json"
+  "calibrated": false
 }

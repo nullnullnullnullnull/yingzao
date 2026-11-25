@@ -1,0 +1,2458 @@
+{
+  "input_registry_sha256": "076a694ad2e88e5e3c1bddea13b8d94022617811c09fb3e7e1fbdc75e2057db6",
+  "assembly": "ASM-009",
+  "recovered_interfaces": [
+    "J0075"
+  ],
+  "matrix_cases": [
+    {
+      "FitClearanceMm": 0,
+      "OutputScaleFactor": 0.5,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": true,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.0,
+          "requested_mm": 0.0,
+          "worst_point_mm": [
+            21.525000000000016,
+            -2.625,
+            31.33244680851061
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 27.562500000000007,
+          "after_mm2": 27.562500000000007,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 27.562500000000007,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 37.209375,
+          "after_mm2": 37.209375,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 37.209375,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 2.553343353683248,
+          "after_mm2": 2.553343353683248,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.553343353683248,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.3781249999999952,
+          "after_mm2": 1.3781249999999952,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.3781249999999952,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 36.60434451219513,
+          "after_mm2": 36.60434451219513,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 36.60434451219513,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.509432477451925,
+          "after_mm2": 1.509432477451925,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.509432477451925,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 2.5070146276596343,
+          "after_mm2": 2.5070146276596343,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.5070146276596343,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 24.806250000000006,
+          "after_mm2": 24.806250000000006,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 24.806250000000006,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.1,
+      "OutputScaleFactor": 0.5,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.04999999999999005,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.049999999999998934,
+          "requested_mm": 0.05,
+          "worst_point_mm": [
+            21.149999999999967,
+            -2.625,
+            31.5
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 27.037499999999998,
+          "after_mm2": 27.037499999999998,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 27.037499999999998,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 36.986375,
+          "after_mm2": 36.986375,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 36.986375,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 2.5436163313835003,
+          "after_mm2": 2.5436163313835003,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.5436163313835003,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.3231249999999952,
+          "after_mm2": 1.3231249999999952,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.3231249999999952,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 35.207393292682944,
+          "after_mm2": 35.207393292682944,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 35.207393292682944,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.4749311636815903,
+          "after_mm2": 1.4749311636815903,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.4749311636815903,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 2.400631648936224,
+          "after_mm2": 2.400631648936224,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.400631648936224,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 24.806250000000006,
+          "after_mm2": 24.806250000000006,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 24.806250000000006,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 0.5,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.09999999999999387,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.09999999999999787,
+          "requested_mm": 0.1,
+          "worst_point_mm": [
+            21.149999999999967,
+            -2.625,
+            31.5
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 26.51250000000001,
+          "after_mm2": 26.51250000000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 26.51250000000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 36.900125,
+          "after_mm2": 36.900125,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 36.900125,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 2.5436163313835003,
+          "after_mm2": 2.5436163313835003,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.5436163313835003,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.2631249999999956,
+          "after_mm2": 1.2631249999999956,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.2631249999999956,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 33.80544207317074,
+          "after_mm2": 33.80544207317074,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 33.80544207317074,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.446180068872982,
+          "after_mm2": 1.446180068872982,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.446180068872982,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 2.289248670212815,
+          "after_mm2": 2.289248670212815,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.289248670212815,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 24.806250000000006,
+          "after_mm2": 24.806250000000006,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 24.806250000000006,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.3,
+      "OutputScaleFactor": 0.5,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.14999999999999147,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.14999999999999858,
+          "requested_mm": 0.15,
+          "worst_point_mm": [
+            21.149999999999967,
+            -2.625,
+            31.5
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 25.987500000000043,
+          "after_mm2": 25.987500000000043,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 25.987500000000043,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 36.80887500000001,
+          "after_mm2": 36.80887500000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 36.80887500000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 2.5436163313835,
+          "after_mm2": 2.5436163313835,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.5436163313835,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.1981249999999959,
+          "after_mm2": 1.1981249999999959,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.1981249999999959,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 32.39849085365854,
+          "after_mm2": 32.39849085365854,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 32.39849085365854,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.4174289740643742,
+          "after_mm2": 1.4174289740643742,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.4174289740643742,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 2.172865691489408,
+          "after_mm2": 2.172865691489408,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.172865691489408,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 24.806250000000006,
+          "after_mm2": 24.806250000000006,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 24.806250000000006,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": true,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.0,
+          "requested_mm": 0.0,
+          "worst_point_mm": [
+            43.05000000000003,
+            -5.25,
+            62.66489361702122
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 110.25000000000003,
+          "after_mm2": 110.25000000000003,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 110.25000000000003,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 148.8375,
+          "after_mm2": 148.8375,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 148.8375,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 10.213373414732992,
+          "after_mm2": 10.213373414732992,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 10.213373414732992,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.512499999999981,
+          "after_mm2": 5.512499999999981,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.512499999999981,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 146.4173780487805,
+          "after_mm2": 146.4173780487805,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 146.4173780487805,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 6.037729909807551,
+          "after_mm2": 6.037729909807551,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 6.037729909807551,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 10.028058510638537,
+          "after_mm2": 10.028058510638537,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 10.028058510638537,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 99.22500000000002,
+          "after_mm2": 99.22500000000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 99.22500000000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.1,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.04999999999998295,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.05000000000000071,
+          "requested_mm": 0.05,
+          "worst_point_mm": [
+            42.29999999999993,
+            -5.25,
+            63.0
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 109.20000000000002,
+          "after_mm2": 109.20000000000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 109.20000000000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 148.394,
+          "after_mm2": 148.394,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 148.394,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 10.193919370133493,
+          "after_mm2": 10.193919370133493,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 10.193919370133493,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.404999999999982,
+          "after_mm2": 5.404999999999982,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.404999999999982,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 143.62597560975615,
+          "after_mm2": 143.62597560975615,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 143.62597560975615,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.968727282266872,
+          "after_mm2": 5.968727282266872,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.968727282266872,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 9.81779255319171,
+          "after_mm2": 9.81779255319171,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 9.81779255319171,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 99.22500000000002,
+          "after_mm2": 99.22500000000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 99.22500000000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0999999999999801,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.09999999999999787,
+          "requested_mm": 0.1,
+          "worst_point_mm": [
+            42.29999999999993,
+            -5.25,
+            63.0
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 108.14999999999999,
+          "after_mm2": 108.14999999999999,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 108.14999999999999,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 148.22899999999998,
+          "after_mm2": 148.22899999999998,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 148.22899999999998,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 10.193919370133493,
+          "after_mm2": 10.193919370133493,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 10.193919370133493,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.292499999999981,
+          "after_mm2": 5.292499999999981,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.292499999999981,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 140.82957317073178,
+          "after_mm2": 140.82957317073178,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 140.82957317073178,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.911225092649658,
+          "after_mm2": 5.911225092649658,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.911225092649658,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 9.602526595744896,
+          "after_mm2": 9.602526595744896,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 9.602526595744896,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 99.22500000000002,
+          "after_mm2": 99.22500000000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 99.22500000000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.3,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.14999999999998792,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.14999999999999591,
+          "requested_mm": 0.15,
+          "worst_point_mm": [
+            42.29999999999993,
+            -5.25,
+            63.0
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 107.10000000000007,
+          "after_mm2": 107.10000000000007,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 107.10000000000007,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 148.059,
+          "after_mm2": 148.059,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 148.059,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 10.193919370133493,
+          "after_mm2": 10.193919370133493,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 10.193919370133493,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.174999999999982,
+          "after_mm2": 5.174999999999982,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.174999999999982,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 138.02817073170738,
+          "after_mm2": 138.02817073170738,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 138.02817073170738,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.853722903032442,
+          "after_mm2": 5.853722903032442,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.853722903032442,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 9.382260638298082,
+          "after_mm2": 9.382260638298082,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 9.382260638298082,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 99.22500000000002,
+          "after_mm2": 99.22500000000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 99.22500000000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0,
+      "OutputScaleFactor": 2,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": true,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.0,
+          "requested_mm": 0.0,
+          "worst_point_mm": [
+            86.10000000000007,
+            -10.5,
+            125.32978723404244
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 441.0000000000001,
+          "after_mm2": 441.0000000000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 441.0000000000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 595.35,
+          "after_mm2": 595.35,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 595.35,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 40.85349365893219,
+          "after_mm2": 40.85349365893219,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 40.85349365893219,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 22.049999999999923,
+          "after_mm2": 22.049999999999923,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 22.049999999999923,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 585.669512195122,
+          "after_mm2": 585.669512195122,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 585.669512195122,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 24.1509196392308,
+          "after_mm2": 24.1509196392308,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 24.1509196392308,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 40.11223404255415,
+          "after_mm2": 40.11223404255415,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 40.11223404255415,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 396.9000000000001,
+          "after_mm2": 396.9000000000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 396.9000000000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.1,
+      "OutputScaleFactor": 2,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.04999999999997584,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.04999999999999716,
+          "requested_mm": 0.05,
+          "worst_point_mm": [
+            84.59999999999987,
+            -10.5,
+            126.0
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 438.9000000000002,
+          "after_mm2": 438.9000000000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 438.9000000000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 594.4655000000001,
+          "after_mm2": 594.4655000000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 594.4655000000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 40.81458556973317,
+          "after_mm2": 40.81458556973317,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 40.81458556973317,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 21.837499999999928,
+          "after_mm2": 21.837499999999928,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 21.837499999999928,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 580.0892073170734,
+          "after_mm2": 580.0892073170734,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 580.0892073170734,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 24.012914384149393,
+          "after_mm2": 24.012914384149393,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 24.012914384149393,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 39.694202127660475,
+          "after_mm2": 39.694202127660475,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 39.694202127660475,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 396.9000000000001,
+          "after_mm2": 396.9000000000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 396.9000000000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 2,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0999999999999659,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.10000000000000142,
+          "requested_mm": 0.1,
+          "worst_point_mm": [
+            84.59999999999987,
+            -10.5,
+            126.0
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 436.8,
+          "after_mm2": 436.8,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 436.8,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 594.1429999999999,
+          "after_mm2": 594.1429999999999,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 594.1429999999999,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 40.81458556973317,
+          "after_mm2": 40.81458556973317,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 40.81458556973317,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 21.619999999999926,
+          "after_mm2": 21.619999999999926,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 21.619999999999926,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 574.5039024390245,
+          "after_mm2": 574.5039024390245,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 574.5039024390245,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 23.897910004914962,
+          "after_mm2": 23.897910004914962,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 23.897910004914962,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 39.27117021276684,
+          "after_mm2": 39.27117021276684,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 39.27117021276684,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 396.9000000000001,
+          "after_mm2": 396.9000000000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 396.9000000000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.3,
+      "OutputScaleFactor": 2,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.1499999999999755,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.14999999999999147,
+          "requested_mm": 0.15,
+          "worst_point_mm": [
+            84.59999999999987,
+            -10.5,
+            126.0
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 434.69999999999953,
+          "after_mm2": 434.69999999999953,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 434.69999999999953,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 593.8154999999999,
+          "after_mm2": 593.8154999999999,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 593.8154999999999,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 40.81458556973317,
+          "after_mm2": 40.81458556973317,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 40.81458556973317,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 21.397499999999926,
+          "after_mm2": 21.397499999999926,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 21.397499999999926,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 568.9135975609757,
+          "after_mm2": 568.9135975609757,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 568.9135975609757,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 23.78290562568053,
+          "after_mm2": 23.78290562568053,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 23.78290562568053,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 38.84313829787321,
+          "after_mm2": 38.84313829787321,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 38.84313829787321,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 396.9000000000001,
+          "after_mm2": 396.9000000000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 396.9000000000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.15,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.07499999999998774,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.07499999999999574,
+          "requested_mm": 0.075,
+          "worst_point_mm": [
+            42.29999999999993,
+            -5.25,
+            63.0
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 108.67499999999988,
+          "after_mm2": 108.67499999999988,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 108.67499999999988,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 148.31212499999998,
+          "after_mm2": 148.31212499999998,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 148.31212499999998,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 10.193919370133493,
+          "after_mm2": 10.193919370133493,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 10.193919370133493,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.349374999999982,
+          "after_mm2": 5.349374999999982,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.349374999999982,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 142.22839939024396,
+          "after_mm2": 142.22839939024396,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 142.22839939024396,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.939976187458265,
+          "after_mm2": 5.939976187458265,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.939976187458265,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 9.710784574468303,
+          "after_mm2": 9.710784574468303,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 9.710784574468303,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 99.22500000000002,
+          "after_mm2": 99.22500000000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 99.22500000000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.19,
+      "OutputScaleFactor": 0.5,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.09499999999999176,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.09499999999999931,
+          "requested_mm": 0.095,
+          "worst_point_mm": [
+            21.149999999999967,
+            -2.625,
+            31.5
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 26.56500000000004,
+          "after_mm2": 26.56500000000004,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 26.56500000000004,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 36.908975,
+          "after_mm2": 36.908975,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 36.908975,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 2.5436163313835,
+          "after_mm2": 2.5436163313835,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.5436163313835,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.2693499999999958,
+          "after_mm2": 1.2693499999999958,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.2693499999999958,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 33.945862195121954,
+          "after_mm2": 33.945862195121954,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 33.945862195121954,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.4490551783538428,
+          "after_mm2": 1.4490551783538428,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.4490551783538428,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 2.3006119680851573,
+          "after_mm2": 2.3006119680851573,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.3006119680851573,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 24.806250000000006,
+          "after_mm2": 24.806250000000006,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 24.806250000000006,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.21,
+      "OutputScaleFactor": 0.5,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.10499999999998977,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.1049999999999991,
+          "requested_mm": 0.105,
+          "worst_point_mm": [
+            21.149999999999967,
+            -2.625,
+            31.5
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 26.460000000000008,
+          "after_mm2": 26.460000000000008,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 26.460000000000008,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 36.891225000000006,
+          "after_mm2": 36.891225000000006,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 36.891225000000006,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 2.5436163313835003,
+          "after_mm2": 2.5436163313835003,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.5436163313835003,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.2568499999999956,
+          "after_mm2": 1.2568499999999956,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.2568499999999956,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 33.66497195121952,
+          "after_mm2": 33.66497195121952,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 33.66497195121952,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.4433049593921212,
+          "after_mm2": 1.4433049593921212,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.4433049593921212,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 2.2778353723404763,
+          "after_mm2": 2.2778353723404763,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.2778353723404763,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 24.806250000000006,
+          "after_mm2": 24.806250000000006,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 24.806250000000006,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.29,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.1449999999999818,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.14499999999999602,
+          "requested_mm": 0.145,
+          "worst_point_mm": [
+            42.29999999999993,
+            -5.25,
+            63.0
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 107.20499999999997,
+          "after_mm2": 107.20499999999997,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 107.20499999999997,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 148.07622500000002,
+          "after_mm2": 148.07622500000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 148.07622500000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 10.193919370133493,
+          "after_mm2": 10.193919370133493,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 10.193919370133493,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.186974999999983,
+          "after_mm2": 5.186974999999983,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.186974999999983,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 138.30853597560977,
+          "after_mm2": 138.30853597560977,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 138.30853597560977,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.8594731219941645,
+          "after_mm2": 5.8594731219941645,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.8594731219941645,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 9.40451223404276,
+          "after_mm2": 9.40451223404276,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 9.40451223404276,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 99.22500000000002,
+          "after_mm2": 99.22500000000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 99.22500000000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.3,
+      "OutputScaleFactor": 0.75,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.14999999999999059,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.14999999999998437,
+          "requested_mm": 0.15,
+          "worst_point_mm": [
+            31.724999999999937,
+            -3.9375,
+            47.250000000000014
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 59.65312500000002,
+          "after_mm2": 59.65312500000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 59.65312500000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 83.13159375000001,
+          "after_mm2": 83.13159375000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 83.13159375000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.730432012337701,
+          "after_mm2": 5.730432012337701,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.730432012337701,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 2.842031250000003,
+          "after_mm2": 2.842031250000003,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.842031250000003,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 76.06224466463418,
+          "after_mm2": 76.06224466463418,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 76.06224466463418,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 3.2582178191853397,
+          "after_mm2": 3.2582178191853397,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 3.2582178191853397,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 5.150809507978838,
+          "after_mm2": 5.150809507978838,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.150809507978838,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 55.81406250000004,
+          "after_mm2": 55.81406250000004,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 55.81406250000004,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.05,
+      "OutputScaleFactor": 2,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.024999999999975486,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.024999999999991473,
+          "requested_mm": 0.025,
+          "worst_point_mm": [
+            84.59999999999987,
+            -10.5,
+            126.0
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 439.94999999999953,
+          "after_mm2": 439.94999999999953,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 439.94999999999953,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 594.6248750000001,
+          "after_mm2": 594.6248750000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 594.6248750000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 40.81458556973317,
+          "after_mm2": 40.81458556973317,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 40.81458556973317,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 21.944374999999923,
+          "after_mm2": 21.944374999999923,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 21.944374999999923,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 582.8799847560977,
+          "after_mm2": 582.8799847560977,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 582.8799847560977,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 24.07041657376661,
+          "after_mm2": 24.07041657376661,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 24.07041657376661,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 39.90384308510728,
+          "after_mm2": 39.90384308510728,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 39.90384308510728,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 396.9000000000001,
+          "after_mm2": 396.9000000000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 396.9000000000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 0.5,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.09999999999999387,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.09999999999999787,
+          "requested_mm": 0.1,
+          "worst_point_mm": [
+            21.149999999999967,
+            -2.625,
+            31.5
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 26.512500000000014,
+          "after_mm2": 26.512500000000014,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 26.512500000000014,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 36.900125,
+          "after_mm2": 36.900125,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 36.900125,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 2.5436163313835003,
+          "after_mm2": 2.5436163313835003,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.5436163313835003,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.2631249999999956,
+          "after_mm2": 1.2631249999999956,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.2631249999999956,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 33.80544207317074,
+          "after_mm2": 33.80544207317074,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 33.80544207317074,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 1.446180068872982,
+          "after_mm2": 1.446180068872982,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 1.446180068872982,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 2.289248670212815,
+          "after_mm2": 2.289248670212815,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 2.289248670212815,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 24.806250000000006,
+          "after_mm2": 24.806250000000006,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 24.806250000000006,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0,
+      "OutputScaleFactor": 2,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": true,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.0,
+          "requested_mm": 0.0,
+          "worst_point_mm": [
+            86.10000000000007,
+            -10.5,
+            125.32978723404244
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 441.0000000000001,
+          "after_mm2": 441.0000000000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 441.0000000000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 595.35,
+          "after_mm2": 595.35,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 595.35,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 40.85349365893219,
+          "after_mm2": 40.85349365893219,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 40.85349365893219,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 22.049999999999923,
+          "after_mm2": 22.049999999999923,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 22.049999999999923,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 585.669512195122,
+          "after_mm2": 585.669512195122,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 585.669512195122,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 24.1509196392308,
+          "after_mm2": 24.1509196392308,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 24.1509196392308,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 40.11223404255415,
+          "after_mm2": 40.11223404255415,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 40.11223404255415,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 396.9000000000001,
+          "after_mm2": 396.9000000000001,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 396.9000000000001,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0.3,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.14999999999998792,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.14999999999999591,
+          "requested_mm": 0.15,
+          "worst_point_mm": [
+            42.29999999999993,
+            -5.25,
+            63.0
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 107.10000000000007,
+          "after_mm2": 107.10000000000007,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 107.10000000000007,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 148.059,
+          "after_mm2": 148.059,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 148.059,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 10.193919370133493,
+          "after_mm2": 10.193919370133493,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 10.193919370133493,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.174999999999982,
+          "after_mm2": 5.174999999999982,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.174999999999982,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 138.02817073170738,
+          "after_mm2": 138.02817073170738,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 138.02817073170738,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.853722903032442,
+          "after_mm2": 5.853722903032442,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.853722903032442,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 9.382260638298082,
+          "after_mm2": 9.382260638298082,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 9.382260638298082,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 99.22500000000002,
+          "after_mm2": 99.22500000000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 99.22500000000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    },
+    {
+      "FitClearanceMm": 0,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": true,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0,
+      "additional_relief_regions": [],
+      "instance_count": 30,
+      "dense_clearances": [
+        {
+          "interface": "J0075",
+          "machining_part": "Ang1",
+          "samples": 10,
+          "minimum_mm": 0.0,
+          "requested_mm": 0.0,
+          "worst_point_mm": [
+            43.05000000000003,
+            -5.25,
+            62.66489361702122
+          ]
+        }
+      ],
+      "protected_footprints": [
+        {
+          "interface": "J0094",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 110.25000000000003,
+          "after_mm2": 110.25000000000003,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 110.25000000000003,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0095",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 148.8375,
+          "after_mm2": 148.8375,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 148.8375,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0098",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 10.213373414732992,
+          "after_mm2": 10.213373414732992,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 10.213373414732992,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0099",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 5.512499999999981,
+          "after_mm2": 5.512499999999981,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 5.512499999999981,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0100",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 146.4173780487805,
+          "after_mm2": 146.4173780487805,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 146.4173780487805,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0101",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 6.037729909807551,
+          "after_mm2": 6.037729909807551,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 6.037729909807551,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0102",
+          "kind": "protected_axial_stop_or_unclassified",
+          "before_mm2": 10.028058510638537,
+          "after_mm2": 10.028058510638537,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 10.028058510638537,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        },
+        {
+          "interface": "J0103",
+          "kind": "protected_bearing_or_inclined_seat",
+          "before_mm2": 99.22500000000002,
+          "after_mm2": 99.22500000000002,
+          "lost_mm2": 0.0,
+          "protected_core_mm2": 99.22500000000002,
+          "unexplained_loss_mm2": 0.0,
+          "full_footprint_identical": true
+        }
+      ],
+      "positive_volume_interferences": []
+    }
+  ],
+  "primary_matrix_states": 12,
+  "extra_and_roundtrip_states": 10,
+  "saved_roundtrip_verified": true,
+  "all_checks_passed": true,
+  "protected_core_preserved": true,
+  "full_footprint_preservation_claimed": false,
+  "printed": false,
+  "calibrated": false,
+  "nominal_research_changed": false,
+  "source_sha256": {
+    "assemblies/ASM-009/ASM-009.FCStd": "7415e5f1e02cc8a59d7b16cca4b3cceda138e72d04cdd2142bcb1e5011f9342a",
+    "models/FG-ANG1/FG-ANG1.FCStd": "c90aa3969f456c1b0b99c3d841b42ab97711ec2a395cfb2bebe4d5af0b5f2956",
+    "models/FG-ANG2/FG-ANG2.FCStd": "6788767da217eb7e7a78e9312dd86869fc7b6cff8a8fae4b98c20d1f67c8c053",
+    "models/FG-FANG/FG-FANG.FCStd": "f4b20435056132c30adb294f98329ef0b6b1e72cef135b828d44dd0268641304",
+    "models/FG-HUA1/FG-HUA1.FCStd": "41a319bc9fb2eb593ecfcf2faa7195b9c961b150c0c001bcb92c2960d8f95c71",
+    "models/FG-HUA2/FG-HUA2.FCStd": "e8ea99894c104b2d7cc41a4a0a3f8c68cab8949e4d957ae15a71d7a307d5997a",
+    "models/FG-HUAHEAD/FG-HUAHEAD.FCStd": "ef78d9a7d63ff103ed31cce68b06d466746c13cc175f652e68123e173fb2cafd",
+    "models/FG-LING/FG-LING.FCStd": "3df83720dcf7cb8649bc067a53360b0e739cf592e9e9d59b7213a0114cbde878",
+    "models/FG-MUD/FG-MUD.FCStd": "9504fe22fda0bd0e453132e169857e87ddfc4729420ae652de45760e5ebf2485",
+    "models/FG-ROOT/FG-ROOT.FCStd": "b0a47b292997a725821abee950414c908e6f2b0bc6a610ef84d7dc90ed8cc154",
+    "models/FG-SHUA/FG-SHUA.FCStd": "0d6766b52d688684f54448a70ce4ba9badf0f2cdf7c3739fb685272a3bf3a0dd",
+    "models/FG-SLOW/FG-SLOW.FCStd": "d61671ac747ad02bc50f4c72572526c863817f9a9548e8bfaaa9bfdd57bbc37d",
+    "models/FG-SMALL/FG-SMALL.FCStd": "2f25889997695cf155b271e42ba0a1d9e560e74c14fca2d7855c9d5b828112ac",
+    "models/FG-SUPPORT/FG-SUPPORT.FCStd": "1df77aec324c18ce922aa915aaa5c05db74d69d532a1b1b9ec88ebe85bc8f037",
+    "models/FG-TI/FG-TI.FCStd": "8d29aed90b8861cf6e67c2ee7317a8c4735dc283542adfbb7c01216817c9cf1c",
+    "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd": "a053e405207174a67afd6831d7df5681f1359c639b091ac4f89d4b3906b54707",
+    "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "2c9e5fbc4f8e48e76fa5ce2b7c1f98eac68df84ddf171c58c9155431c9263cb2",
+    "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd": "52bf1240c212e10e2c4a017790e99f0da827d09a844960add890d2fd57cd6b65",
+    "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd": "2fdc4a9e1491a308aecb47d920b4c76a93f39796d85672650fe51fe8a95a36e9",
+    "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd": "3ac2ad592c2770f3bc3d1892be2d23e90fdd4fbcde5ba9847264d6ed226cc478",
+    "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
+  },
+  "candidate_folder": "tmp/fit06-repair-work/ASM-009/production/ASM-009",
+  "promoted": true,
+  "validated_output_sha256": {
+    "ASM-009-production.FCStd": "9a0a27fbb3d21fca9a97edc5173793b7f14bd4350dcf3b100ff8773d8a7d41b9",
+    "README.md": "908adfaf88ff2c30994c85f0fd56e36368d89e4babbc32b3f04e8bf06acd0c2a",
+    "manifest.json": "07e45bb79e32a54f8a3beb05d1eebce69649053a4289a26b9d8976f6bdda60ce",
+    "interfaces.json": "3bb8bc10e59a29c68a73460822d9df444bceda3b8a71ea6de103cf1ff67e82e5",
+    "ASM-009-gap020.FCStd": "58a1929fc12e67f1fc7abd64c6023f8e915f25da94baa5026dcc994b4465ecdc",
+    "gap020/views.png": "df2b3be7538ddd27a5b9f1d5edb82b6fa0a7d1e04802059612f79137f258f4e3",
+    "gap020/ASM-009.step": "716c7d5e26ded65481eff2914b9a34e41779e0c1a7f5ac6e76d5898f707df8e9",
+    "gap020/parts/Cross2I.stl": "3592e71c15f495f112efc951509e4259529ce322ec88212751fa1909cf257378",
+    "gap020/parts/BearingI.stl": "c8c9e6e53537f4a1d0d844f2a3087bb05d3b01c008117ea6cd85be17c0a04b0a",
+    "gap020/parts/DOuterN1.stl": "1b919365c1d4adf963d5a863b35e0c4e7bef455c97042e13f2b26ccbd9bc550a",
+    "gap020/parts/DOuter1.stl": "8b5886500407160a1bd34b8ec950c58fac9a31f66e1cc364d5dcf7678ddf2643",
+    "gap020/parts/Cross2O.stl": "58115d9b66100b07d9e3f9cb9c70abecfd6f70ad7738a0a0bb7d155a8a1db8f1",
+    "gap020/parts/BearingO.stl": "92d38a0197c7c3b54723f6f15c9bb93abb9863a35348ec012f4f02afec35667c",
+    "gap020/parts/Hua2.stl": "e95fabe0a94382a1a5ff04fbc4344a57044b92ade4fba800c617b387fdebb69c",
+    "gap020/parts/Hua1.stl": "0f7234b0414d933921019d8f469ce6ea2b39f45837d0a8b615207bdd59005e65",
+    "gap020/parts/DCross11.stl": "3def976c499a5cb93612ff16fbe0f413d12681c510b7b9696efcfe2c954ecaa1",
+    "gap020/parts/D1I.stl": "fe10f9c7f2c79a61390b725583ee5975d8c008627fb7d18a33e4c9b9410deec0",
+    "gap020/parts/DCrossN11.stl": "8b90cb6710581573637abfe1837ff93d34ee7ba8f681e39e15bd6d2c2ca0487b",
+    "gap020/parts/Mud.stl": "7612be18239b4f665bbe570f96475b23cef6ef947c6270c4176d6c09707c219f",
+    "gap020/parts/D1O.stl": "1c99f1781d101054778197247f757b32cf06f04c651479a6652367c3f0a11b3d",
+    "gap020/parts/Slow.stl": "cd35e1888072151d1186b37aa85537b64c4b82534138455d0406bb91705d54a7",
+    "gap020/parts/DMud1.stl": "a9bfe8b7dcddbc2e39dea577496b99dee9efbee89a66c790782c4ade902de6f2",
+    "gap020/parts/DAng1.stl": "60b85b1e8258ccfb14469b551faa9552411a6b5a46b730469efde819f8dff559",
+    "gap020/parts/OuterLing.stl": "8b9e40ef295e26f72e73f5fd280be9cd8e1650f804f69febf987d1e992851ccc",
+    "gap020/parts/Ang2.stl": "7c0fc58987f27fe4d394b04a5c7f0c72fd4d88c681a9b402210cbb8b560d89d4",
+    "gap020/parts/DAng2.stl": "d97e67ed1cc1c9228c11517873923baf4770c1af784c94683ac424d9db240d6f",
+    "gap020/parts/D2O.stl": "50e113e5307d75b3fc1b4baa560a5f86ec1a6bf0a5bd42d727f243596d9e8d01",
+    "gap020/parts/Ang1.stl": "73272f78b8ba534af86b32d4c885375933f3d1891af35ee5a1733dbd1ebc802b",
+    "gap020/parts/RootFang.stl": "11b7d443ee757346dfb8085779cca69e6082d71c3868c3a627565c39ebd8cdcf",
+    "gap020/parts/HuaHead.stl": "1de8f9f62998c663986c3be4c0fcdc2aae84d857c4a1008833c2a1a2ff8f0d36",
+    "gap020/parts/DMudN1.stl": "d391edc870a1172980d2c4469061497b54aff656697d00ce34b788f2711e31c3",
+    "gap020/parts/D2I.stl": "320a03c73d4ad5c10a93cbed5b6e1110761462c0d0e97c434c7d1ec8ab2e4951",
+    "gap020/parts/DCross1N1.stl": "8baec13ff01d5bae6c45d98253731e18815b4ca14294450fc7dafab2644c6b50",
+    "gap020/parts/LuDou.stl": "9544d5011f2bf5e21229fbb5753451034c1d520acb64fd823374aa7574ad1875",
+    "gap020/parts/DSlow1.stl": "b146c0036f44f1970d9d8e3b8705ca5c4560949c2dea91dd280130a5f7ab46e4",
+    "gap020/parts/DSlowN1.stl": "a3ca23c2dbfa89e71df5c2f044fdf3f02417bb85da7cd4df4af431efb6150029",
+    "gap020/parts/DCrossN1N1.stl": "684d9dda6299e9581026a35c459ef3cfca3750d02eb1e0f3800a26205de64d21"
+  }
+}
