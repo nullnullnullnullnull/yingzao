@@ -13,6 +13,7 @@ def collect(root=ROOT):
   for ident,spec in cfg['special_components'].items():parts.setdefault(ident,spec)
  regs=[read('data/production/interfaces/'+c['id']+'.json') for c in configs];summary=sum((Counter(r['summary']) for r in regs),Counter());paths={}
  for c in configs:paths[c['id']]=read('reports/production/'+c['id']+'.json')['pending_pair_paths']
+ summary.setdefault('pending_native_boolean_limit',0)
  continuous=read('reports/issues/07.json');features=read('reports/issues/08.json');buildings=read('reports/issues/15.json');process=read('data/production/process.json')
  def audit_current(report):
   return bool(report.get('source_sha256')) and all((root/p).is_file() and hashlib.sha256((root/p).read_bytes()).hexdigest()==h for p,h in report.get('source_sha256',{}).items())

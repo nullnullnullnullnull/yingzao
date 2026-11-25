@@ -5,6 +5,7 @@ from build_models import App,Part
 from build_production import apply_compensation
 from validate_complex import close_all
 from repair_fit06 import extra_checks
+from regional_fit_checks import validate as exported_region_checks
 import register_production as register
 
 class Policy(unittest.TestCase):
@@ -48,7 +49,7 @@ def fixture(method):
  d.recompute()
  def index(name,n):return next(i for i,f in enumerate(refs[name].Shape.Faces,1) if f.normalAt(0,0).dot(App.Vector(*n))>.99)
  r=dict(id='J1',a='Male',b='Female',male='Male',female='Female',male_face=index('Male',(0,1,0)),female_face=index('Female',(0,-1,0)),normal=[0,1,0],clearance_fraction=1,sample=[5,10,5],status='supported_planar_transverse_wall',compensation_method=method)
- r.update(face_a=r['male_face'],face_b=r['female_face']);bearing=dict(id='B1',a='Male',b='Press',face_a=index('Male',(0,0,1)),face_b=index('Press',(0,0,-1)),status='protected_bearing_or_inclined_seat')
+ r.update(face_a=r['male_face'],face_b=r['female_face']);bearing=dict(id='B1',male=None,female=None,a='Male',b='Press',face_a=index('Male',(0,0,1)),face_b=index('Press',(0,0,-1)),status='protected_bearing_or_inclined_seat')
  reg=dict(instances=[dict(id=k) for k in refs],contacts=[r,bearing]);g=d.addObject('App::DocumentObjectGroup','Compensation');finals=dict(refs);apply_compensation(d,g,refs,finals,[r]);return d,refs,finals,reg
 
 class Native(unittest.TestCase):
@@ -58,11 +59,12 @@ class Native(unittest.TestCase):
  def test_rounded_reversal_and_save(self):
   d,refs,finals,reg=fixture('rounded_patch')
   for gap,scale in [(.3,.5),(0,2),(.15,1),(.2,2),(0,.5)]:
-   d.PrintProfile.FitClearanceMm=gap;d.PrintProfile.OutputScaleFactor=scale;d.recompute();self.assertFalse([o.Name for o in d.Objects if 'Invalid' in o.State or 'Error' in o.State]);s=finals['Male'].Shape;self.assertEqual(len(s.Solids),1);self.assertAlmostEqual(s.Volume,100*scale*scale*(10*scale-gap),places=4)
+   d.PrintProfile.FitClearanceMm=gap;d.PrintProfile.OutputScaleFactor=scale;d.recompute();self.assertFalse([o.Name for o in d.Objects if 'Invalid' in o.State or 'Error' in o.State]);s=finals['Male'].Shape;self.assertEqual(len(s.Solids),1);self.assertAlmostEqual(s.Volume,100*scale*scale*(10*scale-gap),places=4);self.assertTrue(exported_region_checks(d,finals,reg,gap,scale)['protected_cores_preserved'])
   with tempfile.TemporaryDirectory() as td:
    path=Path(td)/'fixture.FCStd';d.saveAs(str(path));close_all();d=App.openDocument(str(path));d.recompute();self.assertTrue(d.Fit_Male.Shape.isValid());self.assertAlmostEqual(d.Fit_Male.Shape.Volume,125,places=4)
  def test_footprint_negative(self):
   d,refs,finals,reg=fixture('rounded_patch');d.PrintProfile.FitClearanceMm=.2;d.recompute();old={k:o.Shape.copy() for k,o in refs.items()};extra_checks(d,finals,reg,old,['J1'],.2,1)
   tool=d.addObject('Part::Box','BadBearingCut');tool.Length=2;tool.Width=2;tool.Height=2;tool.Placement.Base=App.Vector(4,4,9);cut=d.addObject('Part::Cut','BadFit');cut.Base=finals['Male'];cut.Tool=tool;d.recompute();finals['Male']=cut
   with self.assertRaisesRegex(AssertionError,'outside compensation band'):extra_checks(d,finals,reg,old,['J1'],.2,1)
+  with self.assertRaisesRegex(AssertionError,'exported protected core changed'):exported_region_checks(d,finals,reg,.2,1)
 if __name__=='__main__':unittest.main()

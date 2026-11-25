@@ -16,10 +16,10 @@
 | 未找到原离散直线插入路径的零件对 | 37 |
 | 连续平移专项复查仍待核的零件对 | 生产版本已变，待重查 |
 | 当前FDM薄特征预警实例 | 生产版本已变，待重查 |
-| 接口状态：supported_planar_transverse_wall | 898 |
+| 接口状态：supported_planar_transverse_wall | 899 |
 | 接口状态：protected_bearing_or_inclined_seat | 594 |
 | 接口状态：protected_axial_stop_or_unclassified | 113 |
-| 接口状态：pending_native_boolean_limit | 2 |
+| 接口状态：pending_native_boolean_limit | 1 |
 | 整殿全跨实例交叠：FG-2007 | 3327 |
 | 整殿全跨实例交叠：FG-TALK | 3333 |
 

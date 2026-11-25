@@ -1,0 +1,198 @@
+[
+  {
+    "assembly": "ASM-008",
+    "cases": [
+      {
+        "gap": 0,
+        "scale": 0.5,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 0.5,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.2,
+        "scale": 0.5,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.3,
+        "scale": 0.5,
+        "invalid_or_multisolid": [
+          {
+            "instance": "HuaHead",
+            "shape": {
+              "null": false,
+              "valid": true,
+              "volume_mm3": 210.5278188628381,
+              "solids": [
+                {
+                  "volume_mm3": 210.43885711294766,
+                  "bounds": [
+                    22.475,
+                    -3.125,
+                    17.1625,
+                    40.025,
+                    3.125,
+                    22.68750000000002
+                  ]
+                },
+                {
+                  "volume_mm3": 0.0889617427458526,
+                  "bounds": [
+                    26.6625,
+                    0.010000000000000009,
+                    20.787500000000005,
+                    40.025,
+                    1.812500000000001,
+                    22.68750000000002
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "clearance_failures": [
+          {
+            "interface": "J0094",
+            "owner": "HuaHead",
+            "actual": 0.29733181747064097,
+            "target": 0.3
+          }
+        ]
+      },
+      {
+        "gap": 0,
+        "scale": 1,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 1,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.2,
+        "scale": 1,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.3,
+        "scale": 1,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0,
+        "scale": 2,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 2,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.2,
+        "scale": 2,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.3,
+        "scale": 2,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      }
+    ],
+    "production_modified": false
+  },
+  {
+    "assembly": "ASM-009",
+    "cases": [
+      {
+        "gap": 0,
+        "scale": 0.5,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 0.5,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.2,
+        "scale": 0.5,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.3,
+        "scale": 0.5,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0,
+        "scale": 1,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 1,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.2,
+        "scale": 1,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.3,
+        "scale": 1,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0,
+        "scale": 2,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 2,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.2,
+        "scale": 2,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      },
+      {
+        "gap": 0.3,
+        "scale": 2,
+        "invalid_or_multisolid": [],
+        "clearance_failures": []
+      }
+    ],
+    "production_modified": false
+  }
+]

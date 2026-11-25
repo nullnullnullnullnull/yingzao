@@ -1966,10 +1966,9 @@
     {
       "id": "ASM-008",
       "summary": {
-        "supported_planar_transverse_wall": 71,
+        "supported_planar_transverse_wall": 72,
         "protected_bearing_or_inclined_seat": 45,
-        "protected_axial_stop_or_unclassified": 3,
-        "pending_native_boolean_limit": 1
+        "protected_axial_stop_or_unclassified": 3
       }
     },
     {

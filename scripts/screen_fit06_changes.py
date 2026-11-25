@@ -8,7 +8,7 @@ import AssemblyApp
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--assembly',required=True);a=p.parse_args();ident=a.assembly
- receipt=json.loads((ROOT/f'reports/issues/06-repair/{ident}-validation.json').read_text());reg=json.loads((ROOT/f'data/production/interfaces/{ident}.json').read_text());changed=sorted({r['male'] for r in reg['contacts'] if r['id'] in receipt['recovered_interfaces']});beforebase=prepare(ROOT/'tmp/fit06-screen-before'/ident)
+ receipt=json.loads((ROOT/f'reports/issues/06-repair/{ident}-validation.json').read_text());reg=json.loads((ROOT/f'data/production/interfaces/{ident}.json').read_text());changed=sorted({r['male'] for r in reg['contacts'] if r['id'] in receipt.get('verified_interfaces',receipt['recovered_interfaces'])});beforebase=prepare(ROOT/'tmp/fit06-screen-before'/ident)
  backup=ROOT/f'tmp/fit06-prepromotion/{ident}/production'
  assert backup.exists(),'Pre-promotion CAD required for before/after screening'
  target=beforebase/'production'/ident;shutil.copytree(backup,target,dirs_exist_ok=True);rows=[]

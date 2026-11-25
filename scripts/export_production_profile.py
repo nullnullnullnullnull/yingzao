@@ -30,7 +30,11 @@ def main():
   d,objects=open_saved(ROOT/'production'/a.assembly/f'{a.assembly}-production.FCStd',reg)
   assert d.PrintProfile.InterfaceRegistrySHA256==current['registry_sha256'],'Production CAD registry stamp is stale'
   folder=stage
-  case=inspect_case(d,objects,reg,gap,factor);d.saveAs(str(folder/f'{a.assembly}-{name}.FCStd'));source=App.openDocument(str(ROOT/'assemblies'/a.assembly/f'{a.assembly}.FCStd'));rebind_nominal(d,source,reg);d.save();compound=Part.makeCompound([o.Shape for o in objects.values()]);export_step(compound,folder/f'{a.assembly}.step');(folder/'parts').mkdir(exist_ok=True)
+  case=inspect_case(d,objects,reg,gap,factor)
+  from regional_fit_checks import validate as validate_regions
+  regional=validate_regions(d,objects,reg,gap,factor)
+  if regional:case['regional_checks']=regional
+  d.saveAs(str(folder/f'{a.assembly}-{name}.FCStd'));source=App.openDocument(str(ROOT/'assemblies'/a.assembly/f'{a.assembly}.FCStd'));rebind_nominal(d,source,reg);d.save();compound=Part.makeCompound([o.Shape for o in objects.values()]);export_step(compound,folder/f'{a.assembly}.step');(folder/'parts').mkdir(exist_ok=True)
   for k,o in objects.items():
    mesh=MeshPart.meshFromShape(Shape=o.Shape,LinearDeflection=.04,AngularDeflection=.15,Relative=False);assert mesh.isSolid();mesh.write(str(folder/'parts'/f'{k}.stl'))
   render(compound,folder/'views.png',a.assembly+' | '+name+' | clearance '+str(gap)+' mm')

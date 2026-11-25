@@ -1,16 +1,10 @@
 {
   "issue": "06",
   "status": "partial",
-  "restored_regions": 23,
-  "remaining_regions": 2,
+  "restored_regions": 24,
+  "remaining_regions": 1,
   "validated_states_per_affected_assembly": 6,
   "remaining": [
-    {
-      "assembly": "ASM-008",
-      "instance": "Ang1",
-      "regions": 1,
-      "reason": "Native cut stability"
-    },
     {
       "assembly": "ASM-009",
       "instance": "Ang1",
@@ -19,8 +13,10 @@
     }
   ],
   "nominal_research_modified": false,
-  "checks": "Original recovery: six states. ASM-006 nine-region repair: twelve primary combinations, ten supplementary/reversal states, dense patches, protected cores, serialized reopen and six legacy assembly checks.",
+  "checks": "Original recovery: six states. ASM-006 nine-region repair: twelve primary combinations, ten supplementary/reversal states, dense patches, protected cores, serialized reopen and six legacy assembly checks. ASM-008: same 22 states plus serialized reopen and six legacy checks; nine existing HuaHead regions included by user approval.",
   "repair_stage_receipts": {
-    "ASM-006": "reports/issues/06-repair/ASM-006-validation.json"
-  }
+    "ASM-006": "reports/issues/06-repair/ASM-006-validation.json",
+    "ASM-008": "reports/issues/06-repair/ASM-008-validation.json"
+  },
+  "supplemental_existing_regions_reworked": 9
 }
