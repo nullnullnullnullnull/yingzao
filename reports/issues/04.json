@@ -1,0 +1,12 @@
+{
+  "issue": "04",
+  "status": "resolved",
+  "checks": {
+    "metadata_tests": 9,
+    "real_named_profile_export": "ASM-001/trial015",
+    "native_production_bundle_reopened": true,
+    "web_tests": 18
+  },
+  "source": "production/ASM-001/profiles/trial015/profile.json",
+  "remaining": "No device calibration; context guards certify freshness, not physical assembly or fit."
+}

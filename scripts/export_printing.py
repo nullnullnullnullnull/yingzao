@@ -6,13 +6,15 @@ from export_web import DEST,copy_asset,mesh,zip_entry,thumbnail
 from validate_complex import close_all
 from register_production import assert_research_unchanged
 from object_roles import assert_current_eligibility
+from production_context import validate_all,validate_profile,context
 import AssemblyApp
 
 def package(ident,cfg,manifest):
+ validate_all(ident,ROOT)
  path=DEST/'files'/f'{ident}-production-FreeCAD.zip'
  files=set()
  for p in (ROOT/'production'/ident).rglob('*'):
-  if p.is_file() and not p.name.startswith('.') and p.suffix in ['.FCStd','.step','.stl','.json','.md','.png']:files.add(p)
+  if p.is_file() and not any(part.startswith('.') for part in p.relative_to(ROOT/'production'/ident).parts) and p.suffix in ['.FCStd','.step','.stl','.json','.md','.png']:files.add(p)
  for source in manifest['source_files']:
   p=ROOT/source;files.add(p)
   if p.parent.name==ident and p.parent.parent.name=='assemblies':
@@ -40,13 +42,15 @@ def export_printing(assemblies,parts):
  close_all();assert_research_unchanged();coverage=json.loads((ROOT/'data/production/coverage.json').read_text());uses={p['id']:p['uses'] for p in coverage['parts']}
  for p in parts:p['productionUses']=uses[p['id']]
  for a in assemblies:
-  ident=a['id'];folder=ROOT/'production'/ident;manifest=json.loads((folder/'manifest.json').read_text());cfg=json.loads((ROOT/'data/assemblies'/f'{ident}.json').read_text());report=json.loads((ROOT/'reports/production'/f'{ident}.json').read_text());reg=json.loads((folder/'interfaces.json').read_text());assert_current_eligibility(cfg,reg);cfg={**cfg,'instances':reg['instances']}
+  ident=a['id'];folder=ROOT/'production'/ident;manifest=json.loads((folder/'manifest.json').read_text());cfg=json.loads((ROOT/'data/assemblies'/f'{ident}.json').read_text());report=json.loads((ROOT/'reports/production'/f'{ident}.json').read_text());reg=json.loads((folder/'interfaces.json').read_text());assert_current_eligibility(cfg,reg,ROOT);cfg={**cfg,'instances':reg['instances']}
   profiles=[dict(id='gap020',name='总间隙0.20mm试样',FitClearanceMm=.2,OutputScaleFactor=1,folder=folder/'gap020',cad=folder/f'{ident}-gap020.FCStd',report=report,pending=report['pending_pair_paths'])]
   for p in sorted((folder/'profiles').glob('*/profile.json')):
-   info=json.loads(p.read_text());profiles.append(dict(id=info['id'],name=info['id'],FitClearanceMm=info['FitClearanceMm'],OutputScaleFactor=info['OutputScaleFactor'],folder=p.parent,cad=next(p.parent.glob('*.FCStd')),report=info['validation'],pending=None))
+   if p.parent.name.startswith('.'):continue
+   info=validate_profile(ident,p.parent,ROOT);profiles.append(dict(id=info['id'],name=info['id'],FitClearanceMm=info['FitClearanceMm'],OutputScaleFactor=info['OutputScaleFactor'],folder=p.parent,cad=next(p.parent.glob('*.FCStd')),report=info['validation'],pending=None))
   variants=[]
   for profile in profiles:
    d=App.openDocument(str(profile['cad']));d.recompute();shapes=[];instances=[]
+   assert abs(d.PrintProfile.FitClearanceMm-profile['FitClearanceMm'])<1e-9 and abs(d.PrintProfile.OutputScaleFactor-profile['OutputScaleFactor'])<1e-9,'Saved CAD parameters differ from profile metadata'
    for item in cfg['instances']:
     shape=d.getObject(item['id']).Shape.copy();shapes.append(shape)
     original=next(i for i in a['instances'] if i['id']==item['id'])
@@ -59,7 +63,7 @@ def export_printing(assemblies,parts):
    stl=DEST/'files'/f'{ident}-production-{profile["id"]}-STL.zip'
    with zipfile.ZipFile(stl,'w',zipfile.ZIP_DEFLATED) as z:
     for p in sorted((profile['folder']/'parts').glob('*.stl')):zip_entry(z,f'{ident}/{profile["id"]}/'+p.name,p.read_bytes())
-    metadata=dict(assembly=ident,profile=profile['id'],FitClearanceMm=profile['FitClearanceMm'],OutputScaleFactor=profile['OutputScaleFactor'],units='mm',printed=False,calibrated=False)
+    metadata=dict(context=context(ident,ROOT),assembly=ident,profile=profile['id'],FitClearanceMm=profile['FitClearanceMm'],OutputScaleFactor=profile['OutputScaleFactor'],units='mm',printed=False,calibrated=False)
     zip_entry(z,'profile.json',json.dumps(metadata,ensure_ascii=False,indent=2)+'\n');zip_entry(z,'打印说明.txt','按profile.json区分总间隙与输出缩尺；坐标为总装坐标，各件需在切片器中放置。没有全局收缩或象脚补偿。不是设备已校准的生产定版。\n')
    preview=profile['folder']/'views.png'
    variants.append(dict(id=profile['id'],name=profile['name'],gapMm=profile['FitClearanceMm'],scaleFactor=profile['OutputScaleFactor'],bounds=[b.XLength,b.YLength,b.ZLength],instances=instances,preview=copy_asset(preview) if preview.exists() else a['preview'],pendingPairPaths=profile['pending'],calibrated=False,printed=False,downloads=dict(stlBundle='generated/files/'+stl.name,step=copy_asset(profile['folder']/f'{ident}.step'))))

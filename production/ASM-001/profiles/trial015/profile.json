@@ -27,5 +27,113 @@
     "models/SP-003/SP-003.FCStd": "ff8f3b6445dd357b392a788443a309e9f14ce058c5aff9e635297f3e5cb36150",
     "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "2c9e5fbc4f8e48e76fa5ce2b7c1f98eac68df84ddf171c58c9155431c9263cb2"
   },
+  "context": {
+    "schema": 2,
+    "assembly": "ASM-001",
+    "policy": {},
+    "registry_sha256": "b9dcb872154489948c1214f4232b3b8e8ea3ad7fdd4dc16c0b2abd9537d1c58f",
+    "base_cad_sha256": "07a00568be52ce522a15a8852e023b295a9be13160a9458a71cfe1387d21ac11",
+    "source_files": {
+      "assemblies/ASM-001/ASM-001.FCStd": "92cff981b52b803e7f8d12791b4d87faad59bbf69247e5a1c88c80d3dd402075",
+      "models/DOU-001/DOU-001.FCStd": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
+      "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
+      "models/DOU-004/DOU-004.FCStd": "13faf102bb4e2a2f13cad9848e5142cf09801b9d7b374afc129be1b47ce43656",
+      "models/GONG-004/GONG-004.FCStd": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31",
+      "models/SP-001/SP-001.FCStd": "3b099fec51736e2cbed8b1425a117b0318fa6a0d2fc04b3285cf6bf5b61e6296",
+      "models/SP-002/SP-002.FCStd": "c1d929ab8feeb1a2b58f6905370c0b598301111f78fa1b3dbae9bd819c262ea6",
+      "models/SP-003/SP-003.FCStd": "ff8f3b6445dd357b392a788443a309e9f14ce058c5aff9e635297f3e5cb36150",
+      "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "2c9e5fbc4f8e48e76fa5ce2b7c1f98eac68df84ddf171c58c9155431c9263cb2"
+    },
+    "roles": [
+      {
+        "id": "LuDou",
+        "part": "DOU-004",
+        "role": "component_research",
+        "manufacturing_role": "component_trial"
+      },
+      {
+        "id": "WallGong",
+        "part": "GONG-004",
+        "role": "component_research",
+        "manufacturing_role": "component_trial"
+      },
+      {
+        "id": "HuaHead",
+        "part": "SP-001",
+        "role": "component_research",
+        "manufacturing_role": "component_trial"
+      },
+      {
+        "id": "SpacerA",
+        "part": "SP-002",
+        "role": "component_research",
+        "manufacturing_role": "component_trial"
+      },
+      {
+        "id": "SpacerB",
+        "part": "SP-002",
+        "role": "component_research",
+        "manufacturing_role": "component_trial"
+      },
+      {
+        "id": "SanDouA",
+        "part": "DOU-001",
+        "role": "component_research",
+        "manufacturing_role": "component_trial"
+      },
+      {
+        "id": "SanDouB",
+        "part": "DOU-001",
+        "role": "component_research",
+        "manufacturing_role": "component_trial"
+      },
+      {
+        "id": "JiaoDou",
+        "part": "DOU-003",
+        "role": "component_research",
+        "manufacturing_role": "component_trial"
+      },
+      {
+        "id": "WallFang",
+        "part": "SP-003",
+        "role": "component_research",
+        "manufacturing_role": "component_trial"
+      },
+      {
+        "id": "EaveFang",
+        "part": "SP-003",
+        "role": "component_research",
+        "manufacturing_role": "component_trial"
+      }
+    ],
+    "eligible_instances": [
+      "LuDou",
+      "WallGong",
+      "HuaHead",
+      "SpacerA",
+      "SpacerB",
+      "SanDouA",
+      "SanDouB",
+      "JiaoDou",
+      "WallFang",
+      "EaveFang"
+    ],
+    "excluded_instances": []
+  },
+  "outputs": {
+    "ASM-001-trial015.FCStd": "88c5ee68739b0f3d5220cfc4c9d4a00b48c152657b9fe1f777a1851b6339f376",
+    "ASM-001.step": "b97615af061ab61d404edc88c02096a5dc53a6286a6283e246de10a14c6e9c42",
+    "parts/EaveFang.stl": "17fc2b49c6ed8d5b54938c41865ec3ef2fd848fd13d28a8aacac7bdaed32e884",
+    "parts/HuaHead.stl": "941ccd871d397bb8bb4f4e976ca0fa7f9e73eb932977d207927c239a0688632b",
+    "parts/JiaoDou.stl": "50f1eabc3c3084782b118cd722a71fe84ebc05ab50ca5fe8abacc2626b81d370",
+    "parts/LuDou.stl": "7055ff71b17f4f9329588ae48ff969983915be9a701bde6c4b0d59cc56c0f3ed",
+    "parts/SanDouA.stl": "73c27c38fdbcd0a396c88d71d7f4f3f6fed02c492fe51f53596ca944a6e91866",
+    "parts/SanDouB.stl": "a8ac1af7cae8dffa6054bb765794eb0fd26daf8a554d6ffe34df3202b313e43a",
+    "parts/SpacerA.stl": "db67e5c5a7e6d79e3428e38a85ab9d56d5e0133647c534baaa78cb32c332ec9a",
+    "parts/SpacerB.stl": "b627e4b8c78045387b69576e4fc7c3c1798917590ac8b31e33b3588264e1b915",
+    "parts/WallFang.stl": "4ab089e5bc407bd7f8514f237bbacc8c21f35c4b08874a8cef335d0995b02b96",
+    "parts/WallGong.stl": "cac4ecde21d670381e2cb8d22391180c7b8ce8c84c93354ac7083f67761b3143",
+    "views.png": "d7e62efc33a985ff690017ccbe5f83370b78575b9d97e5c7db63bc38c8327baf"
+  },
   "note": "Must still check material, build orientation, wall strength, global assembly order and physical fit."
 }

@@ -59,7 +59,7 @@ def build(ident):
  for p,h in reg['source_files'].items():assert sha(ROOT/p)==h,('source changed; re-register interfaces',p)
  cfg=json.loads((ROOT/'data/assemblies'/f'{ident}.json').read_text())
  from object_roles import assert_current_eligibility
- assert_current_eligibility(cfg,reg)
+ assert_current_eligibility(cfg,reg,ROOT)
  source=App.openDocument(str(ROOT/'assemblies'/ident/f'{ident}.FCStd'));source.recompute()
  folder=ROOT/'production'/ident;folder.mkdir(parents=True,exist_ok=True);doc=App.newDocument('Production_'+ident.replace('-','_'));doc.Label=ident+' 打印配合试样';doc.saveAs(str(folder/f'.{ident}-staging.FCStd'))
  p=doc.addObject('App::FeaturePython','PrintProfile');p.Label='打印参数 · 最终毫米总间隙'

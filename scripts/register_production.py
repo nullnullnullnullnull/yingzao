@@ -69,7 +69,7 @@ def scan_contacts(items,shapes,parts):
 def register(ident):
  cfg=json.loads((ROOT/'data/assemblies'/f'{ident}.json').read_text());cat=json.loads((ROOT/'web/generated/catalog.json').read_text());parts={p['id']:p for p in cat['parts']}
  from object_roles import split_instances
- included,excluded=split_instances(cfg['instances'])
+ included,excluded=split_instances(cfg['instances'],ROOT)
  path=ROOT/'assemblies'/ident/f'{ident}.FCStd';doc=App.openDocument(str(path));doc.recompute();items={i['id']:i for i in included};shapes={k:doc.getObject(k).Shape for k in items};faces={k:face_cache(s) for k,s in shapes.items()}
  records=scan_contacts(items,shapes,parts)
  source_files={str(path.relative_to(ROOT)):sha(path)}
