@@ -59,18 +59,18 @@
     "继承枓欹凹、包耳及栱卷杀待考证项；未打印或承载验证。"
   ],
   "layers": [
-    "构造层0",
-    "构造层1",
-    "构造层2",
-    "构造层3",
-    "构造层4",
-    "构造层5",
-    "构造层6",
-    "构造层7",
-    "构造层8",
-    "构造层9",
-    "构造层10",
-    "构造层11"
+    "底部栌枓",
+    "底层华栱与泥道栱",
+    "初跳枓与穿联件",
+    "第一重栱与承昂材",
+    "第一重栱上承件",
+    "第二重栱与昂身",
+    "第二重栱上承件",
+    "第三重栱与上承材",
+    "第三重栱上承件",
+    "第四重栱与上承材",
+    "第四重栱上承件",
+    "顶层衬方与展示枋"
   ],
   "instances": [
     {
@@ -111,7 +111,7 @@
       "rotation_z": 90,
       "layer": 1,
       "role": "泥道栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -125,7 +125,7 @@
       "rotation_z": 90,
       "layer": 2,
       "role": "慢栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -419,7 +419,7 @@
       "rotation_z": 90,
       "layer": 3,
       "role": "瓜子栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -433,7 +433,7 @@
       "rotation_z": 90,
       "layer": 4,
       "role": "慢栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -559,7 +559,7 @@
       "rotation_z": 90,
       "layer": 5,
       "role": "瓜子栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -573,7 +573,7 @@
       "rotation_z": 90,
       "layer": 6,
       "role": "慢栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -699,7 +699,7 @@
       "rotation_z": 90,
       "layer": 7,
       "role": "瓜子栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -713,7 +713,7 @@
       "rotation_z": 90,
       "layer": 8,
       "role": "慢栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -839,7 +839,7 @@
       "rotation_z": 90,
       "layer": 9,
       "role": "令栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -951,7 +951,7 @@
       "rotation_z": 90,
       "layer": 3,
       "role": "瓜子栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -965,7 +965,7 @@
       "rotation_z": 90,
       "layer": 4,
       "role": "慢栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -1091,7 +1091,7 @@
       "rotation_z": 90,
       "layer": 5,
       "role": "瓜子栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -1105,7 +1105,7 @@
       "rotation_z": 90,
       "layer": 6,
       "role": "慢栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -1231,7 +1231,7 @@
       "rotation_z": 90,
       "layer": 7,
       "role": "令栱",
-      "priority": 30,
+      "priority": 15,
       "context": false,
       "machined": true
     },
@@ -1333,5 +1333,10 @@
       "context": false,
       "machined": true
     }
+  ],
+  "relief_targets": [
+    "ChenFang",
+    "InnerShua",
+    "OuterShua"
   ]
 }
