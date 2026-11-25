@@ -53,6 +53,8 @@
 
 ## 新增证据记录模板
 
+新增装配研究来源 SRC-006、SRC-007 及 EV-009 至 EV-011，详见 [斗口跳选型与原文核验](assemblies/doukou-tiao-research.md)。其中 SRC-007 的卷十七清单已对照扫描第21页核验。
+
 ```text
 证据 ID：
 来源 ID / 作者 / 书名 / 版本：
