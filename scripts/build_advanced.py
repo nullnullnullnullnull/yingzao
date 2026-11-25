@@ -125,6 +125,8 @@ def main():
     if args.only:
         assert set(args.only)<={s['id'] for s in specs}, 'Unknown IDs'
         specs=[s for s in specs if s['id'] in args.only]
+    from parameter_rules import validate_parameters
+    for s in specs:validate_parameters(s)
     for s in specs:
         ident=s['id'];doc=App.newDocument(ident.replace('-','_'));doc.Label=f"{ident} {s['name']} [{s['status']}]"
         p=doc.addObject('App::FeaturePython','Params')

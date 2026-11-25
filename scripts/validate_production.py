@@ -34,6 +34,8 @@ def open_saved(path,reg):
  return d,{i['id']:d.getObject(i['id']) for i in reg['instances']}
 
 def inspect_case(d,objects,reg,gap,factor):
+ from parameter_rules import production_parameters
+ production_parameters(gap,factor)
  p=d.PrintProfile;p.OutputScaleFactor=factor;p.FitClearanceMm=gap;p.ExplodeStepMm=0;d.recompute()
  errors=[(o.Name,o.State) for o in d.Objects if 'Error' in o.State or 'Invalid' in o.State];assert not errors,errors
  shapes={k:o.Shape for k,o in objects.items()};nominal={k:d.getObject('Nominal_'+k).Shape for k in shapes};measured=[];extra=[]

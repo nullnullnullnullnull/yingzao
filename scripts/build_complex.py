@@ -48,7 +48,10 @@ def template_card(s):
 
 def build_templates():
     reports=[]
-    for s in json.loads(REGISTRY.read_text()):
+    from parameter_rules import validate_parameters
+    specs=json.loads(REGISTRY.read_text())
+    for s in specs:validate_parameters(s)
+    for s in specs:
         if s.get('shared_template'):
             from shared_templates import rebuild_variant
             reports.append(rebuild_variant(s['id']));continue

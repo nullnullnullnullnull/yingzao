@@ -13,6 +13,8 @@ def records(root):
  return result
 
 def validate_spec(spec,root):
+ from parameter_rules import validate_parameters
+ validate_parameters(spec)
  for key in ['id','name','asset_class','parameters','evidence','source_pages','assumptions']:
   if key not in spec:raise WorkflowError(f'{spec.get("id")}: missing {key}')
  mapping=json.loads((Path(root)/'data/shared-templates.json').read_text())['variants'];expected=mapping.get(spec['id']);shared=spec.get('shared_template')

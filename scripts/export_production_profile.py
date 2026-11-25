@@ -16,7 +16,9 @@ def main():
  p=argparse.ArgumentParser();p.add_argument('--assembly',required=True);p.add_argument('--profile',default='gap020');p.add_argument('--gap',type=float);p.add_argument('--scale',type=float);p.add_argument('--name');a=p.parse_args()
  assert re.fullmatch(r'ASM-00[1-9]',a.assembly),'unknown assembly'
  profiles=json.loads((ROOT/'data/production/profiles.json').read_text())['profiles'];preset=next((p for p in profiles if p['id']==a.profile),None);assert preset,'Unknown profile; add it to data/production/profiles.json first'
- gap=a.gap if a.gap is not None else preset['FitClearanceMm'];factor=a.scale if a.scale is not None else preset['OutputScaleFactor'];assert 0<=gap<=1 and .1<=factor<=10,'gap must be 0..1mm and scale .1..10; only documented points have passed numerical checks'
+ gap=a.gap if a.gap is not None else preset['FitClearanceMm'];factor=a.scale if a.scale is not None else preset['OutputScaleFactor']
+ from parameter_rules import production_parameters
+ production_parameters(gap,factor,preset.get('BlindDepthAllowanceMm',0))
  assert preset.get('BlindDepthAllowanceMm',0)==0,'No blind interface registered for these assemblies; use PIN coupon or explicitly register the joint first'
  name=a.name or a.profile+'-custom';assert name not in ['gap020','research'],'reserved catalogue identifier; choose a custom name';assert re.fullmatch('[A-Za-z0-9_-]{1,50}',name),'output name must be a short ASCII identifier'
  assert_research_unchanged();reg=json.loads((ROOT/'data/production/interfaces'/f'{a.assembly}.json').read_text())
