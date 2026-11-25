@@ -1,6 +1,6 @@
 # 营造 · 构件与斗拱图录
 
-本地静态网页，浏览项目现有的全部42个独立模型和5个研究装配（含1个局部节点）。无需安装 npm 依赖，Three.js 已以固定版本保存在 `vendor/`，附 MIT 许可证；运行时不请求外部 CDN。
+本地静态网页，浏览项目现有的全部95个独立模型和9个研究装配（含1个局部节点）。无需安装 npm 依赖，Three.js 已以固定版本保存在 `vendor/`，附 MIT 许可证；运行时不请求外部 CDN。
 
 ## 启动
 
@@ -56,3 +56,10 @@ npm --prefix web run check
 上昂节点新增检查：来源和BOM层名从设计配置读取，STEP实体数随实例数显示，专用件颜色由资产类别决定。ASM-002实际网页ZIP已经解压到临时目录，在FreeCAD独立重开并核对5种依赖与接触；命令为 `scripts/validate_upper_node.py --bundle web/generated/files/ASM-002-FreeCAD.zip`。网页详情见 `reports/ASM-002-web-validation.json`。
 
 复杂铺作新增ASM-003/004/005（54/68/90实例），支持逐层、隐藏和关联；设计卡并排比较。单件库的新增模型明确为未加工模板，设计下载中的“加工后逐件STL”才对应实际装配切口。源件包保留全部CAD依赖，装配中保留原生加工树。三组实际ZIP均已在独立目录重开验证。
+
+
+## 四处实物古建研究案例
+
+ASM-006镇国寺33实例、ASM-007独乐寺山门23实例、ASM-008保国寺33实例、ASM-009佛光寺33实例，共122实例。新增53个专用模板，均为实物毫米参数和独立缩尺。网页在主面板提示轴位及隐藏榫卯待核，在“依据”展示A/B/C/D逐项尺寸表，明确建模BOM不是已核历史清单。
+
+所有案例支持分层、隐藏、高亮、关联、源件与加工后STL下载。FreeCAD包附逐案参数、资料出处及边界说明，需保留目录结构。再生顺序：prepare_historic.py → build_historic.py --parts → build_historic.py → validate_historic.py → export_web.py；以上脚本位于scripts目录，建模与验证使用FreeCAD内置Python。

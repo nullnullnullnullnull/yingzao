@@ -1,0 +1,635 @@
+{
+  "native_assembly": true,
+  "source_inventory_matches": false,
+  "inventory_status": "model BOM only; no historical inventory certification",
+  "reopened_cases": [
+    {
+      "output_scale": 0.05,
+      "instance_count": 23,
+      "positive_volume_interferences": [],
+      "positive_area_contacts": [
+        {
+          "a": "LuDou",
+          "b": "Hua1",
+          "area_mm2": 431.0
+        },
+        {
+          "a": "Hua1",
+          "b": "Mud",
+          "area_mm2": 174.25
+        },
+        {
+          "a": "Hua1",
+          "b": "D1I",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "Hua1",
+          "b": "D1O",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "Mud",
+          "b": "Hua2",
+          "area_mm2": 72.25
+        },
+        {
+          "a": "Mud",
+          "b": "DMudN1",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "Mud",
+          "b": "DMud1",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "D1I",
+          "b": "Hua2",
+          "area_mm2": 151.99999999999997
+        },
+        {
+          "a": "D1O",
+          "b": "Hua2",
+          "area_mm2": 151.99999999999997
+        },
+        {
+          "a": "Hua2",
+          "b": "Slow",
+          "area_mm2": 174.25
+        },
+        {
+          "a": "Hua2",
+          "b": "D2I",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "Hua2",
+          "b": "D2O",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "Slow",
+          "b": "DMudN1",
+          "area_mm2": 151.99999999999997
+        },
+        {
+          "a": "Slow",
+          "b": "DSlowN1",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "Slow",
+          "b": "DMud1",
+          "area_mm2": 151.99999999999997
+        },
+        {
+          "a": "Slow",
+          "b": "DSlow1",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "DSlowN1",
+          "b": "RootFang",
+          "area_mm2": 121.1875
+        },
+        {
+          "a": "DSlow1",
+          "b": "RootFang",
+          "area_mm2": 121.1875
+        },
+        {
+          "a": "RootFang",
+          "b": "Shua",
+          "area_mm2": 174.25
+        },
+        {
+          "a": "D2I",
+          "b": "Cross2I",
+          "area_mm2": 137.5
+        },
+        {
+          "a": "D2O",
+          "b": "Cross2O",
+          "area_mm2": 137.5
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN1N1",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN11",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "Cross2I",
+          "b": "Shua",
+          "area_mm2": 123.24999999999997
+        },
+        {
+          "a": "DCrossN1N1",
+          "b": "BearingI",
+          "area_mm2": 73.23749999999998
+        },
+        {
+          "a": "DCrossN11",
+          "b": "BearingI",
+          "area_mm2": 73.23750000000004
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross1N1",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross11",
+          "area_mm2": 82.875
+        },
+        {
+          "a": "Cross2O",
+          "b": "Shua",
+          "area_mm2": 123.25000000000006
+        },
+        {
+          "a": "DCross1N1",
+          "b": "BearingO",
+          "area_mm2": 73.23750000000001
+        },
+        {
+          "a": "DCross11",
+          "b": "BearingO",
+          "area_mm2": 73.23750000000004
+        },
+        {
+          "a": "Shua",
+          "b": "BearingI",
+          "area_mm2": 72.24999999999999
+        },
+        {
+          "a": "Shua",
+          "b": "BearingO",
+          "area_mm2": 72.25
+        }
+      ],
+      "all_connected_to_base": true,
+      "disconnected_instances": [],
+      "bbox_mm": [
+        101.0000002,
+        91.2500002,
+        69.5000001
+      ],
+      "volume_mm3": 73484.33825000004,
+      "retained_stock_fractions": {
+        "LuDou": 1.0,
+        "Hua1": 0.8456709568627627,
+        "Mud": 1.0,
+        "D1I": 1.0,
+        "D1O": 1.0,
+        "Hua2": 0.9135613364942764,
+        "Slow": 1.0,
+        "DMudN1": 1.0,
+        "DSlowN1": 1.0,
+        "DMud1": 1.0,
+        "DSlow1": 1.0,
+        "RootFang": 1.0,
+        "D2I": 1.0,
+        "D2O": 1.0,
+        "Cross2I": 1.0,
+        "DCrossN1N1": 1.0,
+        "DCrossN11": 1.0,
+        "Cross2O": 1.0,
+        "DCross1N1": 1.0,
+        "DCross11": 1.0,
+        "Shua": 0.8664921465968587,
+        "BearingI": 1.0,
+        "BearingO": 1.0
+      }
+    },
+    {
+      "output_scale": 0.1,
+      "instance_count": 23,
+      "positive_volume_interferences": [],
+      "positive_area_contacts": [
+        {
+          "a": "LuDou",
+          "b": "Hua1",
+          "area_mm2": 1724.0
+        },
+        {
+          "a": "Hua1",
+          "b": "Mud",
+          "area_mm2": 696.9999999999999
+        },
+        {
+          "a": "Hua1",
+          "b": "D1I",
+          "area_mm2": 331.5
+        },
+        {
+          "a": "Hua1",
+          "b": "D1O",
+          "area_mm2": 331.5
+        },
+        {
+          "a": "Mud",
+          "b": "Hua2",
+          "area_mm2": 289.0
+        },
+        {
+          "a": "Mud",
+          "b": "DMudN1",
+          "area_mm2": 331.5
+        },
+        {
+          "a": "Mud",
+          "b": "DMud1",
+          "area_mm2": 331.49999999999994
+        },
+        {
+          "a": "D1I",
+          "b": "Hua2",
+          "area_mm2": 608.0
+        },
+        {
+          "a": "D1O",
+          "b": "Hua2",
+          "area_mm2": 608.0
+        },
+        {
+          "a": "Hua2",
+          "b": "Slow",
+          "area_mm2": 697.0
+        },
+        {
+          "a": "Hua2",
+          "b": "D2I",
+          "area_mm2": 331.5
+        },
+        {
+          "a": "Hua2",
+          "b": "D2O",
+          "area_mm2": 331.5
+        },
+        {
+          "a": "Slow",
+          "b": "DMudN1",
+          "area_mm2": 608.0
+        },
+        {
+          "a": "Slow",
+          "b": "DSlowN1",
+          "area_mm2": 331.5
+        },
+        {
+          "a": "Slow",
+          "b": "DMud1",
+          "area_mm2": 607.9999999999999
+        },
+        {
+          "a": "Slow",
+          "b": "DSlow1",
+          "area_mm2": 331.49999999999994
+        },
+        {
+          "a": "DSlowN1",
+          "b": "RootFang",
+          "area_mm2": 484.75
+        },
+        {
+          "a": "DSlow1",
+          "b": "RootFang",
+          "area_mm2": 484.74999999999994
+        },
+        {
+          "a": "RootFang",
+          "b": "Shua",
+          "area_mm2": 697.0
+        },
+        {
+          "a": "D2I",
+          "b": "Cross2I",
+          "area_mm2": 550.0
+        },
+        {
+          "a": "D2O",
+          "b": "Cross2O",
+          "area_mm2": 550.0
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN1N1",
+          "area_mm2": 331.5
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN11",
+          "area_mm2": 331.49999999999994
+        },
+        {
+          "a": "Cross2I",
+          "b": "Shua",
+          "area_mm2": 492.9999999999999
+        },
+        {
+          "a": "DCrossN1N1",
+          "b": "BearingI",
+          "area_mm2": 292.95000000000005
+        },
+        {
+          "a": "DCrossN11",
+          "b": "BearingI",
+          "area_mm2": 292.95000000000005
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross1N1",
+          "area_mm2": 331.5
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross11",
+          "area_mm2": 331.49999999999994
+        },
+        {
+          "a": "Cross2O",
+          "b": "Shua",
+          "area_mm2": 493.0000000000002
+        },
+        {
+          "a": "DCross1N1",
+          "b": "BearingO",
+          "area_mm2": 292.95000000000005
+        },
+        {
+          "a": "DCross11",
+          "b": "BearingO",
+          "area_mm2": 292.95000000000005
+        },
+        {
+          "a": "Shua",
+          "b": "BearingI",
+          "area_mm2": 288.99999999999994
+        },
+        {
+          "a": "Shua",
+          "b": "BearingO",
+          "area_mm2": 289.0
+        }
+      ],
+      "all_connected_to_base": true,
+      "disconnected_instances": [],
+      "bbox_mm": [
+        202.0000002,
+        182.5000002,
+        139.0000001
+      ],
+      "volume_mm3": 587874.7060000004,
+      "retained_stock_fractions": {
+        "LuDou": 1.0,
+        "Hua1": 0.8456709568627631,
+        "Mud": 1.0,
+        "D1I": 1.0000000000000002,
+        "D1O": 1.0000000000000002,
+        "Hua2": 0.9135613364942764,
+        "Slow": 1.0,
+        "DMudN1": 1.0,
+        "DSlowN1": 1.0000000000000002,
+        "DMud1": 1.0,
+        "DSlow1": 1.0000000000000002,
+        "RootFang": 1.0,
+        "D2I": 1.0000000000000002,
+        "D2O": 1.0000000000000002,
+        "Cross2I": 0.9999999999999998,
+        "DCrossN1N1": 1.0,
+        "DCrossN11": 1.0,
+        "Cross2O": 0.9999999999999998,
+        "DCross1N1": 1.0,
+        "DCross11": 0.9999999999999998,
+        "Shua": 0.8664921465968587,
+        "BearingI": 1.0,
+        "BearingO": 1.0
+      }
+    }
+  ],
+  "bbox_mm_at_default_scale": [
+    101.0000002,
+    91.2500002,
+    69.5000001
+  ],
+  "step_valid_solids": 23,
+  "step_volume_matches_source": true,
+  "all_instance_stls_closed": true,
+  "relative_links_portable": true,
+  "explosion_preserves_machined_geometry": true,
+  "exploded_file_reopens_and_can_reassemble": true,
+  "moved_copy_case": {
+    "output_scale": 0.05,
+    "instance_count": 23,
+    "positive_volume_interferences": [],
+    "positive_area_contacts": [
+      {
+        "a": "LuDou",
+        "b": "Hua1",
+        "area_mm2": 431.0
+      },
+      {
+        "a": "Hua1",
+        "b": "Mud",
+        "area_mm2": 174.25
+      },
+      {
+        "a": "Hua1",
+        "b": "D1I",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "Hua1",
+        "b": "D1O",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "Mud",
+        "b": "Hua2",
+        "area_mm2": 72.25
+      },
+      {
+        "a": "Mud",
+        "b": "DMudN1",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "Mud",
+        "b": "DMud1",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "D1I",
+        "b": "Hua2",
+        "area_mm2": 151.99999999999997
+      },
+      {
+        "a": "D1O",
+        "b": "Hua2",
+        "area_mm2": 151.99999999999997
+      },
+      {
+        "a": "Hua2",
+        "b": "Slow",
+        "area_mm2": 174.25
+      },
+      {
+        "a": "Hua2",
+        "b": "D2I",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "Hua2",
+        "b": "D2O",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "Slow",
+        "b": "DMudN1",
+        "area_mm2": 151.99999999999997
+      },
+      {
+        "a": "Slow",
+        "b": "DSlowN1",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "Slow",
+        "b": "DMud1",
+        "area_mm2": 151.99999999999997
+      },
+      {
+        "a": "Slow",
+        "b": "DSlow1",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "DSlowN1",
+        "b": "RootFang",
+        "area_mm2": 121.1875
+      },
+      {
+        "a": "DSlow1",
+        "b": "RootFang",
+        "area_mm2": 121.1875
+      },
+      {
+        "a": "RootFang",
+        "b": "Shua",
+        "area_mm2": 174.25
+      },
+      {
+        "a": "D2I",
+        "b": "Cross2I",
+        "area_mm2": 137.5
+      },
+      {
+        "a": "D2O",
+        "b": "Cross2O",
+        "area_mm2": 137.5
+      },
+      {
+        "a": "Cross2I",
+        "b": "DCrossN1N1",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "Cross2I",
+        "b": "DCrossN11",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "Cross2I",
+        "b": "Shua",
+        "area_mm2": 123.24999999999997
+      },
+      {
+        "a": "DCrossN1N1",
+        "b": "BearingI",
+        "area_mm2": 73.23749999999998
+      },
+      {
+        "a": "DCrossN11",
+        "b": "BearingI",
+        "area_mm2": 73.23750000000004
+      },
+      {
+        "a": "Cross2O",
+        "b": "DCross1N1",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "Cross2O",
+        "b": "DCross11",
+        "area_mm2": 82.875
+      },
+      {
+        "a": "Cross2O",
+        "b": "Shua",
+        "area_mm2": 123.25000000000006
+      },
+      {
+        "a": "DCross1N1",
+        "b": "BearingO",
+        "area_mm2": 73.23750000000001
+      },
+      {
+        "a": "DCross11",
+        "b": "BearingO",
+        "area_mm2": 73.23750000000004
+      },
+      {
+        "a": "Shua",
+        "b": "BearingI",
+        "area_mm2": 72.24999999999999
+      },
+      {
+        "a": "Shua",
+        "b": "BearingO",
+        "area_mm2": 72.25
+      }
+    ],
+    "all_connected_to_base": true,
+    "disconnected_instances": [],
+    "bbox_mm": [
+      101.0000002,
+      91.2500002,
+      69.5000001
+    ],
+    "volume_mm3": 73484.33825000004,
+    "retained_stock_fractions": {
+      "LuDou": 1.0,
+      "Hua1": 0.8456709568627627,
+      "Mud": 1.0,
+      "D1I": 1.0,
+      "D1O": 1.0,
+      "Hua2": 0.9135613364942764,
+      "Slow": 1.0,
+      "DMudN1": 1.0,
+      "DSlowN1": 1.0,
+      "DMud1": 1.0,
+      "DSlow1": 1.0,
+      "RootFang": 1.0,
+      "D2I": 1.0,
+      "D2O": 1.0,
+      "Cross2I": 1.0,
+      "DCrossN1N1": 1.0,
+      "DCrossN11": 1.0,
+      "Cross2O": 1.0,
+      "DCross1N1": 1.0,
+      "DCross11": 1.0,
+      "Shua": 0.8664921465968587,
+      "BearingI": 1.0,
+      "BearingO": 1.0
+    }
+  },
+  "printed": false,
+  "historical_fidelity": "Unverified research reconstruction; mixed A/B/C/D evidence; unknown axis and concealed joinery"
+}

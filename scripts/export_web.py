@@ -91,7 +91,10 @@ def main():
     common+=json.loads((ROOT/"data/advanced-components.json").read_text())
     complex_parts=json.loads((ROOT/"data/complex-components.json").read_text())
     common+=complex_parts
-    template_ids={s["id"] for s in complex_parts}
+    historic_parts=json.loads((ROOT/'data/historic-components.json').read_text())
+    common+=historic_parts
+    historic_ids={s["id"] for s in historic_parts}
+    template_ids={s["id"] for s in complex_parts+historic_parts}
     common_by_id={s["id"]:s for s in common}
     assembly_configs=[json.loads(p.read_text()) for p in sorted((ROOT/"data/assemblies").glob('*.json'))]
     special={k:v for a in assembly_configs for k,v in a['special_components'].items()}
@@ -105,7 +108,7 @@ def main():
         kind="special" if is_special else source["kind"]
         params=[]
         for key in p.PropertiesList:
-            if key=="MmPerFen" or key.endswith("Fen") or key=="RollCount" or key in source.get("parameters",{}):
+            if (key in source.get("parameters",{}) if ident in historic_ids else key=="MmPerFen" or key.endswith("Fen") or key=="RollCount" or key in source.get("parameters",{})):
                 meta=source.get("parameters",{}).get(key,{})
                 if not isinstance(meta,dict):meta={}
                 params.append({"key":key,"label":meta.get("label",LABELS.get(key,key)),"value":getattr(p,key),
@@ -155,6 +158,12 @@ def main():
             for entry in bom:
                 zip_entry(archive,entry['source'],(ROOT/entry['source']).read_bytes())
                 note=ROOT/"models"/entry['part']/"README.md";zip_entry(archive,note.relative_to(ROOT).as_posix(),note.read_bytes())
+            if cfg.get('coordinate_unit')=='mm' and cfg.get('research_doc'):
+                note=ROOT/'docs'/cfg['research_doc'];zip_entry(archive,note.relative_to(ROOT).as_posix(),note.read_bytes())
+                zip_entry(archive,'data/cases/sources.json',(ROOT/'data/cases/sources.json').read_bytes())
+                case=next(c for c in json.loads((ROOT/'data/cases/index.json').read_text()) if c['id']==ident)
+                for relative in ['data/cases/'+case['key']+'.json','docs/cases/round-one.md','docs/cases/review.md']:
+                    zip_entry(archive,relative,(ROOT/relative).read_bytes())
             zip_entry(archive,'打开说明.txt','解压整个压缩包，保留目录结构。在 FreeCAD 中打开 assemblies/'+ident+'/'+ident+'.FCStd。\n本包为研究模型，未打印验证。\n')
         extra_downloads={}
         if (folder/'machining.json').exists():
@@ -169,10 +178,11 @@ def main():
         copy_asset(ROOT/'reports'/f'{ident}-independent-validation.json')
         evidence=cfg.get('evidence','EV-009 / EV-010 / EV-011')
         if isinstance(evidence,list):evidence=' / '.join(evidence)
-        assemblies.append({"id":ident,"name":cfg['name'],"version":cfg['version'],"status":cfg.get("display_status","局部研究装配" if ident=="ASM-002" else "研究装配"), "scale":cfg['mm_per_fen'],
+        case_data=next((c for c in json.loads((ROOT/'data/cases/index.json').read_text()) if c['id']==ident),None)
+        assemblies.append({"id":ident,"name":cfg['name'],"version":cfg['version'],"status":cfg.get("display_status","局部研究装配" if ident=="ASM-002" else "研究装配"), "scale":cfg['mm_per_fen'],"physicalUnit":cfg.get("coordinate_unit","材分"),"caseEvidence":case_data["evidence"] if case_data else None,"researchDoc":copy_asset(ROOT/"docs"/cfg["research_doc"]) if cfg.get("coordinate_unit")=="mm" and cfg.get("research_doc") else None,
                            "layers":cfg.get("layers",["底部栌枓","交叠栱身","暗栔样段","上层枓","上承方材"]),
                            "sourceReferences":cfg.get("source_references",[{"title":"《营造法式》卷十七","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"}]),
-                           "bounds":report['bbox_mm_at_2_mm_per_fen'],"instances":instances,"bom":bom,
+                           "bounds":report.get('bbox_mm_at_default_scale',report.get('bbox_mm_at_2_mm_per_fen')),"instances":instances,"bom":bom,
                            "thumbnail":"generated/"+thumb.as_posix(),"preview":copy_asset(ROOT/'previews'/ident/'assembled.png'),
                            "explodedPreview":copy_asset(ROOT/'previews'/ident/'exploded.png'),
                            "evidence":evidence,"sourcePages":cfg.get("source_pages","卷十七·十八，斗口跳构件清单；卷四·栱与枓"),
@@ -183,13 +193,15 @@ def main():
                                          "portable":report['relative_links_portable'],"printed":False},
                            "notes":copy_asset(folder/'README.md')})
     docs=[]
-    for filename,title in [('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究'),('assemblies/upper-ang-node.md','上昂—靴楔具体节点'),('assemblies/complex-dougong.md','五六七铺作清单与加工研究')]:
+    for filename,title in [('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究'),('assemblies/upper-ang-node.md','上昂—靴楔具体节点'),('assemblies/complex-dougong.md','五六七铺作清单与加工研究'),('cases/round-one.md','四处实物古建第一轮'),('cases/review.md','四案例集中核实清单'),('cases/ZG.md','镇国寺尺寸与待核项'),('cases/DL.md','独乐寺尺寸与待核项'),('cases/BG.md','保国寺尺寸与待核项'),('cases/FG.md','佛光寺尺寸与待核项')]:
         docs.append({'title':title,'url':copy_asset(ROOT/'docs'/filename)})
     sources=[{"title":"《营造法式》卷四","url":"https://zh.wikisource.org/wiki/營造法式/第四卷"},
              {"title":"《营造法式》卷十七","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"}]
     sources+=json.loads((ROOT/"data/advanced-sources.json").read_text())
+    sources+=json.loads((ROOT/"data/cases/sources.json").read_text())
     copy_asset(ROOT/"reports/advanced-independent-validation.json")
     copy_asset(ROOT/"reports/complex-templates-validation.json")
+    copy_asset(ROOT/"reports/historic-templates-validation.json")
     scans=[{'name':path.stem,'url':copy_asset(path)} for path in sorted((ROOT/'references/scan-pages').glob('*.png'))]
     dump(DEST/'catalog.json',{'schemaVersion':1,'parts':parts,'assemblies':assemblies,'docs':docs,'sources':sources,'scans':scans,'geometrySource':'FreeCAD '+'.'.join(App.Version()[:3])})
     for name in list(App.listDocuments()):App.closeDocument(name)

@@ -1,0 +1,175 @@
+[
+  {
+    "part": "ZG-ROOT",
+    "quantity": 1,
+    "source": "models/ZG-ROOT/ZG-ROOT.FCStd",
+    "sha256": "3b5ff8bb9ffac6840bfb307869e499c2dc07eacd6cf715985b33c0e7a028c0b6",
+    "instances": [
+      "LuDou"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-HUA1",
+    "quantity": 1,
+    "source": "models/ZG-HUA1/ZG-HUA1.FCStd",
+    "sha256": "b91556a0c41ae8fd66ae6e1247a8ce38cbeaec2c076818ffca8af026eb4fa04b",
+    "instances": [
+      "Hua1"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-MUD",
+    "quantity": 1,
+    "source": "models/ZG-MUD/ZG-MUD.FCStd",
+    "sha256": "0ebe14139449ecfdf91c01278b804f66f9b9bfe65b5edd0bf1d127ddcd264ad2",
+    "instances": [
+      "Mud"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-SMALL",
+    "quantity": 16,
+    "source": "models/ZG-SMALL/ZG-SMALL.FCStd",
+    "sha256": "509bf5920db866b2c0e7eddde007a5fcbd086fc8a02a21be2b9a40a4b09fe4bd",
+    "instances": [
+      "D1I",
+      "D1O",
+      "DMudN1",
+      "DSlowN1",
+      "DMud1",
+      "DSlow1",
+      "D2I",
+      "D2O",
+      "DCrossN1N1",
+      "DCrossN11",
+      "DCross1N1",
+      "DCross11",
+      "DAng1",
+      "DAng2",
+      "DOuterN1",
+      "DOuter1"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-HUA2",
+    "quantity": 1,
+    "source": "models/ZG-HUA2/ZG-HUA2.FCStd",
+    "sha256": "3b133cddb24d97b1c61f2d091ae7e34bfcd2b1ff76ba2655fa2ba1d375f884fa",
+    "instances": [
+      "Hua2"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-SLOW",
+    "quantity": 1,
+    "source": "models/ZG-SLOW/ZG-SLOW.FCStd",
+    "sha256": "d09e547bf5fa33e674364912050d829f12d0ab43db98877f70eaa47b0259dece",
+    "instances": [
+      "Slow"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-FANG",
+    "quantity": 1,
+    "source": "models/ZG-FANG/ZG-FANG.FCStd",
+    "sha256": "c38218705d4ebda5d4370a148db85a052d239d43dc99b16f0aa758c2019158b5",
+    "instances": [
+      "RootFang"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-LING",
+    "quantity": 3,
+    "source": "models/ZG-LING/ZG-LING.FCStd",
+    "sha256": "d50e69bfb28694afbfe06a2d50ac04ea538e9d38285061aab8468286cb3223e2",
+    "instances": [
+      "Cross2I",
+      "Cross2O",
+      "OuterLing"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-HUAHEAD",
+    "quantity": 1,
+    "source": "models/ZG-HUAHEAD/ZG-HUAHEAD.FCStd",
+    "sha256": "04bb6ea7345c427628f14bc99a48d77a3c9ee7b45dbd55e71c89ea99d772a223",
+    "instances": [
+      "HuaHead"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-ANG1",
+    "quantity": 1,
+    "source": "models/ZG-ANG1/ZG-ANG1.FCStd",
+    "sha256": "f5c8e20669e0367f989499d24ea03786c7ad0b5cef080b9eae25a8fefb90a78b",
+    "instances": [
+      "Ang1"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-ANG2",
+    "quantity": 1,
+    "source": "models/ZG-ANG2/ZG-ANG2.FCStd",
+    "sha256": "9c7bb65e2a55f0c08f0f5e60aff49c249eb7d970330800ea6018f4210ad7387f",
+    "instances": [
+      "Ang2"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-SUPPORT",
+    "quantity": 2,
+    "source": "models/ZG-SUPPORT/ZG-SUPPORT.FCStd",
+    "sha256": "0bdc3f21dc803af29c3dc780a78187ad8fb4ebcd02298077625b66fb9fd7b9cf",
+    "instances": [
+      "TailSeat1",
+      "TailSeat2"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-SHUA",
+    "quantity": 1,
+    "source": "models/ZG-SHUA/ZG-SHUA.FCStd",
+    "sha256": "014a46fb27a6525194eefee6b3161b0f5e9fc4680ebf65603ceb58a2fe5a4788",
+    "instances": [
+      "Shua"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ZG-TI",
+    "quantity": 2,
+    "source": "models/ZG-TI/ZG-TI.FCStd",
+    "sha256": "85705bd523f172c3728dbc5dd76ca82017580f8e741e30e8a8a219ce94bcbb83",
+    "instances": [
+      "BearingI",
+      "BearingO"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  }
+]

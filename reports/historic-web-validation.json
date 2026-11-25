@@ -1,0 +1,44 @@
+{
+  "parts": 95,
+  "assemblies": 9,
+  "http_resources_ok": 1117,
+  "packages": [
+    {
+      "id": "ASM-006",
+      "matched_instance_stls": 33,
+      "source_payloads_match": true,
+      "review_included": true
+    },
+    {
+      "id": "ASM-007",
+      "matched_instance_stls": 23,
+      "source_payloads_match": true,
+      "review_included": true
+    },
+    {
+      "id": "ASM-008",
+      "matched_instance_stls": 33,
+      "source_payloads_match": true,
+      "review_included": true
+    },
+    {
+      "id": "ASM-009",
+      "matched_instance_stls": 33,
+      "source_payloads_match": true,
+      "review_included": true
+    }
+  ],
+  "node_check": "npm --prefix web run check: 10 tests passed; run separately",
+  "browser_observations": {
+    "four_case_routes": true,
+    "case_status_and_unknown_axis_visible": true,
+    "cad_derived_webgl_canvas": true,
+    "evidence_table_A_B_C_D_visible": true,
+    "explosion_100_and_0": true,
+    "hide_show_base": true,
+    "linked_FG_ANG1_has_mm_and_scale": true,
+    "viewport_390_no_horizontal_overflow": true,
+    "console_errors": []
+  },
+  "printed": false
+}

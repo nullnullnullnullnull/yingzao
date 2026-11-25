@@ -14,7 +14,8 @@ test('native model inventory and all geometry assets stay in sync', async () => 
   const assembly = JSON.parse(await readFile(resolve(root, '../data/assemblies/ASM-001.json'), 'utf8'));
   const advanced = JSON.parse(await readFile(resolve(root, '../data/advanced-components.json'), 'utf8'));
   const complex = JSON.parse(await readFile(resolve(root, '../data/complex-components.json'), 'utf8'));
-  source.push(...advanced, ...complex);
+  const historic = JSON.parse(await readFile(resolve(root, '../data/historic-components.json'), 'utf8'));
+  source.push(...advanced, ...complex, ...historic);
   const ids = [...source.map(part => part.id), ...Object.keys(assembly.special_components)].sort();
   assert.deepEqual(catalog.parts.map(part => part.id).sort(), ids);
   for (const model of [...catalog.parts, ...catalog.assemblies.flatMap(a => a.instances)]) {
@@ -90,8 +91,8 @@ test('advanced models retain their own source, tradition and dimensional units',
   assert.ok(!measured.parameters.some(p => p.key === 'MmPerFen'));
   assert.deepEqual(filterParts(catalog.parts, { tradition: measured.tradition }).map(p => p.id), ['FG-001']);
   assert.equal(filterParts(catalog.parts, { query: '奉国寺', kind: 'accessory' })[0].id, 'FG-001');
-  assert.equal(filterParts(catalog.parts, { kind: 'ang' }).length, 8);
-  assert.equal(filterParts(catalog.parts, { kind: 'accessory' }).length, 15);
+  assert.equal(filterParts(catalog.parts.filter(p => !p.tradition.includes('实物研究')), { kind: 'ang' }).length, 8);
+  assert.equal(filterParts(catalog.parts.filter(p => !p.tradition.includes('实物研究')), { kind: 'accessory' }).length, 15);
   for (const part of catalog.parts) assert.ok(part.sourceReferences.length && part.scaleNote && part.geometryScope);
 });
 
@@ -122,4 +123,29 @@ test('three complex dougong expose machined geometry and printable instance bund
   }
   assert.equal(catalog.parts.find(p => p.id === 'ANG-107A').template,true);
   assert.equal(catalog.parts.find(p => p.id === 'GONG-001').template,false);
+  assert.ok(catalog.parts.find(p => p.id === 'SP-001').parameters.some(p => p.key === 'ThicknessFen' && p.unit === '材分'));
+});
+
+
+test('four historic cases keep millimetres, explicit gaps and unverified inventory', async () => {
+  const specs = JSON.parse(await readFile(resolve(root, '../data/historic-components.json'), 'utf8'));
+  assert.equal(specs.length, 53);
+  for (const spec of specs) {
+    const part = catalog.parts.find(p => p.id === spec.id);
+    assert.equal(part.assetClass, '专用模型');
+    assert.equal(part.template, true);
+    assert.ok(!part.parameters.some(p => p.unit.includes('材分')));
+    assert.equal(part.parameters.find(p => p.key === 'OutputScale').value, .05);
+    assert.ok(part.parameters.some(p => p.description.includes('D')));
+  }
+  for (const [id,count] of [['ASM-006',33],['ASM-007',23],['ASM-008',33],['ASM-009',33]]) {
+    const a = catalog.assemblies.find(a => a.id === id);
+    assert.equal(a.instances.length,count);
+    assert.equal(a.inventoryMatched,false);
+    assert.equal(a.physicalUnit,'mm');
+    assert.ok(a.assumptions.some(t => t.includes('轴位')));
+    assert.ok(a.validation.interferenceFree && a.validation.portable);
+    assert.ok(a.researchDoc);
+    await access(resolve(root,a.researchDoc));
+  }
 });
