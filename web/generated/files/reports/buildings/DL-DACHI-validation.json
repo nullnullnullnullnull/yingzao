@@ -1,0 +1,2269 @@
+{
+  "variant": "DL-DACHI",
+  "member_count": 329,
+  "columns": 12,
+  "native_assembly": true,
+  "self_contained_internal_links": true,
+  "source_sha256": "d3044839ebe886b5723812458ad27f4db9e1fb2d8ed7682cccd2969aa45b10c1",
+  "all_saved_members_valid_closed": true,
+  "all_sketches_fully_constrained": true,
+  "source_scale": 0.02,
+  "half_scale_coordinates_and_volumes": true,
+  "parameter_checks": [
+    {
+      "parameter": "MidBay",
+      "delta_mm": 20,
+      "probe": "COL_X3_Y0",
+      "passed": true
+    },
+    {
+      "parameter": "DepthMid",
+      "delta_mm": 20,
+      "probe": "MAIN_X1",
+      "passed": true
+    },
+    {
+      "parameter": "RoofRise",
+      "delta_mm": 20,
+      "probe": "RIDGE_POST_X1",
+      "passed": true
+    }
+  ],
+  "native_explosion_preserves_shapes": true,
+  "bbox_at_output_scale_mm": [
+    -187.2404,
+    -110.03518523787646,
+    -9.0,
+    187.2404,
+    110.03518523787646,
+    196.48
+  ],
+  "primary_support_candidates": [
+    {
+      "member": "MAIN_X1",
+      "support": "DG_X1_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "candidate_contact": true,
+      "footprint_verified": false
+    },
+    {
+      "member": "MAIN_X1",
+      "support": "DG_X1_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "candidate_contact": true,
+      "footprint_verified": false
+    },
+    {
+      "member": "MAIN_X2",
+      "support": "DG_X2_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "candidate_contact": true,
+      "footprint_verified": false
+    },
+    {
+      "member": "MAIN_X2",
+      "support": "DG_X2_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "candidate_contact": true,
+      "footprint_verified": false
+    }
+  ],
+  "contact_candidates": [
+    {
+      "a": "COL_X0_Y0",
+      "b": "DG_X0_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X0_Y0",
+      "b": "FANG_X0_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X0_Y0",
+      "b": "FANG_Y0_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X0_Y0",
+      "b": "PURLIN_2_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X1_Y0",
+      "b": "DG_X1_Y0",
+      "distance_at_output_scale_mm": 1.4210854715202004e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X1_Y0",
+      "b": "FANG_X0_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X1_Y0",
+      "b": "FANG_X1_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y0",
+      "b": "FANG_X0_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y0",
+      "b": "FANG_X1_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y0",
+      "b": "MAIN_X1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y0",
+      "b": "CORNER_TIE_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y0",
+      "b": "PURLIN_2_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X2_Y0",
+      "b": "DG_X2_Y0",
+      "distance_at_output_scale_mm": 1.4210854715202004e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X2_Y0",
+      "b": "FANG_X1_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X2_Y0",
+      "b": "FANG_X2_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y0",
+      "b": "FANG_X1_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y0",
+      "b": "FANG_X2_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y0",
+      "b": "MAIN_X2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y0",
+      "b": "CORNER_TIE_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y0",
+      "b": "PURLIN_2_-1",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X3_Y0",
+      "b": "DG_X3_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X3_Y0",
+      "b": "FANG_X2_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X3_Y0",
+      "b": "FANG_Y0_X3",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X3_Y0",
+      "b": "PURLIN_2_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X3_Y0",
+      "b": "HIP_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X0_Y1",
+      "b": "DG_X0_Y1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X0_Y1",
+      "b": "FANG_Y0_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X0_Y1",
+      "b": "FANG_Y1_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X0_Y1",
+      "b": "INNER_FANG_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X0_Y1",
+      "b": "FANG_Y0_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X0_Y1",
+      "b": "FANG_Y1_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X0_Y1",
+      "b": "INNER_FANG_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X0_Y1",
+      "b": "DING_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X0_Y1",
+      "b": "END_PURLIN_-1_2",
+      "distance_at_output_scale_mm": 2.220446049250313e-16,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X1_Y1",
+      "b": "DG_X1_Y1",
+      "distance_at_output_scale_mm": 1.4210854715202004e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X1_Y1",
+      "b": "INNER_FANG_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X1_Y1",
+      "b": "INNER_FANG_X1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y1",
+      "b": "INNER_FANG_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y1",
+      "b": "INNER_FANG_X1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y1",
+      "b": "MAIN_X1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y1",
+      "b": "DING_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X2_Y1",
+      "b": "DG_X2_Y1",
+      "distance_at_output_scale_mm": 1.4210854715202004e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X2_Y1",
+      "b": "INNER_FANG_X1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X2_Y1",
+      "b": "INNER_FANG_X2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y1",
+      "b": "INNER_FANG_X1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y1",
+      "b": "INNER_FANG_X2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y1",
+      "b": "MAIN_X2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y1",
+      "b": "DING_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X3_Y1",
+      "b": "DG_X3_Y1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X3_Y1",
+      "b": "FANG_Y0_X3",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X3_Y1",
+      "b": "FANG_Y1_X3",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X3_Y1",
+      "b": "INNER_FANG_X2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X3_Y1",
+      "b": "FANG_Y0_X3",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X3_Y1",
+      "b": "FANG_Y1_X3",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X3_Y1",
+      "b": "INNER_FANG_X2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X3_Y1",
+      "b": "DING_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X3_Y1",
+      "b": "END_PURLIN_1_2",
+      "distance_at_output_scale_mm": 8.881784197001252e-16,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X0_Y2",
+      "b": "DG_X0_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X0_Y2",
+      "b": "FANG_X0_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X0_Y2",
+      "b": "FANG_Y1_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X0_Y2",
+      "b": "PURLIN_2_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X0_Y2",
+      "b": "HIP_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X1_Y2",
+      "b": "DG_X1_Y2",
+      "distance_at_output_scale_mm": 1.4210854715202004e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X1_Y2",
+      "b": "FANG_X0_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X1_Y2",
+      "b": "FANG_X1_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y2",
+      "b": "FANG_X0_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y2",
+      "b": "FANG_X1_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y2",
+      "b": "MAIN_X1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y2",
+      "b": "CORNER_TIE_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X1_Y2",
+      "b": "PURLIN_2_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X2_Y2",
+      "b": "DG_X2_Y2",
+      "distance_at_output_scale_mm": 1.4210854715202004e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X2_Y2",
+      "b": "FANG_X1_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X2_Y2",
+      "b": "FANG_X2_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y2",
+      "b": "FANG_X1_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y2",
+      "b": "FANG_X2_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y2",
+      "b": "MAIN_X2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y2",
+      "b": "CORNER_TIE_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X2_Y2",
+      "b": "PURLIN_2_1",
+      "distance_at_output_scale_mm": 1.4210854715202004e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X3_Y2",
+      "b": "DG_X3_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X3_Y2",
+      "b": "FANG_X2_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "COL_X3_Y2",
+      "b": "FANG_Y1_X3",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_X3_Y2",
+      "b": "PURLIN_2_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X0_Y0",
+      "b": "DG_BETWEEN_X0_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X0_Y0",
+      "b": "FANG_X1_Y0",
+      "distance_at_output_scale_mm": 1.4210854715202004e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X0_Y0",
+      "b": "FANG_Y0_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_X0_Y0",
+      "b": "PURLIN_2_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X1_Y0",
+      "b": "DG_BETWEEN_X1_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X1_Y0",
+      "b": "FANG_X2_Y0",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_X1_Y0",
+      "b": "PURLIN_2_-1",
+      "distance_at_output_scale_mm": 8.215650382226158e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X2_Y0",
+      "b": "DG_BETWEEN_X2_Y0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X2_Y0",
+      "b": "FANG_Y0_X3",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_X2_Y0",
+      "b": "PURLIN_2_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X0_Y2",
+      "b": "DG_BETWEEN_X0_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X0_Y2",
+      "b": "FANG_X1_Y2",
+      "distance_at_output_scale_mm": 1.4210854715202004e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X0_Y2",
+      "b": "FANG_Y1_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_X0_Y2",
+      "b": "PURLIN_2_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X1_Y2",
+      "b": "DG_BETWEEN_X1_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X1_Y2",
+      "b": "FANG_X2_Y2",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_X1_Y2",
+      "b": "PURLIN_2_1",
+      "distance_at_output_scale_mm": 8.215650382226158e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X2_Y2",
+      "b": "DG_BETWEEN_X2_Y2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_X2_Y2",
+      "b": "FANG_Y1_X3",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_X2_Y2",
+      "b": "PURLIN_2_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_Y0_X0",
+      "b": "DG_BETWEEN_Y0_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_Y0_X0",
+      "b": "FANG_Y1_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_Y0_X0",
+      "b": "INNER_FANG_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y0_X0",
+      "b": "DING_-1_0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y0_X0",
+      "b": "CORNER_TIE_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y0_X0",
+      "b": "END_PURLIN_-1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_Y1_X0",
+      "b": "DG_BETWEEN_Y1_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_Y1_X0",
+      "b": "INNER_FANG_X0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y1_X0",
+      "b": "DING_-1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y1_X0",
+      "b": "CORNER_TIE_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y1_X0",
+      "b": "END_PURLIN_-1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_Y0_X3",
+      "b": "DG_BETWEEN_Y0_X3",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_Y0_X3",
+      "b": "FANG_Y1_X3",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_Y0_X3",
+      "b": "INNER_FANG_X2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y0_X3",
+      "b": "DING_1_0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y0_X3",
+      "b": "CORNER_TIE_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y0_X3",
+      "b": "END_PURLIN_1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_Y1_X3",
+      "b": "DG_BETWEEN_Y1_X3",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FANG_Y1_X3",
+      "b": "INNER_FANG_X2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y1_X3",
+      "b": "DING_1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y1_X3",
+      "b": "CORNER_TIE_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DG_BETWEEN_Y1_X3",
+      "b": "END_PURLIN_1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "INNER_FANG_X0",
+      "b": "INNER_FANG_X1",
+      "distance_at_output_scale_mm": 1.4210854715202004e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "INNER_FANG_X1",
+      "b": "INNER_FANG_X2",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "MAIN_X1",
+      "b": "DING_-1_0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "MAIN_X1",
+      "b": "DING_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "MAIN_X1",
+      "b": "DING_-1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "MAIN_X1",
+      "b": "CORNER_TIE_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "MAIN_X1",
+      "b": "CORNER_TIE_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X1",
+      "b": "PING_POST_X1_-1",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X1",
+      "b": "PING_POST_X1_1",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X1",
+      "b": "RIDGE_POST_X1",
+      "distance_at_output_scale_mm": 7.588599744428075e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X1",
+      "b": "FORK_X1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X1",
+      "b": "FORK_X1_1",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X1",
+      "b": "PURLIN_1_-1",
+      "distance_at_output_scale_mm": 2.842170943040401e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X1",
+      "b": "PURLIN_1_1",
+      "distance_at_output_scale_mm": 2.842170943040401e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_POST_X1_-1",
+      "b": "DING_-1_0",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_POST_X1_1",
+      "b": "DING_-1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_X1",
+      "b": "FORK_X1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_X1",
+      "b": "FORK_X1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_X1",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 2.84224003495896e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_X1_-1",
+      "b": "FORK_X1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_X1_-1",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_X1_-1",
+      "b": "PURLIN_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_X1_1",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_X1_1",
+      "b": "PURLIN_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "MAIN_X2",
+      "b": "DING_1_0",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "MAIN_X2",
+      "b": "DING_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "MAIN_X2",
+      "b": "DING_1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "MAIN_X2",
+      "b": "CORNER_TIE_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "MAIN_X2",
+      "b": "CORNER_TIE_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X2",
+      "b": "PING_POST_X2_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X2",
+      "b": "PING_POST_X2_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X2",
+      "b": "RIDGE_POST_X2",
+      "distance_at_output_scale_mm": 2.6645352591003757e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X2",
+      "b": "FORK_X2_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X2",
+      "b": "FORK_X2_1",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X2",
+      "b": "PURLIN_1_-1",
+      "distance_at_output_scale_mm": 2.929642751054232e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_X2",
+      "b": "PURLIN_1_1",
+      "distance_at_output_scale_mm": 2.929642751054232e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_POST_X2_-1",
+      "b": "DING_1_0",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PING_POST_X2_1",
+      "b": "DING_1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_X2",
+      "b": "FORK_X2_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_X2",
+      "b": "FORK_X2_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_X2",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 2.84224003495896e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_X2_-1",
+      "b": "FORK_X2_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_X2_-1",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_X2_-1",
+      "b": "PURLIN_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_X2_1",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_X2_1",
+      "b": "PURLIN_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DING_-1_0",
+      "b": "END_POST_-1_-1",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DING_-1_0",
+      "b": "CORNER_TIE_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DING_-1_2",
+      "b": "END_POST_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DING_-1_2",
+      "b": "CORNER_TIE_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_-1",
+      "b": "END_POST_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_-1",
+      "b": "END_POST_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_-1",
+      "b": "RIDGE_POST_END_-1",
+      "distance_at_output_scale_mm": 2.6645352591003757e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_-1",
+      "b": "FORK_END_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_-1",
+      "b": "FORK_END_-1_1",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_-1",
+      "b": "PURLIN_1_-1",
+      "distance_at_output_scale_mm": 2.842170943040401e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_-1",
+      "b": "PURLIN_1_1",
+      "distance_at_output_scale_mm": 2.842170943040401e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_END_-1",
+      "b": "FORK_END_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_END_-1",
+      "b": "FORK_END_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_END_-1",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 2.474114417502847e-17,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_END_-1_-1",
+      "b": "FORK_END_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_END_-1_-1",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_END_-1_-1",
+      "b": "PURLIN_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_END_-1_1",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_END_-1_1",
+      "b": "PURLIN_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DING_1_0",
+      "b": "END_POST_1_-1",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DING_1_0",
+      "b": "CORNER_TIE_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DING_1_2",
+      "b": "END_POST_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "DING_1_2",
+      "b": "CORNER_TIE_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_1",
+      "b": "END_POST_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_1",
+      "b": "END_POST_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_1",
+      "b": "RIDGE_POST_END_1",
+      "distance_at_output_scale_mm": 2.6645352591003757e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_1",
+      "b": "FORK_END_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_1",
+      "b": "FORK_END_1_1",
+      "distance_at_output_scale_mm": 7.105427357601002e-15,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_1",
+      "b": "PURLIN_1_-1",
+      "distance_at_output_scale_mm": 2.842170943040401e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PING_1",
+      "b": "PURLIN_1_1",
+      "distance_at_output_scale_mm": 2.842170943040401e-14,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_END_1",
+      "b": "FORK_END_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_END_1",
+      "b": "FORK_END_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "RIDGE_POST_END_1",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 2.474114417502847e-17,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_END_1_-1",
+      "b": "FORK_END_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_END_1_-1",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_END_1_-1",
+      "b": "PURLIN_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_END_1_1",
+      "b": "PURLIN_0_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "FORK_END_1_1",
+      "b": "PURLIN_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_1_-1",
+      "b": "END_PURLIN_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_1_-1",
+      "b": "HIP_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_1_-1",
+      "b": "END_PURLIN_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_1_-1",
+      "b": "HIP_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_1_1",
+      "b": "END_PURLIN_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_1_1",
+      "b": "HIP_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_1_1",
+      "b": "END_PURLIN_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_1_1",
+      "b": "HIP_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "END_PURLIN_-1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "HIP_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "CHILD_HIP_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "END_PURLIN_1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "HIP_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "CHILD_HIP_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "END_PURLIN_-1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "HIP_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "CHILD_HIP_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "END_PURLIN_1_2",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "HIP_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "CHILD_HIP_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_-1_1",
+      "b": "HIP_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_-1_1",
+      "b": "HIP_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_-1_2",
+      "b": "HIP_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_-1_2",
+      "b": "CHILD_HIP_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_-1_2",
+      "b": "HIP_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_-1_2",
+      "b": "CHILD_HIP_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "HIP_-1_-1",
+      "b": "CHILD_HIP_-1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "HIP_-1_1",
+      "b": "CHILD_HIP_-1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_1_1",
+      "b": "HIP_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_1_1",
+      "b": "HIP_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_1_2",
+      "b": "HIP_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_1_2",
+      "b": "CHILD_HIP_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_1_2",
+      "b": "HIP_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "END_PURLIN_1_2",
+      "b": "CHILD_HIP_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "HIP_1_-1",
+      "b": "CHILD_HIP_1_-1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    },
+    {
+      "a": "HIP_1_1",
+      "b": "CHILD_HIP_1_1",
+      "distance_at_output_scale_mm": 0.0,
+      "status": "接触或相交候选，不等于承压足迹认证"
+    }
+  ],
+  "primary_floating_candidates": [],
+  "all_primary_connected_to_column_candidates": true,
+  "positive_volume_primary_intersections": [
+    {
+      "a": "COL_X0_Y0",
+      "b": "FANG_X0_Y0",
+      "volume_at_output_scale_mm3": 116.25613846344731,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X0_Y0",
+      "b": "FANG_Y0_X0",
+      "volume_at_output_scale_mm3": 116.2561384615997,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X1_Y0",
+      "b": "FANG_X0_Y0",
+      "volume_at_output_scale_mm3": 98.34046952394573,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X1_Y0",
+      "b": "FANG_X1_Y0",
+      "volume_at_output_scale_mm3": 98.34046952661757,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X2_Y0",
+      "b": "FANG_X1_Y0",
+      "volume_at_output_scale_mm3": 98.34046952394533,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X2_Y0",
+      "b": "FANG_X2_Y0",
+      "volume_at_output_scale_mm3": 98.34046952661782,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X3_Y0",
+      "b": "FANG_X2_Y0",
+      "volume_at_output_scale_mm3": 116.25613846160013,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X3_Y0",
+      "b": "FANG_Y0_X3",
+      "volume_at_output_scale_mm3": 116.25613846299085,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X0_Y1",
+      "b": "FANG_Y0_X0",
+      "volume_at_output_scale_mm3": 98.34046951586862,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X0_Y1",
+      "b": "FANG_Y1_X0",
+      "volume_at_output_scale_mm3": 98.34046952392669,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X0_Y1",
+      "b": "INNER_FANG_X0",
+      "volume_at_output_scale_mm3": 117.78873895084413,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X1_Y1",
+      "b": "INNER_FANG_X0",
+      "volume_at_output_scale_mm3": 100.09043575391195,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X1_Y1",
+      "b": "INNER_FANG_X1",
+      "volume_at_output_scale_mm3": 100.0904357538855,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X2_Y1",
+      "b": "INNER_FANG_X1",
+      "volume_at_output_scale_mm3": 100.09043575391148,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X2_Y1",
+      "b": "INNER_FANG_X2",
+      "volume_at_output_scale_mm3": 100.09043575388569,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X3_Y1",
+      "b": "FANG_Y0_X3",
+      "volume_at_output_scale_mm3": 98.34046952393071,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X3_Y1",
+      "b": "FANG_Y1_X3",
+      "volume_at_output_scale_mm3": 98.34046951585347,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X3_Y1",
+      "b": "INNER_FANG_X2",
+      "volume_at_output_scale_mm3": 117.78873904879038,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X0_Y2",
+      "b": "FANG_X0_Y2",
+      "volume_at_output_scale_mm3": 116.25613846229015,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X0_Y2",
+      "b": "FANG_Y1_X0",
+      "volume_at_output_scale_mm3": 116.2561384629907,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X1_Y2",
+      "b": "FANG_X0_Y2",
+      "volume_at_output_scale_mm3": 98.34046951587119,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X1_Y2",
+      "b": "FANG_X1_Y2",
+      "volume_at_output_scale_mm3": 98.34046953493434,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X2_Y2",
+      "b": "FANG_X1_Y2",
+      "volume_at_output_scale_mm3": 98.34046951587082,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X2_Y2",
+      "b": "FANG_X2_Y2",
+      "volume_at_output_scale_mm3": 98.34046953493451,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X3_Y2",
+      "b": "FANG_X2_Y2",
+      "volume_at_output_scale_mm3": 116.25613846299115,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "COL_X3_Y2",
+      "b": "FANG_Y1_X3",
+      "volume_at_output_scale_mm3": 116.25613846159987,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FANG_X0_Y0",
+      "b": "FANG_Y0_X0",
+      "volume_at_output_scale_mm3": 18.098845439999934,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FANG_X2_Y0",
+      "b": "FANG_Y0_X3",
+      "volume_at_output_scale_mm3": 18.09884544000019,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FANG_X0_Y2",
+      "b": "FANG_Y1_X0",
+      "volume_at_output_scale_mm3": 18.09884543999994,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FANG_X2_Y2",
+      "b": "FANG_Y1_X3",
+      "volume_at_output_scale_mm3": 18.09884544000021,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FANG_Y0_X0",
+      "b": "INNER_FANG_X0",
+      "volume_at_output_scale_mm3": 18.098845439999888,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FANG_Y1_X0",
+      "b": "INNER_FANG_X0",
+      "volume_at_output_scale_mm3": 18.098845439999877,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FANG_Y0_X3",
+      "b": "INNER_FANG_X2",
+      "volume_at_output_scale_mm3": 18.098845440000183,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FANG_Y1_X3",
+      "b": "INNER_FANG_X2",
+      "volume_at_output_scale_mm3": 18.09884544000024,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "MAIN_X1",
+      "b": "DING_-1_0",
+      "volume_at_output_scale_mm3": 276.74815384615437,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "MAIN_X1",
+      "b": "DING_-1_1",
+      "volume_at_output_scale_mm3": 317.6800000000004,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "MAIN_X1",
+      "b": "DING_-1_2",
+      "volume_at_output_scale_mm3": 276.74815384615425,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "MAIN_X1",
+      "b": "CORNER_TIE_-1_-1",
+      "volume_at_output_scale_mm3": 69.61725735322304,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "MAIN_X1",
+      "b": "CORNER_TIE_-1_1",
+      "volume_at_output_scale_mm3": 69.61725735322302,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PING_X1",
+      "b": "FORK_X1_-1",
+      "volume_at_output_scale_mm3": 13.97591774120648,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PING_X1",
+      "b": "FORK_X1_1",
+      "volume_at_output_scale_mm3": 13.975917741206466,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "RIDGE_POST_X1",
+      "b": "FORK_X1_-1",
+      "volume_at_output_scale_mm3": 52.78079727768381,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "RIDGE_POST_X1",
+      "b": "FORK_X1_1",
+      "volume_at_output_scale_mm3": 52.780797277683774,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_X1_-1",
+      "b": "FORK_X1_1",
+      "volume_at_output_scale_mm3": 8.515840602166579,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_X1_-1",
+      "b": "PURLIN_0_1",
+      "volume_at_output_scale_mm3": 7.039892211189824,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_X1_-1",
+      "b": "PURLIN_1_-1",
+      "volume_at_output_scale_mm3": 30.226811620931347,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_X1_1",
+      "b": "PURLIN_0_1",
+      "volume_at_output_scale_mm3": 7.039892275470127,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_X1_1",
+      "b": "PURLIN_1_1",
+      "volume_at_output_scale_mm3": 30.226811340401888,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "MAIN_X2",
+      "b": "DING_1_0",
+      "volume_at_output_scale_mm3": 276.74815384615437,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "MAIN_X2",
+      "b": "DING_1_1",
+      "volume_at_output_scale_mm3": 317.6800000000004,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "MAIN_X2",
+      "b": "DING_1_2",
+      "volume_at_output_scale_mm3": 276.7481538461546,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "MAIN_X2",
+      "b": "CORNER_TIE_1_-1",
+      "volume_at_output_scale_mm3": 69.61725735322305,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "MAIN_X2",
+      "b": "CORNER_TIE_1_1",
+      "volume_at_output_scale_mm3": 69.61725735322298,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PING_X2",
+      "b": "FORK_X2_-1",
+      "volume_at_output_scale_mm3": 13.975917741206468,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PING_X2",
+      "b": "FORK_X2_1",
+      "volume_at_output_scale_mm3": 13.975917741206445,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "RIDGE_POST_X2",
+      "b": "FORK_X2_-1",
+      "volume_at_output_scale_mm3": 52.78079727768381,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "RIDGE_POST_X2",
+      "b": "FORK_X2_1",
+      "volume_at_output_scale_mm3": 52.78079727768374,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_X2_-1",
+      "b": "FORK_X2_1",
+      "volume_at_output_scale_mm3": 8.515840602166566,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_X2_-1",
+      "b": "PURLIN_0_1",
+      "volume_at_output_scale_mm3": 7.039892211193356,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_X2_-1",
+      "b": "PURLIN_1_-1",
+      "volume_at_output_scale_mm3": 30.22681162107188,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_X2_1",
+      "b": "PURLIN_0_1",
+      "volume_at_output_scale_mm3": 7.039892275472212,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_X2_1",
+      "b": "PURLIN_1_1",
+      "volume_at_output_scale_mm3": 30.226811340616784,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "DING_-1_0",
+      "b": "CORNER_TIE_-1_-1",
+      "volume_at_output_scale_mm3": 514.8790118178824,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "DING_-1_2",
+      "b": "CORNER_TIE_-1_1",
+      "volume_at_output_scale_mm3": 514.8790118178863,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PING_-1",
+      "b": "FORK_END_-1_-1",
+      "volume_at_output_scale_mm3": 13.975917741206544,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PING_-1",
+      "b": "FORK_END_-1_1",
+      "volume_at_output_scale_mm3": 13.975917741206507,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "RIDGE_POST_END_-1",
+      "b": "FORK_END_-1_-1",
+      "volume_at_output_scale_mm3": 52.78079727768382,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "RIDGE_POST_END_-1",
+      "b": "FORK_END_-1_1",
+      "volume_at_output_scale_mm3": 52.78079727768379,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_END_-1_-1",
+      "b": "FORK_END_-1_1",
+      "volume_at_output_scale_mm3": 8.515840602166575,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_END_-1_-1",
+      "b": "PURLIN_0_1",
+      "volume_at_output_scale_mm3": 3.0728234178886167,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_END_-1_-1",
+      "b": "PURLIN_1_-1",
+      "volume_at_output_scale_mm3": 30.226811620945455,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_END_-1_1",
+      "b": "PURLIN_0_1",
+      "volume_at_output_scale_mm3": 3.072823425023179,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_END_-1_1",
+      "b": "PURLIN_1_1",
+      "volume_at_output_scale_mm3": 30.226811340391237,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "DING_1_0",
+      "b": "CORNER_TIE_1_-1",
+      "volume_at_output_scale_mm3": 514.8790118178861,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "DING_1_2",
+      "b": "CORNER_TIE_1_1",
+      "volume_at_output_scale_mm3": 514.8790118178828,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PING_1",
+      "b": "FORK_END_1_-1",
+      "volume_at_output_scale_mm3": 13.975917741206509,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PING_1",
+      "b": "FORK_END_1_1",
+      "volume_at_output_scale_mm3": 13.975917741206485,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "RIDGE_POST_END_1",
+      "b": "FORK_END_1_-1",
+      "volume_at_output_scale_mm3": 52.78079727768379,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "RIDGE_POST_END_1",
+      "b": "FORK_END_1_1",
+      "volume_at_output_scale_mm3": 52.780797277683796,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_END_1_-1",
+      "b": "FORK_END_1_1",
+      "volume_at_output_scale_mm3": 8.515840602166575,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_END_1_-1",
+      "b": "PURLIN_0_1",
+      "volume_at_output_scale_mm3": 3.967068807694301,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_END_1_-1",
+      "b": "PURLIN_1_-1",
+      "volume_at_output_scale_mm3": 30.226811621118767,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_END_1_1",
+      "b": "PURLIN_0_1",
+      "volume_at_output_scale_mm3": 3.9670688131685607,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "FORK_END_1_1",
+      "b": "PURLIN_1_1",
+      "volume_at_output_scale_mm3": 30.226811340651373,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_1_-1",
+      "b": "END_PURLIN_-1_1",
+      "volume_at_output_scale_mm3": 29.269333566074184,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_1_-1",
+      "b": "HIP_-1_-1",
+      "volume_at_output_scale_mm3": 10.847477332921521,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_1_-1",
+      "b": "END_PURLIN_1_1",
+      "volume_at_output_scale_mm3": 29.269337633265554,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_1_-1",
+      "b": "HIP_1_-1",
+      "volume_at_output_scale_mm3": 10.808361025142688,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_1_1",
+      "b": "END_PURLIN_-1_1",
+      "volume_at_output_scale_mm3": 29.26934577272187,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_1_1",
+      "b": "HIP_-1_1",
+      "volume_at_output_scale_mm3": 10.847477324163684,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_1_1",
+      "b": "END_PURLIN_1_1",
+      "volume_at_output_scale_mm3": 29.269344329608113,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_1_1",
+      "b": "HIP_1_1",
+      "volume_at_output_scale_mm3": 10.808361053514322,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "END_PURLIN_-1_2",
+      "volume_at_output_scale_mm3": 29.269333285853108,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "HIP_-1_-1",
+      "volume_at_output_scale_mm3": 131.53833114917555,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "CHILD_HIP_-1_-1",
+      "volume_at_output_scale_mm3": 20.103264822092687,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "END_PURLIN_1_2",
+      "volume_at_output_scale_mm3": 29.269342028480093,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "HIP_1_-1",
+      "volume_at_output_scale_mm3": 112.06262807813442,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "CHILD_HIP_1_-1",
+      "volume_at_output_scale_mm3": 21.379102751327263,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "END_PURLIN_-1_2",
+      "volume_at_output_scale_mm3": 29.269333334200752,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "HIP_-1_1",
+      "volume_at_output_scale_mm3": 131.53833131379065,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "CHILD_HIP_-1_1",
+      "volume_at_output_scale_mm3": 20.103264864911825,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "END_PURLIN_1_2",
+      "volume_at_output_scale_mm3": 29.269337634696477,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "HIP_1_1",
+      "volume_at_output_scale_mm3": 112.06262768639769,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "CHILD_HIP_1_1",
+      "volume_at_output_scale_mm3": 21.379103138019232,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_-1_1",
+      "b": "HIP_-1_-1",
+      "volume_at_output_scale_mm3": 10.826190602964445,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_-1_1",
+      "b": "HIP_-1_1",
+      "volume_at_output_scale_mm3": 10.82619060313946,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_-1_2",
+      "b": "HIP_-1_-1",
+      "volume_at_output_scale_mm3": 122.0005014711719,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_-1_2",
+      "b": "CHILD_HIP_-1_-1",
+      "volume_at_output_scale_mm3": 21.90478546793244,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_-1_2",
+      "b": "HIP_-1_1",
+      "volume_at_output_scale_mm3": 122.00050147264503,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_-1_2",
+      "b": "CHILD_HIP_-1_1",
+      "volume_at_output_scale_mm3": 21.904785467950784,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "HIP_-1_-1",
+      "b": "CHILD_HIP_-1_-1",
+      "volume_at_output_scale_mm3": 529.6144056657264,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "HIP_-1_1",
+      "b": "CHILD_HIP_-1_1",
+      "volume_at_output_scale_mm3": 529.614405665725,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_1_1",
+      "b": "HIP_1_-1",
+      "volume_at_output_scale_mm3": 10.837230037607316,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_1_1",
+      "b": "HIP_1_1",
+      "volume_at_output_scale_mm3": 10.837230037712846,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_1_2",
+      "b": "HIP_1_-1",
+      "volume_at_output_scale_mm3": 116.82373163312242,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_1_2",
+      "b": "CHILD_HIP_1_-1",
+      "volume_at_output_scale_mm3": 21.049484068307194,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_1_2",
+      "b": "HIP_1_1",
+      "volume_at_output_scale_mm3": 116.82373163367136,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "END_PURLIN_1_2",
+      "b": "CHILD_HIP_1_1",
+      "volume_at_output_scale_mm3": 21.049484068305116,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "HIP_1_-1",
+      "b": "CHILD_HIP_1_-1",
+      "volume_at_output_scale_mm3": 517.2566979968861,
+      "status": "保留未加工交叠；待节点图复核"
+    },
+    {
+      "a": "HIP_1_1",
+      "b": "CHILD_HIP_1_1",
+      "volume_at_output_scale_mm3": 517.2566979968844,
+      "status": "保留未加工交叠；待节点图复核"
+    }
+  ],
+  "collision_scope": "柱额/主梁/上架/檩角梁全对；铺作作为整体检查接触，不验证其内部榫卯；椽列、门窗、围护不作承压认证。",
+  "historical_joinery_verified": false,
+  "historical_inventory_verified": false,
+  "structural_analysis": false,
+  "printed": false,
+  "baseline_assets_unchanged": 292,
+  "roof_outline_and_rafter_topology_require_script_rebuild": true,
+  "moved_directory_reopen": true
+}

@@ -16,12 +16,12 @@ from validate_buildings import bbox
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def export_buildings():
+def export_buildings(case="FG"):
     from export_web import copy_asset, zip_entry, dump as webdump
-    cfg=json.loads((ROOT/'data/buildings/FG.json').read_text())
+    cfg=json.loads((ROOT/'data/buildings'/(case+'.json')).read_text())
     base=ROOT/'web/generated/buildings';base.mkdir(parents=True,exist_ok=True)
     result={**cfg,'variants':[],'geometrySource':'FreeCAD '+'.'.join(App.Version()[:3])}
-    differences=json.loads((ROOT/'reports/buildings/FG-differences.json').read_text())
+    differences=json.loads((ROOT/'reports/buildings'/(case+'-differences.json')).read_text())
     result['differences']=differences
     for variant in cfg['variants']:
         ident=variant['id'];folder=ROOT/'assemblies/buildings'/ident
@@ -53,10 +53,13 @@ def export_buildings():
         preview=base/(ident+'-overview.svg')
         thumbnail(shapes,reg,preview,variant['name'])
         bundle=ROOT/'web/generated/files'/f'{ident}-FreeCAD.zip';bundle.parent.mkdir(parents=True,exist_ok=True)
-        files=[source,folder/'members.json',folder/'README.md',ROOT/'data/buildings/FG.json',ROOT/'docs/buildings/FG.md',ROOT/'docs/buildings/README.md',reportpath,ROOT/'reports/buildings/FG-differences.json',ROOT/'scripts/build_buildings.py',ROOT/'scripts/build_models.py']
+        files=[source,folder/'members.json',folder/'README.md',ROOT/'data/buildings'/(case+'.json'),ROOT/'docs/buildings'/(case+'.md'),ROOT/'docs/buildings/README.md',reportpath,ROOT/'reports/buildings'/(case+'-differences.json'),ROOT/'scripts/build_buildings.py',ROOT/'scripts/build_models.py']
+        if case!='FG':
+            files=[p for p in files if p.name!='build_buildings.py']+[ROOT/'scripts/build_buildings.py',ROOT/'scripts/building_study_core.py',ROOT/'scripts'/('build_'+case.lower()+'_building.py'),ROOT/'scripts/validate_building_studies.py',ROOT/'scripts/validate_buildings.py']
+        builder='build_buildings.py' if case=='FG' else 'build_'+case.lower()+'_building.py'
         with zipfile.ZipFile(bundle,'w') as z:
             for path in files:zip_entry(z,path.relative_to(ROOT).as_posix(),path.read_bytes())
-            zip_entry(z,'打开说明.txt',f'打开assemblies/buildings/{ident}/{ident}.FCStd；全部几何依赖已内置，无外部CAD链接。Params修改实物mm参数，OutputScale控制缩尺。示意屋面轮廓、椽列数量变化须在项目环境重运行build_buildings.py。只用已核的默认研究规格，不作承载或加工依据；所有交叠未加工。\n')
+            zip_entry(z,'打开说明.txt',f'打开assemblies/buildings/{ident}/{ident}.FCStd；全部几何依赖已内置，无外部CAD链接。Params修改实物mm参数，OutputScale控制缩尺。示意屋面轮廓、椽列数量变化须在项目环境重运行{builder}。只用已核的默认研究规格，不作承载或加工依据；所有交叠未加工。\n')
         # Verify the actual delivered ZIP, not merely a pre-zip directory copy.
         with tempfile.TemporaryDirectory(prefix='yingzao-building-bundle-') as tmp:
             with zipfile.ZipFile(bundle) as z:
@@ -73,16 +76,16 @@ def export_buildings():
                            bundle_sha256=sha(bundle),stl_scope='整殿未加工研究几何，含交叠；不是直接可装配的打印生产包',printed=False)
         exportreport=ROOT/'reports/buildings'/(ident+'-export.json');dump(exportreport,output_report)
         downloads={'bundle':f'generated/files/{bundle.name}','step':copy_asset(step),'stl':copy_asset(stl),'members':copy_asset(folder/'members.json'),
-                   'report':copy_asset(reportpath),'exportReport':copy_asset(exportreport),'evidence':copy_asset(ROOT/'data/buildings/FG.json'),'notes':copy_asset(ROOT/'docs/buildings/FG.md')}
+                   'report':copy_asset(reportpath),'exportReport':copy_asset(exportreport),'evidence':copy_asset(ROOT/'data/buildings'/(case+'.json')),'notes':copy_asset(ROOT/'docs/buildings'/(case+'.md'))}
         result['variants'].append({**variant,'instances':instances,'layers':reg['layers'],'bounds':[compound.BoundBox.XLength,compound.BoundBox.YLength,compound.BoundBox.ZLength],
                                    'sourceSha256':sha(source),'preview':f'generated/buildings/{preview.name}','downloads':downloads,
                                    'validation':{k:report[k] for k in ['all_saved_members_valid_closed','half_scale_coordinates_and_volumes','native_explosion_preserves_shapes','moved_directory_reopen']},
                                    'intersectionCount':len(report['positive_volume_primary_intersections']),'exportValidation':output_report})
         App.closeDocument(doc.Name)
         print('EXPORTED BUILDING',ident,len(instances),'members',flush=True)
-    for name in ['FG.md','README.md']:copy_asset(ROOT/'docs/buildings'/name)
-    webdump(base/'index.json',result)
-    return dict(id=cfg['id'],name=cfg['name'],url='buildings.html',data='generated/buildings/index.json',variantCount=len(result['variants']))
+    for name in [case+'.md','README.md']:copy_asset(ROOT/'docs/buildings'/name)
+    webdump(base/('index.json' if case=='FG' else case+'-index.json'),result)
+    return dict(id=cfg['id'],name=cfg['name'],url='buildings.html',data='generated/buildings/'+('index.json' if case=='FG' else case+'-index.json'),variantCount=len(result['variants']))
 
 
 def thumbnail(shapes,reg,path,title):
@@ -108,4 +111,26 @@ def thumbnail(shapes,reg,path,title):
     path.write_text(''.join(out))
 
 
-if __name__=='__main__':export_buildings()
+def export_registry():
+    from export_web import dump as webdump
+    registry=json.loads((ROOT/'data/buildings/index.json').read_text())
+    entries=[]
+    for item in registry['buildings']:
+        path=ROOT/'web'/item['data']
+        if not path.is_file():raise FileNotFoundError(f"Missing exported building: {path}; export this case first")
+        data=json.loads(path.read_text())
+        entries.append(dict(**item,variantCount=len(data['variants'])))
+    webdump(ROOT/'web/generated/buildings/registry.json',dict(schemaVersion=1,defaultBuilding='BLD-FG',buildings=entries))
+    return [dict(id=i['id'],name=i['name'],url='buildings.html?building='+i['id'],data=i['data'],variantCount=i['variantCount']) for i in entries]
+
+
+def export_all_buildings():
+    registry=json.loads((ROOT/'data/buildings/index.json').read_text())
+    for item in registry['buildings']:export_buildings(item['code'])
+    return export_registry()
+
+
+if __name__=='__main__':
+    import argparse
+    parser=argparse.ArgumentParser();parser.add_argument('case',nargs='?',default='FG',choices=['FG','ZG','DL'])
+    export_buildings(parser.parse_args().case)

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "buildings": [
+    {
+      "id": "BLD-FG",
+      "code": "FG",
+      "name": "佛光寺东大殿",
+      "data": "generated/buildings/index.json",
+      "defaultVariant": "FG-TALK"
+    },
+    {
+      "id": "BLD-ZG",
+      "code": "ZG",
+      "name": "镇国寺万佛殿",
+      "data": "generated/buildings/ZG-index.json",
+      "defaultVariant": "ZG-RECORD"
+    },
+    {
+      "id": "BLD-DL",
+      "code": "DL",
+      "name": "独乐寺山门",
+      "data": "generated/buildings/DL-index.json",
+      "defaultVariant": "DL-RECORD"
+    }
+  ]
+}

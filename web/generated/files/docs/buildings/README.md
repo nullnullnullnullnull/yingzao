@@ -31,3 +31,13 @@
 4. 完成必要检查，分阶段commit；不push、不发布外网。
 
 具体模型的资料边界见[佛光寺案例](FG.md)。
+
+## 镇国寺与独乐寺专题
+
+镇国寺提供 ZG-RECORD（论文转引记录）与 ZG-ZUCAI（足材解释），独乐寺提供 DL-RECORD（论文转引记录）与 DL-DACHI（大尺解释）。均为含补足的研究草模；详见 ZG.md、DL.md 与 ZG-DL-plan.md。核心测绘原书尚未取得全文，尺寸、位置、轮廓和连接逐项标注；镇国寺原地面基准缺口单列。
+
+镇国寺采用歇山、独乐寺采用庑殿构架候选。每个镇国寺版本保留136对、每个独乐寺版本保留120对未加工主体交叠；接触检查不验证承压。围护砖瓦示意，暂无生产打印版。
+
+独立分支 codex/zhenguo-dule-buildings，不合并 main、不推送。使用 FreeCAD Python 执行 scripts/build_zg_building.py、scripts/build_dl_building.py、scripts/validate_building_studies.py。定向导出：scripts/export_web.py --buildings-only ZG DL，不重导出原有斗拱或生产包。预览：PORT=4191 node web/server.mjs；访问 /buildings.html?building=BLD-ZG 或 ?building=BLD-DL。
+
+FCStd 内置全部几何依赖，可独立打开；脚本用于项目环境重建，不包含软件运行环境。屋面轮廓或椽列数量变化须重建；网页网格与下载均从保存的 FreeCAD 源导出。

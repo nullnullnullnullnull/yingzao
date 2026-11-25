@@ -30,16 +30,25 @@ const $ = id => document.getElementById(id);
 const colors = ['#9c7250', '#b59061', '#b27e55', '#916347', '#ada079', '#b89c76', '#c2ad85', '#9caaa0'];
 const visibleLayers = new Set([0, 1, 2, 3, 4]);
 const viewers = {};
-let data, selected = null, revision = 0, syncing = false;
+let registry, buildingId, data, selected = null, revision = 0, requestRevision = 0, syncing = false;
 let leftId = new URLSearchParams(location.search).get('version') || 'FG-TALK';
 const variants = () => data.variants;
 const left = () => variants().find(v => v.id === leftId);
 const right = () => variants().find(v => v.id !== leftId);
 const changed = new Set();
+const reasons = new Map();
 const source = id => data.sources.find(s => s.id === id);
 const sourceLink = id => source(id) ? `<a href="${esc(source(id).url)}" target="_blank" rel="noopener">${esc(id)}</a>` : esc(id);
 
 function renderText() {
+  $('building-name').textContent = data.name;
+  $('building-code').textContent = '专题 / '+data.id;
+  $('building-description').textContent = data.geometryScope || '木构研究复原，逐项标注缺失与推断';
+  $('related-assembly').href = 'index.html#/assemblies/'+data.relatedAssembly;
+  $('section-label').textContent = data.sectionLabel || '剖切：隐藏南半部';
+  const classified = data.differences.members.some(m => Array.isArray(m.reasons));
+  for (const option of $('highlight').options) option.disabled = !classified && ['assumed','dimensions','position','interpretation','topology'].includes(option.value);
+  if ($('highlight').selectedOptions[0]?.disabled) $('highlight').value = 'normal';
   $('variant').innerHTML = variants().map(v => `<option value="${esc(v.id)}" ${v.id === leftId ? 'selected' : ''}>${esc(v.name)} / ${esc(v.id)}</option>`).join('');
   $('layers').innerHTML = left().layers.map((label, i) => `<label class="layer-toggle"><input type="checkbox" data-layer="${i}" ${visibleLayers.has(i) ? 'checked' : ''}><span class="layer-swatch" style="background:${colors[i]}" aria-hidden="true"></span>${esc(label)}</label>`).join('');
   $('difference-head').innerHTML = `<tr><th>参数 / 实物毫米</th><th>${esc(left().name)}</th><th>${esc(right().name)}</th><th>依据与解释</th></tr>`;
@@ -62,9 +71,10 @@ function applyAppearance() {
     viewer.renderer.localClippingEnabled = true;
     for (const mesh of viewer.meshes) {
       const m = byId.get(mesh.userData.id);
+      if (!m) { mesh.visible = false; continue; }
       mesh.visible = visibleLayers.has(m.layer);
       const mode = $('highlight').value;
-      const color = mode === 'inferred' && m.geometryGrade === 'D' ? '#c97b38' : mode === 'difference' && changed.has(m.id) ? '#9771ad' : colors[m.layer];
+      const color = (mode === 'inferred' && m.geometryGrade === 'D') || (mode === 'assumed' && (Object.values(m.properties?.dimensions || {}).some(p => p.grade === 'D') || m.properties?.position?.status === 'inferred')) ? '#c97b38' : ((mode === 'difference' && changed.has(m.id)) || reasons.get(m.id)?.includes(mode)) ? '#9771ad' : colors[m.layer];
       mesh.userData.baseColor = color;
       mesh.material.color.set(color);
       // X positive is model south. This is renderer clipping of CAD meshes.
@@ -82,8 +92,9 @@ function selectMember(id) {
   if (!a) return;
   const scale = left().parameters.OutputScale.value;
   const dims = [0, 1, 2].map(i => (a.bounds[i+3] - a.bounds[i]) / scale);
-  const delta = Math.max(...a.bounds.map((v, i) => Math.abs(v - b.bounds[i]))) / scale;
+  const delta = b ? Math.max(...a.bounds.map((v, i) => Math.abs(v - b.bounds[i]))) / scale : NaN;
   $('member-detail').innerHTML = `<p class="member-code">${esc(id)}</p><p><strong>${esc(a.name)}</strong> · ${esc(left().layers[a.layer])}</p><p>形状依据：${esc(a.geometryGrade)}；尺寸依据：${esc(a.dimensionGrade)}。${a.sources.map(sourceLink).join(' / ')}</p><p>${esc(a.notes)}</p><p>模型外包尺寸：${dims.map(num).join(' × ')} mm（实物尺度换算，含推断；不是新增实测值）。<br>两版最大包围盒坐标差：${num(delta)} mm，包含位置与尺寸变化。</p><p>待核项：${a.gaps.map(id => `<a href="#gap-${esc(id)}">${esc(id)} · ${esc(data.gaps.find(g => g.id === id)?.title || '')}</a>`).join(' / ')}</p>`;
+  if (a.properties) $('member-detail').innerHTML += `<p>轮廓：${esc(a.properties.outline?.grade)}；位置：${esc(a.properties.position?.grade)} / ${esc(a.properties.position?.status)}；连接：${esc(a.properties.connection?.grade)} / ${esc(a.properties.connection?.status)}。</p><div class="table-scroll"><table class="building-table"><thead><tr><th>尺寸属性</th><th>实物值</th><th>证据</th></tr></thead><tbody>${Object.entries(a.properties.dimensions || {}).map(([key,p]) => `<tr><td>${esc(p.description)}<small>${esc(key)}</small></td><td>${num(p.value)} ${esc(p.unit)}</td><td>${esc(p.grade)} · ${esc(p.status)}<br>${sourceLink(p.source)} · ${esc(p.locator)}</td></tr>`).join('')}</tbody></table></div>`;
   applyAppearance();
 }
 
@@ -132,7 +143,7 @@ async function loadModels() {
 
 $('variant').addEventListener('change', async () => {
   leftId = $('variant').value; selected = null;
-  history.replaceState(null, '', `?version=${encodeURIComponent(leftId)}`);
+  history.replaceState(null, '', `?building=${encodeURIComponent(buildingId)}&version=${encodeURIComponent(leftId)}`);
   $('member-detail').textContent = '点击模型中的构件，查看稳定编号、形状依据与待核项。';
   renderText(); await loadModels();
 });
@@ -158,14 +169,29 @@ document.querySelectorAll('[data-building-view]').forEach(button => button.addEv
   document.querySelectorAll('[data-building-view]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
 }));
 
-try {
-  const response = await fetch('generated/buildings/index.json');
+async function loadBuilding(id, version) {
+  const request = ++requestRevision;
+  const entry = registry.buildings.find(b => b.id === id);
+  const response = await fetch(entry.data);
   if (!response.ok) throw new Error(`专题读取失败 ${response.status}`);
-  data = await response.json();
-  if (!variants().some(v => v.id === leftId)) leftId = 'FG-TALK';
-  data.differences.members.filter(m => m.changed).forEach(m => changed.add(m.id));
+  const loaded = await response.json();
+  if (request !== requestRevision) return;
+  buildingId = id; data = loaded;
+  leftId = data.variants.some(v => v.id === version) ? version : entry.defaultVariant;
+  selected = null; changed.clear(); reasons.clear();
+  data.differences.members.forEach(m => { if (m.changed) changed.add(m.id); reasons.set(m.id,m.reasons || []); });
+  $('member-detail').textContent = '点击模型中的构件，查看逐属性证据与待核项。';
+  $('building').value = id;
+  history.replaceState(null,'',`?building=${encodeURIComponent(id)}&version=${encodeURIComponent(leftId)}`);
   renderText(); $('building-content').hidden = false; $('loading').hidden = true;
   await loadModels();
+}
+$('building').addEventListener('change', () => loadBuilding($('building').value));
+try {
+  registry = await (await fetch('generated/buildings/registry.json')).json();
+  $('building').innerHTML = registry.buildings.map(b => `<option value="${esc(b.id)}">${esc(b.name)}</option>`).join('');
+  const requested = new URLSearchParams(location.search).get('building');
+  await loadBuilding(registry.buildings.some(b => b.id === requested) ? requested : registry.defaultBuilding, leftId);
 } catch (error) {
   $('loading').textContent = '专题数据暂未读取成功。请通过本地HTTP服务打开，并确认已运行 scripts/export_web.py。';
   console.error(error);

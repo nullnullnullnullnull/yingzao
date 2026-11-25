@@ -1,0 +1,12 @@
+{
+  "variant": "DL-DACHI",
+  "source_sha256": "d3044839ebe886b5723812458ad27f4db9e1fb2d8ed7682cccd2969aa45b10c1",
+  "step_solids": 595,
+  "step_volume_matches": true,
+  "mesh_member_count": 329,
+  "actual_zip_reopened": true,
+  "self_contained": true,
+  "bundle_sha256": "2fc7046c5f6bc2cd9209ae1ae0c1c9b5e7a614f8e9f939515eeebfb3ba811a7c",
+  "stl_scope": "整殿未加工研究几何，含交叠；不是直接可装配的打印生产包",
+  "printed": false
+}

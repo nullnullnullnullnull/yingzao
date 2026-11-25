@@ -241,8 +241,8 @@ def main():
     sync_documents({'docs':docs,'assemblies':assemblies})
     from export_printing import export_printing
     printing=export_printing(assemblies,parts)
-    from export_buildings import export_buildings
-    buildings=[export_buildings()]
+    from export_buildings import export_all_buildings
+    buildings=export_all_buildings()
     dump(DEST/'catalog.json',{'buildings':buildings,'printing':printing,'schemaVersion':1,'parts':parts,'assemblies':assemblies,'docs':docs,'sources':sources,'scans':scans,'geometrySource':'FreeCAD '+'.'.join(App.Version()[:3])})
     for name in list(App.listDocuments()):App.closeDocument(name)
     from refresh_web_documentation import synchronize
@@ -250,4 +250,20 @@ def main():
     print(f'Exported {len(parts)} parts, {len(assemblies)} assemblies, {sum(len(a["instances"]) for a in assemblies)} instances.')
 
 
-if __name__=='__main__':main()
+def buildings_only(cases):
+    from export_buildings import export_buildings,export_registry
+    for case in cases:export_buildings(case)
+    entries=export_registry()
+    path=DEST/'catalog.json';catalog=json.loads(path.read_text())
+    catalog['buildings']=entries
+    dump(path,catalog)
+    print('Updated building topics only; parts, dougong assemblies and production bundles were not regenerated.')
+
+
+if __name__=='__main__':
+    import argparse
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--buildings-only',nargs='+',choices=['ZG','DL','FG'],help='Export only selected whole-building topics, preserving all other generated assets.')
+    args=parser.parse_args()
+    if args.buildings_only:buildings_only(args.buildings_only)
+    else:main()
