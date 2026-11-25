@@ -615,40 +615,59 @@
     },
     {
       "interface": "J0051",
-      "male": "RootFang",
-      "female": "Shua",
-      "feature": "Fit_RootFang",
+      "male": "Cross2I",
+      "female": "D2I",
+      "feature": "Fit_Cross2I",
       "tool": "GapTool_J0051",
       "patch": "Contact_J0051",
       "fraction": 0.5,
       "normal": [
-        1.0,
-        -0.0,
+        -1.0,
+        0.0,
         -0.0
       ],
       "sample": [
-        4.25,
-        1.4166666667,
-        53.5
+        -47.75,
+        -5.0,
+        46.5
       ]
     },
     {
       "interface": "J0052",
-      "male": "RootFang",
-      "female": "Shua",
-      "feature": "Fit_RootFang",
+      "male": "Cross2I",
+      "female": "D2I",
+      "feature": "Fit_Cross2I",
       "tool": "GapTool_J0052",
       "patch": "Contact_J0052",
       "fraction": 0.5,
       "normal": [
-        -1.0,
-        0.0,
+        1.0,
+        -0.0,
         0.0
       ],
       "sample": [
-        -4.25,
-        1.4166666667,
-        53.5
+        -39.25,
+        -5.0,
+        46.5
+      ]
+    },
+    {
+      "interface": "J0053",
+      "male": "Cross2I",
+      "female": "D2I",
+      "feature": "Fit_Cross2I",
+      "tool": "GapTool_J0053",
+      "patch": "Contact_J0053",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        -39.25,
+        5.0,
+        46.5
       ]
     },
     {
@@ -666,55 +685,17 @@
       ],
       "sample": [
         -47.75,
-        -5.0,
-        46.5
-      ]
-    },
-    {
-      "interface": "J0055",
-      "male": "Cross2I",
-      "female": "D2I",
-      "feature": "Fit_Cross2I",
-      "tool": "GapTool_J0055",
-      "patch": "Contact_J0055",
-      "fraction": 0.5,
-      "normal": [
-        1.0,
-        -0.0,
-        0.0
-      ],
-      "sample": [
-        -39.25,
-        -5.0,
-        46.5
-      ]
-    },
-    {
-      "interface": "J0056",
-      "male": "Cross2I",
-      "female": "D2I",
-      "feature": "Fit_Cross2I",
-      "tool": "GapTool_J0056",
-      "patch": "Contact_J0056",
-      "fraction": 0.5,
-      "normal": [
-        1.0,
-        -0.0,
-        0.0
-      ],
-      "sample": [
-        -39.25,
         5.0,
         46.5
       ]
     },
     {
-      "interface": "J0057",
-      "male": "Cross2I",
-      "female": "D2I",
-      "feature": "Fit_Cross2I",
-      "tool": "GapTool_J0057",
-      "patch": "Contact_J0057",
+      "interface": "J0056",
+      "male": "Cross2O",
+      "female": "D2O",
+      "feature": "Fit_Cross2O",
+      "tool": "GapTool_J0056",
+      "patch": "Contact_J0056",
       "fraction": 0.5,
       "normal": [
         -1.0,
@@ -722,7 +703,45 @@
         -0.0
       ],
       "sample": [
-        -47.75,
+        39.25,
+        -5.0,
+        46.5
+      ]
+    },
+    {
+      "interface": "J0057",
+      "male": "Cross2O",
+      "female": "D2O",
+      "feature": "Fit_Cross2O",
+      "tool": "GapTool_J0057",
+      "patch": "Contact_J0057",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        47.75,
+        -5.0,
+        46.5
+      ]
+    },
+    {
+      "interface": "J0058",
+      "male": "Cross2O",
+      "female": "D2O",
+      "feature": "Fit_Cross2O",
+      "tool": "GapTool_J0058",
+      "patch": "Contact_J0058",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        47.75,
         5.0,
         46.5
       ]
@@ -742,93 +761,17 @@
       ],
       "sample": [
         39.25,
-        -5.0,
-        46.5
-      ]
-    },
-    {
-      "interface": "J0060",
-      "male": "Cross2O",
-      "female": "D2O",
-      "feature": "Fit_Cross2O",
-      "tool": "GapTool_J0060",
-      "patch": "Contact_J0060",
-      "fraction": 0.5,
-      "normal": [
-        1.0,
-        -0.0,
-        0.0
-      ],
-      "sample": [
-        47.75,
-        -5.0,
-        46.5
-      ]
-    },
-    {
-      "interface": "J0061",
-      "male": "Cross2O",
-      "female": "D2O",
-      "feature": "Fit_Cross2O",
-      "tool": "GapTool_J0061",
-      "patch": "Contact_J0061",
-      "fraction": 0.5,
-      "normal": [
-        1.0,
-        -0.0,
-        0.0
-      ],
-      "sample": [
-        47.75,
         5.0,
         46.5
       ]
     },
     {
-      "interface": "J0062",
-      "male": "Cross2O",
-      "female": "D2O",
-      "feature": "Fit_Cross2O",
-      "tool": "GapTool_J0062",
-      "patch": "Contact_J0062",
-      "fraction": 0.5,
-      "normal": [
-        -1.0,
-        0.0,
-        -0.0
-      ],
-      "sample": [
-        39.25,
-        5.0,
-        46.5
-      ]
-    },
-    {
-      "interface": "J0067",
-      "male": "Cross2I",
-      "female": "Shua",
-      "feature": "Fit_Cross2I",
-      "tool": "GapTool_J0067",
-      "patch": "Contact_J0067",
-      "fraction": 1,
-      "normal": [
-        1.0,
-        -0.0,
-        0.0
-      ],
-      "sample": [
-        -39.25,
-        -1.4166666667,
-        55.5
-      ]
-    },
-    {
-      "interface": "J0068",
+      "interface": "J0063",
       "male": "BearingI",
       "female": "DCrossN1N1",
       "feature": "Fit_BearingI",
-      "tool": "GapTool_J0068",
-      "patch": "Contact_J0068",
+      "tool": "GapTool_J0063",
+      "patch": "Contact_J0063",
       "fraction": 0.5,
       "normal": [
         1.0,
@@ -842,12 +785,12 @@
       ]
     },
     {
-      "interface": "J0069",
+      "interface": "J0064",
       "male": "BearingI",
       "female": "DCrossN1N1",
       "feature": "Fit_BearingI",
-      "tool": "GapTool_J0069",
-      "patch": "Contact_J0069",
+      "tool": "GapTool_J0064",
+      "patch": "Contact_J0064",
       "fraction": 0.5,
       "normal": [
         -1.0,
@@ -857,73 +800,54 @@
       "sample": [
         -47.75,
         -15.0416666667,
+        64.5
+      ]
+    },
+    {
+      "interface": "J0066",
+      "male": "BearingI",
+      "female": "DCrossN11",
+      "feature": "Fit_BearingI",
+      "tool": "GapTool_J0066",
+      "patch": "Contact_J0066",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -47.75,
+        15.9583333333,
+        64.5
+      ]
+    },
+    {
+      "interface": "J0067",
+      "male": "BearingI",
+      "female": "DCrossN11",
+      "feature": "Fit_BearingI",
+      "tool": "GapTool_J0067",
+      "patch": "Contact_J0067",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "sample": [
+        -39.25,
+        15.9583333333,
         64.5
       ]
     },
     {
       "interface": "J0071",
-      "male": "BearingI",
-      "female": "DCrossN11",
-      "feature": "Fit_BearingI",
-      "tool": "GapTool_J0071",
-      "patch": "Contact_J0071",
-      "fraction": 0.5,
-      "normal": [
-        -1.0,
-        0.0,
-        0.0
-      ],
-      "sample": [
-        -47.75,
-        15.9583333333,
-        64.5
-      ]
-    },
-    {
-      "interface": "J0072",
-      "male": "BearingI",
-      "female": "DCrossN11",
-      "feature": "Fit_BearingI",
-      "tool": "GapTool_J0072",
-      "patch": "Contact_J0072",
-      "fraction": 0.5,
-      "normal": [
-        1.0,
-        -0.0,
-        -0.0
-      ],
-      "sample": [
-        -39.25,
-        15.9583333333,
-        64.5
-      ]
-    },
-    {
-      "interface": "J0077",
-      "male": "Cross2O",
-      "female": "Shua",
-      "feature": "Fit_Cross2O",
-      "tool": "GapTool_J0077",
-      "patch": "Contact_J0077",
-      "fraction": 1,
-      "normal": [
-        -1.0,
-        0.0,
-        -0.0
-      ],
-      "sample": [
-        39.25,
-        -1.4166666667,
-        55.5
-      ]
-    },
-    {
-      "interface": "J0078",
       "male": "BearingO",
       "female": "DCross1N1",
       "feature": "Fit_BearingO",
-      "tool": "GapTool_J0078",
-      "patch": "Contact_J0078",
+      "tool": "GapTool_J0071",
+      "patch": "Contact_J0071",
       "fraction": 0.5,
       "normal": [
         1.0,
@@ -937,12 +861,12 @@
       ]
     },
     {
-      "interface": "J0079",
+      "interface": "J0072",
       "male": "BearingO",
       "female": "DCross1N1",
       "feature": "Fit_BearingO",
-      "tool": "GapTool_J0079",
-      "patch": "Contact_J0079",
+      "tool": "GapTool_J0072",
+      "patch": "Contact_J0072",
       "fraction": 0.5,
       "normal": [
         -1.0,
@@ -956,12 +880,12 @@
       ]
     },
     {
-      "interface": "J0081",
+      "interface": "J0074",
       "male": "BearingO",
       "female": "DCross11",
       "feature": "Fit_BearingO",
-      "tool": "GapTool_J0081",
-      "patch": "Contact_J0081",
+      "tool": "GapTool_J0074",
+      "patch": "Contact_J0074",
       "fraction": 0.5,
       "normal": [
         -1.0,
@@ -975,12 +899,12 @@
       ]
     },
     {
-      "interface": "J0082",
+      "interface": "J0075",
       "male": "BearingO",
       "female": "DCross11",
       "feature": "Fit_BearingO",
-      "tool": "GapTool_J0082",
-      "patch": "Contact_J0082",
+      "tool": "GapTool_J0075",
+      "patch": "Contact_J0075",
       "fraction": 0.5,
       "normal": [
         1.0,
@@ -995,11 +919,20 @@
     }
   ],
   "interface_summary": {
-    "supported_planar_transverse_wall": 52,
-    "protected_bearing_or_inclined_seat": 33
+    "supported_planar_transverse_wall": 48,
+    "protected_bearing_or_inclined_seat": 28
   },
-  "original_instance_count": 23,
-  "supported_wall_regions": 52,
+  "original_instance_count": 22,
+  "research_scene_instance_count": 23,
+  "excluded_instances": [
+    {
+      "instance": "Shua",
+      "part": "DL-SHUA",
+      "object_role": "envelope",
+      "reason": "未核完整形制的包络不进入默认生产"
+    }
+  ],
+  "supported_wall_regions": 48,
   "source_files": {
     "assemblies/ASM-007/ASM-007.FCStd": "5219bdc1a2a816302a31a8d2a6697365ca356e9b45d0b13c672e3d9ce40adee0",
     "models/DL-FANG/DL-FANG.FCStd": "59de387751ba7fd217a851cdd762f455e814f276200519f874610ce0e3dbcbb1",
@@ -1017,7 +950,7 @@
     "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd": "2fdc4a9e1491a308aecb47d920b4c76a93f39796d85672650fe51fe8a95a36e9",
     "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
   },
-  "registry_sha256": "b705123f06e964f0528969f12b4059df91f71404d927d2cabd65d096adfbe916",
+  "registry_sha256": "23e539f017b4d607db6cbc77634445f1f3db0b95aa9144f560d7abb33c5ae267",
   "calibrated": false,
   "printed": false,
   "blind_interfaces_registered": 0,

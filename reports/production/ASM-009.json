@@ -10,7 +10,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     },
     {
       "FitClearanceMm": 0.1,
@@ -21,7 +21,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.04999999999998295,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     },
     {
       "FitClearanceMm": 0.2,
@@ -32,7 +32,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0999999999999801,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     },
     {
       "FitClearanceMm": 0.3,
@@ -43,7 +43,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.14999999999998792,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     },
     {
       "FitClearanceMm": 0.2,
@@ -54,7 +54,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.09999999999999387,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     },
     {
       "FitClearanceMm": 0.2,
@@ -65,14 +65,14 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0999999999999659,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     }
   ],
   "default_saved_gap_mm": 0,
   "exported_trial_gap_mm": 0.2,
   "positive_volume_interferences": [],
   "all_instance_stls_manifold": true,
-  "step_solids": 33,
+  "step_solids": 30,
   "step_volume_matches": true,
   "explosion_preserves_compensation": true,
   "pairwise_insertion_checks": [
@@ -303,19 +303,6 @@
       "global_assembly_order_proven": false
     },
     {
-      "male": "Shua",
-      "female": "DAng1",
-      "status": "sampled_pair_path_clear",
-      "withdrawal_direction": [
-        0.0,
-        0.0,
-        1.0
-      ],
-      "samples": 12,
-      "continuous_path_proven": false,
-      "global_assembly_order_proven": false
-    },
-    {
       "male": "OuterLing",
       "female": "DAng2",
       "status": "sampled_pair_path_clear",
@@ -385,9 +372,6 @@
     "OuterLing": 10.5,
     "DOuterN1": 3.14999999999999,
     "DOuter1": 3.14999999999999,
-    "TailSeat1": 6.300000000000011,
-    "TailSeat2": 6.300000000000011,
-    "Shua": 3.1500000000000057,
     "BearingI": 6.299999999999997,
     "BearingO": 6.300000000000011
   },

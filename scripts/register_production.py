@@ -68,12 +68,14 @@ def scan_contacts(items,shapes,parts):
 
 def register(ident):
  cfg=json.loads((ROOT/'data/assemblies'/f'{ident}.json').read_text());cat=json.loads((ROOT/'web/generated/catalog.json').read_text());parts={p['id']:p for p in cat['parts']}
- path=ROOT/'assemblies'/ident/f'{ident}.FCStd';doc=App.openDocument(str(path));doc.recompute();items={i['id']:i for i in cfg['instances']};shapes={k:doc.getObject(k).Shape for k in items};faces={k:face_cache(s) for k,s in shapes.items()}
+ from object_roles import split_instances
+ included,excluded=split_instances(cfg['instances'])
+ path=ROOT/'assemblies'/ident/f'{ident}.FCStd';doc=App.openDocument(str(path));doc.recompute();items={i['id']:i for i in included};shapes={k:doc.getObject(k).Shape for k in items};faces={k:face_cache(s) for k,s in shapes.items()}
  records=scan_contacts(items,shapes,parts)
  source_files={str(path.relative_to(ROOT)):sha(path)}
  from shared_templates import dependency_closure
  for source in dependency_closure([path]):source_files[source.relative_to(ROOT).as_posix()]=sha(source)
- summary=dict(Counter(r['status'] for r in records));result=dict(assembly=ident,version=1,source_files=source_files,default_source_scale=cfg['mm_per_fen'],instances=cfg['instances'],contacts=records,summary=summary,fit_clearance_default_mm=0,blind_interfaces=[],blind_status='No concealed blind hole identified; depth allowance needs explicit registration',scope='Candidate planar wall compensation; not full historic joint certification or global assembly sequence')
+ summary=dict(Counter(r['status'] for r in records));result=dict(assembly=ident,version=1,source_files=source_files,default_source_scale=cfg['mm_per_fen'],instances=included,excluded_instances=excluded,research_scene_instance_count=len(cfg['instances']),contacts=records,summary=summary,fit_clearance_default_mm=0,blind_interfaces=[],blind_status='No concealed blind hole identified; depth allowance needs explicit registration',scope='Candidate planar wall compensation; not full historic joint certification or global assembly sequence')
  dump(OUT/'interfaces'/f'{ident}.json',result);close_all();print('REGISTERED',ident,summary,flush=True);return result
 
 def apply_policy(reg):

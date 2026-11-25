@@ -1127,12 +1127,12 @@
       ]
     },
     {
-      "interface": "J0126",
+      "interface": "J0108",
       "male": "OuterLing",
       "female": "DAng2",
       "feature": "Fit_OuterLing",
-      "tool": "GapTool_J0126",
-      "patch": "Contact_J0126",
+      "tool": "GapTool_J0108",
+      "patch": "Contact_J0108",
       "fraction": 0.5,
       "normal": [
         -1.0,
@@ -1146,12 +1146,12 @@
       ]
     },
     {
-      "interface": "J0127",
+      "interface": "J0109",
       "male": "OuterLing",
       "female": "DAng2",
       "feature": "Fit_OuterLing",
-      "tool": "GapTool_J0127",
-      "patch": "Contact_J0127",
+      "tool": "GapTool_J0109",
+      "patch": "Contact_J0109",
       "fraction": 0.5,
       "normal": [
         1.0,
@@ -1165,12 +1165,12 @@
       ]
     },
     {
-      "interface": "J0128",
+      "interface": "J0110",
       "male": "OuterLing",
       "female": "DAng2",
       "feature": "Fit_OuterLing",
-      "tool": "GapTool_J0128",
-      "patch": "Contact_J0128",
+      "tool": "GapTool_J0110",
+      "patch": "Contact_J0110",
       "fraction": 0.5,
       "normal": [
         1.0,
@@ -1184,12 +1184,12 @@
       ]
     },
     {
-      "interface": "J0129",
+      "interface": "J0111",
       "male": "OuterLing",
       "female": "DAng2",
       "feature": "Fit_OuterLing",
-      "tool": "GapTool_J0129",
-      "patch": "Contact_J0129",
+      "tool": "GapTool_J0111",
+      "patch": "Contact_J0111",
       "fraction": 0.5,
       "normal": [
         -1.0,
@@ -1203,12 +1203,12 @@
       ]
     },
     {
-      "interface": "J0134",
+      "interface": "J0115",
       "male": "BearingO",
       "female": "DOuterN1",
       "feature": "Fit_BearingO",
-      "tool": "GapTool_J0134",
-      "patch": "Contact_J0134",
+      "tool": "GapTool_J0115",
+      "patch": "Contact_J0115",
       "fraction": 0.5,
       "normal": [
         1.0,
@@ -1222,12 +1222,12 @@
       ]
     },
     {
-      "interface": "J0135",
+      "interface": "J0116",
       "male": "BearingO",
       "female": "DOuterN1",
       "feature": "Fit_BearingO",
-      "tool": "GapTool_J0135",
-      "patch": "Contact_J0135",
+      "tool": "GapTool_J0116",
+      "patch": "Contact_J0116",
       "fraction": 0.5,
       "normal": [
         -1.0,
@@ -1241,12 +1241,12 @@
       ]
     },
     {
-      "interface": "J0137",
+      "interface": "J0118",
       "male": "BearingO",
       "female": "DOuter1",
       "feature": "Fit_BearingO",
-      "tool": "GapTool_J0137",
-      "patch": "Contact_J0137",
+      "tool": "GapTool_J0118",
+      "patch": "Contact_J0118",
       "fraction": 0.5,
       "normal": [
         -1.0,
@@ -1260,12 +1260,12 @@
       ]
     },
     {
-      "interface": "J0138",
+      "interface": "J0119",
       "male": "BearingO",
       "female": "DOuter1",
       "feature": "Fit_BearingO",
-      "tool": "GapTool_J0138",
-      "patch": "Contact_J0138",
+      "tool": "GapTool_J0119",
+      "patch": "Contact_J0119",
       "fraction": 0.5,
       "normal": [
         1.0,
@@ -1281,11 +1281,32 @@
   ],
   "interface_summary": {
     "supported_planar_transverse_wall": 67,
-    "protected_bearing_or_inclined_seat": 59,
-    "protected_axial_stop_or_unclassified": 4,
-    "pending_native_boolean_limit": 10
+    "protected_bearing_or_inclined_seat": 45,
+    "protected_axial_stop_or_unclassified": 3,
+    "pending_native_boolean_limit": 5
   },
-  "original_instance_count": 33,
+  "original_instance_count": 30,
+  "research_scene_instance_count": 33,
+  "excluded_instances": [
+    {
+      "instance": "TailSeat1",
+      "part": "BG-SUPPORT",
+      "object_role": "relationship_proxy",
+      "reason": "关系辅助对象不是真实构件"
+    },
+    {
+      "instance": "TailSeat2",
+      "part": "BG-SUPPORT",
+      "object_role": "relationship_proxy",
+      "reason": "关系辅助对象不是真实构件"
+    },
+    {
+      "instance": "Shua",
+      "part": "BG-SHUA",
+      "object_role": "envelope",
+      "reason": "未核完整形制的包络不进入默认生产"
+    }
+  ],
   "supported_wall_regions": 67,
   "source_files": {
     "assemblies/ASM-008/ASM-008.FCStd": "f6effab71406657491dd7d0ec028f7195c25ea366c551f220f9b7b94dbb646f5",
@@ -1311,7 +1332,7 @@
     "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd": "3ac2ad592c2770f3bc3d1892be2d23e90fdd4fbcde5ba9847264d6ed226cc478",
     "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
   },
-  "registry_sha256": "db0e4b0cabb92899ce7a4a6826bd4409b9ca2898212a89f369c0c395bcc366b2",
+  "registry_sha256": "d2f06bb7f42960f255eafc530dcf1767b8c7ac4352ce924f299b768d5ef7dd99",
   "calibrated": false,
   "printed": false,
   "blind_interfaces_registered": 0,

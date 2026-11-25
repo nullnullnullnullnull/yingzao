@@ -1127,147 +1127,90 @@
       ]
     },
     {
-      "interface": "J0115",
-      "male": "Shua",
-      "female": "DAng1",
-      "feature": "Fit_Shua",
-      "tool": "GapTool_J0115",
-      "patch": "Contact_J0115",
+      "interface": "J0110",
+      "male": "OuterLing",
+      "female": "DAng2",
+      "feature": "Fit_OuterLing",
+      "tool": "GapTool_J0110",
+      "patch": "Contact_J0110",
       "fraction": 0.5,
       "normal": [
+        -1.0,
         0.0,
-        1.0,
-        0.0
+        -0.0
       ],
       "sample": [
-        84.0,
-        5.25,
-        86.1
+        93.45,
+        -7.35,
+        106.05
       ]
     },
     {
-      "interface": "J0116",
-      "male": "Shua",
-      "female": "DAng1",
-      "feature": "Fit_Shua",
-      "tool": "GapTool_J0116",
-      "patch": "Contact_J0116",
+      "interface": "J0111",
+      "male": "OuterLing",
+      "female": "DAng2",
+      "feature": "Fit_OuterLing",
+      "tool": "GapTool_J0111",
+      "patch": "Contact_J0111",
       "fraction": 0.5,
       "normal": [
-        0.0,
         1.0,
+        -0.0,
         0.0
       ],
       "sample": [
-        69.3,
-        5.25,
-        86.1
+        103.95,
+        -7.35,
+        106.05
+      ]
+    },
+    {
+      "interface": "J0112",
+      "male": "OuterLing",
+      "female": "DAng2",
+      "feature": "Fit_OuterLing",
+      "tool": "GapTool_J0112",
+      "patch": "Contact_J0112",
+      "fraction": 0.5,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        103.95,
+        6.3,
+        106.05
+      ]
+    },
+    {
+      "interface": "J0113",
+      "male": "OuterLing",
+      "female": "DAng2",
+      "feature": "Fit_OuterLing",
+      "tool": "GapTool_J0113",
+      "patch": "Contact_J0113",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        93.45,
+        6.3,
+        106.05
       ]
     },
     {
       "interface": "J0117",
-      "male": "Shua",
-      "female": "DAng1",
-      "feature": "Fit_Shua",
+      "male": "BearingO",
+      "female": "DOuterN1",
+      "feature": "Fit_BearingO",
       "tool": "GapTool_J0117",
       "patch": "Contact_J0117",
       "fraction": 0.5,
       "normal": [
-        -0.0,
-        -1.0,
-        -0.0
-      ],
-      "sample": [
-        68.7,
-        -5.25,
-        85.2510638298
-      ]
-    },
-    {
-      "interface": "J0128",
-      "male": "OuterLing",
-      "female": "DAng2",
-      "feature": "Fit_OuterLing",
-      "tool": "GapTool_J0128",
-      "patch": "Contact_J0128",
-      "fraction": 0.5,
-      "normal": [
-        -1.0,
-        0.0,
-        -0.0
-      ],
-      "sample": [
-        93.45,
-        -7.35,
-        106.05
-      ]
-    },
-    {
-      "interface": "J0129",
-      "male": "OuterLing",
-      "female": "DAng2",
-      "feature": "Fit_OuterLing",
-      "tool": "GapTool_J0129",
-      "patch": "Contact_J0129",
-      "fraction": 0.5,
-      "normal": [
-        1.0,
-        -0.0,
-        0.0
-      ],
-      "sample": [
-        103.95,
-        -7.35,
-        106.05
-      ]
-    },
-    {
-      "interface": "J0130",
-      "male": "OuterLing",
-      "female": "DAng2",
-      "feature": "Fit_OuterLing",
-      "tool": "GapTool_J0130",
-      "patch": "Contact_J0130",
-      "fraction": 0.5,
-      "normal": [
-        1.0,
-        -0.0,
-        0.0
-      ],
-      "sample": [
-        103.95,
-        6.3,
-        106.05
-      ]
-    },
-    {
-      "interface": "J0131",
-      "male": "OuterLing",
-      "female": "DAng2",
-      "feature": "Fit_OuterLing",
-      "tool": "GapTool_J0131",
-      "patch": "Contact_J0131",
-      "fraction": 0.5,
-      "normal": [
-        -1.0,
-        0.0,
-        -0.0
-      ],
-      "sample": [
-        93.45,
-        6.3,
-        106.05
-      ]
-    },
-    {
-      "interface": "J0136",
-      "male": "BearingO",
-      "female": "DOuterN1",
-      "feature": "Fit_BearingO",
-      "tool": "GapTool_J0136",
-      "patch": "Contact_J0136",
-      "fraction": 0.5,
-      "normal": [
         1.0,
         -0.0,
         -0.0
@@ -1279,12 +1222,12 @@
       ]
     },
     {
-      "interface": "J0137",
+      "interface": "J0118",
       "male": "BearingO",
       "female": "DOuterN1",
       "feature": "Fit_BearingO",
-      "tool": "GapTool_J0137",
-      "patch": "Contact_J0137",
+      "tool": "GapTool_J0118",
+      "patch": "Contact_J0118",
       "fraction": 0.5,
       "normal": [
         -1.0,
@@ -1298,12 +1241,12 @@
       ]
     },
     {
-      "interface": "J0139",
+      "interface": "J0120",
       "male": "BearingO",
       "female": "DOuter1",
       "feature": "Fit_BearingO",
-      "tool": "GapTool_J0139",
-      "patch": "Contact_J0139",
+      "tool": "GapTool_J0120",
+      "patch": "Contact_J0120",
       "fraction": 0.5,
       "normal": [
         -1.0,
@@ -1317,12 +1260,12 @@
       ]
     },
     {
-      "interface": "J0140",
+      "interface": "J0121",
       "male": "BearingO",
       "female": "DOuter1",
       "feature": "Fit_BearingO",
-      "tool": "GapTool_J0140",
-      "patch": "Contact_J0140",
+      "tool": "GapTool_J0121",
+      "patch": "Contact_J0121",
       "fraction": 0.5,
       "normal": [
         1.0,
@@ -1337,13 +1280,34 @@
     }
   ],
   "interface_summary": {
-    "supported_planar_transverse_wall": 70,
-    "protected_bearing_or_inclined_seat": 59,
-    "protected_axial_stop_or_unclassified": 4,
-    "pending_native_boolean_limit": 9
+    "supported_planar_transverse_wall": 67,
+    "protected_bearing_or_inclined_seat": 45,
+    "protected_axial_stop_or_unclassified": 3,
+    "pending_native_boolean_limit": 7
   },
-  "original_instance_count": 33,
-  "supported_wall_regions": 70,
+  "original_instance_count": 30,
+  "research_scene_instance_count": 33,
+  "excluded_instances": [
+    {
+      "instance": "TailSeat1",
+      "part": "FG-SUPPORT",
+      "object_role": "relationship_proxy",
+      "reason": "关系辅助对象不是真实构件"
+    },
+    {
+      "instance": "TailSeat2",
+      "part": "FG-SUPPORT",
+      "object_role": "relationship_proxy",
+      "reason": "关系辅助对象不是真实构件"
+    },
+    {
+      "instance": "Shua",
+      "part": "FG-SHUA",
+      "object_role": "envelope",
+      "reason": "未核完整形制的包络不进入默认生产"
+    }
+  ],
+  "supported_wall_regions": 67,
   "source_files": {
     "assemblies/ASM-009/ASM-009.FCStd": "7415e5f1e02cc8a59d7b16cca4b3cceda138e72d04cdd2142bcb1e5011f9342a",
     "models/FG-ANG1/FG-ANG1.FCStd": "c90aa3969f456c1b0b99c3d841b42ab97711ec2a395cfb2bebe4d5af0b5f2956",
@@ -1367,7 +1331,7 @@
     "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd": "3ac2ad592c2770f3bc3d1892be2d23e90fdd4fbcde5ba9847264d6ed226cc478",
     "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
   },
-  "registry_sha256": "1895bd925464b0fea0dbbc20f3966cf265e3ffd120c27e2829a0b0b5fe2a45ca",
+  "registry_sha256": "b7c28dce40ebd79174019b7a6b98868eadd33795ea739f299a4ea43bc1d5a5e2",
   "calibrated": false,
   "printed": false,
   "blind_interfaces_registered": 0,

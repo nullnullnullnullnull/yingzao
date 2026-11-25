@@ -10,7 +10,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     },
     {
       "FitClearanceMm": 0.1,
@@ -21,7 +21,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.04999999999998295,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     },
     {
       "FitClearanceMm": 0.2,
@@ -32,7 +32,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0999999999999801,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     },
     {
       "FitClearanceMm": 0.3,
@@ -43,7 +43,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.14999999999999014,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     },
     {
       "FitClearanceMm": 0.2,
@@ -54,7 +54,7 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.09999999999999432,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     },
     {
       "FitClearanceMm": 0.2,
@@ -65,14 +65,14 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0999999999999659,
       "additional_relief_regions": [],
-      "instance_count": 33
+      "instance_count": 30
     }
   ],
   "default_saved_gap_mm": 0,
   "exported_trial_gap_mm": 0.2,
   "positive_volume_interferences": [],
   "all_instance_stls_manifold": true,
-  "step_solids": 33,
+  "step_solids": 30,
   "step_volume_matches": true,
   "explosion_preserves_compensation": true,
   "pairwise_insertion_checks": [
@@ -376,9 +376,6 @@
     "OuterLing": 7.25,
     "DOuterN1": 2.6249999999999987,
     "DOuter1": 2.6249999999999987,
-    "TailSeat1": 4.349999999999994,
-    "TailSeat2": 4.349999999999994,
-    "Shua": 2.174999999999997,
     "BearingI": 4.350000000000001,
     "BearingO": 4.349999999999994
   },

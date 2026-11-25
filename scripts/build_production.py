@@ -83,15 +83,17 @@ def build(ident):
  shapes={i['id']:doc.getObject(i['id']).Shape for i in reg['instances']}
  for k,s in shapes.items():assert valid(s),(ident,k,'gap .2 invalid')
  doc.saveAs(str(folder/f'{ident}-gap020.FCStd'));out=folder/'gap020';out.mkdir(exist_ok=True);(out/'parts').mkdir(exist_ok=True)
+ for stale in (out/'parts').glob('*.stl'):
+  if stale.stem not in shapes:stale.unlink()
  compound=Part.makeCompound(list(shapes.values()));export_step(compound,out/f'{ident}.step')
  for k,s in shapes.items():
   m=MeshPart.meshFromShape(Shape=s,LinearDeflection=.04,AngularDeflection=.15,Relative=False);assert m.isSolid(),k;m.write(str(out/'parts'/f'{k}.stl'))
  render(compound,out/'views.png',ident+' | PRODUCTION TRIAL | total clearance 0.20 mm')
- info=dict(assembly=ident,profile='gap020',FitClearanceMm=.2,BlindDepthAllowanceMm=0,OutputScaleFactor=1,operations=operations,interface_summary=reg['summary'],original_instance_count=len(shapes),supported_wall_regions=len(operations),source_files=reg['source_files'],registry_sha256=sha(registry),calibrated=False,printed=False,blind_interfaces_registered=0,scope='Local fit-wall trial; bearing/stop datum protected; full assembly sequence unverified')
+ info=dict(assembly=ident,profile='gap020',FitClearanceMm=.2,BlindDepthAllowanceMm=0,OutputScaleFactor=1,operations=operations,interface_summary=reg['summary'],original_instance_count=len(shapes),research_scene_instance_count=reg.get('research_scene_instance_count',len(shapes)),excluded_instances=reg.get('excluded_instances',[]),supported_wall_regions=len(operations),source_files=reg['source_files'],registry_sha256=sha(registry),calibrated=False,printed=False,blind_interfaces_registered=0,scope='Local fit-wall trial; bearing/stop datum protected; full assembly sequence unverified')
  dump(folder/'manifest.json',info)
  (folder/'README.md').write_text(f'''# {ident} 参数化生产试样
 
-研究原模型保持不变。打开{ident}-production.FCStd默认总间隙0，{ident}-gap020.FCStd保存为总间隙0.2mm试样。修改PrintProfile.FitClearanceMm后重计算；重新导出STL才能反映更改。预导出gap020/parts只对应0.2mm、OutputScaleFactor=1。
+研究原模型保持不变。默认生产仅包含资格允许的构件，排除关系辅助块和未确认耍头包络；排除明细见manifest.json。此子集不代表完整斗拱，原研究场景及候选仅供研究。打开{ident}-production.FCStd默认总间隙0，{ident}-gap020.FCStd保存为总间隙0.2mm试样。修改PrintProfile.FitClearanceMm后重计算；重新导出STL才能反映更改。预导出gap020/parts只对应0.2mm、OutputScaleFactor=1。
 
 总间隙定义：相对双侧每侧一半；单侧接触面取全值。先按OutputScaleFactor缩尺，再按最终毫米进行局部切除；不按整件比例缩小。当前{len(operations)}个已登记侧面区域，{len(shapes)}个实例，未支持与保护面见interfaces.json。
 

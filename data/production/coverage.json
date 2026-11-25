@@ -225,13 +225,8 @@
     },
     {
       "id": "BG-SHUA",
-      "uses": [
-        {
-          "assembly": "ASM-008",
-          "instance": "Shua"
-        }
-      ],
-      "status": "assembly-specific compensation; see interfaces"
+      "uses": [],
+      "status": "no registered mating context; original only"
     },
     {
       "id": "BG-SLOW",
@@ -315,17 +310,8 @@
     },
     {
       "id": "BG-SUPPORT",
-      "uses": [
-        {
-          "assembly": "ASM-008",
-          "instance": "TailSeat1"
-        },
-        {
-          "assembly": "ASM-008",
-          "instance": "TailSeat2"
-        }
-      ],
-      "status": "assembly-specific compensation; see interfaces"
+      "uses": [],
+      "status": "no registered mating context; original only"
     },
     {
       "id": "BG-TI",
@@ -455,13 +441,8 @@
     },
     {
       "id": "DL-SHUA",
-      "uses": [
-        {
-          "assembly": "ASM-007",
-          "instance": "Shua"
-        }
-      ],
-      "status": "assembly-specific compensation; see interfaces"
+      "uses": [],
+      "status": "no registered mating context; original only"
     },
     {
       "id": "DL-SLOW",
@@ -1277,13 +1258,8 @@
     },
     {
       "id": "FG-SHUA",
-      "uses": [
-        {
-          "assembly": "ASM-009",
-          "instance": "Shua"
-        }
-      ],
-      "status": "assembly-specific compensation; see interfaces"
+      "uses": [],
+      "status": "no registered mating context; original only"
     },
     {
       "id": "FG-SLOW",
@@ -1367,17 +1343,8 @@
     },
     {
       "id": "FG-SUPPORT",
-      "uses": [
-        {
-          "assembly": "ASM-009",
-          "instance": "TailSeat1"
-        },
-        {
-          "assembly": "ASM-009",
-          "instance": "TailSeat2"
-        }
-      ],
-      "status": "assembly-specific compensation; see interfaces"
+      "uses": [],
+      "status": "no registered mating context; original only"
     },
     {
       "id": "FG-TI",
@@ -1839,13 +1806,8 @@
     },
     {
       "id": "ZG-SHUA",
-      "uses": [
-        {
-          "assembly": "ASM-006",
-          "instance": "Shua"
-        }
-      ],
-      "status": "assembly-specific compensation; see interfaces"
+      "uses": [],
+      "status": "no registered mating context; original only"
     },
     {
       "id": "ZG-SLOW",
@@ -1929,17 +1891,8 @@
     },
     {
       "id": "ZG-SUPPORT",
-      "uses": [
-        {
-          "assembly": "ASM-006",
-          "instance": "TailSeat1"
-        },
-        {
-          "assembly": "ASM-006",
-          "instance": "TailSeat2"
-        }
-      ],
-      "status": "assembly-specific compensation; see interfaces"
+      "uses": [],
+      "status": "no registered mating context; original only"
     },
     {
       "id": "ZG-TI",
@@ -1999,34 +1952,34 @@
       "id": "ASM-006",
       "summary": {
         "supported_planar_transverse_wall": 58,
-        "protected_bearing_or_inclined_seat": 47,
-        "protected_axial_stop_or_unclassified": 3,
-        "pending_native_boolean_limit": 15
+        "protected_bearing_or_inclined_seat": 34,
+        "protected_axial_stop_or_unclassified": 2,
+        "pending_native_boolean_limit": 13
       }
     },
     {
       "id": "ASM-007",
       "summary": {
-        "supported_planar_transverse_wall": 52,
-        "protected_bearing_or_inclined_seat": 33
+        "supported_planar_transverse_wall": 48,
+        "protected_bearing_or_inclined_seat": 28
       }
     },
     {
       "id": "ASM-008",
       "summary": {
         "supported_planar_transverse_wall": 67,
-        "protected_bearing_or_inclined_seat": 59,
-        "protected_axial_stop_or_unclassified": 4,
-        "pending_native_boolean_limit": 10
+        "protected_bearing_or_inclined_seat": 45,
+        "protected_axial_stop_or_unclassified": 3,
+        "pending_native_boolean_limit": 5
       }
     },
     {
       "id": "ASM-009",
       "summary": {
-        "supported_planar_transverse_wall": 70,
-        "protected_bearing_or_inclined_seat": 59,
-        "protected_axial_stop_or_unclassified": 4,
-        "pending_native_boolean_limit": 9
+        "supported_planar_transverse_wall": 67,
+        "protected_bearing_or_inclined_seat": 45,
+        "protected_axial_stop_or_unclassified": 3,
+        "pending_native_boolean_limit": 7
       }
     }
   ],
