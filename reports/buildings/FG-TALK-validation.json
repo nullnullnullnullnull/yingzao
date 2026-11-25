@@ -1,0 +1,1409 @@
+{
+  "variant": "FG-TALK",
+  "member_count": 1175,
+  "native_assembly": true,
+  "self_contained_internal_links": true,
+  "source_sha256": "b1a9e82fa42facf58dc1a993ea46e82a2b249aaf014e2cb61677ecd7aeb16908",
+  "all_saved_members_valid_closed": true,
+  "columns": 36,
+  "bracket_families": 8,
+  "source_scale": 0.02,
+  "bbox_at_output_scale_mm": [
+    -388.76184157117814,
+    -225.3067700897636,
+    -12.0,
+    388.76184157117814,
+    225.3067700897636,
+    274.96000000000004
+  ],
+  "parameter_checks": [
+    {
+      "parameter": "MidBay",
+      "delta_mm": 50,
+      "probe": "MING_FOUR_X2",
+      "changed": true
+    },
+    {
+      "parameter": "DepthBay",
+      "delta_mm": 50,
+      "probe": "GRASS_RU_X3_-1",
+      "changed": true
+    },
+    {
+      "parameter": "RoofRise",
+      "delta_mm": 100,
+      "probe": "FORK_MAIN_X3_-1",
+      "changed": true
+    }
+  ],
+  "half_scale_coordinates_and_volumes": true,
+  "native_explosion_preserves_shapes": true,
+  "primary_timber_pair_count": 20301,
+  "broad_phase_candidates": 238,
+  "positive_volume_primary_intersections": [
+    {
+      "a": "COL_X0_Y0",
+      "b": "FANG_O_X0_Y0",
+      "volume_at_output_scale_mm3": 203.912525,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X0_Y0",
+      "b": "FANG_O_Y0_X0",
+      "volume_at_output_scale_mm3": 203.895046,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X1_Y0",
+      "b": "FANG_O_X0_Y0",
+      "volume_at_output_scale_mm3": 165.525305,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X1_Y0",
+      "b": "FANG_O_X1_Y0",
+      "volume_at_output_scale_mm3": 165.533164,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X2_Y0",
+      "b": "FANG_O_X1_Y0",
+      "volume_at_output_scale_mm3": 165.522079,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X2_Y0",
+      "b": "FANG_O_X2_Y0",
+      "volume_at_output_scale_mm3": 165.533346,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X3_Y0",
+      "b": "FANG_O_X2_Y0",
+      "volume_at_output_scale_mm3": 165.52544,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X3_Y0",
+      "b": "FANG_O_X3_Y0",
+      "volume_at_output_scale_mm3": 165.52483,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X4_Y0",
+      "b": "FANG_O_X3_Y0",
+      "volume_at_output_scale_mm3": 165.52483,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X4_Y0",
+      "b": "FANG_O_X4_Y0",
+      "volume_at_output_scale_mm3": 165.52544,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X5_Y0",
+      "b": "FANG_O_X4_Y0",
+      "volume_at_output_scale_mm3": 165.533346,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X5_Y0",
+      "b": "FANG_O_X5_Y0",
+      "volume_at_output_scale_mm3": 165.522079,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X6_Y0",
+      "b": "FANG_O_X5_Y0",
+      "volume_at_output_scale_mm3": 165.533164,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X6_Y0",
+      "b": "FANG_O_X6_Y0",
+      "volume_at_output_scale_mm3": 165.525305,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X7_Y0",
+      "b": "FANG_O_X6_Y0",
+      "volume_at_output_scale_mm3": 203.912525,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X7_Y0",
+      "b": "FANG_O_Y0_X7",
+      "volume_at_output_scale_mm3": 203.895046,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X0_Y1",
+      "b": "FANG_O_Y0_X0",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X0_Y1",
+      "b": "FANG_O_Y1_X0",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X1_Y1",
+      "b": "FANG_I_X1_Y1",
+      "volume_at_output_scale_mm3": 180.564197,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X1_Y1",
+      "b": "FANG_I_Y1_X1",
+      "volume_at_output_scale_mm3": 180.539774,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X2_Y1",
+      "b": "FANG_I_X1_Y1",
+      "volume_at_output_scale_mm3": 180.558485,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X2_Y1",
+      "b": "FANG_I_X2_Y1",
+      "volume_at_output_scale_mm3": 180.558171,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X3_Y1",
+      "b": "FANG_I_X2_Y1",
+      "volume_at_output_scale_mm3": 180.554083,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X3_Y1",
+      "b": "FANG_I_X3_Y1",
+      "volume_at_output_scale_mm3": 180.548115,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X4_Y1",
+      "b": "FANG_I_X3_Y1",
+      "volume_at_output_scale_mm3": 180.548115,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X4_Y1",
+      "b": "FANG_I_X4_Y1",
+      "volume_at_output_scale_mm3": 180.554083,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X5_Y1",
+      "b": "FANG_I_X4_Y1",
+      "volume_at_output_scale_mm3": 180.558171,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X5_Y1",
+      "b": "FANG_I_X5_Y1",
+      "volume_at_output_scale_mm3": 180.558485,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X6_Y1",
+      "b": "FANG_I_X5_Y1",
+      "volume_at_output_scale_mm3": 180.564197,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X6_Y1",
+      "b": "FANG_I_Y1_X6",
+      "volume_at_output_scale_mm3": 180.539774,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X7_Y1",
+      "b": "FANG_O_Y0_X7",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X7_Y1",
+      "b": "FANG_O_Y1_X7",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X0_Y2",
+      "b": "FANG_O_Y1_X0",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X0_Y2",
+      "b": "FANG_O_Y2_X0",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X1_Y2",
+      "b": "FANG_I_Y1_X1",
+      "volume_at_output_scale_mm3": 180.539774,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X1_Y2",
+      "b": "FANG_I_Y2_X1",
+      "volume_at_output_scale_mm3": 180.539774,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X6_Y2",
+      "b": "FANG_I_Y1_X6",
+      "volume_at_output_scale_mm3": 180.539774,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X6_Y2",
+      "b": "FANG_I_Y2_X6",
+      "volume_at_output_scale_mm3": 180.539774,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X7_Y2",
+      "b": "FANG_O_Y1_X7",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X7_Y2",
+      "b": "FANG_O_Y2_X7",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X0_Y3",
+      "b": "FANG_O_Y2_X0",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X0_Y3",
+      "b": "FANG_O_Y3_X0",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X1_Y3",
+      "b": "FANG_I_X1_Y3",
+      "volume_at_output_scale_mm3": 180.564197,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X1_Y3",
+      "b": "FANG_I_Y2_X1",
+      "volume_at_output_scale_mm3": 180.539774,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X2_Y3",
+      "b": "FANG_I_X1_Y3",
+      "volume_at_output_scale_mm3": 180.558485,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X2_Y3",
+      "b": "FANG_I_X2_Y3",
+      "volume_at_output_scale_mm3": 180.558171,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X3_Y3",
+      "b": "FANG_I_X2_Y3",
+      "volume_at_output_scale_mm3": 180.554083,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X3_Y3",
+      "b": "FANG_I_X3_Y3",
+      "volume_at_output_scale_mm3": 180.548115,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X4_Y3",
+      "b": "FANG_I_X3_Y3",
+      "volume_at_output_scale_mm3": 180.548115,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X4_Y3",
+      "b": "FANG_I_X4_Y3",
+      "volume_at_output_scale_mm3": 180.554083,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X5_Y3",
+      "b": "FANG_I_X4_Y3",
+      "volume_at_output_scale_mm3": 180.558171,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X5_Y3",
+      "b": "FANG_I_X5_Y3",
+      "volume_at_output_scale_mm3": 180.558485,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X6_Y3",
+      "b": "FANG_I_X5_Y3",
+      "volume_at_output_scale_mm3": 180.564197,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X6_Y3",
+      "b": "FANG_I_Y2_X6",
+      "volume_at_output_scale_mm3": 180.539774,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X7_Y3",
+      "b": "FANG_O_Y2_X7",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X7_Y3",
+      "b": "FANG_O_Y3_X7",
+      "volume_at_output_scale_mm3": 165.489241,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X0_Y4",
+      "b": "FANG_O_X0_Y4",
+      "volume_at_output_scale_mm3": 203.912525,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X0_Y4",
+      "b": "FANG_O_Y3_X0",
+      "volume_at_output_scale_mm3": 203.895046,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X1_Y4",
+      "b": "FANG_O_X0_Y4",
+      "volume_at_output_scale_mm3": 165.525305,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X1_Y4",
+      "b": "FANG_O_X1_Y4",
+      "volume_at_output_scale_mm3": 165.533164,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X2_Y4",
+      "b": "FANG_O_X1_Y4",
+      "volume_at_output_scale_mm3": 165.522079,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X2_Y4",
+      "b": "FANG_O_X2_Y4",
+      "volume_at_output_scale_mm3": 165.533346,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X3_Y4",
+      "b": "FANG_O_X2_Y4",
+      "volume_at_output_scale_mm3": 165.52544,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X3_Y4",
+      "b": "FANG_O_X3_Y4",
+      "volume_at_output_scale_mm3": 165.52483,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X4_Y4",
+      "b": "FANG_O_X3_Y4",
+      "volume_at_output_scale_mm3": 165.52483,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X4_Y4",
+      "b": "FANG_O_X4_Y4",
+      "volume_at_output_scale_mm3": 165.52544,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X5_Y4",
+      "b": "FANG_O_X4_Y4",
+      "volume_at_output_scale_mm3": 165.533346,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X5_Y4",
+      "b": "FANG_O_X5_Y4",
+      "volume_at_output_scale_mm3": 165.522079,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X6_Y4",
+      "b": "FANG_O_X5_Y4",
+      "volume_at_output_scale_mm3": 165.533164,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X6_Y4",
+      "b": "FANG_O_X6_Y4",
+      "volume_at_output_scale_mm3": 165.525305,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X7_Y4",
+      "b": "FANG_O_X6_Y4",
+      "volume_at_output_scale_mm3": 203.912525,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "COL_X7_Y4",
+      "b": "FANG_O_Y3_X7",
+      "volume_at_output_scale_mm3": 203.895046,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X0_Y0",
+      "b": "FANG_O_X1_Y0",
+      "volume_at_output_scale_mm3": 0.229925,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X0_Y0",
+      "b": "FANG_O_Y0_X0",
+      "volume_at_output_scale_mm3": 35.184783,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X1_Y0",
+      "b": "FANG_O_X2_Y0",
+      "volume_at_output_scale_mm3": 0.139978,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X2_Y0",
+      "b": "FANG_O_X3_Y0",
+      "volume_at_output_scale_mm3": 0.349991,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X3_Y0",
+      "b": "FANG_O_X4_Y0",
+      "volume_at_output_scale_mm3": 0.349991,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X4_Y0",
+      "b": "FANG_O_X5_Y0",
+      "volume_at_output_scale_mm3": 0.139978,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X5_Y0",
+      "b": "FANG_O_X6_Y0",
+      "volume_at_output_scale_mm3": 0.229925,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X6_Y0",
+      "b": "FANG_O_Y0_X7",
+      "volume_at_output_scale_mm3": 35.184783,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X0_Y4",
+      "b": "FANG_O_X1_Y4",
+      "volume_at_output_scale_mm3": 0.229925,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X0_Y4",
+      "b": "FANG_O_Y3_X0",
+      "volume_at_output_scale_mm3": 35.184783,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X1_Y4",
+      "b": "FANG_O_X2_Y4",
+      "volume_at_output_scale_mm3": 0.139978,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X2_Y4",
+      "b": "FANG_O_X3_Y4",
+      "volume_at_output_scale_mm3": 0.349991,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X3_Y4",
+      "b": "FANG_O_X4_Y4",
+      "volume_at_output_scale_mm3": 0.349991,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X4_Y4",
+      "b": "FANG_O_X5_Y4",
+      "volume_at_output_scale_mm3": 0.139978,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X5_Y4",
+      "b": "FANG_O_X6_Y4",
+      "volume_at_output_scale_mm3": 0.229925,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_O_X6_Y4",
+      "b": "FANG_O_Y3_X7",
+      "volume_at_output_scale_mm3": 35.184783,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X1_Y1",
+      "b": "FANG_I_X2_Y1",
+      "volume_at_output_scale_mm3": 0.139978,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X1_Y1",
+      "b": "FANG_I_Y1_X1",
+      "volume_at_output_scale_mm3": 35.214335,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X2_Y1",
+      "b": "FANG_I_X3_Y1",
+      "volume_at_output_scale_mm3": 0.349991,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X3_Y1",
+      "b": "FANG_I_X4_Y1",
+      "volume_at_output_scale_mm3": 0.349991,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X4_Y1",
+      "b": "FANG_I_X5_Y1",
+      "volume_at_output_scale_mm3": 0.139978,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X5_Y1",
+      "b": "FANG_I_Y1_X6",
+      "volume_at_output_scale_mm3": 35.214335,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X1_Y3",
+      "b": "FANG_I_X2_Y3",
+      "volume_at_output_scale_mm3": 0.139978,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X1_Y3",
+      "b": "FANG_I_Y2_X1",
+      "volume_at_output_scale_mm3": 35.214335,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X2_Y3",
+      "b": "FANG_I_X3_Y3",
+      "volume_at_output_scale_mm3": 0.349991,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X3_Y3",
+      "b": "FANG_I_X4_Y3",
+      "volume_at_output_scale_mm3": 0.349991,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X4_Y3",
+      "b": "FANG_I_X5_Y3",
+      "volume_at_output_scale_mm3": 0.139978,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FANG_I_X5_Y3",
+      "b": "FANG_I_Y2_X6",
+      "volume_at_output_scale_mm3": 35.214335,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "MING_RU_X1_-1",
+      "b": "MING_SIDE_-1_Y1",
+      "volume_at_output_scale_mm3": 47.9514,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_RU_X1_-1",
+      "b": "GRASS_SIDE_-1_Y1",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_RU_X1_-1",
+      "b": "DING_SUPPORT_-1_Y1",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_SUPPORT_X1_-1",
+      "b": "DING_SUPPORT_-1_Y1",
+      "volume_at_output_scale_mm3": 1820.448,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "MING_RU_X1_1",
+      "b": "MING_SIDE_-1_Y3",
+      "volume_at_output_scale_mm3": 47.9514,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_RU_X1_1",
+      "b": "GRASS_SIDE_-1_Y3",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_RU_X1_1",
+      "b": "DING_SUPPORT_-1_Y3",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_SUPPORT_X1_1",
+      "b": "DING_SUPPORT_-1_Y3",
+      "volume_at_output_scale_mm3": 1820.448,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "MING_RU_X6_-1",
+      "b": "MING_SIDE_1_Y1",
+      "volume_at_output_scale_mm3": 45.299348,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_RU_X6_-1",
+      "b": "GRASS_SIDE_1_Y1",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_RU_X6_-1",
+      "b": "DING_SUPPORT_1_Y1",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_SUPPORT_X6_-1",
+      "b": "DING_SUPPORT_1_Y1",
+      "volume_at_output_scale_mm3": 1820.448,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "MING_RU_X6_1",
+      "b": "MING_SIDE_1_Y3",
+      "volume_at_output_scale_mm3": 45.299348,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_RU_X6_1",
+      "b": "GRASS_SIDE_1_Y3",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_RU_X6_1",
+      "b": "DING_SUPPORT_1_Y3",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_SUPPORT_X6_1",
+      "b": "DING_SUPPORT_1_Y3",
+      "volume_at_output_scale_mm3": 1820.448,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_FOUR_X2",
+      "b": "DING_-1_Y1",
+      "volume_at_output_scale_mm3": 112.732334,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_FOUR_X2",
+      "b": "DING_-1_Y2",
+      "volume_at_output_scale_mm3": 225.464668,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_FOUR_X2",
+      "b": "DING_-1_Y3",
+      "volume_at_output_scale_mm3": 112.732334,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PING_MAIN_X2",
+      "b": "FORK_MAIN_X2_-1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PING_MAIN_X2",
+      "b": "FORK_MAIN_X2_1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X2_-1",
+      "b": "FORK_MAIN_X2_1",
+      "volume_at_output_scale_mm3": 19.877468,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X2_-1",
+      "b": "PURLIN_1_-1",
+      "volume_at_output_scale_mm3": 55.332897,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X2_1",
+      "b": "PURLIN_1_1",
+      "volume_at_output_scale_mm3": 55.332896,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PING_MAIN_X3",
+      "b": "FORK_MAIN_X3_-1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PING_MAIN_X3",
+      "b": "FORK_MAIN_X3_1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X3_-1",
+      "b": "FORK_MAIN_X3_1",
+      "volume_at_output_scale_mm3": 19.877468,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X3_-1",
+      "b": "PURLIN_1_-1",
+      "volume_at_output_scale_mm3": 55.332897,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X3_1",
+      "b": "PURLIN_1_1",
+      "volume_at_output_scale_mm3": 55.332896,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PING_MAIN_X4",
+      "b": "FORK_MAIN_X4_-1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PING_MAIN_X4",
+      "b": "FORK_MAIN_X4_1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X4_-1",
+      "b": "FORK_MAIN_X4_1",
+      "volume_at_output_scale_mm3": 19.877468,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X4_-1",
+      "b": "PURLIN_1_-1",
+      "volume_at_output_scale_mm3": 55.332897,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X4_1",
+      "b": "PURLIN_1_1",
+      "volume_at_output_scale_mm3": 55.332896,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_FOUR_X5",
+      "b": "DING_1_Y1",
+      "volume_at_output_scale_mm3": 112.732334,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_FOUR_X5",
+      "b": "DING_1_Y2",
+      "volume_at_output_scale_mm3": 225.464668,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_FOUR_X5",
+      "b": "DING_1_Y3",
+      "volume_at_output_scale_mm3": 112.732334,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PING_MAIN_X5",
+      "b": "FORK_MAIN_X5_-1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PING_MAIN_X5",
+      "b": "FORK_MAIN_X5_1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X5_-1",
+      "b": "FORK_MAIN_X5_1",
+      "volume_at_output_scale_mm3": 19.877468,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X5_-1",
+      "b": "PURLIN_1_-1",
+      "volume_at_output_scale_mm3": 55.332897,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_MAIN_X5_1",
+      "b": "PURLIN_1_1",
+      "volume_at_output_scale_mm3": 55.332896,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_SIDE_-1_Y1",
+      "b": "DING_SUPPORT_-1_Y1",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "DING_-1_Y1",
+      "b": "TAIPING_SUPPORT_-1_-1",
+      "volume_at_output_scale_mm3": 763.469337,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_SIDE_-1_Y2",
+      "b": "DING_SUPPORT_-1_Y2",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_SIDE_-1_Y3",
+      "b": "DING_SUPPORT_-1_Y3",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "DING_-1_Y3",
+      "b": "TAIPING_SUPPORT_-1_1",
+      "volume_at_output_scale_mm3": 763.469337,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_-1",
+      "b": "FORK_HIP_-1_-1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_-1",
+      "b": "FORK_HIP_-1_1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_-1",
+      "b": "PURLIN_2_-1",
+      "volume_at_output_scale_mm3": 95.114778,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_-1",
+      "b": "PURLIN_2_1",
+      "volume_at_output_scale_mm3": 95.114778,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_SUPPORT_-1_-1",
+      "b": "PURLIN_2_-1",
+      "volume_at_output_scale_mm3": 47.274848,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_SUPPORT_-1_1",
+      "b": "PURLIN_2_1",
+      "volume_at_output_scale_mm3": 47.274848,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_HIP_-1_-1",
+      "b": "FORK_HIP_-1_1",
+      "volume_at_output_scale_mm3": 19.877468,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_HIP_-1_-1",
+      "b": "PURLIN_1_-1",
+      "volume_at_output_scale_mm3": 55.332897,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_HIP_-1_1",
+      "b": "PURLIN_1_1",
+      "volume_at_output_scale_mm3": 55.332896,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_SIDE_1_Y1",
+      "b": "DING_SUPPORT_1_Y1",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "DING_1_Y1",
+      "b": "TAIPING_SUPPORT_1_-1",
+      "volume_at_output_scale_mm3": 763.469337,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_SIDE_1_Y2",
+      "b": "DING_SUPPORT_1_Y2",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "GRASS_SIDE_1_Y3",
+      "b": "DING_SUPPORT_1_Y3",
+      "volume_at_output_scale_mm3": 211.68,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "DING_1_Y3",
+      "b": "TAIPING_SUPPORT_1_1",
+      "volume_at_output_scale_mm3": 763.469337,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_1",
+      "b": "FORK_HIP_1_-1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_1",
+      "b": "FORK_HIP_1_1",
+      "volume_at_output_scale_mm3": 36.636207,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_1",
+      "b": "PURLIN_2_-1",
+      "volume_at_output_scale_mm3": 95.114778,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_1",
+      "b": "PURLIN_2_1",
+      "volume_at_output_scale_mm3": 95.114778,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_SUPPORT_1_-1",
+      "b": "PURLIN_2_-1",
+      "volume_at_output_scale_mm3": 47.274848,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "TAIPING_SUPPORT_1_1",
+      "b": "PURLIN_2_1",
+      "volume_at_output_scale_mm3": 47.274848,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_HIP_1_-1",
+      "b": "FORK_HIP_1_1",
+      "volume_at_output_scale_mm3": 19.877468,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_HIP_1_-1",
+      "b": "PURLIN_1_-1",
+      "volume_at_output_scale_mm3": 55.332897,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "FORK_HIP_1_1",
+      "b": "PURLIN_1_1",
+      "volume_at_output_scale_mm3": 55.332896,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_1_-1",
+      "b": "SIDE_PURLIN_-1_1",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_1_-1",
+      "b": "SIDE_PURLIN_1_1",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_1_1",
+      "b": "SIDE_PURLIN_-1_1",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_1_1",
+      "b": "SIDE_PURLIN_1_1",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "SIDE_PURLIN_-1_2",
+      "volume_at_output_scale_mm3": 35.999991,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_2_-1",
+      "b": "SIDE_PURLIN_1_2",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "SIDE_PURLIN_-1_2",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_2_1",
+      "b": "SIDE_PURLIN_1_2",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_3_-1",
+      "b": "SIDE_PURLIN_-1_3",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_3_-1",
+      "b": "HIP_MAIN_-1_-1",
+      "volume_at_output_scale_mm3": 5.773642,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_3_-1",
+      "b": "SIDE_PURLIN_1_3",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_3_-1",
+      "b": "HIP_MAIN_1_-1",
+      "volume_at_output_scale_mm3": 5.774979,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_3_1",
+      "b": "SIDE_PURLIN_-1_3",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_3_1",
+      "b": "HIP_MAIN_-1_1",
+      "volume_at_output_scale_mm3": 5.773642,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_3_1",
+      "b": "SIDE_PURLIN_1_3",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_3_1",
+      "b": "HIP_MAIN_1_1",
+      "volume_at_output_scale_mm3": 5.774979,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_4_-1",
+      "b": "SIDE_PURLIN_-1_4",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_4_-1",
+      "b": "HIP_MAIN_-1_-1",
+      "volume_at_output_scale_mm3": 197.670128,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_4_-1",
+      "b": "SIDE_PURLIN_1_4",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_4_-1",
+      "b": "HIP_MAIN_1_-1",
+      "volume_at_output_scale_mm3": 168.462072,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_4_1",
+      "b": "SIDE_PURLIN_-1_4",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_4_1",
+      "b": "HIP_MAIN_-1_1",
+      "volume_at_output_scale_mm3": 197.670128,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_4_1",
+      "b": "SIDE_PURLIN_1_4",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_4_1",
+      "b": "HIP_MAIN_1_1",
+      "volume_at_output_scale_mm3": 168.462072,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_-1",
+      "b": "SIDE_PURLIN_-1_5",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_-1",
+      "b": "HIP_MAIN_-1_-1",
+      "volume_at_output_scale_mm3": 191.896486,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_-1",
+      "b": "HIP_CHILD_-1_-1",
+      "volume_at_output_scale_mm3": 8.589388,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_-1",
+      "b": "SIDE_PURLIN_1_5",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_-1",
+      "b": "HIP_MAIN_1_-1",
+      "volume_at_output_scale_mm3": 162.687093,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_-1",
+      "b": "HIP_CHILD_1_-1",
+      "volume_at_output_scale_mm3": 7.189742,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_1",
+      "b": "SIDE_PURLIN_-1_5",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_1",
+      "b": "HIP_MAIN_-1_1",
+      "volume_at_output_scale_mm3": 191.896487,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_1",
+      "b": "HIP_CHILD_-1_1",
+      "volume_at_output_scale_mm3": 8.589388,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_1",
+      "b": "SIDE_PURLIN_1_5",
+      "volume_at_output_scale_mm3": 36.0,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_1",
+      "b": "HIP_MAIN_1_1",
+      "volume_at_output_scale_mm3": 162.687093,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "PURLIN_5_1",
+      "b": "HIP_CHILD_1_1",
+      "volume_at_output_scale_mm3": 7.189742,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_-1_3",
+      "b": "HIP_MAIN_-1_-1",
+      "volume_at_output_scale_mm3": 5.04915,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_-1_3",
+      "b": "HIP_MAIN_-1_1",
+      "volume_at_output_scale_mm3": 5.04915,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_-1_4",
+      "b": "HIP_MAIN_-1_-1",
+      "volume_at_output_scale_mm3": 184.902541,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_-1_4",
+      "b": "HIP_MAIN_-1_1",
+      "volume_at_output_scale_mm3": 184.902541,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_-1_5",
+      "b": "HIP_MAIN_-1_-1",
+      "volume_at_output_scale_mm3": 179.853392,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_-1_5",
+      "b": "HIP_CHILD_-1_-1",
+      "volume_at_output_scale_mm3": 5.464382,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_-1_5",
+      "b": "HIP_MAIN_-1_1",
+      "volume_at_output_scale_mm3": 179.853392,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_-1_5",
+      "b": "HIP_CHILD_-1_1",
+      "volume_at_output_scale_mm3": 5.464382,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "HIP_MAIN_-1_-1",
+      "b": "HIP_CHILD_-1_-1",
+      "volume_at_output_scale_mm3": 1030.588338,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "HIP_MAIN_-1_1",
+      "b": "HIP_CHILD_-1_1",
+      "volume_at_output_scale_mm3": 1030.588338,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_1_3",
+      "b": "HIP_MAIN_1_-1",
+      "volume_at_output_scale_mm3": 5.139508,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_1_3",
+      "b": "HIP_MAIN_1_1",
+      "volume_at_output_scale_mm3": 5.139508,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_1_4",
+      "b": "HIP_MAIN_1_-1",
+      "volume_at_output_scale_mm3": 186.309062,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_1_4",
+      "b": "HIP_MAIN_1_1",
+      "volume_at_output_scale_mm3": 186.309062,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_1_5",
+      "b": "HIP_MAIN_1_-1",
+      "volume_at_output_scale_mm3": 181.169554,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_1_5",
+      "b": "HIP_CHILD_1_-1",
+      "volume_at_output_scale_mm3": 7.922698,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_1_5",
+      "b": "HIP_MAIN_1_1",
+      "volume_at_output_scale_mm3": 181.169554,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "SIDE_PURLIN_1_5",
+      "b": "HIP_CHILD_1_1",
+      "volume_at_output_scale_mm3": 7.922698,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "HIP_MAIN_1_-1",
+      "b": "HIP_CHILD_1_-1",
+      "volume_at_output_scale_mm3": 979.576167,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    },
+    {
+      "a": "HIP_MAIN_1_1",
+      "b": "HIP_CHILD_1_1",
+      "volume_at_output_scale_mm3": 979.576167,
+      "status": "未加工交叠；需节点图复核，不是已核榫卯"
+    }
+  ],
+  "collision_scope": "全部柱额/明草栿/槫角梁之间。铺作内部、铺作接头、椽列和平闇围护交口尚未逐一检查；不是整殿零干涉认证。",
+  "historical_inventory_verified": false,
+  "historical_joinery_verified": false,
+  "structural_analysis": false,
+  "printed": false,
+  "schematic_roof_outline_requires_rebuild_after_historical_parameter_edits": true,
+  "arbitrary_parameter_ranges_verified": false,
+  "moved_directory_reopen": true
+}

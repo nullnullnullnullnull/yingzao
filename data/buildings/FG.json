@@ -3,7 +3,7 @@
   "id": "BLD-FG",
   "name": "佛光寺东大殿",
   "topic": "整体建筑复原",
-  "coordinate": "实物mm；X面阔向北，Y向东，前檐Y负；Z向上；模型网格非历史测绘轴号",
+  "coordinate": "实物mm；X面阔向南，Y向东，前檐Y负；Z向上；模型网格非历史测绘轴号",
   "assetClass": "专用模型",
   "historicalState": "规整研究解释形态；不是现状或857年原状认证",
   "sources": [
@@ -160,20 +160,20 @@
           "value": 4818.66,
           "description": "撩檐槫至脊槫研究举高",
           "unit": "mm",
-          "grade": "B",
+          "grade": "C",
           "status": "documented",
           "source": "BFG-2007",
           "locator": "讲稿：剖面梁架分析；2007版摘要仅支持11×21分总举关系",
           "applicability": "建筑专用研究参数；正数；修改后重导出"
         },
         "PurlinStep": {
-          "value": 2190.3,
-          "description": "牛脊枋以内槫距",
+          "value": 2205.2,
+          "description": "槫距控制值：进深间距的一半（本项目推断）",
           "unit": "mm",
           "grade": "D",
           "status": "inferred",
-          "source": "BFG-TALK",
-          "locator": "讲稿：剖面梁架分析",
+          "source": "PROJECT",
+          "locator": "按2007进深间距的一半布置；与讲稿105分规则分开，不混用",
           "applicability": "建筑专用研究参数；正数；修改后重导出"
         },
         "UpperFold": {
