@@ -9,6 +9,9 @@ from object_roles import assert_current_eligibility
 from production_context import validate_all,validate_profile,context
 import AssemblyApp
 
+def process_assets():
+ return dict(process=json.loads((ROOT/'data/production/process.json').read_text()),processData=copy_asset(ROOT/'data/production/process.json'),calibrationGuide=copy_asset(ROOT/'docs/production/fdm-calibration.md'),featureGuide=copy_asset(ROOT/'docs/production/feature-screening.md'),featureReport=copy_asset(ROOT/'reports/issues/08.json'),pathReport=copy_asset(ROOT/'reports/issues/07.json'))
+
 def package(ident,cfg,manifest):
  validate_all(ident,ROOT)
  path=DEST/'files'/f'{ident}-production-FreeCAD.zip'
@@ -75,5 +78,5 @@ def export_printing(assemblies,parts):
  with zipfile.ZipFile(calzip,'w',zipfile.ZIP_DEFLATED) as z:
   for p in sorted((ROOT/'production/calibration').rglob('*')):
    if p.is_file() and not p.name.startswith('.') and p.suffix in ['.FCStd','.step','.stl','.json','.md','.png']:zip_entry(z,p.relative_to(ROOT).as_posix(),p.read_bytes())
- result=dict(calibrationBundle='generated/files/'+calzip.name,calibrationCount=len(index['fixtures']),calibrationReport=copy_asset(ROOT/'reports/production/calibration.json'),notes=copy_asset(ROOT/'docs/production/README.md'),coverage=copy_asset(ROOT/'data/production/coverage.json'),profiles=copy_asset(ROOT/'data/production/profiles.json'),researchFilesUnchanged=assert_research_unchanged(),calibrated=False)
+ result=dict(**process_assets(),calibrationBundle='generated/files/'+calzip.name,calibrationCount=len(index['fixtures']),calibrationReport=copy_asset(ROOT/'reports/production/calibration.json'),notes=copy_asset(ROOT/'docs/production/README.md'),coverage=copy_asset(ROOT/'data/production/coverage.json'),profiles=copy_asset(ROOT/'data/production/profiles.json'),researchFilesUnchanged=assert_research_unchanged(),calibrated=False)
  return result

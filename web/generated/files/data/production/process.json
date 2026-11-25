@@ -1,0 +1,16 @@
+{
+  "id": "fdm-040-020-provisional",
+  "technology": "FDM",
+  "nozzle_diameter_mm": 0.4,
+  "layer_height_mm": 0.2,
+  "printer": null,
+  "material": null,
+  "extrusion_width_mm": null,
+  "orientation": null,
+  "temperature_c": null,
+  "flow_multiplier": null,
+  "printed": false,
+  "calibrated": false,
+  "selected_fit_clearance_mm": null,
+  "basis": "User supplied nozzle and layer settings; no universal fit recommendation"
+}
