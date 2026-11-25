@@ -1,0 +1,695 @@
+{
+  "schemaVersion": 2,
+  "id": "BLD-DL",
+  "name": "独乐寺山门",
+  "topic": "整体建筑复原",
+  "assetClass": "专用模型",
+  "coordinate": "X面阔向东；Y进深向北、前檐Y负；Z向上；模型网格号非历史测绘轴号",
+  "geometryScope": "三间两进·单檐四阿·分心槽·12柱研究布局",
+  "historicalState": "规整研究解释；非现状点云、非落成原状认证",
+  "relatedAssembly": "ASM-007",
+  "sources": [
+    {
+      "id": "DL-2023",
+      "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》，2023，24–47",
+      "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf",
+      "locator": "印刷29页表3、30页表4；34–36页§3.4、表8及图8–9",
+      "status": "全文已查；转引1998成果与334mm/尺假说分开",
+      "role": "尺寸或构造关系依据；采用范围逐参数另列",
+      "sha256": "7daa2f8f78d2d184da3e469e2b3325048c11a230122db99b4307dc87b8aeff3a"
+    },
+    {
+      "id": "DL-2007",
+      "title": "杨新《蓟县独乐寺》，文物出版社，2007",
+      "url": "https://icomoschina.org.cn/Upload/File/202108/20210804181048_6645.pdf",
+      "locator": "2023论文图8–9注明底图来自此书241、242页",
+      "status": "书目及转引页已核；整书与原始全套详图未取得",
+      "role": "尺寸或构造关系依据；采用范围逐参数另列"
+    },
+    {
+      "id": "DL-DING",
+      "title": "丁垚《蓟县独乐寺山门》",
+      "url": "https://arch.tju.edu.cn/info/1293/3648.htm",
+      "locator": "作者官方书目列2017、2020；版次待原书版权页",
+      "status": "专著书目已核；未取得正文",
+      "role": "尺寸或构造关系依据；采用范围逐参数另列"
+    },
+    {
+      "id": "DL-JOINT",
+      "title": "孙立娜、丁垚，山门新发现榫卯痕迹调查（2013）；主梁节点新发现（2014）",
+      "url": "https://camlab.fas.harvard.edu/event/the-discovery-of-dule-temple/",
+      "locator": "学术机构作者书目；2013原题另见北京建筑大学作者书目",
+      "status": "仅核实研究线索，原文未取得；不采用二手节点结论",
+      "role": "尺寸或构造关系依据；采用范围逐参数另列"
+    }
+  ],
+  "variants": [
+    {
+      "id": "DL-RECORD",
+      "name": "测绘转引研究基线",
+      "revision": "0.1.0",
+      "status": "整殿研究草模 · 含推断/未加工节点",
+      "basis": "DL-2023",
+      "parameters": {
+        "MidBay": {
+          "value": 6060,
+          "description": "正面明间跨度；论文转引记录；非本项目实测，非原书全图已取得",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "A",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "EndBay": {
+          "value": 5060,
+          "description": "正面次间跨度；论文转引记录；非本项目实测，非原书全图已取得",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "A",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "DepthMid": {
+          "value": 4280,
+          "description": "进深中间跨度（DL为一间进深）；论文转引记录；非本项目实测，非原书全图已取得",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "A",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "DepthEnd": {
+          "value": 4280,
+          "description": "进深次间跨度（DL与一间进深一致）；论文转引记录；非本项目实测，非原书全图已取得",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "A",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "ColumnHeight": {
+          "value": 4340,
+          "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "A",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "Module": {
+          "value": 360,
+          "description": "足材高研究模数；论文转引记录；非本项目实测，非原书全图已取得",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "A",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "MaterialWidth": {
+          "value": 170,
+          "description": "材厚；沿用既有案例170厚作显示补足；表4未给材厚，不能从240/360推定",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "MaterialHeight": {
+          "value": 240,
+          "description": "单材高；论文转引记录；非本项目实测，非原书全图已取得",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "A",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "BracketHeight": {
+          "value": 1650,
+          "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "A",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RoofRise": {
+          "value": 2580,
+          "description": "屋架举高；同直径檩上下皮差作一致换算；论文转引记录；非本项目实测，非原书全图已取得",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "A",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "Reach": {
+          "value": 870,
+          "description": "柱心至橑檐槫水平出跳；论文转引记录；非本项目实测，非原书全图已取得",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "A",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "PurlinOffset": {
+          "value": 2415,
+          "description": "脊槫至平槫水平距离；论文转引记录；非本项目实测，非原书全图已取得",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "A",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "Fen": {
+          "value": 17.142857142857142,
+          "description": "仅作为铺作几何构形辅助单位，不代表两案单材均15分",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "ColumnRadius": {
+          "value": 255,
+          "description": "柱半径约数与统一重复；非逐柱实测",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "BeamWidth": {
+          "value": 380,
+          "description": "统一梁厚补足",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "BeamHeight": {
+          "value": 550,
+          "description": "主梁研究截面",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "PurlinRadius": {
+          "value": 140,
+          "description": "檩半径统一补足",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RafterRadius": {
+          "value": 60,
+          "description": "椽半径补足",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RafterSpacing": {
+          "value": 420,
+          "description": "椽列间距；拓扑变化重运行脚本",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RoofThickness": {
+          "value": 80,
+          "description": "瓦面示意厚度",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "schematic",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "WallThickness": {
+          "value": 400,
+          "description": "围护示意厚度",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "schematic",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "SideLean": {
+          "value": 45,
+          "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RiseAtCorner": {
+          "value": 90,
+          "description": "统一生起补足；不冒称逐柱实测",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "GableOverhang": {
+          "value": 300,
+          "description": "镇国寺歇山出际暂拟；独乐寺不使用",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RoofFold": {
+          "value": 100,
+          "description": "上段檩位下折暂拟",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "OutputScale": {
+          "value": 0.02,
+          "description": "默认1:50输出缩尺，与历史尺寸独立",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "schematic",
+          "unit": "ratio",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        }
+      },
+      "notes": [
+        "规整柱网，非逐柱现状点云；RECORD不等于本项目实测。",
+        "结构类型有资料依据；细部轮廓、屋角和多数接头仍为D级推断。"
+      ]
+    },
+    {
+      "id": "DL-DACHI",
+      "name": "2023大尺解释版",
+      "revision": "0.1.0",
+      "status": "整殿研究草模 · 含推断/未加工节点",
+      "basis": "DL-2023",
+      "parameters": {
+        "MidBay": {
+          "value": 6012,
+          "description": "正面明间跨度；作者研究解释，非现状实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "B",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "EndBay": {
+          "value": 5010,
+          "description": "正面次间跨度；作者研究解释，非现状实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "B",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "DepthMid": {
+          "value": 4342,
+          "description": "进深中间跨度（DL为一间进深）；作者研究解释，非现状实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "B",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "DepthEnd": {
+          "value": 4342,
+          "description": "进深次间跨度（DL与一间进深一致）；作者研究解释，非现状实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "B",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "ColumnHeight": {
+          "value": 4342,
+          "description": "平柱高；ZG记录为约数且原地面未明；作者研究解释，非现状实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "B",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "Module": {
+          "value": 364.73,
+          "description": "足材高研究模数；表8足材364.73；材高15×17.368、厚10×17.368为本项目按比例构形，不等于每件实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "B",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "MaterialWidth": {
+          "value": 173.68,
+          "description": "材厚；表8足材364.73；材高15×17.368、厚10×17.368为本项目按比例构形，不等于每件实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "MaterialHeight": {
+          "value": 260.52,
+          "description": "单材高；表8足材364.73；材高15×17.368、厚10×17.368为本项目按比例构形，不等于每件实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "BracketHeight": {
+          "value": 1670,
+          "description": "柱头至铺作承檩层控制高；作者研究解释，非现状实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "B",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RoofRise": {
+          "value": 2672,
+          "description": "屋架举高；同直径檩上下皮差作一致换算；作者研究解释，非现状实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "B",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "Reach": {
+          "value": 868.4,
+          "description": "柱心至橑檐槫水平出跳；作者研究解释，非现状实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "B",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "PurlinOffset": {
+          "value": 2421.5,
+          "description": "脊槫至平槫水平距离；作者研究解释，非现状实测",
+          "source": "DL-2023",
+          "locator": "表3/4/8及图8–9",
+          "grade": "B",
+          "status": "documented",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "Fen": {
+          "value": 17.36809523809524,
+          "description": "仅作为铺作几何构形辅助单位，不代表两案单材均15分",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "ColumnRadius": {
+          "value": 255,
+          "description": "柱半径约数与统一重复；非逐柱实测",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "BeamWidth": {
+          "value": 380,
+          "description": "统一梁厚补足",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "BeamHeight": {
+          "value": 550,
+          "description": "主梁研究截面",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "PurlinRadius": {
+          "value": 140,
+          "description": "檩半径统一补足",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RafterRadius": {
+          "value": 60,
+          "description": "椽半径补足",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RafterSpacing": {
+          "value": 420,
+          "description": "椽列间距；拓扑变化重运行脚本",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RoofThickness": {
+          "value": 80,
+          "description": "瓦面示意厚度",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "schematic",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "WallThickness": {
+          "value": 400,
+          "description": "围护示意厚度",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "schematic",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "SideLean": {
+          "value": 45,
+          "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RiseAtCorner": {
+          "value": 90,
+          "description": "统一生起补足；不冒称逐柱实测",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "GableOverhang": {
+          "value": 300,
+          "description": "镇国寺歇山出际暂拟；独乐寺不使用",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "RoofFold": {
+          "value": 100,
+          "description": "上段檩位下折暂拟",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "inferred",
+          "unit": "mm",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        },
+        "OutputScale": {
+          "value": 0.02,
+          "description": "默认1:50输出缩尺，与历史尺寸独立",
+          "source": "PROJECT",
+          "locator": "首版补足规则；模型与网页明确D",
+          "grade": "D",
+          "status": "schematic",
+          "unit": "ratio",
+          "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
+        }
+      },
+      "notes": [
+        "规整柱网，非逐柱现状点云；RECORD不等于本项目实测。",
+        "结构类型有资料依据；细部轮廓、屋角和多数接头仍为D级推断。"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "DL-G01",
+      "status": "not_acquired",
+      "title": "核心测绘专著未取得整书",
+      "scope": "逐件截面、完整屋角、轴位及隐藏节点",
+      "completion": "使用已读论文转引与图线，逐项标注A转引/B/C/D",
+      "source": "DL-2007",
+      "locator": "上述来源状态",
+      "alternative": "取得原书原图逐项替换，不将目录当作尺寸",
+      "versions": [
+        "DL-RECORD",
+        "DL-DACHI"
+      ]
+    },
+    {
+      "id": "DL-G02",
+      "status": "not_acquired",
+      "title": "隐蔽榫卯和完整支承加工待核",
+      "scope": "铺作、长昂尾、梁檩交口、柱头接头",
+      "completion": "保持未加工交叠并报告，不自动消碰冒称历史榫卯",
+      "source": "PROJECT",
+      "locator": "本轮实际资料覆盖",
+      "alternative": "取得节点详图或现场核验后另修",
+      "versions": [
+        "DL-RECORD",
+        "DL-DACHI"
+      ]
+    },
+    {
+      "id": "DL-G03",
+      "status": "inferred",
+      "title": "重复截面、曲线与空间定位补足",
+      "scope": "月梁卷杀、侧脚生起、屋角构件、细分檩位和椽列",
+      "completion": "参数化专用研究模型；每件保留D级属性",
+      "source": "PROJECT",
+      "locator": "首版几何规则",
+      "alternative": "逐件测绘替换统一截面与规则",
+      "versions": [
+        "DL-RECORD",
+        "DL-DACHI"
+      ]
+    },
+    {
+      "id": "DL-G04",
+      "status": "schematic",
+      "title": "砖瓦围护及细部简化",
+      "scope": "墙、台基、瓦面、脊饰及门窗细节",
+      "completion": "仅体量与基本位置；不制作彩塑壁画",
+      "source": "PROJECT",
+      "locator": "用户批准范围",
+      "alternative": "后续另定细化范围",
+      "versions": [
+        "DL-RECORD",
+        "DL-DACHI"
+      ]
+    },
+    {
+      "id": "DL-G05",
+      "status": "not_acquired",
+      "title": "2013/2014榫卯与主梁新发现原文待取得",
+      "scope": "主梁是否及如何分段、与内柱的连接方式",
+      "completion": "本版保持完整梁包络并以中柱支点表达；不采二手对接梁说法",
+      "source": "DL-JOINT",
+      "locator": "仅书目已核，未读正文",
+      "alternative": "取得原文后建立节点候选，保留当前解释对照",
+      "versions": [
+        "DL-RECORD",
+        "DL-DACHI"
+      ]
+    },
+    {
+      "id": "DL-G06",
+      "status": "inferred",
+      "title": "屋角与纵向端部仅按图8–9关系补足",
+      "scope": "角梁、山面梁架、出际与椽列",
+      "completion": "按庑殿几何建立D级候选，与歇山镇国寺分开",
+      "source": "DL-2023",
+      "locator": "图8–9理想剖面与底图来源",
+      "alternative": "独立山门专著逐件详图",
+      "versions": [
+        "DL-RECORD",
+        "DL-DACHI"
+      ]
+    }
+  ],
+  "statusLabels": {
+    "documented": "文献有据",
+    "explicit_gap": "文献明确缺口",
+    "not_acquired": "本项目资料待取得/待核",
+    "inferred": "推断补足",
+    "schematic": "示意简化"
+  },
+  "evidenceGrades": {
+    "A": "文献实测转引/约数",
+    "B": "作者研究解释",
+    "C": "图线/换算推导",
+    "D": "本项目补足/示意"
+  },
+  "defaultVariant": "DL-RECORD",
+  "sectionLabel": "剖切：隐藏东半部"
+}

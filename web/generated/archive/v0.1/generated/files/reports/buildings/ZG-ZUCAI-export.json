@@ -1,0 +1,12 @@
+{
+  "variant": "ZG-ZUCAI",
+  "source_sha256": "b6872c237e9e3a65e3779beaacd669f743813fc5bfdf1822cbdc21b3cde8cc64",
+  "step_solids": 800,
+  "step_volume_matches": true,
+  "mesh_member_count": 416,
+  "actual_zip_reopened": true,
+  "self_contained": true,
+  "bundle_sha256": "d9a9a0bc2a15b8798a4d6cf9ed783ab5eb2116045667e367411ba095fea94580",
+  "stl_scope": "整殿未加工研究几何，含交叠；不是直接可装配的打印生产包",
+  "printed": false
+}

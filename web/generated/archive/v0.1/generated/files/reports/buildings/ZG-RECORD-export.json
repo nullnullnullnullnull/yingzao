@@ -1,0 +1,12 @@
+{
+  "variant": "ZG-RECORD",
+  "source_sha256": "31b9c25882537bcb8d052399a2f5a1b7e989bc13ff67944b515c2a746949661d",
+  "step_solids": 800,
+  "step_volume_matches": true,
+  "mesh_member_count": 416,
+  "actual_zip_reopened": true,
+  "self_contained": true,
+  "bundle_sha256": "2defc1112b2f8cb8e276a7bdda58459acfc660c28ad8ad1fb1f917847f6a4747",
+  "stl_scope": "整殿未加工研究几何，含交叠；不是直接可装配的打印生产包",
+  "printed": false
+}

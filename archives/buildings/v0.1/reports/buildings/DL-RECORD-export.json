@@ -1,0 +1,12 @@
+{
+  "variant": "DL-RECORD",
+  "source_sha256": "a645c81c3e75de11e8858f3ae82e0944259b2b762dac4a7d38b36847fbe90a9e",
+  "step_solids": 595,
+  "step_volume_matches": true,
+  "mesh_member_count": 329,
+  "actual_zip_reopened": true,
+  "self_contained": true,
+  "bundle_sha256": "2192040794ec5805403fe7ec85c4e2e1fcdb28d83b0c1cb011560161e78e97d6",
+  "stl_scope": "整殿未加工研究几何，含交叠；不是直接可装配的打印生产包",
+  "printed": false
+}
