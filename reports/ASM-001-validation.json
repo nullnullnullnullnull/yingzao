@@ -1,0 +1,419 @@
+{
+  "freecad_version": [
+    "1",
+    "1",
+    "4"
+  ],
+  "special_components": {
+    "SP-001": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          52.0,
+          10.000000000000005,
+          21.000000000000004
+        ],
+        "volume_mm3": 6225.000000000001,
+        "valid": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          104.0,
+          20.00000000000001,
+          42.00000000000001
+        ],
+        "volume_mm3": 49800.00000000001,
+        "valid": true
+      }
+    ],
+    "SP-002": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          16.0,
+          4.0,
+          6.0
+        ],
+        "volume_mm3": 384.0,
+        "valid": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          32.0,
+          8.0,
+          12.0
+        ],
+        "volume_mm3": 3072.0,
+        "valid": true
+      }
+    ],
+    "SP-003": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          96.0,
+          10.0,
+          15.0
+        ],
+        "volume_mm3": 14400.0,
+        "valid": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          192.0,
+          20.0,
+          30.0
+        ],
+        "volume_mm3": 115200.0,
+        "valid": true
+      }
+    ]
+  },
+  "assembled_cases": [
+    {
+      "mm_per_fen": 1.0,
+      "instance_count": 10,
+      "instances": [
+        {
+          "instance": "LuDou",
+          "source": "models/DOU-004/DOU-004.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            32.0,
+            32.0,
+            20.0
+          ],
+          "volume_mm3": 14282.666666666672
+        },
+        {
+          "instance": "WallGong",
+          "source": "models/GONG-004/GONG-004.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            10.00000000000002,
+            72.0,
+            15.000000000000004
+          ],
+          "volume_mm3": 7516.000000000002
+        },
+        {
+          "instance": "HuaHead",
+          "source": "models/SP-001/SP-001.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            52.0,
+            10.000000000000005,
+            21.0
+          ],
+          "volume_mm3": 6225.0
+        },
+        {
+          "instance": "SpacerA",
+          "source": "models/SP-002/SP-002.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            4.0000000000000036,
+            16.0,
+            6.0
+          ],
+          "volume_mm3": 384.0
+        },
+        {
+          "instance": "SpacerB",
+          "source": "models/SP-002/SP-002.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            4.0000000000000036,
+            16.0,
+            6.0
+          ],
+          "volume_mm3": 384.0
+        },
+        {
+          "instance": "SanDouA",
+          "source": "models/DOU-001/DOU-001.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            16.0,
+            14.0,
+            10.0
+          ],
+          "volume_mm3": 1461.3333333333335
+        },
+        {
+          "instance": "SanDouB",
+          "source": "models/DOU-001/DOU-001.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            16.0,
+            14.0,
+            10.0
+          ],
+          "volume_mm3": 1461.3333333333337
+        },
+        {
+          "instance": "JiaoDou",
+          "source": "models/DOU-003/DOU-003.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            18.0,
+            16.0,
+            10.0
+          ],
+          "volume_mm3": 1669.333333333333
+        },
+        {
+          "instance": "WallFang",
+          "source": "models/SP-003/SP-003.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            10.000000000000021,
+            96.0,
+            15.0
+          ],
+          "volume_mm3": 14400.0
+        },
+        {
+          "instance": "EaveFang",
+          "source": "models/SP-003/SP-003.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            10.000000000000028,
+            96.0,
+            15.0
+          ],
+          "volume_mm3": 14400.0
+        }
+      ],
+      "pair_tests": 45,
+      "positive_volume_interferences": [],
+      "contacts": [
+        [
+          "LuDou",
+          "WallGong"
+        ],
+        [
+          "LuDou",
+          "HuaHead"
+        ],
+        [
+          "WallGong",
+          "HuaHead"
+        ],
+        [
+          "WallGong",
+          "SpacerA"
+        ],
+        [
+          "WallGong",
+          "SpacerB"
+        ],
+        [
+          "WallGong",
+          "SanDouA"
+        ],
+        [
+          "WallGong",
+          "SanDouB"
+        ],
+        [
+          "HuaHead",
+          "JiaoDou"
+        ],
+        [
+          "HuaHead",
+          "WallFang"
+        ],
+        [
+          "SanDouA",
+          "WallFang"
+        ],
+        [
+          "SanDouB",
+          "WallFang"
+        ],
+        [
+          "JiaoDou",
+          "EaveFang"
+        ]
+      ],
+      "all_connected_to_base": true,
+      "print_verified": false,
+      "load_tested": false
+    },
+    {
+      "mm_per_fen": 2.0,
+      "instance_count": 10,
+      "instances": [
+        {
+          "instance": "LuDou",
+          "source": "models/DOU-004/DOU-004.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            64.0,
+            64.0,
+            40.0
+          ],
+          "volume_mm3": 114261.33333333337
+        },
+        {
+          "instance": "WallGong",
+          "source": "models/GONG-004/GONG-004.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            20.00000000000004,
+            144.0,
+            30.000000000000007
+          ],
+          "volume_mm3": 60128.000000000015
+        },
+        {
+          "instance": "HuaHead",
+          "source": "models/SP-001/SP-001.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            104.0,
+            20.00000000000001,
+            42.0
+          ],
+          "volume_mm3": 49800.0
+        },
+        {
+          "instance": "SpacerA",
+          "source": "models/SP-002/SP-002.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            8.000000000000007,
+            32.0,
+            12.0
+          ],
+          "volume_mm3": 3072.0
+        },
+        {
+          "instance": "SpacerB",
+          "source": "models/SP-002/SP-002.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            8.000000000000007,
+            32.0,
+            12.0
+          ],
+          "volume_mm3": 3072.0
+        },
+        {
+          "instance": "SanDouA",
+          "source": "models/DOU-001/DOU-001.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            32.0,
+            28.0,
+            20.0
+          ],
+          "volume_mm3": 11690.666666666668
+        },
+        {
+          "instance": "SanDouB",
+          "source": "models/DOU-001/DOU-001.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            32.0,
+            28.0,
+            20.0
+          ],
+          "volume_mm3": 11690.66666666667
+        },
+        {
+          "instance": "JiaoDou",
+          "source": "models/DOU-003/DOU-003.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            36.0,
+            32.0,
+            20.0
+          ],
+          "volume_mm3": 13354.666666666664
+        },
+        {
+          "instance": "WallFang",
+          "source": "models/SP-003/SP-003.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            20.000000000000043,
+            192.0,
+            30.0
+          ],
+          "volume_mm3": 115200.0
+        },
+        {
+          "instance": "EaveFang",
+          "source": "models/SP-003/SP-003.FCStd",
+          "valid": true,
+          "bbox_mm": [
+            20.000000000000043,
+            192.0,
+            30.0
+          ],
+          "volume_mm3": 115200.0
+        }
+      ],
+      "pair_tests": 45,
+      "positive_volume_interferences": [],
+      "contacts": [
+        [
+          "LuDou",
+          "WallGong"
+        ],
+        [
+          "LuDou",
+          "HuaHead"
+        ],
+        [
+          "WallGong",
+          "HuaHead"
+        ],
+        [
+          "WallGong",
+          "SpacerA"
+        ],
+        [
+          "WallGong",
+          "SpacerB"
+        ],
+        [
+          "WallGong",
+          "SanDouA"
+        ],
+        [
+          "WallGong",
+          "SanDouB"
+        ],
+        [
+          "HuaHead",
+          "JiaoDou"
+        ],
+        [
+          "HuaHead",
+          "WallFang"
+        ],
+        [
+          "SanDouA",
+          "WallFang"
+        ],
+        [
+          "SanDouB",
+          "WallFang"
+        ],
+        [
+          "JiaoDou",
+          "EaveFang"
+        ]
+      ],
+      "all_connected_to_base": true,
+      "print_verified": false,
+      "load_tested": false
+    }
+  ]
+}

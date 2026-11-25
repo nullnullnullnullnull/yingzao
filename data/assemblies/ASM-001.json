@@ -1,0 +1,43 @@
+{
+  "id": "ASM-001",
+  "name": "斗口跳研究装配",
+  "version": "0.1.0",
+  "status": "数字研究装配；非历史定稿；未打印验证",
+  "source_commit": "f544bb6",
+  "evidence": ["EV-009", "EV-010", "EV-011"],
+  "mm_per_fen": 2,
+  "outer_jump_fen": 30,
+  "wall_dou_y_fen": 31,
+  "spacer_y_fen": 16,
+  "exploded_step_fen": 18,
+  "special_components": {
+    "SP-001": {
+      "name": "斗口跳单头华栱",
+      "prototype": "GONG-001",
+      "parameters": {"InnerReachFen": 16, "SideReliefWidthFen": 10, "SideReliefDepthFen": 1},
+      "assumptions": ["继承 GONG-001 的暂拟卷杀与坐枓处规则", "内端截到 X=-16 材分为展示假设，外端保留原型 X=36", "足材高度21与补入的子荫用于本研究节点，不宣称已核完整历史形制"]
+    },
+    "SP-002": {
+      "name": "暗栔样段",
+      "parameters": {"LengthFen": 16, "ThicknessFen": 4, "HeightFen": 6},
+      "assumptions": ["截面依栔6×4材分", "长度16及在栱眼中的定位为装配假设，非卷十七给定尺寸"]
+    },
+    "SP-003": {
+      "name": "上承方材样段",
+      "parameters": {"LengthFen": 96, "ThicknessFen": 10, "HeightFen": 15},
+      "assumptions": ["长度96为展示样段自定长度", "截面按单材10×15示意，用于显示柱头方和撩檐方的承接，不代表整间建筑的实际方材长度"]
+    }
+  },
+  "instances": [
+    {"id":"LuDou","part":"DOU-004","name":"栌枓","x":"0","y":"0","z":"0","rotation_z":0,"layer":0},
+    {"id":"WallGong","part":"GONG-004","name":"横令栱（替代泥道栱）","x":"0","y":"0","z":"Layout.LuSeatFen","rotation_z":90,"layer":1},
+    {"id":"HuaHead","part":"SP-001","name":"向外单头华栱","x":"0","y":"0","z":"Layout.LuSeatFen","rotation_z":0,"layer":1},
+    {"id":"SpacerA","part":"SP-002","name":"暗栔左样段","x":"0","y":"-Layout.SpacerYFen","z":"Layout.GongTopFen-Layout.GongEyeDepthFen","rotation_z":90,"layer":2},
+    {"id":"SpacerB","part":"SP-002","name":"暗栔右样段","x":"0","y":"Layout.SpacerYFen","z":"Layout.GongTopFen-Layout.GongEyeDepthFen","rotation_z":90,"layer":2},
+    {"id":"SanDouA","part":"DOU-001","name":"左散枓","x":"0","y":"-Layout.WallDouYFen","z":"Layout.GongTopFen","rotation_z":0,"layer":3},
+    {"id":"SanDouB","part":"DOU-001","name":"右散枓","x":"0","y":"Layout.WallDouYFen","z":"Layout.GongTopFen","rotation_z":0,"layer":3},
+    {"id":"JiaoDou","part":"DOU-003","name":"外跳交互枓","x":"Layout.OuterJumpFen","y":"0","z":"Layout.HeadTopFen","rotation_z":0,"layer":3},
+    {"id":"WallFang","part":"SP-003","name":"柱头方展示样段","x":"0","y":"0","z":"Layout.GongTopFen+Layout.SanEffectiveHeightFen","rotation_z":90,"layer":4},
+    {"id":"EaveFang","part":"SP-003","name":"撩檐方展示样段","x":"Layout.OuterJumpFen","y":"0","z":"Layout.HeadTopFen+Layout.JiaoEffectiveHeightFen","rotation_z":90,"layer":4}
+  ]
+}
