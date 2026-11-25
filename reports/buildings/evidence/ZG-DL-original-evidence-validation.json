@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-11-26",
+  "passed": true,
+  "stage": "acquisition_only_v03_not_started",
+  "sourceCount": 9,
+  "nodeCount": 6,
+  "eligibleNodeCount": 0,
+  "baselineFilesChecked": 44,
+  "baselineChanges": [],
+  "localPaperHashesChecked": [
+    "ZG-2024",
+    "ZG-PURLIN-2014",
+    "DL-2023"
+  ],
+  "localPapersUnavailable": [],
+  "limitations": "核验证据登记与文件哈希；不验证历史构造正确性、图版充分性或结构安全",
+  "errors": []
+}

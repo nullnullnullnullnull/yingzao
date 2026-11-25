@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-11-26",
+  "scope": "原书与节点图版补证；未改变模型、网页、资料差分或已有证据级别",
+  "baseline": "reports/buildings/evidence/v02-baseline.json",
+  "v03GeometryStarted": false,
+  "sources": [
+    {
+      "id": "ZG-2013",
+      "title": "刘畅、廖慧农、李树盛《山西平遥镇国寺万佛殿与天王殿精细测绘报告》",
+      "acquisitionStatus": "original_trial_only",
+      "urls": [
+        "https://e.dangdang.com/products/1900333011.html",
+        "https://e.dangdang.com/pc/reader/index.html?id=1900333011",
+        "https://search.worldcat.org/title/859129405"
+      ],
+      "verified": [
+        "电子版实际试读入口及目录可访问；万佛殿木作定位为电子页71，测绘图录定位为电子页474",
+        "点击木作后显示“试读结束”，停于电子页54/682；未读到目标正文",
+        "WorldCat书目OCLC 859129405；浏览器馆藏查询遇安全验证，未核到可借馆藏"
+      ],
+      "missing": [
+        "原书目标正文、图录及清晰节点尺寸图",
+        "纸版与电子版逐页对应关系"
+      ],
+      "isbn": "9787302294443",
+      "publication": "清华大学出版社，2013",
+      "locatorWarning": "71、474、54/682均为电子阅读器页序，不是纸书印刷页；此前零售目录摘要仅为检索线索，不能作为已核正文目录",
+      "accessConstraint": "目标章节需全本阅读权限；未购买，未验证付费版目标图版清晰度"
+    },
+    {
+      "id": "ZG-2024",
+      "title": "肖旻《镇国寺大殿尺度规律研究》",
+      "acquisitionStatus": "full_paper_available",
+      "urls": [
+        "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      ],
+      "verified": [
+        "印刷63页§5.1：柱头与补间首跳错层；图1为作者理想解释，图2为立面照片",
+        "印刷63页说明2013报告未给一跳华栱数据，表3、4用了替代数据；这是2024作者对报告的说明，尚非本项目直接核读2013原页",
+        "印刷62页§4.3.3讨论转角列栱、十字令栱；不能替代转角详图"
+      ],
+      "missing": [
+        "全套原始节点图、逐朵尺寸、昂尾终点与压托详图"
+      ],
+      "localPath": "tmp/pdfs/zhenguo.pdf",
+      "locators": {
+        "reviewedPrintedPages": [
+          62,
+          63
+        ],
+        "originalBookCitationLeads": [
+          "44–57页：斗栱数据",
+          "60页：昂制",
+          "77页：替木",
+          "88页：檐椽"
+        ]
+      },
+      "locatorWarning": "原书页码仅由该论文引文定位，未直接核原页；原地面基准等既有缺口仍保留",
+      "sha256": "d5782b216a4c4b5ad2c88ab034aa4e271c9c964e31bcbe21e0a9bb13c47bd643"
+    },
+    {
+      "id": "ZG-PURLIN-2014",
+      "title": "Cha Ju-hwan，韩中木构檩梁结合方式比较，2014",
+      "acquisitionStatus": "full_paper_available",
+      "urls": [
+        "https://portal.nrich.go.kr/file_link/Report/2014_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%A0%9C47%EA%B6%8C%EC%A0%9C4%ED%98%B8_%ED%95%9C%EC%A4%91%EB%AA%A9%EC%A1%B0%EA%B1%B4%EC%B6%95%EB%8F%84%EB%A6%AC%EA%B2%B0%ED%95%A9%EB%B0%A9%EC%8B%9D%EB%B3%80%EC%B2%9C%EC%97%90%EA%B4%80%ED%95%9C%EB%B9%84%EA%B5%90%EC%97%B0%EA%B5%AC_02_%ED%95%99%EC%88%A0%EC%A7%80.pdf"
+      ],
+      "verified": [
+        "PDF18/印刷39页图16为2013报告局部转引，可核局部关系"
+      ],
+      "missing": [
+        "原报告完整剖面和节点细部"
+      ],
+      "localPath": "tmp/pdfs/zg-purlin-2014.pdf",
+      "sha256": "5130ffe1e0f116bcb26e12e39f418eba22498f8dd7e961ee61b03062dd863c96"
+    },
+    {
+      "id": "DL-DING",
+      "title": "丁垚《蓟县独乐寺山门》",
+      "acquisitionStatus": "bibliography_and_catalogue_only",
+      "urls": [
+        "https://arch.tju.edu.cn/info/1293/3648.htm",
+        "https://book.douban.com/subject/27092628/"
+      ],
+      "verified": [
+        "作者官方书目列2017、2020；公共目录列ISBN 9787561855904、2016-7、203页",
+        "公开目录可定位第2章构架、第3章斗拱与第7章椽望"
+      ],
+      "missing": [
+        "版权页、完整正文、图版目录及原始节点图"
+      ],
+      "isbn": "9787561855904",
+      "editionConflict": "2016目录年份与作者书目2017/2020待版权页核实；不得自动当作不同构造版本",
+      "locatorWarning": "仅章/节线索；印刷页及图号未知，不虚构"
+    },
+    {
+      "id": "DL-JOINT-2013",
+      "title": "孙立娜、丁垚《蓟县独乐寺山门新发现的榫卯痕迹调查》",
+      "acquisitionStatus": "bibliography_only",
+      "urls": [
+        "https://jzxy.bucea.edu.cn/xygk/szdw/a4f64f4d825f49cf924fec270c907371.htm"
+      ],
+      "verified": [
+        "作者所在高校书目核实：中国文物报2013-06-14第8版"
+      ],
+      "missing": [
+        "报纸原版正文、照片、节点图及图注"
+      ],
+      "originalLocator": "中国文物报，2013-06-14，第8版"
+    },
+    {
+      "id": "DL-JOINT-2014",
+      "title": "《独乐寺山门主梁构造节点的新发现》",
+      "acquisitionStatus": "bibliography_only",
+      "urls": [
+        "https://camlab.fas.harvard.edu/event/the-discovery-of-dule-temple/"
+      ],
+      "verified": [
+        "学术机构作者简介核实题名及2014年"
+      ],
+      "missing": [
+        "原文、原版日期版面、节点测量与旧料解释"
+      ],
+      "rejectedUse": "二手网页“两段乳栿对接与缴背”说法仅是待查线索；不据此切分当前主梁；受污染镜像日期不作书目证据"
+    },
+    {
+      "id": "DL-2007",
+      "title": "杨新《蓟县独乐寺》，文物出版社，2007",
+      "acquisitionStatus": "cited_figures_only",
+      "urls": [
+        "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      ],
+      "verified": [
+        "2023论文图8、9注明底图来自该书241、242页"
+      ],
+      "missing": [
+        "2007原书对应页、图版尺寸和完整测绘说明"
+      ],
+      "locatorWarning": "241、242为2023论文转引定位，未读原页；不与陈明达同名著作混淆"
+    },
+    {
+      "id": "DL-2023",
+      "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+      "acquisitionStatus": "full_paper_available",
+      "urls": [
+        "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      ],
+      "verified": [
+        "印刷34–36页§3.4、表8及图8–9可核总体柱梁与高度关系；实测转引与大尺解释须分开"
+      ],
+      "missing": [
+        "转角、补间内部与里转尾端原始详图"
+      ],
+      "localPath": "tmp/pdfs/dule.pdf",
+      "sha256": "7daa2f8f78d2d184da3e469e2b3325048c11a230122db99b4307dc87b8aeff3a"
+    },
+    {
+      "id": "DL-CHEN-2024",
+      "title": "陈明达《蓟县独乐寺》，殷力欣、丁垚等整理校订",
+      "acquisitionStatus": "library_catalogue_only",
+      "urls": [
+        "https://gcsm.huuc.edu.cn/museweb/showmarc/table.asp?crc=7F9183BAD25BE4A029F0B758D797462F&nTmpKzh=1351572"
+      ],
+      "verified": [
+        "华北水利水电大学馆藏记录：浙江摄影出版社2024，ISBN 9787551447461，TU-881/C510:1"
+      ],
+      "missing": [
+        "正文和图版；此为交叉研究候选，不能冒充丁垚专著或杨新2007原书"
+      ],
+      "isbn": "9787551447461"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ZG-CORNER",
+      "building": "ZG",
+      "topic": "转角铺作",
+      "sourceIds": [
+        "ZG-2013",
+        "ZG-2024"
+      ],
+      "retainedDetailGrade": "D",
+      "v03Eligible": false,
+      "verifiedScope": "2024讨论列栱和十字令栱；当前多方向转角仅为研究候选",
+      "requiredEvidence": [
+        "转角定位平面",
+        "相互垂直的立面/剖面",
+        "列栱/交手栱逐层构件与尺寸、斜向件端点"
+      ],
+      "proposedCorrection": "用专用转角拓扑替代方向复制候选；按原图分层保留偷心空位，逐角验证柱心和朝向",
+      "gapClass": "project_not_acquired",
+      "reviewedOriginalPlateIds": [],
+      "unresolved": "尚无足以确定本节点三维细部的原书图版"
+    },
+    {
+      "id": "ZG-INTERCOLUMN",
+      "building": "ZG",
+      "topic": "补间与连续扶壁层",
+      "sourceIds": [
+        "ZG-2013",
+        "ZG-2024"
+      ],
+      "retainedDetailGrade": "D",
+      "v03Eligible": false,
+      "verifiedScope": "七—五错层关系有论文文字依据；精确标高、隐刻曲线和连续枋断面仍属D",
+      "requiredEvidence": [
+        "同一开间柱头及补间正立面",
+        "补间坐斗底与柱头枋上皮剖面",
+        "连续枋/隐刻栱/独立构件分界及断面"
+      ],
+      "proposedCorrection": "分别登记柱头枋、隐刻影栱、实际横栱和散斗；按支承面重定补间起点；不把隐刻曲线扩成独立承重栱",
+      "gapClass": "project_not_acquired",
+      "reviewedOriginalPlateIds": [],
+      "unresolved": "尚无足以确定本节点三维细部的原书图版"
+    },
+    {
+      "id": "ZG-ANG-REAR",
+      "building": "ZG",
+      "topic": "下昂里转及昂尾",
+      "sourceIds": [
+        "ZG-2013",
+        "ZG-2024",
+        "ZG-PURLIN-2014"
+      ],
+      "retainedDetailGrade": "D",
+      "v03Eligible": false,
+      "verifiedScope": "里外总出跳解释可核；不能单凭5.5M推算昂尾坡度和压托点",
+      "requiredEvidence": [
+        "含昂首至昂尾的完整剖面",
+        "昂尾与梁/檩压托节点",
+        "截面、坡度、端点、前后搭接或榫口尺寸"
+      ],
+      "proposedCorrection": "各层昂独立记录首尾与压托；有据后替换D级接触回算候选，未见尾端继续D",
+      "gapClass": "project_not_acquired",
+      "reviewedOriginalPlateIds": [],
+      "unresolved": "尚无足以确定本节点三维细部的原书图版"
+    },
+    {
+      "id": "DL-CORNER",
+      "building": "DL",
+      "topic": "转角铺作",
+      "sourceIds": [
+        "DL-DING",
+        "DL-2007"
+      ],
+      "retainedDetailGrade": "D",
+      "v03Eligible": false,
+      "verifiedScope": "现有总体图不足以确定转角逐件形制",
+      "requiredEvidence": [
+        "专著第3章转角铺作完整图文",
+        "角部平面与两向剖立面",
+        "斜栱/翼型栱位置、端点和承托节点"
+      ],
+      "proposedCorrection": "区分斜向与正交构件；逐角重建专用关系，不能整朵旋转叠加代替",
+      "gapClass": "project_not_acquired",
+      "reviewedOriginalPlateIds": [],
+      "unresolved": "尚无足以确定本节点三维细部的原书图版"
+    },
+    {
+      "id": "DL-INTERCOLUMN",
+      "building": "DL",
+      "topic": "补间与连续扶壁层",
+      "sourceIds": [
+        "DL-DING",
+        "DL-2007",
+        "DL-2023"
+      ],
+      "retainedDetailGrade": "D",
+      "v03Eligible": false,
+      "verifiedScope": "总体层高已有转引；补间坐斗根部、襻间和影栱细部尚未核原图",
+      "requiredEvidence": [
+        "专著第3章补间、影栱、襻间相关图文",
+        "坐斗—阑额/枋接点剖面",
+        "扶壁逐层构件及偷心位置"
+      ],
+      "proposedCorrection": "分开补间与柱头层位规则，核根部直斗/坐斗和枋上皮；连续层不靠增加实体填满",
+      "gapClass": "project_not_acquired",
+      "reviewedOriginalPlateIds": [],
+      "unresolved": "尚无足以确定本节点三维细部的原书图版"
+    },
+    {
+      "id": "DL-REAR-BEAM",
+      "building": "DL",
+      "topic": "里转尾部与主梁节点辨识",
+      "sourceIds": [
+        "DL-DING",
+        "DL-JOINT-2013",
+        "DL-JOINT-2014",
+        "DL-2007"
+      ],
+      "retainedDetailGrade": "D",
+      "v03Eligible": false,
+      "verifiedScope": "山门双抄体系；不预设具有镇国寺式下昂；旧料痕迹与主梁新发现仅核书目",
+      "requiredEvidence": [
+        "专著第2章梁与第3章柱头铺作图文",
+        "2013报纸第8版及2014原文",
+        "梁头/耍头/华栱尾/翼型栱辨识、内柱主梁截面和端接图"
+      ],
+      "proposedCorrection": "先判定构件身份和年代，再处理尾端及梁节点；原文未到不得采用二手对接梁说法",
+      "gapClass": "project_not_acquired",
+      "reviewedOriginalPlateIds": [],
+      "unresolved": "尚无足以确定本节点三维细部的原书图版"
+    }
+  ],
+  "nextAccess": [
+    "镇国寺全本阅读权限或纸本目标页；先核图版清晰度与纸电版页码映射",
+    "独乐寺丁垚专著版权页、构架与斗拱相关正文/图版",
+    "通过合法报刊数据库或馆藏取得2013第8版及2014节点文章原版"
+  ],
+  "excludedActions": [
+    "未购书",
+    "未发邮件或馆际申请",
+    "未绕过试读限制或安全验证",
+    "未合并main或推送"
+  ]
+}
