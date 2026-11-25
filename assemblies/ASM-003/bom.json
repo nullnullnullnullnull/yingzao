@@ -1,0 +1,226 @@
+[
+  {
+    "part": "DOU-004",
+    "quantity": 1,
+    "source": "models/DOU-004/DOU-004.FCStd",
+    "sha256": "4383c14b65541030a9cc6adcd3d70b708a80815230cf64d4efa3ede5e295ddf4",
+    "instances": [
+      "LuDou"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "GONG-101",
+    "quantity": 1,
+    "source": "models/GONG-101/GONG-101.FCStd",
+    "sha256": "189eba6ccabdc50ae2adeeed071207e9558237d1c29399f442ea857a59c024bc",
+    "instances": [
+      "RootHua"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "GONG-002",
+    "quantity": 1,
+    "source": "models/GONG-002/GONG-002.FCStd",
+    "sha256": "0cc43af6f00f3e19dac699ff93a43d8518c57985282510d617b3e384596a06c9",
+    "instances": [
+      "Nidao"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "GONG-005",
+    "quantity": 3,
+    "source": "models/GONG-005/GONG-005.FCStd",
+    "sha256": "0be8e92e9e2839d8f98455e235c0d9487600fb0b3fee6357e4843e9e375a35e4",
+    "instances": [
+      "WallMan",
+      "Outer1Man",
+      "Inner1Man"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "DOU-002",
+    "quantity": 5,
+    "source": "models/DOU-002/DOU-002.FCStd",
+    "sha256": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
+    "instances": [
+      "WallQi",
+      "Outer1Qi",
+      "OuterTopQi",
+      "Inner1Qi",
+      "InnerTopQi"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "DOU-001",
+    "quantity": 16,
+    "source": "models/DOU-001/DOU-001.FCStd",
+    "sha256": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
+    "instances": [
+      "WallSanA",
+      "WallSanB",
+      "WallSanC",
+      "WallSanD",
+      "Outer1LowerSanM1",
+      "Outer1LowerSan1",
+      "Outer1UpperSanM1",
+      "Outer1UpperSan1",
+      "OuterFinalSanM1",
+      "OuterFinalSan1",
+      "Inner1LowerSanM1",
+      "Inner1LowerSan1",
+      "Inner1UpperSanM1",
+      "Inner1UpperSan1",
+      "InnerFinalSanM1",
+      "InnerFinalSan1"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "FANG-101",
+    "quantity": 10,
+    "source": "models/FANG-101/FANG-101.FCStd",
+    "sha256": "937221ff4f6814786c66c8929a79a12aa193581fc4e7996463ec23a718871aee",
+    "instances": [
+      "WallFangL",
+      "WallFangR",
+      "Outer1FangM1",
+      "Outer1Fang1",
+      "Outer2FangM1",
+      "Outer2Fang1",
+      "Inner1FangM1",
+      "Inner1Fang1",
+      "Inner2FangM1",
+      "Inner2Fang1"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "TIE-101",
+    "quantity": 1,
+    "source": "models/TIE-101/TIE-101.FCStd",
+    "sha256": "5170d1a1e4db57d768c9c49cbaf3f9c509894b4d6203bd8d7097ea653d1f4ced",
+    "instances": [
+      "Dark46"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "TIE-102",
+    "quantity": 1,
+    "source": "models/TIE-102/TIE-102.FCStd",
+    "sha256": "865d8ce483aa8528abf2bc5c2e841335cd9f72e77b89d649b6b158bda533b5e6",
+    "instances": [
+      "Dark76"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "COM-001",
+    "quantity": 1,
+    "source": "models/COM-001/COM-001.FCStd",
+    "sha256": "734167f15647a59b583cd39b58157d63e9a513fa080276102a0ca18c4b657e8d",
+    "instances": [
+      "Composite"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "ANG-105",
+    "quantity": 1,
+    "source": "models/ANG-105/ANG-105.FCStd",
+    "sha256": "b922629568c17e14b98411a0902c36a7d347c2bc74339fc20af232e888b82799",
+    "instances": [
+      "Ang1"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "PIN-105",
+    "quantity": 2,
+    "source": "models/PIN-105/PIN-105.FCStd",
+    "sha256": "f85274501d0c4aaac4b8f1eaf6f9ff07e480cbe46ff2f31bbae24876017e5ac8",
+    "instances": [
+      "PinL",
+      "PinR"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "DOU-003",
+    "quantity": 4,
+    "source": "models/DOU-003/DOU-003.FCStd",
+    "sha256": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
+    "instances": [
+      "Outer1Jiao",
+      "Outer2Jiao",
+      "Inner1Jiao",
+      "Inner2Jiao"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "GONG-003",
+    "quantity": 2,
+    "source": "models/GONG-003/GONG-003.FCStd",
+    "sha256": "d7d81c9f1cf822a663dda1735a68d0c5b16fe97ccc1f4c89ccbda84675222541",
+    "instances": [
+      "Outer1Guazi",
+      "Inner1Guazi"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "GONG-004",
+    "quantity": 2,
+    "source": "models/GONG-004/GONG-004.FCStd",
+    "sha256": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31",
+    "instances": [
+      "OuterLing",
+      "InnerLing"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  },
+  {
+    "part": "ACC-101",
+    "quantity": 2,
+    "source": "models/ACC-101/ACC-101.FCStd",
+    "sha256": "8ad444bf5b383bcc5e78638d7fc7ebc3bb9fa7b1a6c5aa62e4dad817da702b95",
+    "instances": [
+      "OuterShua",
+      "InnerShua"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "CHEN-101",
+    "quantity": 1,
+    "source": "models/CHEN-101/CHEN-101.FCStd",
+    "sha256": "5be91580bcb29d4bddc5507d3faba32c5b569acd9d1446e790b4bdbbb06d068b",
+    "instances": [
+      "ChenFang"
+    ],
+    "machining_in_assembly": true,
+    "class": "standard"
+  }
+]

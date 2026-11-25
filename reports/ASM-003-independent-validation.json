@@ -1,0 +1,1693 @@
+{
+  "native_assembly": true,
+  "source_inventory": {
+    "单材华栱": 1,
+    "泥道栱": 1,
+    "令栱": 2,
+    "耍头": 2,
+    "衬方头": 1,
+    "栌枓": 1,
+    "暗栔": 2,
+    "昂栓": 2,
+    "外华头子内华栱": 1,
+    "第二抄华栱": 0,
+    "瓜子栱": 2,
+    "慢栱": 3,
+    "下昂": 1,
+    "交互枓": 4,
+    "齐心枓": 5,
+    "散枓": 16
+  },
+  "modeled_inventory": {
+    "栌枓": 1,
+    "单材华栱": 1,
+    "泥道栱": 1,
+    "慢栱": 3,
+    "齐心枓": 5,
+    "散枓": 16,
+    "暗栔": 2,
+    "外华头子内华栱": 1,
+    "下昂": 1,
+    "昂栓": 2,
+    "交互枓": 4,
+    "瓜子栱": 2,
+    "令栱": 2,
+    "耍头": 2,
+    "衬方头": 1
+  },
+  "context_fang_samples": 10,
+  "source_inventory_matches": true,
+  "reopened_cases": [
+    {
+      "mm_per_fen": 1.0,
+      "instance_count": 54,
+      "pair_tests": 1431,
+      "positive_volume_interferences": [],
+      "positive_area_contacts": [
+        {
+          "a": "LuDou",
+          "b": "RootHua",
+          "area_mm2": 372.0
+        },
+        {
+          "a": "LuDou",
+          "b": "Nidao",
+          "area_mm2": 672.0
+        },
+        {
+          "a": "RootHua",
+          "b": "Nidao",
+          "area_mm2": 308.0
+        },
+        {
+          "a": "RootHua",
+          "b": "Dark46",
+          "area_mm2": 208.0
+        },
+        {
+          "a": "RootHua",
+          "b": "Outer1Jiao",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "RootHua",
+          "b": "Inner1Jiao",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "Nidao",
+          "b": "WallSanA",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "Nidao",
+          "b": "WallSanB",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "WallMan",
+          "b": "WallQi",
+          "area_mm2": 20.0
+        },
+        {
+          "a": "WallMan",
+          "b": "WallSanA",
+          "area_mm2": 251.99999999999994
+        },
+        {
+          "a": "WallMan",
+          "b": "WallSanB",
+          "area_mm2": 251.9999999999999
+        },
+        {
+          "a": "WallMan",
+          "b": "WallSanC",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "WallMan",
+          "b": "WallSanD",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "WallQi",
+          "b": "WallFangL",
+          "area_mm2": 60.000000000000014
+        },
+        {
+          "a": "WallQi",
+          "b": "WallFangR",
+          "area_mm2": 59.999999999999986
+        },
+        {
+          "a": "WallQi",
+          "b": "Dark76",
+          "area_mm2": 48.000000000000014
+        },
+        {
+          "a": "WallQi",
+          "b": "Composite",
+          "area_mm2": 417.4427195423698
+        },
+        {
+          "a": "WallSanC",
+          "b": "WallFangR",
+          "area_mm2": 216.0
+        },
+        {
+          "a": "WallSanD",
+          "b": "WallFangL",
+          "area_mm2": 216.0
+        },
+        {
+          "a": "Dark46",
+          "b": "Outer1Jiao",
+          "area_mm2": 13.416407795171136
+        },
+        {
+          "a": "Dark46",
+          "b": "Inner1Jiao",
+          "area_mm2": 13.416407795171125
+        },
+        {
+          "a": "Dark76",
+          "b": "Composite",
+          "area_mm2": 160.0
+        },
+        {
+          "a": "Dark76",
+          "b": "Outer1Qi",
+          "area_mm2": 48.0
+        },
+        {
+          "a": "Dark76",
+          "b": "Inner1Qi",
+          "area_mm2": 48.0
+        },
+        {
+          "a": "Composite",
+          "b": "Ang1",
+          "area_mm2": 253.10274593532125
+        },
+        {
+          "a": "Composite",
+          "b": "PinL",
+          "area_mm2": 251.99999999999994
+        },
+        {
+          "a": "Composite",
+          "b": "PinR",
+          "area_mm2": 251.99999999999994
+        },
+        {
+          "a": "Composite",
+          "b": "Outer1Man",
+          "area_mm2": 348.0000000000001
+        },
+        {
+          "a": "Composite",
+          "b": "Outer1Qi",
+          "area_mm2": 237.44271918028102
+        },
+        {
+          "a": "Composite",
+          "b": "Inner1Man",
+          "area_mm2": 420.0
+        },
+        {
+          "a": "Composite",
+          "b": "Inner1Qi",
+          "area_mm2": 237.44271918028102
+        },
+        {
+          "a": "Composite",
+          "b": "Inner2Jiao",
+          "area_mm2": 123.99999999999997
+        },
+        {
+          "a": "Ang1",
+          "b": "PinL",
+          "area_mm2": 179.59999999999877
+        },
+        {
+          "a": "Ang1",
+          "b": "PinR",
+          "area_mm2": 179.59999999999877
+        },
+        {
+          "a": "Ang1",
+          "b": "Outer1Man",
+          "area_mm2": 31.540659228538164
+        },
+        {
+          "a": "Ang1",
+          "b": "Outer2Jiao",
+          "area_mm2": 169.13118980372417
+        },
+        {
+          "a": "Ang1",
+          "b": "OuterShua",
+          "area_mm2": 161.55494421403534
+        },
+        {
+          "a": "Ang1",
+          "b": "InnerTopQi",
+          "area_mm2": 29.600000000000023
+        },
+        {
+          "a": "Ang1",
+          "b": "ChenFang",
+          "area_mm2": 2190.9279087018485
+        },
+        {
+          "a": "PinL",
+          "b": "Inner2Jiao",
+          "area_mm2": 72.0
+        },
+        {
+          "a": "PinL",
+          "b": "InnerLing",
+          "area_mm2": 39.999999999999986
+        },
+        {
+          "a": "PinL",
+          "b": "InnerShua",
+          "area_mm2": 140.0
+        },
+        {
+          "a": "PinL",
+          "b": "InnerTopQi",
+          "area_mm2": 87.99999999999996
+        },
+        {
+          "a": "PinL",
+          "b": "ChenFang",
+          "area_mm2": 37.999999999999986
+        },
+        {
+          "a": "PinR",
+          "b": "Inner2Jiao",
+          "area_mm2": 72.0
+        },
+        {
+          "a": "PinR",
+          "b": "InnerLing",
+          "area_mm2": 39.99999999999999
+        },
+        {
+          "a": "PinR",
+          "b": "InnerShua",
+          "area_mm2": 140.0
+        },
+        {
+          "a": "PinR",
+          "b": "InnerTopQi",
+          "area_mm2": 87.99999999999994
+        },
+        {
+          "a": "PinR",
+          "b": "ChenFang",
+          "area_mm2": 37.999999999999986
+        },
+        {
+          "a": "Outer1Jiao",
+          "b": "Outer1Guazi",
+          "area_mm2": 207.99999999999997
+        },
+        {
+          "a": "Outer1Guazi",
+          "b": "Outer1Qi",
+          "area_mm2": 20.0
+        },
+        {
+          "a": "Outer1Guazi",
+          "b": "Outer1LowerSanM1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "Outer1Guazi",
+          "b": "Outer1LowerSan1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "Outer1Man",
+          "b": "Outer1Qi",
+          "area_mm2": 320.00000000000006
+        },
+        {
+          "a": "Outer1Man",
+          "b": "Outer1LowerSanM1",
+          "area_mm2": 251.9999999999999
+        },
+        {
+          "a": "Outer1Man",
+          "b": "Outer1LowerSan1",
+          "area_mm2": 251.99999999999994
+        },
+        {
+          "a": "Outer1Man",
+          "b": "Outer1UpperSanM1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "Outer1Man",
+          "b": "Outer1UpperSan1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "Outer1UpperSanM1",
+          "b": "Outer1FangM1",
+          "area_mm2": 216.0
+        },
+        {
+          "a": "Outer1UpperSan1",
+          "b": "Outer1Fang1",
+          "area_mm2": 216.0
+        },
+        {
+          "a": "Outer2Jiao",
+          "b": "OuterLing",
+          "area_mm2": 207.99999999999997
+        },
+        {
+          "a": "Outer2Jiao",
+          "b": "OuterShua",
+          "area_mm2": 144.0
+        },
+        {
+          "a": "OuterLing",
+          "b": "OuterShua",
+          "area_mm2": 420.0
+        },
+        {
+          "a": "OuterLing",
+          "b": "OuterTopQi",
+          "area_mm2": 20.0
+        },
+        {
+          "a": "OuterLing",
+          "b": "OuterFinalSanM1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "OuterLing",
+          "b": "OuterFinalSan1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "OuterShua",
+          "b": "OuterTopQi",
+          "area_mm2": 205.55390508530655
+        },
+        {
+          "a": "OuterTopQi",
+          "b": "Outer2FangM1",
+          "area_mm2": 36.0
+        },
+        {
+          "a": "OuterTopQi",
+          "b": "Outer2Fang1",
+          "area_mm2": 36.0
+        },
+        {
+          "a": "OuterFinalSanM1",
+          "b": "Outer2FangM1",
+          "area_mm2": 251.99999999999997
+        },
+        {
+          "a": "OuterFinalSan1",
+          "b": "Outer2Fang1",
+          "area_mm2": 251.99999999999997
+        },
+        {
+          "a": "Inner1Jiao",
+          "b": "Inner1Guazi",
+          "area_mm2": 207.99999999999997
+        },
+        {
+          "a": "Inner1Guazi",
+          "b": "Inner1Qi",
+          "area_mm2": 20.0
+        },
+        {
+          "a": "Inner1Guazi",
+          "b": "Inner1LowerSanM1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "Inner1Guazi",
+          "b": "Inner1LowerSan1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "Inner1Man",
+          "b": "Inner1Qi",
+          "area_mm2": 319.99999999999994
+        },
+        {
+          "a": "Inner1Man",
+          "b": "Inner1LowerSanM1",
+          "area_mm2": 251.9999999999999
+        },
+        {
+          "a": "Inner1Man",
+          "b": "Inner1LowerSan1",
+          "area_mm2": 251.99999999999994
+        },
+        {
+          "a": "Inner1Man",
+          "b": "Inner1UpperSanM1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "Inner1Man",
+          "b": "Inner1UpperSan1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "Inner1UpperSanM1",
+          "b": "Inner1FangM1",
+          "area_mm2": 216.0
+        },
+        {
+          "a": "Inner1UpperSan1",
+          "b": "Inner1Fang1",
+          "area_mm2": 216.0
+        },
+        {
+          "a": "Inner2Jiao",
+          "b": "InnerLing",
+          "area_mm2": 196.0
+        },
+        {
+          "a": "Inner2Jiao",
+          "b": "InnerShua",
+          "area_mm2": 140.0
+        },
+        {
+          "a": "InnerLing",
+          "b": "InnerShua",
+          "area_mm2": 388.0
+        },
+        {
+          "a": "InnerLing",
+          "b": "InnerTopQi",
+          "area_mm2": 20.0
+        },
+        {
+          "a": "InnerLing",
+          "b": "InnerFinalSanM1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "InnerLing",
+          "b": "InnerFinalSan1",
+          "area_mm2": 99.99999999999999
+        },
+        {
+          "a": "InnerShua",
+          "b": "InnerTopQi",
+          "area_mm2": 83.99999999999994
+        },
+        {
+          "a": "InnerShua",
+          "b": "ChenFang",
+          "area_mm2": 379.99999999999994
+        },
+        {
+          "a": "InnerTopQi",
+          "b": "Inner2FangM1",
+          "area_mm2": 36.0
+        },
+        {
+          "a": "InnerTopQi",
+          "b": "Inner2Fang1",
+          "area_mm2": 36.0
+        },
+        {
+          "a": "InnerTopQi",
+          "b": "ChenFang",
+          "area_mm2": 387.84271909954117
+        },
+        {
+          "a": "InnerFinalSanM1",
+          "b": "Inner2FangM1",
+          "area_mm2": 251.99999999999997
+        },
+        {
+          "a": "InnerFinalSan1",
+          "b": "Inner2Fang1",
+          "area_mm2": 251.99999999999997
+        }
+      ],
+      "all_connected_to_base": true,
+      "bbox_mm": [
+        170.0000002,
+        96.0000002,
+        117.0000002
+      ],
+      "volume_mm3": 253986.70218039502,
+      "retained_stock_fractions": {
+        "LuDou": 1.0,
+        "RootHua": 0.9735099337748344,
+        "Nidao": 1.0,
+        "WallMan": 1.0,
+        "WallQi": 1.0,
+        "WallSanA": 1.0,
+        "WallSanB": 1.0,
+        "WallSanC": 1.0,
+        "WallSanD": 1.0,
+        "WallFangL": 0.9866666666666667,
+        "WallFangR": 0.9866666666666667,
+        "Dark46": 0.8749999990350356,
+        "Dark76": 0.5,
+        "Composite": 0.7712219958855574,
+        "Ang1": 0.9175800327626321,
+        "PinL": 1.0,
+        "PinR": 1.0,
+        "Outer1Jiao": 1.0,
+        "Outer1Guazi": 1.0,
+        "Outer1Man": 0.9711469103149797,
+        "Outer1Qi": 1.0,
+        "Outer1LowerSanM1": 1.0,
+        "Outer1LowerSan1": 1.0,
+        "Outer1UpperSanM1": 1.0,
+        "Outer1UpperSan1": 1.0,
+        "Outer1FangM1": 1.0,
+        "Outer1Fang1": 1.0,
+        "Outer2Jiao": 1.0,
+        "OuterLing": 1.0,
+        "OuterShua": 0.8166494951379532,
+        "OuterTopQi": 1.0,
+        "OuterFinalSanM1": 1.0,
+        "OuterFinalSan1": 1.0,
+        "Outer2FangM1": 1.0,
+        "Outer2Fang1": 1.0,
+        "Inner1Jiao": 1.0,
+        "Inner1Guazi": 1.0,
+        "Inner1Man": 0.9769175282519834,
+        "Inner1Qi": 1.0,
+        "Inner1LowerSanM1": 1.0,
+        "Inner1LowerSan1": 1.0,
+        "Inner1UpperSanM1": 1.0,
+        "Inner1UpperSan1": 1.0,
+        "Inner1FangM1": 1.0,
+        "Inner1Fang1": 1.0,
+        "Inner2Jiao": 0.9424920127795525,
+        "InnerLing": 0.992017030335285,
+        "InnerShua": 0.6890995260663508,
+        "InnerTopQi": 0.9335443037974687,
+        "InnerFinalSanM1": 1.0,
+        "InnerFinalSan1": 1.0,
+        "Inner2FangM1": 1.0,
+        "Inner2Fang1": 1.0,
+        "ChenFang": 0.6486349206241759
+      }
+    },
+    {
+      "mm_per_fen": 2.0,
+      "instance_count": 54,
+      "pair_tests": 1431,
+      "positive_volume_interferences": [],
+      "positive_area_contacts": [
+        {
+          "a": "LuDou",
+          "b": "RootHua",
+          "area_mm2": 1488.0
+        },
+        {
+          "a": "LuDou",
+          "b": "Nidao",
+          "area_mm2": 2688.0
+        },
+        {
+          "a": "RootHua",
+          "b": "Nidao",
+          "area_mm2": 1232.0
+        },
+        {
+          "a": "RootHua",
+          "b": "Dark46",
+          "area_mm2": 832.0
+        },
+        {
+          "a": "RootHua",
+          "b": "Outer1Jiao",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "RootHua",
+          "b": "Inner1Jiao",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "Nidao",
+          "b": "WallSanA",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "Nidao",
+          "b": "WallSanB",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "WallMan",
+          "b": "WallQi",
+          "area_mm2": 80.0
+        },
+        {
+          "a": "WallMan",
+          "b": "WallSanA",
+          "area_mm2": 1008.0
+        },
+        {
+          "a": "WallMan",
+          "b": "WallSanB",
+          "area_mm2": 1007.9999999999999
+        },
+        {
+          "a": "WallMan",
+          "b": "WallSanC",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "WallMan",
+          "b": "WallSanD",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "WallQi",
+          "b": "WallFangL",
+          "area_mm2": 240.00000000000006
+        },
+        {
+          "a": "WallQi",
+          "b": "WallFangR",
+          "area_mm2": 239.99999999999994
+        },
+        {
+          "a": "WallQi",
+          "b": "Dark76",
+          "area_mm2": 192.00000000000006
+        },
+        {
+          "a": "WallQi",
+          "b": "Composite",
+          "area_mm2": 1669.7713110213708
+        },
+        {
+          "a": "WallSanC",
+          "b": "WallFangR",
+          "area_mm2": 864.0
+        },
+        {
+          "a": "WallSanD",
+          "b": "WallFangL",
+          "area_mm2": 864.0
+        },
+        {
+          "a": "Dark46",
+          "b": "Outer1Jiao",
+          "area_mm2": 53.665631265104885
+        },
+        {
+          "a": "Dark46",
+          "b": "Inner1Jiao",
+          "area_mm2": 53.66563126510492
+        },
+        {
+          "a": "Dark76",
+          "b": "Composite",
+          "area_mm2": 640.0
+        },
+        {
+          "a": "Dark76",
+          "b": "Outer1Qi",
+          "area_mm2": 192.0
+        },
+        {
+          "a": "Dark76",
+          "b": "Inner1Qi",
+          "area_mm2": 192.0
+        },
+        {
+          "a": "Composite",
+          "b": "Ang1",
+          "area_mm2": 1012.410983741285
+        },
+        {
+          "a": "Composite",
+          "b": "PinL",
+          "area_mm2": 1007.9999999999998
+        },
+        {
+          "a": "Composite",
+          "b": "PinR",
+          "area_mm2": 1007.9999999999998
+        },
+        {
+          "a": "Composite",
+          "b": "Outer1Man",
+          "area_mm2": 1392.0000000000005
+        },
+        {
+          "a": "Composite",
+          "b": "Outer1Qi",
+          "area_mm2": 949.7708761937573
+        },
+        {
+          "a": "Composite",
+          "b": "Inner1Man",
+          "area_mm2": 1680.0
+        },
+        {
+          "a": "Composite",
+          "b": "Inner1Qi",
+          "area_mm2": 949.7708761937574
+        },
+        {
+          "a": "Composite",
+          "b": "Inner2Jiao",
+          "area_mm2": 495.9999999999999
+        },
+        {
+          "a": "Ang1",
+          "b": "PinL",
+          "area_mm2": 718.3999999999969
+        },
+        {
+          "a": "Ang1",
+          "b": "PinR",
+          "area_mm2": 718.3999999999986
+        },
+        {
+          "a": "Ang1",
+          "b": "Outer1Man",
+          "area_mm2": 126.16263691415278
+        },
+        {
+          "a": "Ang1",
+          "b": "Outer2Jiao",
+          "area_mm2": 676.5247590528996
+        },
+        {
+          "a": "Ang1",
+          "b": "OuterShua",
+          "area_mm2": 646.2197768561414
+        },
+        {
+          "a": "Ang1",
+          "b": "InnerTopQi",
+          "area_mm2": 118.40000000000009
+        },
+        {
+          "a": "Ang1",
+          "b": "ChenFang",
+          "area_mm2": 8763.711634807396
+        },
+        {
+          "a": "PinL",
+          "b": "Inner2Jiao",
+          "area_mm2": 288.0
+        },
+        {
+          "a": "PinL",
+          "b": "InnerLing",
+          "area_mm2": 159.99999999999994
+        },
+        {
+          "a": "PinL",
+          "b": "InnerShua",
+          "area_mm2": 560.0
+        },
+        {
+          "a": "PinL",
+          "b": "InnerTopQi",
+          "area_mm2": 351.99999999999983
+        },
+        {
+          "a": "PinL",
+          "b": "ChenFang",
+          "area_mm2": 151.99999999999994
+        },
+        {
+          "a": "PinR",
+          "b": "Inner2Jiao",
+          "area_mm2": 288.0
+        },
+        {
+          "a": "PinR",
+          "b": "InnerLing",
+          "area_mm2": 159.99999999999997
+        },
+        {
+          "a": "PinR",
+          "b": "InnerShua",
+          "area_mm2": 560.0
+        },
+        {
+          "a": "PinR",
+          "b": "InnerTopQi",
+          "area_mm2": 351.9999999999998
+        },
+        {
+          "a": "PinR",
+          "b": "ChenFang",
+          "area_mm2": 151.99999999999994
+        },
+        {
+          "a": "Outer1Jiao",
+          "b": "Outer1Guazi",
+          "area_mm2": 831.9999999999999
+        },
+        {
+          "a": "Outer1Guazi",
+          "b": "Outer1Qi",
+          "area_mm2": 80.0
+        },
+        {
+          "a": "Outer1Guazi",
+          "b": "Outer1LowerSanM1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "Outer1Guazi",
+          "b": "Outer1LowerSan1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "Outer1Man",
+          "b": "Outer1Qi",
+          "area_mm2": 1280.0000000000002
+        },
+        {
+          "a": "Outer1Man",
+          "b": "Outer1LowerSanM1",
+          "area_mm2": 1007.9999999999999
+        },
+        {
+          "a": "Outer1Man",
+          "b": "Outer1LowerSan1",
+          "area_mm2": 1008.0
+        },
+        {
+          "a": "Outer1Man",
+          "b": "Outer1UpperSanM1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "Outer1Man",
+          "b": "Outer1UpperSan1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "Outer1UpperSanM1",
+          "b": "Outer1FangM1",
+          "area_mm2": 864.0
+        },
+        {
+          "a": "Outer1UpperSan1",
+          "b": "Outer1Fang1",
+          "area_mm2": 864.0
+        },
+        {
+          "a": "Outer2Jiao",
+          "b": "OuterLing",
+          "area_mm2": 831.9999999999999
+        },
+        {
+          "a": "Outer2Jiao",
+          "b": "OuterShua",
+          "area_mm2": 576.0
+        },
+        {
+          "a": "OuterLing",
+          "b": "OuterShua",
+          "area_mm2": 1680.0
+        },
+        {
+          "a": "OuterLing",
+          "b": "OuterTopQi",
+          "area_mm2": 80.0
+        },
+        {
+          "a": "OuterLing",
+          "b": "OuterFinalSanM1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "OuterLing",
+          "b": "OuterFinalSan1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "OuterShua",
+          "b": "OuterTopQi",
+          "area_mm2": 822.215620494841
+        },
+        {
+          "a": "OuterTopQi",
+          "b": "Outer2FangM1",
+          "area_mm2": 144.0
+        },
+        {
+          "a": "OuterTopQi",
+          "b": "Outer2Fang1",
+          "area_mm2": 143.99999999999997
+        },
+        {
+          "a": "OuterFinalSanM1",
+          "b": "Outer2FangM1",
+          "area_mm2": 1007.9999999999999
+        },
+        {
+          "a": "OuterFinalSan1",
+          "b": "Outer2Fang1",
+          "area_mm2": 1007.9999999999999
+        },
+        {
+          "a": "Inner1Jiao",
+          "b": "Inner1Guazi",
+          "area_mm2": 831.9999999999999
+        },
+        {
+          "a": "Inner1Guazi",
+          "b": "Inner1Qi",
+          "area_mm2": 80.0
+        },
+        {
+          "a": "Inner1Guazi",
+          "b": "Inner1LowerSanM1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "Inner1Guazi",
+          "b": "Inner1LowerSan1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "Inner1Man",
+          "b": "Inner1Qi",
+          "area_mm2": 1279.9999999999998
+        },
+        {
+          "a": "Inner1Man",
+          "b": "Inner1LowerSanM1",
+          "area_mm2": 1007.9999999999999
+        },
+        {
+          "a": "Inner1Man",
+          "b": "Inner1LowerSan1",
+          "area_mm2": 1008.0
+        },
+        {
+          "a": "Inner1Man",
+          "b": "Inner1UpperSanM1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "Inner1Man",
+          "b": "Inner1UpperSan1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "Inner1UpperSanM1",
+          "b": "Inner1FangM1",
+          "area_mm2": 864.0
+        },
+        {
+          "a": "Inner1UpperSan1",
+          "b": "Inner1Fang1",
+          "area_mm2": 864.0
+        },
+        {
+          "a": "Inner2Jiao",
+          "b": "InnerLing",
+          "area_mm2": 784.0
+        },
+        {
+          "a": "Inner2Jiao",
+          "b": "InnerShua",
+          "area_mm2": 560.0
+        },
+        {
+          "a": "InnerLing",
+          "b": "InnerShua",
+          "area_mm2": 1552.0
+        },
+        {
+          "a": "InnerLing",
+          "b": "InnerTopQi",
+          "area_mm2": 80.0
+        },
+        {
+          "a": "InnerLing",
+          "b": "InnerFinalSanM1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "InnerLing",
+          "b": "InnerFinalSan1",
+          "area_mm2": 399.99999999999994
+        },
+        {
+          "a": "InnerShua",
+          "b": "InnerTopQi",
+          "area_mm2": 335.9999999999998
+        },
+        {
+          "a": "InnerShua",
+          "b": "ChenFang",
+          "area_mm2": 1519.9999999999998
+        },
+        {
+          "a": "InnerTopQi",
+          "b": "Inner2FangM1",
+          "area_mm2": 144.0
+        },
+        {
+          "a": "InnerTopQi",
+          "b": "Inner2Fang1",
+          "area_mm2": 143.99999999999997
+        },
+        {
+          "a": "InnerTopQi",
+          "b": "ChenFang",
+          "area_mm2": 1551.370876400992
+        },
+        {
+          "a": "InnerFinalSanM1",
+          "b": "Inner2FangM1",
+          "area_mm2": 1007.9999999999999
+        },
+        {
+          "a": "InnerFinalSan1",
+          "b": "Inner2Fang1",
+          "area_mm2": 1007.9999999999999
+        }
+      ],
+      "all_connected_to_base": true,
+      "bbox_mm": [
+        340.0000002,
+        192.0000002,
+        234.00000020000002
+      ],
+      "volume_mm3": 2031893.617426445,
+      "retained_stock_fractions": {
+        "LuDou": 1.0,
+        "RootHua": 0.9735099337748343,
+        "Nidao": 1.0,
+        "WallMan": 1.0,
+        "WallQi": 1.0,
+        "WallSanA": 1.0,
+        "WallSanB": 1.0,
+        "WallSanC": 1.0,
+        "WallSanD": 1.0,
+        "WallFangL": 0.9866666666666667,
+        "WallFangR": 0.9866666666666667,
+        "Dark46": 0.8749999993340971,
+        "Dark76": 0.5,
+        "Composite": 0.7712219959553549,
+        "Ang1": 0.9175800327225054,
+        "PinL": 1.0,
+        "PinR": 1.0,
+        "Outer1Jiao": 1.0,
+        "Outer1Guazi": 1.0,
+        "Outer1Man": 0.9711469103149797,
+        "Outer1Qi": 1.0,
+        "Outer1LowerSanM1": 1.0,
+        "Outer1LowerSan1": 1.0,
+        "Outer1UpperSanM1": 1.0,
+        "Outer1UpperSan1": 1.0,
+        "Outer1FangM1": 1.0,
+        "Outer1Fang1": 1.0,
+        "Outer2Jiao": 1.0,
+        "OuterLing": 1.0,
+        "OuterShua": 0.8166494951448895,
+        "OuterTopQi": 1.0,
+        "OuterFinalSanM1": 1.0,
+        "OuterFinalSan1": 1.0,
+        "Outer2FangM1": 1.0,
+        "Outer2Fang1": 1.0,
+        "Inner1Jiao": 1.0,
+        "Inner1Guazi": 1.0,
+        "Inner1Man": 0.9769175282519834,
+        "Inner1Qi": 1.0,
+        "Inner1LowerSanM1": 1.0,
+        "Inner1LowerSan1": 1.0,
+        "Inner1UpperSanM1": 1.0,
+        "Inner1UpperSan1": 1.0,
+        "Inner1FangM1": 1.0,
+        "Inner1Fang1": 1.0,
+        "Inner2Jiao": 0.9424920127795525,
+        "InnerLing": 0.992017030335285,
+        "InnerShua": 0.6890995260663507,
+        "InnerTopQi": 0.9335443037974688,
+        "InnerFinalSanM1": 1.0,
+        "InnerFinalSan1": 1.0,
+        "Inner2FangM1": 1.0,
+        "Inner2Fang1": 1.0,
+        "ChenFang": 0.6486349206428171
+      }
+    }
+  ],
+  "bbox_mm_at_2_mm_per_fen": [
+    340.0000002,
+    192.0000002,
+    234.00000020000002
+  ],
+  "step_valid_solids": 54,
+  "step_volume_matches_source": true,
+  "all_instance_stls_closed": true,
+  "exploded_file_reopens_and_can_reassemble": true,
+  "explosion_preserves_machined_geometry": true,
+  "relative_links_portable": true,
+  "moved_copy_case": {
+    "mm_per_fen": 2.0,
+    "instance_count": 54,
+    "pair_tests": 1431,
+    "positive_volume_interferences": [],
+    "positive_area_contacts": [
+      {
+        "a": "LuDou",
+        "b": "RootHua",
+        "area_mm2": 1488.0
+      },
+      {
+        "a": "LuDou",
+        "b": "Nidao",
+        "area_mm2": 2688.0
+      },
+      {
+        "a": "RootHua",
+        "b": "Nidao",
+        "area_mm2": 1232.0
+      },
+      {
+        "a": "RootHua",
+        "b": "Dark46",
+        "area_mm2": 832.0
+      },
+      {
+        "a": "RootHua",
+        "b": "Outer1Jiao",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "RootHua",
+        "b": "Inner1Jiao",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "Nidao",
+        "b": "WallSanA",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "Nidao",
+        "b": "WallSanB",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "WallMan",
+        "b": "WallQi",
+        "area_mm2": 80.0
+      },
+      {
+        "a": "WallMan",
+        "b": "WallSanA",
+        "area_mm2": 1007.9999999999999
+      },
+      {
+        "a": "WallMan",
+        "b": "WallSanB",
+        "area_mm2": 1007.9999999999999
+      },
+      {
+        "a": "WallMan",
+        "b": "WallSanC",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "WallMan",
+        "b": "WallSanD",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "WallQi",
+        "b": "WallFangL",
+        "area_mm2": 240.00000000000003
+      },
+      {
+        "a": "WallQi",
+        "b": "WallFangR",
+        "area_mm2": 239.99999999999994
+      },
+      {
+        "a": "WallQi",
+        "b": "Dark76",
+        "area_mm2": 192.00000000000006
+      },
+      {
+        "a": "WallQi",
+        "b": "Composite",
+        "area_mm2": 1669.7713110213708
+      },
+      {
+        "a": "WallSanC",
+        "b": "WallFangR",
+        "area_mm2": 863.9999999999999
+      },
+      {
+        "a": "WallSanD",
+        "b": "WallFangL",
+        "area_mm2": 863.9999999999999
+      },
+      {
+        "a": "Dark46",
+        "b": "Outer1Jiao",
+        "area_mm2": 53.665631265104885
+      },
+      {
+        "a": "Dark46",
+        "b": "Inner1Jiao",
+        "area_mm2": 53.66563126510492
+      },
+      {
+        "a": "Dark76",
+        "b": "Composite",
+        "area_mm2": 640.0
+      },
+      {
+        "a": "Dark76",
+        "b": "Outer1Qi",
+        "area_mm2": 192.0
+      },
+      {
+        "a": "Dark76",
+        "b": "Inner1Qi",
+        "area_mm2": 192.0
+      },
+      {
+        "a": "Composite",
+        "b": "Ang1",
+        "area_mm2": 1012.410983741285
+      },
+      {
+        "a": "Composite",
+        "b": "PinL",
+        "area_mm2": 1007.9999999999998
+      },
+      {
+        "a": "Composite",
+        "b": "PinR",
+        "area_mm2": 1007.9999999999998
+      },
+      {
+        "a": "Composite",
+        "b": "Outer1Man",
+        "area_mm2": 1392.0000000000005
+      },
+      {
+        "a": "Composite",
+        "b": "Outer1Qi",
+        "area_mm2": 949.7708761937573
+      },
+      {
+        "a": "Composite",
+        "b": "Inner1Man",
+        "area_mm2": 1680.0
+      },
+      {
+        "a": "Composite",
+        "b": "Inner1Qi",
+        "area_mm2": 949.7708761937574
+      },
+      {
+        "a": "Composite",
+        "b": "Inner2Jiao",
+        "area_mm2": 495.9999999999999
+      },
+      {
+        "a": "Ang1",
+        "b": "PinL",
+        "area_mm2": 718.3999999999966
+      },
+      {
+        "a": "Ang1",
+        "b": "PinR",
+        "area_mm2": 718.3999999999983
+      },
+      {
+        "a": "Ang1",
+        "b": "Outer1Man",
+        "area_mm2": 126.16263691415278
+      },
+      {
+        "a": "Ang1",
+        "b": "Outer2Jiao",
+        "area_mm2": 676.5247590528998
+      },
+      {
+        "a": "Ang1",
+        "b": "OuterShua",
+        "area_mm2": 646.2197768561414
+      },
+      {
+        "a": "Ang1",
+        "b": "InnerTopQi",
+        "area_mm2": 118.40000000000009
+      },
+      {
+        "a": "Ang1",
+        "b": "ChenFang",
+        "area_mm2": 8763.711634807396
+      },
+      {
+        "a": "PinL",
+        "b": "Inner2Jiao",
+        "area_mm2": 288.0
+      },
+      {
+        "a": "PinL",
+        "b": "InnerLing",
+        "area_mm2": 159.99999999999994
+      },
+      {
+        "a": "PinL",
+        "b": "InnerShua",
+        "area_mm2": 560.0
+      },
+      {
+        "a": "PinL",
+        "b": "InnerTopQi",
+        "area_mm2": 351.9999999999999
+      },
+      {
+        "a": "PinL",
+        "b": "ChenFang",
+        "area_mm2": 152.00000000000074
+      },
+      {
+        "a": "PinR",
+        "b": "Inner2Jiao",
+        "area_mm2": 288.0
+      },
+      {
+        "a": "PinR",
+        "b": "InnerLing",
+        "area_mm2": 159.99999999999997
+      },
+      {
+        "a": "PinR",
+        "b": "InnerShua",
+        "area_mm2": 560.0
+      },
+      {
+        "a": "PinR",
+        "b": "InnerTopQi",
+        "area_mm2": 351.9999999999999
+      },
+      {
+        "a": "PinR",
+        "b": "ChenFang",
+        "area_mm2": 152.00000000000074
+      },
+      {
+        "a": "Outer1Jiao",
+        "b": "Outer1Guazi",
+        "area_mm2": 831.9999999999999
+      },
+      {
+        "a": "Outer1Guazi",
+        "b": "Outer1Qi",
+        "area_mm2": 80.0
+      },
+      {
+        "a": "Outer1Guazi",
+        "b": "Outer1LowerSanM1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "Outer1Guazi",
+        "b": "Outer1LowerSan1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "Outer1Man",
+        "b": "Outer1Qi",
+        "area_mm2": 1280.0
+      },
+      {
+        "a": "Outer1Man",
+        "b": "Outer1LowerSanM1",
+        "area_mm2": 1007.9999999999999
+      },
+      {
+        "a": "Outer1Man",
+        "b": "Outer1LowerSan1",
+        "area_mm2": 1007.9999999999999
+      },
+      {
+        "a": "Outer1Man",
+        "b": "Outer1UpperSanM1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "Outer1Man",
+        "b": "Outer1UpperSan1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "Outer1UpperSanM1",
+        "b": "Outer1FangM1",
+        "area_mm2": 863.9999999999999
+      },
+      {
+        "a": "Outer1UpperSan1",
+        "b": "Outer1Fang1",
+        "area_mm2": 863.9999999999999
+      },
+      {
+        "a": "Outer2Jiao",
+        "b": "OuterLing",
+        "area_mm2": 831.9999999999999
+      },
+      {
+        "a": "Outer2Jiao",
+        "b": "OuterShua",
+        "area_mm2": 576.0
+      },
+      {
+        "a": "OuterLing",
+        "b": "OuterShua",
+        "area_mm2": 1680.0
+      },
+      {
+        "a": "OuterLing",
+        "b": "OuterTopQi",
+        "area_mm2": 80.0
+      },
+      {
+        "a": "OuterLing",
+        "b": "OuterFinalSanM1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "OuterLing",
+        "b": "OuterFinalSan1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "OuterShua",
+        "b": "OuterTopQi",
+        "area_mm2": 822.2156204948411
+      },
+      {
+        "a": "OuterTopQi",
+        "b": "Outer2FangM1",
+        "area_mm2": 144.0
+      },
+      {
+        "a": "OuterTopQi",
+        "b": "Outer2Fang1",
+        "area_mm2": 144.0
+      },
+      {
+        "a": "OuterFinalSanM1",
+        "b": "Outer2FangM1",
+        "area_mm2": 1007.9999999999999
+      },
+      {
+        "a": "OuterFinalSan1",
+        "b": "Outer2Fang1",
+        "area_mm2": 1007.9999999999999
+      },
+      {
+        "a": "Inner1Jiao",
+        "b": "Inner1Guazi",
+        "area_mm2": 831.9999999999999
+      },
+      {
+        "a": "Inner1Guazi",
+        "b": "Inner1Qi",
+        "area_mm2": 80.0
+      },
+      {
+        "a": "Inner1Guazi",
+        "b": "Inner1LowerSanM1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "Inner1Guazi",
+        "b": "Inner1LowerSan1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "Inner1Man",
+        "b": "Inner1Qi",
+        "area_mm2": 1279.9999999999998
+      },
+      {
+        "a": "Inner1Man",
+        "b": "Inner1LowerSanM1",
+        "area_mm2": 1007.9999999999999
+      },
+      {
+        "a": "Inner1Man",
+        "b": "Inner1LowerSan1",
+        "area_mm2": 1007.9999999999999
+      },
+      {
+        "a": "Inner1Man",
+        "b": "Inner1UpperSanM1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "Inner1Man",
+        "b": "Inner1UpperSan1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "Inner1UpperSanM1",
+        "b": "Inner1FangM1",
+        "area_mm2": 863.9999999999999
+      },
+      {
+        "a": "Inner1UpperSan1",
+        "b": "Inner1Fang1",
+        "area_mm2": 863.9999999999999
+      },
+      {
+        "a": "Inner2Jiao",
+        "b": "InnerLing",
+        "area_mm2": 783.9999999999999
+      },
+      {
+        "a": "Inner2Jiao",
+        "b": "InnerShua",
+        "area_mm2": 560.0
+      },
+      {
+        "a": "InnerLing",
+        "b": "InnerShua",
+        "area_mm2": 1552.0
+      },
+      {
+        "a": "InnerLing",
+        "b": "InnerTopQi",
+        "area_mm2": 80.0
+      },
+      {
+        "a": "InnerLing",
+        "b": "InnerFinalSanM1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "InnerLing",
+        "b": "InnerFinalSan1",
+        "area_mm2": 399.99999999999994
+      },
+      {
+        "a": "InnerShua",
+        "b": "InnerTopQi",
+        "area_mm2": 335.99999999999983
+      },
+      {
+        "a": "InnerShua",
+        "b": "ChenFang",
+        "area_mm2": 1519.9999999999998
+      },
+      {
+        "a": "InnerTopQi",
+        "b": "Inner2FangM1",
+        "area_mm2": 144.0
+      },
+      {
+        "a": "InnerTopQi",
+        "b": "Inner2Fang1",
+        "area_mm2": 144.0
+      },
+      {
+        "a": "InnerTopQi",
+        "b": "ChenFang",
+        "area_mm2": 1551.370876400959
+      },
+      {
+        "a": "InnerFinalSanM1",
+        "b": "Inner2FangM1",
+        "area_mm2": 1007.9999999999999
+      },
+      {
+        "a": "InnerFinalSan1",
+        "b": "Inner2Fang1",
+        "area_mm2": 1007.9999999999999
+      }
+    ],
+    "all_connected_to_base": true,
+    "bbox_mm": [
+      340.0000002,
+      192.0000002,
+      234.00000020000002
+    ],
+    "volume_mm3": 2031893.617426445,
+    "retained_stock_fractions": {
+      "LuDou": 1.0,
+      "RootHua": 0.9735099337748343,
+      "Nidao": 1.0,
+      "WallMan": 1.0,
+      "WallQi": 1.0,
+      "WallSanA": 1.0,
+      "WallSanB": 1.0,
+      "WallSanC": 1.0,
+      "WallSanD": 1.0,
+      "WallFangL": 0.9866666666666667,
+      "WallFangR": 0.9866666666666667,
+      "Dark46": 0.8749999993340971,
+      "Dark76": 0.5,
+      "Composite": 0.7712219959553549,
+      "Ang1": 0.9175800327225054,
+      "PinL": 1.0,
+      "PinR": 1.0,
+      "Outer1Jiao": 1.0,
+      "Outer1Guazi": 1.0,
+      "Outer1Man": 0.9711469103149797,
+      "Outer1Qi": 1.0,
+      "Outer1LowerSanM1": 1.0,
+      "Outer1LowerSan1": 1.0,
+      "Outer1UpperSanM1": 1.0,
+      "Outer1UpperSan1": 1.0,
+      "Outer1FangM1": 1.0,
+      "Outer1Fang1": 1.0,
+      "Outer2Jiao": 1.0,
+      "OuterLing": 1.0,
+      "OuterShua": 0.8166494951448895,
+      "OuterTopQi": 1.0,
+      "OuterFinalSanM1": 1.0,
+      "OuterFinalSan1": 1.0,
+      "Outer2FangM1": 1.0,
+      "Outer2Fang1": 1.0,
+      "Inner1Jiao": 1.0,
+      "Inner1Guazi": 1.0,
+      "Inner1Man": 0.9769175282519834,
+      "Inner1Qi": 1.0,
+      "Inner1LowerSanM1": 1.0,
+      "Inner1LowerSan1": 1.0,
+      "Inner1UpperSanM1": 1.0,
+      "Inner1UpperSan1": 1.0,
+      "Inner1FangM1": 1.0,
+      "Inner1Fang1": 1.0,
+      "Inner2Jiao": 0.9424920127795525,
+      "InnerLing": 0.9920170303352849,
+      "InnerShua": 0.6890995260663508,
+      "InnerTopQi": 0.9335443037974687,
+      "InnerFinalSanM1": 1.0,
+      "InnerFinalSan1": 1.0,
+      "Inner2FangM1": 1.0,
+      "Inner2Fang1": 1.0,
+      "ChenFang": 0.6486349206428171
+    }
+  },
+  "printed": false,
+  "historical_fidelity": "Research interpretation; inventory match is not proof of historical joinery"
+}

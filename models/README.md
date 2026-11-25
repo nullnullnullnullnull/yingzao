@@ -92,3 +92,31 @@
 - [ANG-003 五铺作节点上昂](ANG-003/README.md) 与 [ACC-004 五铺作节点靴楔](ACC-004/README.md)：专用于ASM-002，参数化的加工研究模型，均有FCStd/STEP/STL及四视图。
 - [ASM-002 五铺作上昂—靴楔局部节点](../assemblies/ASM-002/README.md)：复用3种枓栱，5实例支承链；原生FreeCAD总装、分层、BOM及依赖验证。
 - [节点选型与解释](../docs/assemblies/upper-ang-node.md)：已对照卷三十图样；本件不是完整五铺作复原。
+
+## 复杂铺作参数模板
+
+本轮新增19个原生参数模板。装配下载保留加工树，单独模板不含现场交口；逐实例STL才是装配中加工后的形状。
+
+| ID | 名称 | 类别 |
+| --- | --- | --- |
+| [GONG-101](GONG-101/README.md) | 补间单材华栱 | 标准构件 |
+| [GONG-102](GONG-102/README.md) | 第二抄长身华栱 | 标准构件 |
+| [COM-001](COM-001/README.md) | 外华头子内华栱·120 | 专用模型 |
+| [COM-002](COM-002/README.md) | 外华头子内华栱·172 | 专用模型 |
+| [ANG-105](ANG-105/README.md) | 长身下昂·120 | 专用模型 |
+| [ANG-106A](ANG-106A/README.md) | 长身下昂·240 | 专用模型 |
+| [ANG-106B](ANG-106B/README.md) | 长身下昂·150 | 专用模型 |
+| [ANG-107A](ANG-107A/README.md) | 长身下昂·270 | 专用模型 |
+| [ANG-107B](ANG-107B/README.md) | 长身下昂·170 | 专用模型 |
+| [ACC-101](ACC-101/README.md) | 带内接尾的耍头 | 专用模型 |
+| [PIN-105](PIN-105/README.md) | 昂栓·80 | 标准构件 |
+| [PIN-106](PIN-106/README.md) | 昂栓·95 | 标准构件 |
+| [PIN-107](PIN-107/README.md) | 昂栓·115 | 标准构件 |
+| [CHEN-101](CHEN-101/README.md) | 足材衬方头·90 | 标准构件 |
+| [CHEN-102](CHEN-102/README.md) | 足材衬方头·120 | 标准构件 |
+| [TIE-101](TIE-101/README.md) | 暗栔·46 | 标准构件 |
+| [TIE-102](TIE-102/README.md) | 暗栔·76 | 标准构件 |
+| [TIE-103](TIE-103/README.md) | 暗栔·48 | 专用模型 |
+| [FANG-101](FANG-101/README.md) | 上承方材展示段 | 专用模型 |
+
+模板先运行 `scripts/build_complex.py --parts`；再按组运行构建与独立验证。详见 [复杂斗拱研究](../docs/assemblies/complex-dougong.md)。

@@ -1,0 +1,284 @@
+{
+  "assembly": "ASM-003",
+  "operations": [
+    {
+      "instance": "Inner2Jiao",
+      "partner": "PinL",
+      "feature": "Cut_Inner2Jiao_0",
+      "removed_volume_mm3": 384.0
+    },
+    {
+      "instance": "Inner2Jiao",
+      "partner": "PinR",
+      "feature": "Cut_Inner2Jiao_1",
+      "removed_volume_mm3": 384.0
+    },
+    {
+      "instance": "InnerTopQi",
+      "partner": "PinL",
+      "feature": "Cut_InnerTopQi_0",
+      "removed_volume_mm3": 447.99999999999994
+    },
+    {
+      "instance": "InnerTopQi",
+      "partner": "PinR",
+      "feature": "Cut_InnerTopQi_1",
+      "removed_volume_mm3": 447.99999999999994
+    },
+    {
+      "instance": "Ang1",
+      "partner": "PinL",
+      "feature": "Cut_Ang1_0",
+      "removed_volume_mm3": 947.1999999999964
+    },
+    {
+      "instance": "Ang1",
+      "partner": "PinR",
+      "feature": "Cut_Ang1_1",
+      "removed_volume_mm3": 947.1999999999963
+    },
+    {
+      "instance": "Ang1",
+      "partner": "InnerTopQi",
+      "feature": "Cut_Ang1_2",
+      "removed_volume_mm3": 137.5999999999994
+    },
+    {
+      "instance": "Ang1",
+      "partner": "Outer2Jiao",
+      "feature": "Cut_Ang1_3",
+      "removed_volume_mm3": 403.99999996064696
+    },
+    {
+      "instance": "Ang1",
+      "partner": "ChenFang / opposed one-fen relief",
+      "feature": "SideRelief_Ang1_L",
+      "removed_volume_mm3": 5465.5999999999785
+    },
+    {
+      "instance": "Ang1",
+      "partner": "ChenFang / opposed one-fen relief",
+      "feature": "SideRelief_Ang1_R",
+      "removed_volume_mm3": 5465.600000000025
+    },
+    {
+      "instance": "Inner1Man",
+      "partner": "Inner1Qi",
+      "feature": "Cut_Inner1Man_0",
+      "removed_volume_mm3": 1919.9999999999989
+    },
+    {
+      "instance": "InnerLing",
+      "partner": "PinL",
+      "feature": "Cut_InnerLing_0",
+      "removed_volume_mm3": 239.99999999999983
+    },
+    {
+      "instance": "InnerLing",
+      "partner": "PinR",
+      "feature": "Cut_InnerLing_1",
+      "removed_volume_mm3": 239.99999999999994
+    },
+    {
+      "instance": "Outer1Man",
+      "partner": "Outer1Qi",
+      "feature": "Cut_Outer1Man_0",
+      "removed_volume_mm3": 1919.9999999999989
+    },
+    {
+      "instance": "Outer1Man",
+      "partner": "Ang1",
+      "feature": "Cut_Outer1Man_1",
+      "removed_volume_mm3": 480.0000000000005
+    },
+    {
+      "instance": "Composite",
+      "partner": "PinL",
+      "feature": "Cut_Composite_0",
+      "removed_volume_mm3": 1344.0
+    },
+    {
+      "instance": "Composite",
+      "partner": "PinR",
+      "feature": "Cut_Composite_1",
+      "removed_volume_mm3": 1344.0
+    },
+    {
+      "instance": "Composite",
+      "partner": "Inner1Qi",
+      "feature": "Cut_Composite_2",
+      "removed_volume_mm3": 7039.999999102509
+    },
+    {
+      "instance": "Composite",
+      "partner": "Outer1Qi",
+      "feature": "Cut_Composite_3",
+      "removed_volume_mm3": 7039.999998914244
+    },
+    {
+      "instance": "Composite",
+      "partner": "WallQi",
+      "feature": "Cut_Composite_4",
+      "removed_volume_mm3": 7039.999998914245
+    },
+    {
+      "instance": "Composite",
+      "partner": "Ang1",
+      "feature": "Cut_Composite_5",
+      "removed_volume_mm3": 10403.999999999998
+    },
+    {
+      "instance": "Composite",
+      "partner": "Inner1Man",
+      "feature": "Cut_Composite_6",
+      "removed_volume_mm3": 5599.999999999995
+    },
+    {
+      "instance": "Composite",
+      "partner": "Outer1Man",
+      "feature": "Cut_Composite_7",
+      "removed_volume_mm3": 5120.000000000002
+    },
+    {
+      "instance": "RootHua",
+      "partner": "Nidao",
+      "feature": "Cut_RootHua_0",
+      "removed_volume_mm3": 1599.999999999999
+    },
+    {
+      "instance": "ChenFang",
+      "partner": "PinL",
+      "feature": "Cut_ChenFang_0",
+      "removed_volume_mm3": 1344.0
+    },
+    {
+      "instance": "ChenFang",
+      "partner": "PinR",
+      "feature": "Cut_ChenFang_1",
+      "removed_volume_mm3": 1344.0
+    },
+    {
+      "instance": "ChenFang",
+      "partner": "InnerTopQi",
+      "feature": "Cut_ChenFang_2",
+      "removed_volume_mm3": 8063.9999989711105
+    },
+    {
+      "instance": "ChenFang",
+      "partner": "Ang1",
+      "feature": "Cut_ChenFang_3",
+      "removed_volume_mm3": 42374.40000000001
+    },
+    {
+      "instance": "Dark46",
+      "partner": "Inner1Jiao",
+      "feature": "Cut_Dark46_0",
+      "removed_volume_mm3": 72.00000001539172
+    },
+    {
+      "instance": "Dark46",
+      "partner": "Outer1Jiao",
+      "feature": "Cut_Dark46_1",
+      "removed_volume_mm3": 72.00000001539178
+    },
+    {
+      "instance": "Dark46",
+      "partner": "RootHua",
+      "feature": "Cut_Dark46_2",
+      "removed_volume_mm3": 960.0000000000005
+    },
+    {
+      "instance": "Dark76",
+      "partner": "Inner1Qi",
+      "feature": "Cut_Dark76_0",
+      "removed_volume_mm3": 1295.999998578158
+    },
+    {
+      "instance": "Dark76",
+      "partner": "Outer1Qi",
+      "feature": "Cut_Dark76_1",
+      "removed_volume_mm3": 1295.999998578158
+    },
+    {
+      "instance": "Dark76",
+      "partner": "WallQi",
+      "feature": "Cut_Dark76_2",
+      "removed_volume_mm3": 1295.9999985781578
+    },
+    {
+      "instance": "Dark76",
+      "partner": "Composite",
+      "feature": "Cut_Dark76_3",
+      "removed_volume_mm3": 3408.000004265527
+    },
+    {
+      "instance": "InnerShua",
+      "partner": "PinL",
+      "feature": "Cut_InnerShua_0",
+      "removed_volume_mm3": 1344.0
+    },
+    {
+      "instance": "InnerShua",
+      "partner": "PinR",
+      "feature": "Cut_InnerShua_1",
+      "removed_volume_mm3": 1344.0
+    },
+    {
+      "instance": "InnerShua",
+      "partner": "InnerTopQi",
+      "feature": "Cut_InnerShua_2",
+      "removed_volume_mm3": 5506.782606580226
+    },
+    {
+      "instance": "InnerShua",
+      "partner": "Ang1",
+      "feature": "Cut_InnerShua_3",
+      "removed_volume_mm3": 2879.9999999999945
+    },
+    {
+      "instance": "InnerShua",
+      "partner": "InnerLing",
+      "feature": "Cut_InnerShua_4",
+      "removed_volume_mm3": 5119.999999999998
+    },
+    {
+      "instance": "InnerShua",
+      "partner": "ChenFang",
+      "feature": "Cut_InnerShua_5",
+      "removed_volume_mm3": 10045.217394243698
+    },
+    {
+      "instance": "OuterShua",
+      "partner": "OuterTopQi",
+      "feature": "Cut_OuterShua_0",
+      "removed_volume_mm3": 6274.78260673675
+    },
+    {
+      "instance": "OuterShua",
+      "partner": "Ang1",
+      "feature": "Cut_OuterShua_1",
+      "removed_volume_mm3": 3600.0000000000036
+    },
+    {
+      "instance": "OuterShua",
+      "partner": "OuterLing",
+      "feature": "Cut_OuterShua_2",
+      "removed_volume_mm3": 5600.0
+    },
+    {
+      "instance": "WallFangL",
+      "partner": "WallQi",
+      "feature": "Cut_WallFangL_0",
+      "removed_volume_mm3": 640.0
+    },
+    {
+      "instance": "WallFangR",
+      "partner": "WallQi",
+      "feature": "Cut_WallFangR_0",
+      "removed_volume_mm3": 639.9999999999997
+    }
+  ],
+  "stock_geometry": "models/<id>/<id>.FCStd",
+  "machined_geometry": "Machined_<instance> in assembly FCStd",
+  "parts_stl": "parts/<instance>.stl; mm; assembled coordinates"
+}
