@@ -1,0 +1,65 @@
+"""Export only saved native production files; no web-side geometry generation."""
+import json,zipfile
+from pathlib import Path
+from build_models import App,Part,ROOT
+from export_web import DEST,copy_asset,mesh,zip_entry,thumbnail
+from validate_complex import close_all
+from register_production import assert_research_unchanged
+import AssemblyApp
+
+def package(ident,cfg,manifest):
+ path=DEST/'files'/f'{ident}-production-FreeCAD.zip'
+ files=set()
+ for p in (ROOT/'production'/ident).rglob('*'):
+  if p.is_file() and not p.name.startswith('.') and p.suffix in ['.FCStd','.step','.stl','.json','.md','.png']:files.add(p)
+ for source in manifest['source_files']:
+  p=ROOT/source;files.add(p)
+  if p.parent.name==ident and p.parent.parent.name=='assemblies':
+   files.add(p.parent/'README.md');files.add(p.parent/'bom.json')
+  if p.parent.parent.name=='models':files.add(p.parent/'README.md')
+ for p in (ROOT/'docs').rglob('*.md'):files.add(p)
+ for name in ['profiles.json','policy.json','coverage.json','research-lock.json',f'interfaces/{ident}.json']:files.add(ROOT/'data/production'/name)
+ files.add(ROOT/'reports/production'/f'{ident}.json')
+ with zipfile.ZipFile(path,'w',zipfile.ZIP_DEFLATED) as z:
+  for p in sorted(files):zip_entry(z,p.relative_to(ROOT).as_posix(),p.read_bytes())
+  zip_entry(z,'打开生产试样.txt',f'保留目录。在FreeCAD1.1.4打开production/{ident}/{ident}-production.FCStd，默认总间隙0；{ident}-gap020.FCStd为0.2mm试样。PrintProfile参数以最终毫米计算，改后须重新导出。来源research版在assemblies和models。尚未进行设备和材料校准；不是整组装配顺序证明。\n')
+ return 'generated/files/'+path.name
+
+def export_printing(assemblies,parts):
+ if not (ROOT/'production/ASM-001/manifest.json').exists():return None
+ close_all();assert_research_unchanged();coverage=json.loads((ROOT/'data/production/coverage.json').read_text());uses={p['id']:p['uses'] for p in coverage['parts']}
+ for p in parts:p['productionUses']=uses[p['id']]
+ for a in assemblies:
+  ident=a['id'];folder=ROOT/'production'/ident;manifest=json.loads((folder/'manifest.json').read_text());cfg=json.loads((ROOT/'data/assemblies'/f'{ident}.json').read_text());report=json.loads((ROOT/'reports/production'/f'{ident}.json').read_text())
+  profiles=[dict(id='gap020',name='总间隙0.20mm试样',FitClearanceMm=.2,OutputScaleFactor=1,folder=folder/'gap020',cad=folder/f'{ident}-gap020.FCStd',report=report,pending=report['pending_pair_paths'])]
+  for p in sorted((folder/'profiles').glob('*/profile.json')):
+   info=json.loads(p.read_text());profiles.append(dict(id=info['id'],name=info['id'],FitClearanceMm=info['FitClearanceMm'],OutputScaleFactor=info['OutputScaleFactor'],folder=p.parent,cad=next(p.parent.glob('*.FCStd')),report=info['validation'],pending=None))
+  variants=[]
+  for profile in profiles:
+   d=App.openDocument(str(profile['cad']));d.recompute();shapes=[];instances=[]
+   for item in cfg['instances']:
+    shape=d.getObject(item['id']).Shape.copy();shapes.append(shape)
+    original=next(i for i in a['instances'] if i['id']==item['id'])
+    instances.append({**original,'mesh':mesh(shape,Path('meshes')/'production'/ident/profile['id']/f'{item["id"]}.json')})
+   start={i['id']:d.getObject(i['id']).Shape.optimalBoundingBox(False).Center for i in cfg['instances']}
+   d.PrintProfile.ExplodeStepMm=cfg['exploded_step_fen']*cfg['mm_per_fen']*profile['OutputScaleFactor'];d.recompute()
+   for instance in instances:
+    delta=d.getObject(instance['id']).Shape.optimalBoundingBox(False).Center-start[instance['id']];instance['explodeOffset']=[round(v,6) for v in delta]
+   d.PrintProfile.ExplodeStepMm=0;d.recompute();b=Part.makeCompound(shapes).optimalBoundingBox(False)
+   stl=DEST/'files'/f'{ident}-production-{profile["id"]}-STL.zip'
+   with zipfile.ZipFile(stl,'w',zipfile.ZIP_DEFLATED) as z:
+    for p in sorted((profile['folder']/'parts').glob('*.stl')):zip_entry(z,f'{ident}/{profile["id"]}/'+p.name,p.read_bytes())
+    metadata=dict(assembly=ident,profile=profile['id'],FitClearanceMm=profile['FitClearanceMm'],OutputScaleFactor=profile['OutputScaleFactor'],units='mm',printed=False,calibrated=False)
+    zip_entry(z,'profile.json',json.dumps(metadata,ensure_ascii=False,indent=2)+'\n');zip_entry(z,'打印说明.txt','按profile.json区分总间隙与输出缩尺；坐标为总装坐标，各件需在切片器中放置。没有全局收缩或象脚补偿。不是设备已校准的生产定版。\n')
+   preview=profile['folder']/'views.png'
+   variants.append(dict(id=profile['id'],name=profile['name'],gapMm=profile['FitClearanceMm'],scaleFactor=profile['OutputScaleFactor'],bounds=[b.XLength,b.YLength,b.ZLength],instances=instances,preview=copy_asset(preview) if preview.exists() else a['preview'],pendingPairPaths=profile['pending'],calibrated=False,printed=False,downloads=dict(stlBundle='generated/files/'+stl.name,step=copy_asset(profile['folder']/f'{ident}.step'))))
+   close_all()
+  bundle=package(ident,cfg,manifest)
+  a['production']=dict(profiles=variants,downloads=dict(bundle=bundle,interfaces=copy_asset(folder/'interfaces.json'),report=copy_asset(ROOT/'reports/production'/f'{ident}.json'),notes=copy_asset(folder/'README.md')),summary=manifest['interface_summary'],defaultZero=True,definition='最终毫米总间隙；相对双侧各半，单侧全部；先缩尺后补偿。',warning='局部侧壁试样；承压面/止挡保护，未分类接口和装配路径需复核；未实物校准。')
+  print('PRINT WEB',ident,len(variants),'profiles',flush=True)
+ index=json.loads((ROOT/'production/calibration/index.json').read_text());calzip=DEST/'files/fit-calibration-FreeCAD-STL.zip'
+ with zipfile.ZipFile(calzip,'w',zipfile.ZIP_DEFLATED) as z:
+  for p in sorted((ROOT/'production/calibration').rglob('*')):
+   if p.is_file() and not p.name.startswith('.') and p.suffix in ['.FCStd','.step','.stl','.json','.md','.png']:zip_entry(z,p.relative_to(ROOT).as_posix(),p.read_bytes())
+ result=dict(calibrationBundle='generated/files/'+calzip.name,calibrationCount=len(index['fixtures']),calibrationReport=copy_asset(ROOT/'reports/production/calibration.json'),notes=copy_asset(ROOT/'docs/production/README.md'),coverage=copy_asset(ROOT/'data/production/coverage.json'),profiles=copy_asset(ROOT/'data/production/profiles.json'),researchFilesUnchanged=assert_research_unchanged(),calibrated=False)
+ return result

@@ -2,11 +2,13 @@ import { ModelViewer } from './viewer.js';
 import { kinds, kindNames, filterParts, escapeHtml as esc, formatNumber as number, parseRoute } from './catalog.js';
 
 const $ = id => document.getElementById(id);
-const state = { mode: 'parts', kind: 'all', asset: 'all', tradition: 'all', query: '', tab: 'primary', selected: null, instance: null, preview: false };
+const state = { mode: 'parts', kind: 'all', asset: 'all', tradition: 'all', query: '', tab: 'primary', selected: null, instance: null, preview: false, productionProfile: null };
 let catalog, viewer, revision = 0;
 let noticeTimer;
 function toast(message) { $('toast').textContent = message; $('toast').hidden = false; clearTimeout(noticeTimer); noticeTimer = setTimeout(() => { $('toast').hidden = true; }, 3500); }
 const item = () => state.mode === 'assemblies' ? catalog.assemblies.find(a => a.id === state.selected) : catalog.parts.find(p => p.id === state.selected);
+const viewItem = () => { const base=item(); const profile=base?.production?.profiles.find(p=>p.id===state.productionProfile); return profile ? {...base,instances:profile.instances,bounds:profile.bounds,preview:profile.preview,status:`生产试样 · 总间隙 ${number(profile.gapMm)} mm · 未实物校准`} : base; };
+
 
 function renderCards() {
   const assembly = state.mode === 'assemblies';
@@ -23,7 +25,7 @@ function renderCards() {
 }
 
 function renderTabs() {
-  const tabs = [[ 'primary', state.mode === 'assemblies' ? '构件清单' : '尺寸参数' ], ['sources', '文献依据'], ['downloads', '模型下载']];
+  const tabs = [[ 'primary', state.mode === 'assemblies' ? '构件清单' : '尺寸参数' ], ['sources', '文献依据'], ['downloads', '模型下载'], ...(catalog.printing ? [['production','打印生产']] : [])];
   $('detail-tabs').innerHTML = tabs.map(([key, label]) => `<button role="tab" id="tab-${key}" aria-controls="detail-content" aria-selected="${state.tab === key}" tabindex="${state.tab === key ? 0 : -1}" data-tab="${key}">${label}</button>`).join('');
   $('detail-content').setAttribute('aria-labelledby', `tab-${state.tab}`);
 }
@@ -32,14 +34,17 @@ function renderDetailContent() {
   const model = item();
   if (!model) return;
   renderTabs();
-  if (state.tab === 'sources') {
+  if (state.tab === 'production') {
+    renderProduction(model);
+  } else if (state.tab === 'sources') {
     const sourceIndex = model.id.startsWith('ASM') || model.id.startsWith('SP') ? 1 : 0;
     const references = model.sourceReferences || [catalog.sources[sourceIndex]];
     $('detail-content').innerHTML = `<h3>文献定位</h3><div class="source-title">${esc(model.sourcePages)}</div>${references.map(ref => `<p><a class="inline-link" href="${esc(ref.url)}" target="_blank" rel="noopener">查阅${esc(ref.title)}</a></p>`).join('')}<p class="parameter-note">依据编号：${esc(model.evidence)}。条文核验与形制考证分别记录。</p>${model.researchDoc ? `<p><a class="inline-link" href="${esc(model.researchDoc)}" target="_blank" rel="noopener">查看逐项尺寸依据与集中核实清单</a></p>` : ""}${model.caseEvidence ? `<h3>尺寸依据分级</h3><p class="parameter-note">A 实测转引 · B 文献复原 · C 图线推导 · D 暂拟。尺寸单位为实物毫米，输出缩尺独立。</p><table class="param-table"><thead><tr><th>参数</th><th>值 / 级别</th><th>依据</th></tr></thead><tbody>${Object.entries(model.caseEvidence).map(([key,p]) => `<tr><td>${esc(key)}</td><td>${number(p.value)} ${esc(p.unit)} / ${esc(p.grade)}</td><td>${esc(p.source)}<br>${esc(p.note)}</td></tr>`).join("")}</tbody></table>` : ""}<h3>推定与待考证内容</h3><ul class="assumption-list">${model.assumptions.map(note => `<li>${esc(note)}</li>`).join('')}</ul><p style="margin-top:18px"><a class="inline-link" href="${esc(model.notes)}" target="_blank" rel="noopener">查看完整构件说明</a></p>`;
   } else if (state.tab === 'downloads') {
     const assembly = state.mode === 'assemblies';
     const links = assembly ? [['bundle', 'FreeCAD 装配包', 'ZIP · 含全部源件'], ['step', '整体 STEP', `${model.instances.length} 个独立实体`], ['bom', '构件清单', 'JSON'], ...(model.downloads.stlBundle ? [['stlBundle', '加工后逐件 STL', 'ZIP · 毫米'], ['machining', '加工记录', 'JSON']] : [])] : [['FCStd', 'FreeCAD 源模型', '.FCStd'], ['step', 'STEP 交换文件', '.step'], ['stl', 'STL 网格文件', '.stl · 毫米']];
-    $('detail-content').innerHTML = `<div class="download-list">${links.map(([key, label, suffix], index) => `<a class="download-link ${index === 0 ? 'primary' : ''}" href="${esc(model.downloads[key])}" download><span>${label}</span><span>${suffix}</span></a>`).join('')}</div><p class="parameter-note">${assembly ? '解压并保留目录结构，在 FreeCAD 中打开 assemblies/' + esc(model.id) + '/' + esc(model.id) + '.FCStd。' : (model.template ? '此下载为未加工参数模板；实际装配切口保留在设计文件中，加工后逐件 STL 请到相应斗拱设计下载。' : '尺寸参数在 FreeCAD 源模型中修改并重计算。')}当前导出用于研究展示，尚未进行实物打印验证。</p>`;
+    $('detail-content').innerHTML = `<h3>数字研究版 · 无生产补偿</h3><div class="download-list">${links.map(([key, label, suffix], index) => `<a class="download-link ${index === 0 ? 'primary' : ''}" href="${esc(model.downloads[key])}" download><span>${label}</span><span>${suffix}</span></a>`).join('')}</div><p class="parameter-note">${assembly ? '解压并保留目录结构，在 FreeCAD 中打开 assemblies/' + esc(model.id) + '/' + esc(model.id) + '.FCStd。' : (model.template ? '此下载为未加工参数模板；实际装配切口保留在设计文件中，加工后逐件 STL 请到相应斗拱设计下载。' : '尺寸参数在 FreeCAD 源模型中修改并重计算。')}当前导出用于研究展示，尚未进行实物打印验证。</p>`;
+    if (assembly && model.production) $('detail-content').innerHTML += productionDownloads(model);
   } else if (state.mode === 'assemblies') {
     $('detail-content').innerHTML = `${model.researchDoc ? `<p class="model-scope">实物案例研究复原 · 轴位、暂拟尺寸及隐藏榫卯待核实。<a class="inline-link" href="${esc(model.researchDoc)}" target="_blank" rel="noopener">尺寸依据与核实清单</a></p>` : ""}<div class="bom-summary"><span>${model.bom.length} 种源件</span><span>${model.instances.length} 个实例</span><span>${model.inventoryMatched ? '清单数量已核对' : model.physicalUnit === 'mm' ? '建模清单 · 历史件数待核' : '点击名称可定位'}</span></div>${model.layers.map((name, layer) => {
       return `<p class="bom-group">${esc(name)}</p>${model.instances.filter(instance => instance.layer === layer).map(instance => `<div class="bom-row ${state.instance === instance.id ? 'selected' : ''}"><label><input type="checkbox" data-visible="${esc(instance.id)}" aria-label="显示${esc(instance.name)}" ${!viewer || viewer.isVisible(instance.id) ? 'checked' : ''}></label><button data-instance="${esc(instance.id)}">${esc(instance.name)}</button><small>${esc(instance.part)}</small></div>`).join('')}`;
@@ -49,6 +54,21 @@ function renderDetailContent() {
   }
 }
 
+function productionDownloads(model) {
+  const p=model.production;
+  return `<h3>生产试样 · 按装配实例下载</h3><p class="parameter-note">${esc(p.warning)}</p><div class="download-list"><a class="download-link" href="${esc(p.downloads.bundle)}" download><span>参数化 FreeCAD 生产包</span><span>含默认0与0.20mm文件及研究依赖</span></a>${p.profiles.map(v=>`<a class="download-link" href="${esc(v.downloads.stlBundle)}" download><span>${esc(v.name)} · 逐件STL</span><span>总间隙 ${number(v.gapMm)}mm / 缩尺倍数 ${number(v.scaleFactor)}</span></a><a class="download-link" href="${esc(v.downloads.step)}" download><span>${esc(v.name)} · STEP</span><span>毫米</span></a>`).join('')}</div>`;
+}
+function renderProduction(model) {
+  const cal=`<h3>阶梯配合试样</h3><p>直槽、交叉口、矩形栓盲孔、斜面支承，各0/0.1/0.2/0.3mm，共${catalog.printing.calibrationCount}对。</p><p><a class="inline-link" href="${esc(catalog.printing.calibrationBundle)}" download>下载试样 FreeCAD / STL 完整包</a></p><p><a class="inline-link" href="${esc(catalog.printing.notes)}" target="_blank" rel="noopener">参数定义、命名配置及使用方法</a></p>`;
+  if (!model.production) {
+    const uses=model.productionUses || [];
+    $('detail-content').innerHTML=`<h3>按装配实例生成生产件</h3><p>此处单件是数字研究源件。生产补偿依赖具体接口，不能把未加工模板统一缩小后使用。</p>${uses.length ? `<p>此构件用于${uses.length}个实例，可到对应装配的“打印生产”查看与下载：</p><ul>${uses.map(u=>`<li><a class="inline-link" href="#/assemblies/${esc(u.assembly)}">${esc(u.assembly)} / ${esc(u.instance)}</a></li>`).join('')}</ul>` : '<p class="model-scope">尚无已登记的装配配合上下文，保留原版，不自动添加间隙。</p>'}${cal}`;
+    return;
+  }
+  const p=model.production; const active=p.profiles.find(v=>v.id===state.productionProfile);
+  $('detail-content').innerHTML=`<h3>参数化打印配合</h3><p class="model-scope">当前显示：${active ? `${esc(active.name)} · 总间隙 ${number(active.gapMm)} mm` : '数字研究版 · 无生产补偿'}</p><p>${esc(p.definition)}示例：10mm榫头配10mm卯口，设置0.2mm时，双侧各收0.1mm，啮合处榫宽为9.8mm。</p><div class="production-actions"><button data-print-variant="research" aria-pressed="${!active}">预览数字原版</button>${p.profiles.map(v=>`<button data-print-variant="${esc(v.id)}" aria-pressed="${active?.id===v.id}">预览 ${number(v.gapMm)}mm 试样${v.id==='gap020' ? '' : ' / '+esc(v.id)}</button>`).join('')}</div><table class="param-table"><tbody><tr><th>补偿侧面区域</th><td>${p.summary.supported_planar_transverse_wall || 0}</td></tr><tr><th>承压/斜承面保护</th><td>${p.summary.protected_bearing_or_inclined_seat || 0}</td></tr><tr><th>局部补偿待专项处理</th><td>${p.summary.pending_native_boolean_limit || 0}</td></tr><tr><th>止挡/待人工确认</th><td>${p.summary.protected_axial_stop_or_unclassified || 0}</td></tr>${p.profiles.map(v=>`<tr><th>${esc(v.name)}插入路径待核</th><td>${v.pendingPairPaths===null ? '未执行该配置的路径检查' : v.pendingPairPaths+' 对'}</td></tr>`).join('')}</tbody></table><p class="parameter-note">在FreeCAD的PrintProfile修改FitClearanceMm；默认0，0.20mm文件仅为试样配置。修改后必须重导出。未指定工艺的最小壁厚阈值，未做全局收缩或象脚补偿。盲孔余量仅在明确登记的接口使用；现有装配没有登记盲孔，PIN试样另有演示。相交配合区有局部边缘让位，默认切口足迹每端扩大总间隙的一半，以避免非流形细边。</p><p>${esc(p.warning)}</p><p><a class="inline-link" href="${esc(p.downloads.interfaces)}" target="_blank" rel="noopener">接口、插入方向及保护记录</a> · <a class="inline-link" href="${esc(p.downloads.report)}" target="_blank" rel="noopener">数字检查与薄壁候选</a></p>${productionDownloads(model)}${cal}`;
+}
+
 function selectInstance(id) {
   const instance = item()?.instances?.find(instance => instance.id === id);
   if (!instance) return;
@@ -56,13 +76,13 @@ function selectInstance(id) {
   viewer?.setVisible(id, true);
   viewer?.select(id);
   $('selected-instance').hidden = false;
-  $('selected-instance').innerHTML = `<span>${esc(instance.name)} · ${esc(instance.part)}</span><button data-open-part="${esc(instance.part)}">查看构件</button>`;
+  $('selected-instance').innerHTML = `<span>${state.productionProfile ? '生产实例关联源模板：' : ''}${esc(instance.name)} · ${esc(instance.part)}</span><button data-open-part="${esc(instance.part)}">查看构件</button>`;
   if (state.tab === 'primary') renderDetailContent();
 }
 
 async function renderSelection() {
   const current = ++revision;
-  const model = item();
+  const model = viewItem();
   if (!model) return;
   $('inspector').scrollTop = 0;
   $('detail-content').scrollTop = 0;
@@ -73,7 +93,7 @@ async function renderSelection() {
   $('toggle-preview').textContent = '查看三视图';
   $('preview-image').src = model.preview;
   $('preview-image').alt = `${model.name}的等轴图与三视图`;
-  $('viewer-label').textContent = '3D 模型';
+  $('viewer-label').textContent = state.productionProfile ? '生产试样 · 配合补偿' : '数字研究版 · 无生产补偿';
   $('viewer-notice').hidden = true;
   $('detail-code').textContent = `${model.id} / v${model.version}`;
   $('detail-name').textContent = model.name;
@@ -132,7 +152,7 @@ async function route() {
   const id = models.find(model => model.id === targetId)?.id || defaultId;
   const changed = state.selected !== id || previous !== state.mode;
   state.selected = id;
-  if (changed) state.tab = 'primary';
+  if (changed) { state.tab = 'primary'; state.productionProfile = null; }
   $('search-row').hidden = state.mode === 'assemblies';
   $('categories').hidden = state.mode === 'assemblies';
   $('tradition-row').hidden = state.mode === 'assemblies';
@@ -148,7 +168,7 @@ document.addEventListener('click', event => {
   if (button.dataset.model) {
     location.hash = `/${state.mode}/${button.dataset.model}`;
     if (matchMedia('(max-width:850px)').matches) $('inspector').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
-  } else if (button.dataset.kind) { state.kind = button.dataset.kind; renderCards(); }
+  } else if (button.dataset.printVariant) { state.productionProfile = button.dataset.printVariant === 'research' ? null : button.dataset.printVariant; renderSelection().catch(error => { console.error(error); toast('生产试样载入失败'); }); } else if (button.dataset.kind) { state.kind = button.dataset.kind; renderCards(); }
   else if (button.hasAttribute('data-clear')) { state.kind = state.asset = state.tradition = 'all'; state.query = ''; $('search').value = ''; $('asset-filter').value = 'all'; $('tradition-filter').value = 'all'; renderCards(); }
   else if (button.dataset.tab) { state.tab = button.dataset.tab; renderDetailContent(); $('detail-tabs').querySelector('[aria-selected=true]').focus({ preventScroll: true }); }
   else if (button.dataset.view) {

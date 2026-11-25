@@ -28,3 +28,9 @@ main{max-width:1536px;margin:auto;padding:0 36px}.page-intro{display:flex;align-
 .assembly-grid .card-copy { padding:16px; }
 .assembly-grid .card-name { font-size:1.2rem; }
 @media(max-width:540px) { .assembly-grid { grid-template-columns:1fr; } }
+
+.production-actions { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0; }
+.production-actions button { border:1px solid var(--border, #d9dfd4); border-radius:6px; background:#f3f6ef; color:inherit; padding:9px 12px; font:inherit; cursor:pointer; }
+.production-actions button[aria-pressed="true"] { background:#dfe9d7; border-color:#718b5a; }
+.detail-tabs button { white-space:nowrap; }
+@media(max-width:540px) { .detail-tabs { gap:16px; } }

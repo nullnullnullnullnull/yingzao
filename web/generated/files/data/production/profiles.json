@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "definition": "FitClearanceMm is total clearance across opposing fit walls in FINAL output millimetres. A single wall gets the full clearance.",
+  "profiles": [
+    {
+      "id": "zero",
+      "name": "零间隙校验",
+      "FitClearanceMm": 0,
+      "BlindDepthAllowanceMm": 0,
+      "OutputScaleFactor": 1,
+      "calibrated": false
+    },
+    {
+      "id": "gap020",
+      "name": "总间隙0.20mm试样配置",
+      "FitClearanceMm": 0.2,
+      "BlindDepthAllowanceMm": 0,
+      "OutputScaleFactor": 1,
+      "calibrated": false
+    }
+  ],
+  "validated_gap_values_mm": [
+    0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "technology": "unspecified; no printer or material calibration assumed"
+}

@@ -1,0 +1,140 @@
+{
+  "assembly": "ASM-002",
+  "cases": [
+    {
+      "FitClearanceMm": 0,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": true,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.0,
+      "additional_relief_regions": [],
+      "instance_count": 5
+    },
+    {
+      "FitClearanceMm": 0.1,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.04999999999999716,
+      "additional_relief_regions": [],
+      "instance_count": 5
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.09999999999999432,
+      "additional_relief_regions": [],
+      "instance_count": 5
+    },
+    {
+      "FitClearanceMm": 0.3,
+      "OutputScaleFactor": 1,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.1499999999999968,
+      "additional_relief_regions": [],
+      "instance_count": 5
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 0.5,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.09999999999999787,
+      "additional_relief_regions": [],
+      "instance_count": 5
+    },
+    {
+      "FitClearanceMm": 0.2,
+      "OutputScaleFactor": 2,
+      "all_single_closed_manifold": true,
+      "subset_of_nominal": true,
+      "zero_geometry_restored": false,
+      "bearing_elevations_preserved": true,
+      "minimum_measured_wall_clearance_mm": 0.09999999999999432,
+      "additional_relief_regions": [],
+      "instance_count": 5
+    }
+  ],
+  "positive_volume_interferences": [],
+  "all_instance_stls_manifold": true,
+  "step_solids": 5,
+  "step_volume_matches": true,
+  "explosion_preserves_compensation": true,
+  "pairwise_insertion_checks": [
+    {
+      "male": "Shoe",
+      "female": "LowerDou",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "UpperAng",
+      "female": "LowerDou",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "CrossGong",
+      "female": "UpperDou",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    }
+  ],
+  "pending_pair_paths": 0,
+  "parallel_planar_material_span_mm": {
+    "LowerDou": 6.0,
+    "Shoe": 20.0,
+    "UpperAng": 20.0,
+    "UpperDou": 6.0,
+    "CrossGong": 1.9999999999999982
+  },
+  "wall_assessment": "Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.",
+  "original_files_unchanged": 646,
+  "source_files": {
+    "assemblies/ASM-002/ASM-002.FCStd": "88347ded06d123a94916a4ed21a5a498ef3af0e1b828a36506d0266243c5f9c7",
+    "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
+    "models/ACC-004/ACC-004.FCStd": "e74c083dabb558db989fac855becd2ae4f455666781b77680916a14dcf31c8f6",
+    "models/ANG-003/ANG-003.FCStd": "d4170c11e4f0646f2f3a08b6bf491619fbe29ec8a93fc30fc8593d3664410588",
+    "models/DOU-002/DOU-002.FCStd": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
+    "models/GONG-004/GONG-004.FCStd": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31"
+  },
+  "native_production_file": true,
+  "printed": false,
+  "calibrated": false,
+  "default_saved_gap_mm": 0,
+  "exported_trial_gap_mm": 0.2
+}

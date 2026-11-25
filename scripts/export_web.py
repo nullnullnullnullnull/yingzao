@@ -203,7 +203,9 @@ def main():
     copy_asset(ROOT/"reports/complex-templates-validation.json")
     copy_asset(ROOT/"reports/historic-templates-validation.json")
     scans=[{'name':path.stem,'url':copy_asset(path)} for path in sorted((ROOT/'references/scan-pages').glob('*.png'))]
-    dump(DEST/'catalog.json',{'schemaVersion':1,'parts':parts,'assemblies':assemblies,'docs':docs,'sources':sources,'scans':scans,'geometrySource':'FreeCAD '+'.'.join(App.Version()[:3])})
+    from export_printing import export_printing
+    printing=export_printing(assemblies,parts)
+    dump(DEST/'catalog.json',{'printing':printing,'schemaVersion':1,'parts':parts,'assemblies':assemblies,'docs':docs,'sources':sources,'scans':scans,'geometrySource':'FreeCAD '+'.'.join(App.Version()[:3])})
     for name in list(App.listDocuments()):App.closeDocument(name)
     print(f'Exported {len(parts)} parts, {len(assemblies)} assemblies, {sum(len(a["instances"]) for a in assemblies)} instances.')
 

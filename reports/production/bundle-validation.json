@@ -1,0 +1,20 @@
+{
+  "production_bundles": [
+    "web/generated/files/ASM-001-production-FreeCAD.zip",
+    "web/generated/files/ASM-002-production-FreeCAD.zip",
+    "web/generated/files/ASM-003-production-FreeCAD.zip",
+    "web/generated/files/ASM-004-production-FreeCAD.zip",
+    "web/generated/files/ASM-005-production-FreeCAD.zip",
+    "web/generated/files/ASM-006-production-FreeCAD.zip",
+    "web/generated/files/ASM-007-production-FreeCAD.zip",
+    "web/generated/files/ASM-008-production-FreeCAD.zip",
+    "web/generated/files/ASM-009-production-FreeCAD.zip"
+  ],
+  "default_and_gap020_reopened": true,
+  "custom_trial015_reopened": true,
+  "all_dependencies_within_extracted_package": true,
+  "calibration_bundle_native_files": 16,
+  "original_files_unchanged": 646,
+  "printed": false,
+  "calibrated": false
+}

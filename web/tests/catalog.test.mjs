@@ -149,3 +149,42 @@ test('four historic cases keep millimetres, explicit gaps and unverified invento
     await access(resolve(root,a.researchDoc));
   }
 });
+
+test('production profiles are separate CAD exports with complete assets and explicit limits', async () => {
+  assert.equal(catalog.parts.length,95);
+  assert.equal(catalog.assemblies.length,9);
+  assert.equal(catalog.printing.researchFilesUnchanged,646);
+  assert.equal(catalog.printing.calibrationCount,16);
+  assert.equal(catalog.printing.calibrated,false);
+  let walls=0, pending=0;
+  const paths=[catalog.printing.calibrationBundle,catalog.printing.calibrationReport,catalog.printing.notes,catalog.printing.coverage,catalog.printing.profiles];
+  for (const a of catalog.assemblies) {
+    const p=a.production;
+    assert.equal(p.defaultZero,true);
+    walls+=p.summary.supported_planar_transverse_wall||0;
+    pending+=p.summary.pending_native_boolean_limit||0;
+    paths.push(...Object.values(p.downloads));
+    assert.ok(p.profiles.some(p=>p.id==='gap020' && p.gapMm===.2));
+    for (const profile of p.profiles) {
+      assert.equal(profile.calibrated,false);
+      assert.equal(profile.printed,false);
+      assert.deepEqual(profile.instances.map(i=>i.id),a.instances.map(i=>i.id));
+      assert.ok(profile.bounds.every(n=>Number.isFinite(n)&&n>0));
+      paths.push(profile.preview,...Object.values(profile.downloads));
+      for (const i of profile.instances) {
+        assert.ok(i.mesh.includes('/production/'));
+        assert.equal(i.explodeOffset.length,3);
+        assert.ok(i.explodeOffset.every(Number.isFinite));
+        const mesh=JSON.parse(await readFile(resolve(root,i.mesh),'utf8'));
+        assert.ok(mesh.positions.length>0 && mesh.positions.every(Number.isFinite));
+        assert.ok(mesh.indices.length>0 && mesh.indices.length%3===0);
+        assert.ok(mesh.indices.every(v=>Number.isInteger(v)&&v>=0&&v<mesh.positions.length/3));
+      }
+    }
+  }
+  assert.equal(walls,882);assert.equal(pending,34);
+  const custom=catalog.assemblies.find(a=>a.id==='ASM-001').production.profiles.find(p=>p.id==='trial015');
+  assert.equal(custom.gapMm,.15);
+  for (const path of paths) { const target=resolve(root,path);assert.ok(target.startsWith(root+sep));await access(target); }
+  for (const part of catalog.parts) assert.ok(Array.isArray(part.productionUses));
+});

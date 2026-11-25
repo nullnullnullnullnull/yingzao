@@ -1,0 +1,21 @@
+{
+  "browser": "in-app browser",
+  "research_and_gap020_switch": true,
+  "custom_trial015_switch": true,
+  "native_production_canvas": true,
+  "production_hide_and_explode_100": true,
+  "production_instance_links_to_research_template": true,
+  "advanced_ASM005_90_instance_preview": true,
+  "historic_ASM008_pending_regions_shown": 10,
+  "final_ASM009_production_preview": true,
+  "mobile_viewport": [
+    390,
+    844
+  ],
+  "mobile_document_width": 375,
+  "mobile_four_tabs_single_line": true,
+  "temporary_viewport_reset": true,
+  "console_errors": [],
+  "printed": false,
+  "calibrated": false
+}
