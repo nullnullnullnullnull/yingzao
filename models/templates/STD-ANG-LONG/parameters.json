@@ -1,0 +1,46 @@
+{
+  "fields": {
+    "RearMm": {
+      "default": 1605.0,
+      "unit": "mm"
+    },
+    "FrontMm": {
+      "default": 1211.775,
+      "unit": "mm"
+    },
+    "SeatMm": {
+      "default": 722.25,
+      "unit": "mm"
+    },
+    "ThicknessMm": {
+      "default": 153.0,
+      "unit": "mm"
+    },
+    "HeightMm": {
+      "default": 214.0,
+      "unit": "mm"
+    },
+    "TipMm": {
+      "default": 38.519999999999996,
+      "unit": "mm"
+    },
+    "SlopeRatio": {
+      "default": 0.4,
+      "unit": "ratio"
+    }
+  },
+  "output_scale": {
+    "default": 1,
+    "unit": "ratio"
+  },
+  "supported_specs": [
+    "ZG-ANG1",
+    "ZG-ANG2",
+    "BG-ANG1",
+    "BG-ANG2",
+    "FG-ANG1",
+    "FG-ANG2"
+  ],
+  "validated_scale_cases": "historic .05/.1; DOU-004 1/2mm per fen",
+  "arbitrary_combinations_verified": false
+}

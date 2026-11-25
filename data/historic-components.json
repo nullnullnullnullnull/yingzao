@@ -878,7 +878,7 @@
     "name": "镇国寺万佛殿·第1下昂完整研究身",
     "kind": "ang",
     "geometry": "ang",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "镇国寺万佛殿 / 实物研究",
     "parameters": {
@@ -939,7 +939,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -947,14 +947,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd",
+      "default_spec": "ZG-ANG1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "ZG-ANG2",
     "name": "镇国寺万佛殿·第2下昂完整研究身",
     "kind": "ang",
     "geometry": "ang",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "镇国寺万佛殿 / 实物研究",
     "parameters": {
@@ -1015,7 +1022,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1023,7 +1030,14 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd",
+      "default_spec": "ZG-ANG1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "DL-ROOT",
@@ -2738,7 +2752,7 @@
     "name": "保国寺大殿·第1下昂完整研究身",
     "kind": "ang",
     "geometry": "ang",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "保国寺大殿 / 实物研究",
     "parameters": {
@@ -2803,7 +2817,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -2811,14 +2825,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd",
+      "default_spec": "ZG-ANG1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "BG-ANG2",
     "name": "保国寺大殿·第2下昂完整研究身",
     "kind": "ang",
     "geometry": "ang",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "保国寺大殿 / 实物研究",
     "parameters": {
@@ -2883,7 +2904,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -2891,7 +2912,14 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd",
+      "default_spec": "ZG-ANG1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "FG-ROOT",
@@ -3820,7 +3848,7 @@
     "name": "佛光寺东大殿·第1下昂完整研究身",
     "kind": "ang",
     "geometry": "ang",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "佛光寺东大殿 / 实物研究",
     "parameters": {
@@ -3885,7 +3913,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -3893,14 +3921,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd",
+      "default_spec": "ZG-ANG1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "FG-ANG2",
     "name": "佛光寺东大殿·第2下昂完整研究身",
     "kind": "ang",
     "geometry": "ang",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "佛光寺东大殿 / 实物研究",
     "parameters": {
@@ -3965,7 +4000,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -3973,6 +4008,13 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd",
+      "default_spec": "ZG-ANG1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   }
 ]

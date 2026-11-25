@@ -128,23 +128,25 @@
     "part": "ZG-ANG1",
     "quantity": 1,
     "source": "models/ZG-ANG1/ZG-ANG1.FCStd",
-    "sha256": "f5c8e20669e0367f989499d24ea03786c7ad0b5cef080b9eae25a8fefb90a78b",
+    "sha256": "4323cedb19fafe19a0b88aa7265612a5e69674c6095125446ddb00e11ba92b63",
     "instances": [
       "Ang1"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-ANG-LONG"
   },
   {
     "part": "ZG-ANG2",
     "quantity": 1,
     "source": "models/ZG-ANG2/ZG-ANG2.FCStd",
-    "sha256": "9c7bb65e2a55f0c08f0f5e60aff49c249eb7d970330800ea6018f4210ad7387f",
+    "sha256": "0d185240b6e9ef8a098c6190f1d6b1e230057767bab5979f1f47fe44b306b61c",
     "instances": [
       "Ang2"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-ANG-LONG"
   },
   {
     "part": "ZG-SUPPORT",

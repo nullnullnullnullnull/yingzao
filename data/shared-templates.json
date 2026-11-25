@@ -11,6 +11,8 @@
     "ZG-HUAHEAD",
     "ZG-FANG",
     "ZG-TI",
+    "ZG-ANG1",
+    "ZG-ANG2",
     "DL-ROOT",
     "DL-SMALL",
     "DL-HUA1",
@@ -30,6 +32,8 @@
     "BG-HUAHEAD",
     "BG-FANG",
     "BG-TI",
+    "BG-ANG1",
+    "BG-ANG2",
     "FG-ROOT",
     "FG-SMALL",
     "FG-HUA1",
@@ -39,7 +43,9 @@
     "FG-LING",
     "FG-HUAHEAD",
     "FG-FANG",
-    "FG-TI"
+    "FG-TI",
+    "FG-ANG1",
+    "FG-ANG2"
   ],
   "variants": {
     "ZG-ROOT": {
@@ -81,6 +87,14 @@
     "ZG-TI": {
       "family": "STD-TIMBER",
       "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "ZG-ANG1": {
+      "family": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd"
+    },
+    "ZG-ANG2": {
+      "family": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd"
     },
     "DL-ROOT": {
       "family": "STD-DOU-CROSS",
@@ -158,6 +172,14 @@
       "family": "STD-TIMBER",
       "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
     },
+    "BG-ANG1": {
+      "family": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd"
+    },
+    "BG-ANG2": {
+      "family": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd"
+    },
     "FG-ROOT": {
       "family": "STD-DOU-CROSS",
       "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
@@ -197,6 +219,14 @@
     "FG-TI": {
       "family": "STD-TIMBER",
       "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "FG-ANG1": {
+      "family": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd"
+    },
+    "FG-ANG2": {
+      "family": "STD-ANG-LONG",
+      "source": "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd"
     },
     "DOU-004": {
       "family": "STD-DOU-CROSS",

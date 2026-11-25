@@ -128,23 +128,25 @@
     "part": "FG-ANG1",
     "quantity": 1,
     "source": "models/FG-ANG1/FG-ANG1.FCStd",
-    "sha256": "41cc7760a565e7ffaa092856d0caa0935d070acddf0423d1c4a6e080e8263ce6",
+    "sha256": "c90aa3969f456c1b0b99c3d841b42ab97711ec2a395cfb2bebe4d5af0b5f2956",
     "instances": [
       "Ang1"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-ANG-LONG"
   },
   {
     "part": "FG-ANG2",
     "quantity": 1,
     "source": "models/FG-ANG2/FG-ANG2.FCStd",
-    "sha256": "667b10f02d8d838db623142dc3f5c8ab3dcaa80e428448855a36ec57ee12c129",
+    "sha256": "6788767da217eb7e7a78e9312dd86869fc7b6cff8a8fae4b98c20d1f67c8c053",
     "instances": [
       "Ang2"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-ANG-LONG"
   },
   {
     "part": "FG-SUPPORT",
