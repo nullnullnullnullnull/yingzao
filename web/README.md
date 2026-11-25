@@ -72,7 +72,7 @@ npm --prefix web run check
 
 ASM-006镇国寺33实例、ASM-007独乐寺山门23实例、ASM-008保国寺33实例、ASM-009佛光寺33实例，共122实例。新增53个专用模板，均为实物毫米参数和独立缩尺。网页在主面板提示轴位及隐藏榫卯待核，在“依据”展示A/B/C/D逐项尺寸表，明确建模BOM不是已核历史清单。
 
-所有案例支持分层、隐藏、高亮、关联、源件与加工后STL下载。FreeCAD包附逐案参数、资料出处及边界说明，需保留目录结构。再生顺序：prepare_historic.py → build_historic.py --parts → build_historic.py → validate_historic.py → export_web.py；以上脚本位于scripts目录，建模与验证使用FreeCAD内置Python。
+所有案例支持分层、隐藏、高亮、关联、源件与加工后STL下载。FreeCAD包附逐案参数、资料出处及边界说明，需保留目录结构。日常重建读取当前data登记：先完成元数据检查，按已确认修改选择性运行build_historic.py --parts与装配检查，再更新受影响生产接口并同步网页。prepare_historic.py只用于全新隔离目录的历史草案重现，不能作为日常再生第一步。卡片可独立运行component_cards.py同步；完整入口及写入边界见[重建流程](../docs/rebuild-workflow.md)。
 
 ## 打印生产版本
 

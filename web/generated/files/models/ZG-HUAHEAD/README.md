@@ -1,10 +1,27 @@
+<!-- BEGIN GENERATED COMPONENT CARD -->
 # ZG-HUAHEAD 镇国寺万佛殿·承昂华头子前段研究件
 
-共享研究形制的建筑尺寸规格，未加工、未实物验证。历史尺寸毫米，默认输出1:20。
+资产类别：标准构件；对象角色：component_research；版本：0.3.0。
 
-证据：SRC-012；PDF7–9 / 59–61页，表2–4及表达式4。
+状态：实物案例研究件 / 待核实。所有几何及装配来自FreeCAD，未实物打印验证。
 
-| 参数 | 值 | 单位 | 依据 |
+几何范围：共享研究形制的建筑尺寸规格；原证据等级保留，未加工。
+证据范围：证据及假设独立保留；共享几何不构成历史形制定稿。
+默认生产资格：component_trial；生产补偿按装配实例，不在原参数中添加。
+
+## 共享形制与独立规格
+
+形制：STD-HUAHEAD-FRONT；规格身份：建筑尺寸规格；参考规格：ZG-HUAHEAD。
+[共享源](../../models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd)。使用FreeCAD原生Tracking链接，Params保留独立规格；交付须包含共享源依赖。
+几何族、建筑尺寸与输出缩尺分别管理。修改共享源后重建规格、复检受影响装配和生产接口，禁止沿用旧面编号。
+
+平顶TipHeight随Height；非对称前段Length由Rear+Front驱动，Rear保留有符号坐标含义。
+
+## 参数、依据与适用范围
+
+历史尺寸单位毫米；默认1:20，另验1:10。
+
+| 参数 | 默认值 | 单位 | 含义 / 依据 |
 | --- | --- | --- | --- |
 | Length | 577.8000000000001 | mm | D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。 |
 | Thickness | 153 | mm | B · SRC-012 §2.1 · 研究推定材厚；测量汇总另有155.7mm，不混为同一数值 |
@@ -16,9 +33,13 @@
 | Front | 1211.775 | mm | D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。 |
 | OutputScale | 0.05 | 倍 | 独立输出缩尺1:20；另验证1:10，不改变历史尺寸 |
 
-所有尺寸在Params修改，使用原生草图/拉伸/放样/布尔树。OutputScale独立控制缩尺；隐藏的MmPerFen仅为旧脚本兼容别名，等于OutputScale，不表示材分。
+在FreeCAD Params修改并重计算；仅承诺已记录规格与检查点，不认证任意参数组合。几何调整需重新导出并核对装配。
 
-[案例与集中核实项](../../docs/cases/ZG.md)
+依据：SRC-012；定位：PDF7–9 / 59–61页，表2–4及表达式4。
+
+- [肖旻《镇国寺大殿尺度规律研究》](https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf)
+
+## 假设与待核项
 
 - 依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。
 - 尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。
@@ -26,8 +47,26 @@
 - 未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。
 - 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。
 
+## 源件与研究输出
+
+[FreeCAD](ZG-HUAHEAD.FCStd) · [STEP](../../exports/ZG-HUAHEAD/ZG-HUAHEAD.step) · [STL](../../exports/ZG-HUAHEAD/ZG-HUAHEAD.stl) · [预览](../../previews/ZG-HUAHEAD/views.png)
+源件为研究模板；实际交口与逐件生产输出属于相应装配，不以模板STL代替加工件。
+分类以当前data登记为准；保留的旧CAD元数据为历史快照，重新建模时写入当前分类。
+
+[案例证据](../../docs/cases/ZG.md) · [角色与候选边界](../../docs/envelopes-and-proxies.md)
+<!-- END GENERATED COMPONENT CARD -->
+
+## 项目补记（手工维护）
+
+此区在日常生成时保留；请在生成标记以外添加说明。
+
+<details>
+<summary>历史迁移补记（保留原文，当前分类及形制以上方登记为准）</summary>
+
 ## 第二轮共享参数形制
 
 版本0.3.0，标准构件的独立建筑规格（DOU-004为通用默认规格）。共享源：STD-HUAHEAD-FRONT。使用FreeCAD原生Tracking链接；Params编辑尺寸，OutputScale独立控制输出。原参数值、来源和研究假设不变；此分类不代表历史形制已核验。源件必须连同models/templates依赖交付。
 
 中央加高、平顶、非对称前段是独立形制。平顶的TipHeight随Height，非对称前段Length由Rear+Front驱动；Rear保留原有有符号坐标含义。
+
+</details>

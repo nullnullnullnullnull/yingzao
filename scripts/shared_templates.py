@@ -59,6 +59,7 @@ def configure_family(doc,family,shape=None):
 
 def make_link(doc,ident,original_params,final_name):
  family=VARIANTS[ident];path=template_path(family);source=next((d for d in App.listDocuments().values() if d.FileName==str(path)),None) or App.openDocument(str(path))
+ source.recompute();original_params.Document.recompute()
  target=next(o for o in source.Objects if 'FamilyID' in o.PropertiesList and o.FamilyID==family)
  p=doc.copyObject(original_params,False);assert p.Name=='Params'
  p.addProperty('App::PropertyString','SharedTemplate','Reuse');p.SharedTemplate=family
@@ -79,12 +80,17 @@ def make_link(doc,ident,original_params,final_name):
   expressions={'LengthMm':'Params.LengthFen*2','WidthMm':'Params.WidthFen*2','BottomLengthMm':'(Params.LengthFen-2*Params.InsetFen)*2','BottomWidthMm':'(Params.WidthFen-2*Params.InsetFen)*2','HeightMm':'Params.HeightFen*2','ShoulderHeightMm':'Params.SlopeHeightFen*2','SlotWidthXMm':'Params.SlotWidthFen*2','SlotWidthYMm':'Params.SlotWidthFen*2','SlotDepthMm':'Params.SlotDepthFen*2','OutputScale':'Params.MmPerFen/2'}
  elif ident not in CASE_IDS:
   expressions={name:f'Params.{key}*2' for name,key in FAMILIES[family]['fields'].items()};expressions['OutputScale']='Params.MmPerFen/2'
+ elif family=='STD-TIMBER':
+  # Historic timber uses physical-mm Params; the public prototype uses fen.
+  expressions={name:'Params.'+key.removesuffix('Fen') for name,key in FAMILIES[family]['fields'].items()};expressions['OutputScale']='Params.OutputScale'
  elif family in ['STD-DOU-CROSS','STD-DOU-LOBED']:
   expressions={name:'Params.'+('Slot' if key in ['SlotX','SlotY'] else key) for name,key in FAMILIES[family]['fields'].items()};expressions['OutputScale']='Params.OutputScale'
  else:expressions={name:'Params.'+key for name,key in FAMILIES[family]['fields'].items()};expressions['OutputScale']='Params.OutputScale'
  for key,expression in expressions.items():link.setExpression(key,expression)
  doc.recompute();doc.recompute();doc.recompute();link.Label=ident+' · '+family+' 参数规格';p.Visibility=False;link.Visibility=True
  assert link.Shape.isValid() and len(link.Shape.Solids)==1,(ident,'invalid shared variant')
+ actual=dict(link.ExpressionEngine)
+ for key,expression in expressions.items():assert actual.get(key,'').replace(' ','')==expression.replace(' ',''),(ident,key,'configuration binding overwritten')
  return link
 
 def build_families(only=None):
@@ -145,15 +151,19 @@ def rebuild_variant(ident):
  from validate_complex import close_all
  import MeshPart
  family=VARIANTS[ident]
- if not template_path(family).exists():build_families()
  sources=[]
  for file in ['components.json','complex-components.json','historic-components.json']:sources+=json.loads((ROOT/'data'/file).read_text())
  spec=next(s for s in sources if s['id']==ident)
+ from workflow_metadata import validate_spec
+ from component_cards import plan_card
+ validate_spec(spec,ROOT);card_text=plan_card(spec,ROOT)
+ if spec['shared_template']['id']!=family:raise ValueError('Registry and native factory family disagree: '+ident)
+ if not template_path(family).exists():raise FileNotFoundError('Missing canonical family; restore/version it explicitly before rebuilding specifications: '+family)
  # A metadata-only temporary document provides the same Params schema as legacy sources.
  meta=App.newDocument('Specification_'+ident.replace('-','_'));p=meta.addObject('App::FeaturePython','Params')
  for key,entry in spec['parameters'].items():p.addProperty('App::PropertyFloat',key,'Dimensions',entry['description']);setattr(p,key,entry['value'])
  for key,entry in spec.get('shape_controls',{}).items():p.addProperty('App::PropertyFloat',key,'ShapeAssumptions',entry['description']);setattr(p,key,entry['value'])
- for key,value in [('ModelVersion',FAMILIES[family]['version']),('CoordinateUnit','mm' if ident in CASE_IDS else 'fen'),('ComponentID',ident),('Status',spec.get('status','研究草模')),('AssetClass',spec['asset_class']),('Evidence',spec.get('evidence','')),('Assumptions','\n'.join(spec['assumptions']))]:p.addProperty('App::PropertyString',key,'Evidence');setattr(p,key,value)
+ for key,value in [('ModelVersion',FAMILIES[family]['version']),('CoordinateUnit','mm' if ident in CASE_IDS else 'fen'),('ComponentID',ident),('Status',spec.get('status','研究草模')),('AssetClass',spec['asset_class']),('ObjectRole',spec.get('object_role','component_research')),('GeometryFamily',family),('EvidenceScope',spec.get('evidence_scope',spec.get('geometry_scope','共享研究规格'))),('ManufacturingRole',spec.get('manufacturing_role','component_trial')),('Evidence',spec.get('evidence','')),('Assumptions','\n'.join(spec['assumptions']))]:p.addProperty('App::PropertyString',key,'Evidence');setattr(p,key,value)
  if ident in CASE_IDS:
   for key,exp in [('MmPerFen','OutputScale'),('ThicknessFen','Thickness' if 'Thickness' in p.PropertiesList else 'Slot')]:p.addProperty('App::PropertyFloat',key,'Compatibility');p.setExpression(key,exp);p.setEditorMode(key,2)
  if family in ['STD-GONG-FLAT','STD-HUAHEAD-FRONT']:p.setExpression('TipHeight','Height');p.setEditorMode('TipHeight',1)
@@ -166,7 +176,10 @@ def rebuild_variant(ident):
   setattr(doc.Params,key,scale);doc.recompute();assert link.Shape.isValid() and len(link.Shape.Solids)==1
   assert all(o.FullyConstrained for o in doc.Objects if o.TypeId=='Sketcher::SketchObject')
   b=link.Shape.optimalBoundingBox(False);cases.append(dict(output_scale=scale,bbox_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=link.Shape.Volume))
+ for current,initial in zip(cases[1]['bbox_mm'],cases[0]['bbox_mm']):assert abs(current-2*initial)<1e-4,(ident,'output scale not driving geometry')
+ assert abs(cases[1]['volume_mm3']/cases[0]['volume_mm3']-8)<1e-5,(ident,'volume scale mismatch')
  setattr(doc.Params,key,original);doc.recompute();doc.saveAs(str(folder/(ident+'.FCStd')))
  out=ROOT/'exports'/ident;out.mkdir(parents=True,exist_ok=True);export_step(link.Shape,out/(ident+'.step'));mesh=MeshPart.meshFromShape(Shape=link.Shape,LinearDeflection=.06,AngularDeflection=.2,Relative=False);assert mesh.isSolid();mesh.write(str(out/(ident+'.stl')))
  preview=ROOT/'previews'/ident;preview.mkdir(parents=True,exist_ok=True);render(link.Shape,preview/'views.png',ident+' | SHARED PARAMETRIC VARIANT | '+FAMILIES[family]['version']);close_all();stage.unlink(missing_ok=True)
+ (folder/'README.md').write_text(card_text)
  return dict(id=ident,shared_template=family,cases=cases,fully_constrained=True,valid=True,printed=False)

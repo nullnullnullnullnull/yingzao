@@ -32,8 +32,8 @@ def main():
  import shared_templates as shared
  regenerated=[]
  with tempfile.TemporaryDirectory(prefix='yingzao-r2-regeneration-') as td:
-  base=Path(td);(base/'data').mkdir()
-  for file in ['historic-components.json','components.json','complex-components.json']:shutil.copyfile(ROOT/'data'/file,base/'data'/file)
+  base=Path(td).resolve();(base/'data').mkdir()
+  for file in ['historic-components.json','components.json','complex-components.json','shared-templates.json']:shutil.copyfile(ROOT/'data'/file,base/'data'/file)
   for source in (ROOT/'models/templates').glob('*/*.FCStd'):
    target=base/source.relative_to(ROOT);target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
   shared.ROOT=base

@@ -72,6 +72,8 @@ def verify_spec(ident):
  return dict(id=ident,cases=cases,independent_edit=True,targeted_checks=targeted,step_matches=True,stl_manifold=True,portable=True)
 
 def migrate(stage):
+ from workflow_metadata import reject_completed_migration
+ reject_completed_migration(ROOT,STAGES[stage],2)
  from shared_templates import CASE_IDS,FAMILIES,rebuild_variant,build_families,template_path
  ids=STAGES[stage]+(OLD_DOU if stage=='dou' else [])
  families=set(CASE_IDS.get(i,'STD-DOU-CROSS') for i in ids);build_families(families)

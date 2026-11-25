@@ -55,14 +55,18 @@ def geometry(doc,s):
  solid=doc.addObject('Part::Extrusion','Stock');solid.Base=side;solid.DirMode='Normal';solid.Solid=True;expr(solid,'LengthFwd','P.Thickness*P.OutputScale');doc.recompute();return solid
 
 def card(s):
- rows=[f"# {s['id']} {s['name']}",'','专用参数研究模板，未加工、未实物验证。历史尺寸毫米，默认输出1:20。','',f"证据：{s['evidence']}；{s['source_pages']}。",'','| 参数 | 值 | 单位 | 依据 |','| --- | --- | --- | --- |']
- for k,p in s['parameters'].items():rows.append(f"| {k} | {p['value']} | {p['unit']} | {p['description']} |")
- rows+=['','所有尺寸在Params修改，使用原生草图/拉伸/放样/布尔树。OutputScale独立控制缩尺；隐藏的MmPerFen仅为旧脚本兼容别名，等于OutputScale，不表示材分。', '',f"[案例与集中核实项](../../docs/cases/{s['id'].split('-')[0]}.md)",'']+['- '+a for a in s['assumptions']]
- return '\n'.join(rows)+'\n'
+ from component_cards import render_card
+ return render_card(s,ROOT)
 
 def templates(only=None):
+ from workflow_metadata import validate_historic
+ from component_cards import plan_card
+ specs=validate_historic(ROOT)
+ selected=[s for s in specs if not only or s['id'] in only]
+ if only and set(only)-{s['id'] for s in selected}:raise ValueError('Unknown historic IDs: '+', '.join(sorted(set(only)-{s['id'] for s in selected})))
+ cards={s['id']:plan_card(s,ROOT) for s in selected}
  results=[]
- for s in json.loads(REGISTRY.read_text()):
+ for s in selected:
   if only and s['id'] not in only:continue
   if s.get('shared_template'):
    from shared_templates import rebuild_variant
@@ -71,7 +75,7 @@ def templates(only=None):
   for k,v in s['parameters'].items():p.addProperty('App::PropertyFloat',k,'Dimensions',v['description']);setattr(p,k,v['value'])
   for k,e in [('MmPerFen','OutputScale'),('ThicknessFen','Thickness' if hasattr(p,'Thickness') else 'Slot')]:
    p.addProperty('App::PropertyFloat',k,'Compatibility');p.setExpression(k,'Params.'+e);p.setEditorMode(k,2)
-  for k,v in [('ModelVersion','0.1.0'),('AssetClass','专用模型'),('Evidence',s['evidence']),('CoordinateUnit','mm'),('Assumptions','\n'.join(s['assumptions']))]:p.addProperty('App::PropertyString',k,'Evidence');setattr(p,k,v)
+  for k,v in [('ModelVersion','0.1.0'),('AssetClass',s['asset_class']),('ObjectRole',s.get('object_role','component_research')),('GeometryFamily',s.get('geometry_family',s['geometry'])),('EvidenceScope',s.get('evidence_scope',s['geometry_scope'])),('ManufacturingRole',s.get('manufacturing_role','component_trial')),('Evidence',s['evidence']),('CoordinateUnit','mm'),('Assumptions','\n'.join(s['assumptions']))]:p.addProperty('App::PropertyString',k,'Evidence');setattr(p,k,v)
   if hasattr(p,'Length') and hasattr(p,'Rear') and hasattr(p,'Front'):
    p.setExpression('Length','Params.Rear+Params.Front');p.setEditorMode('Length',1)
   doc.recompute()
@@ -92,12 +96,14 @@ def templates(only=None):
   # Save source at the same scale as all default exports.
   doc.save();export_step(final.Shape,out/f'{i}.step');m=MeshPart.meshFromShape(Shape=final.Shape,LinearDeflection=.06,AngularDeflection=.2,Relative=False);assert m.isSolid();m.write(str(out/f'{i}.stl'))
   render(final.Shape,pre/'views.png',i+' | physical mm / scale 1:20 | RESEARCH')
-  (folder/'README.md').write_text(card(s));results.append(dict(id=i,cases=cases,perturbed_parameter=key,fully_constrained=True,valid=True,printed=False));App.closeDocument(doc.Name);print('TEMPLATE',i,flush=True)
+  (folder/'README.md').write_text(cards[i]);results.append(dict(id=i,cases=cases,perturbed_parameter=key,fully_constrained=True,valid=True,printed=False));App.closeDocument(doc.Name);print('TEMPLATE',i,flush=True)
  if only:
   previous=json.loads((ROOT/'reports/historic-templates-validation.json').read_text());results=[r for r in previous if r['id'] not in only]+results;results.sort(key=lambda r:r['id'])
  dump(ROOT/'reports/historic-templates-validation.json',results)
 
 def assembly(ident):
+ from workflow_metadata import validate_historic
+ validate_historic(ROOT)
  cfg=json.loads((ROOT/'data/assemblies'/f'{ident}.json').read_text());folder=ROOT/'assemblies'/ident;folder.mkdir(parents=True,exist_ok=True)
  sources={p:loaded(p) for p in sorted({i['part'] for i in cfg['instances']})};doc=App.newDocument(ident.replace('-','_'));doc.Label=cfg['name'];doc.saveAs(str(folder/f'{ident}.FCStd'))
  root=doc.addObject('Assembly::AssemblyObject','Assembly');root.Type='Assembly';root.Label=cfg['name']

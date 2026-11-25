@@ -27,6 +27,8 @@ def snapshot():
   close_all()
  print('SNAPSHOT COMPLETE',flush=True)
 def migrate():
+ from workflow_metadata import reject_completed_migration
+ reject_completed_migration(ROOT,VARIANTS,1)
  assert all((BASE/(i+'.FCStd')).exists() for i in VARIANTS)
  build_families()
  for ident,family in VARIANTS.items():

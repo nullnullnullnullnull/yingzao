@@ -3,11 +3,9 @@
 This is a reproducible research interpretation, not a measured-detail dataset.
 No geometric model is created here: all geometry is made by build_historic.py.
 """
-import json
+import argparse,json,shutil,tempfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-def write(path,obj):
- p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
 def ev(value,grade,source,note,unit='mm'):
  return dict(value=value,grade=grade,source=source,note=note,unit=unit)
 CASES=[
@@ -21,14 +19,33 @@ CASES=[
   evidence={'MaterialHeight':ev(315,'B','SRC-014 PDF27','讲稿15分×21；未冒充每件现状实测'), 'MaterialWidth':ev(210,'B','SRC-014 PDF26','手工样本统计后采用210；去特异均值210.3'), 'ModuleHeight':ev(441,'B','SRC-014 PDF27','讲稿采用21分；实测均值431.3等另列，不混用'), 'OuterReach':ev(1974,'B','SRC-014 PDF28、33','94分×21；实测一二跳992.4、三四跳980.4另存'), 'Jump1':ev(546,'B','SRC-014 PDF27','由25.9分测量近似为26分；不是原文明确厘定的单跳'), 'MudLength':ev(1302,'B','SRC-012 附表1；SRC-014 PDF27','取62×21；附表抽样1300、参考1290并存'), 'SlowLength':ev(2184,'B','SRC-012 附表1','取104×21；附表抽样2175、参考2190，非唯一设计结论'), 'AngSlope':ev(21/47,'B','SRC-014 PDF28','研究者采用的昂制斜率',unit='比'), 'AngTail':ev(2205,'D','本轮假设','105分展示尾段；未取得原件全长')}),
 ]
 COMMON=['依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。','尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。','卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。','未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。']
-PARTS=[]
-def main():
- global PARTS
- PARTS=[]
- for c in CASES:prepare(c)
- write('data/historic-components.json',PARTS)
- write('data/cases/index.json',[dict(id=c['id'],key=c['key'],building=c['building'],status='首轮研究复原 / 待集中核实',source=c['source'],evidence=c['evidence']) for c in CASES])
-def prepare(c):
+def generate():
+ registry=[];outputs={}
+ for c in CASES:prepare(c,registry,outputs)
+ outputs['data/historic-components.json']=registry
+ outputs['data/cases/index.json']=[dict(id=c['id'],key=c['key'],building=c['building'],status='首轮研究复原 / 待集中核实',source=c['source'],evidence=c['evidence']) for c in CASES]
+ return outputs
+
+def main(output_root=None):
+ if output_root is None:raise ValueError('Legacy initializer is not a daily rebuild command; specify --output-root NEW_DIRECTORY')
+ if Path(output_root).is_symlink():raise ValueError('Initialization destination must not be a symlink')
+ target=Path(output_root).resolve()
+ if target==ROOT or ROOT.is_relative_to(target) or (target.is_relative_to(ROOT) and not target.is_relative_to(ROOT/'tmp')):raise ValueError('Initialization may not target maintained project directories; use a new isolated directory')
+ if target.exists():raise ValueError('Initialization destination must not exist; existing data will never be overwritten')
+ outputs=generate();target.parent.mkdir(parents=True,exist_ok=True)
+ staging=Path(tempfile.mkdtemp(prefix='.historic-init-',dir=target.parent))
+ try:
+  for relative,data in outputs.items():
+   path=staging/relative;path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+  (staging/'README.md').write_text('# 历史初始化草案\n\n此目录为最初四案例数据的隔离重现，不含后续共享形制迁移、角色分类及候选整改。不是当前项目权威数据，不能复制回项目覆盖 data。日常重建读取项目当前 JSON，见 docs/rebuild-workflow.md。\n')
+  # Exclusive destination reservation also refuses a directory created after preflight.
+  target.mkdir()
+  # Partial new output is kept for diagnosis if an OS-level move fails.
+  for child in staging.iterdir():child.rename(target/child.name)
+ finally:shutil.rmtree(staging)
+ print('Initialized isolated legacy draft:',target)
+
+def prepare(c,registry,outputs):
  k=c['key'];h,q,w=c['h'],c['q'],c['w'];m=h+q;root=c['root'];sd=c['small'];j=c['jumps'];reach=j[-1];seat=root[4]-root[5]
  refs=[dict(title=s['title'],url=s['url']) for s in json.loads((ROOT/'data/cases/sources.json').read_text()) if s['id'] in {c['source'],'SRC-012' if k=='FG' else 'SRC-016' if k=='BG' else c['source']}]
  def part(suffix,name,geometry,vals,grade='D',note='本轮展示假设，详见案例尺寸表'):
@@ -41,7 +58,7 @@ def prepare(c):
    params[key]=dict(value=v,label={'Length':'长度','Thickness':'厚度','Height':'高度','Rear':'后尾投影','Front':'前出投影','Slope':'斜率','OutputScale':'输出缩尺'}.get(key,key),unit='倍' if key=='OutputScale' else '比' if key=='Slope' else 'mm',description=f"{proof['grade']} · {proof['source']} · {proof['note']}" if proof else f'{parameter_grade} · {note}')
   params['OutputScale']=dict(value=.05,label='输出缩尺',unit='倍',description='独立输出缩尺1:20；另验证1:10，不改变历史尺寸')
   spec=dict(id=ident,name=c['building']+'·'+name,kind='dou' if geometry in ['dou','lobed'] else 'ang' if geometry=='ang' else 'gong' if geometry=='gong' else 'accessory',geometry=geometry,asset_class='专用模型',status='实物案例研究件 / 待核实',tradition=c['building']+' / 实物研究',parameters=params,evidence=c['source'],source_pages=c['pages'],source_references=refs,geometry_scope='该案例专用未加工模板；内部接头含暂拟',scale_note='历史尺寸单位毫米；默认1:20，另验1:10。',assumptions=COMMON+[note])
-  PARTS.append(spec);return ident
+  registry.append(spec);return ident
  parts={}
  for suffix,dims,g in [('ROOT',root,'lobed' if k=='BG' else 'dou'),('SMALL',sd,'dou')]:
   L,W,BL,BW,H,E=dims
@@ -104,6 +121,9 @@ def prepare(c):
   x=outer if sign>0 else -j[1];z=(topfloor if sign>0 else seat+2*m)+h+sd[4]-sd[5]
   add('Bearing'+('O' if sign>0 else 'I'),'TI',x=x,z=z,rot=90,layer=12,priority=180,role='替木支承展示段',context=True)
  cfg=dict(id=c['id'],name=c['building']+'·'+c['title']+'（研究复原）',version='0.1.0',display_status='实物案例研究复原 / 待核实',mm_per_fen=.05,output_scale=.05,coordinate_unit='mm',exploded_step_fen=350,layers=['柱头栌斗','底层华栱与泥道栱','一跳小斗','第二跳与扶壁慢栱','二跳小斗','横栱与第一下昂','横栱小斗','第二下昂与耍头','昂头小斗','外跳令栱','令栱小斗与昂尾支承','后尾支承','替木展示'],special_components={},source_inventory={},inventory_basis='本轮建模BOM，不是已核历史构件清单',source_references=refs,evidence=c['source'],source_pages=c['pages'],research_doc='cases/'+k+'.md',assumptions=COMMON+['本轮没有逐朵测绘轴号，不捏造实物轴位；采用出版图示正身类型。','耍头使用直方包络、正心慢栱隐刻关系及内侧上部铺作未完整定稿；详见逐案待核项。'],instances=items)
- write('data/assemblies/'+c['id']+'.json',cfg)
- write('data/cases/'+k+'.json',dict(**c,parts=parts,modeling_grade='research',axis='出版图示代表类型；具体轴位待核',evidence_levels={'A':'实测转引','B':'文献复原','C':'图线推导','D':'展示假设'}))
-if __name__=='__main__':main()
+ outputs['data/assemblies/'+c['id']+'.json']=cfg
+ outputs['data/cases/'+k+'.json']=dict(**c,parts=parts,modeling_grade='research',axis='出版图示代表类型；具体轴位待核',evidence_levels={'A':'实测转引','B':'文献复原','C':'图线推导','D':'展示假设'})
+if __name__=='__main__':
+ parser=argparse.ArgumentParser(description='Legacy draft initializer; never a maintained-project rebuild');parser.add_argument('--output-root',type=Path);args=parser.parse_args()
+ try:main(args.output_root)
+ except ValueError as error:parser.error(str(error))

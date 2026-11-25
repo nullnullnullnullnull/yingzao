@@ -1,0 +1,171 @@
+{
+  "isolated_rebuilds": [
+    {
+      "id": "ZG-FANG",
+      "role": "component_research",
+      "asset_class": "标准构件",
+      "family": "STD-TIMBER",
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "DL-ROOT",
+      "role": "component_research",
+      "asset_class": "标准构件",
+      "family": "STD-DOU-CROSS",
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "BG-ROOT",
+      "role": "component_research",
+      "asset_class": "标准构件",
+      "family": "STD-DOU-LOBED",
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "ZG-HUA1",
+      "role": "component_research",
+      "asset_class": "标准构件",
+      "family": "STD-GONG-RAISED",
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "ZG-MUD",
+      "role": "component_research",
+      "asset_class": "标准构件",
+      "family": "STD-GONG-FLAT",
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "ZG-HUAHEAD",
+      "role": "component_research",
+      "asset_class": "标准构件",
+      "family": "STD-HUAHEAD-FRONT",
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "ZG-ANG1",
+      "role": "component_research",
+      "asset_class": "标准构件",
+      "family": "STD-ANG-LONG",
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "ZG-SHUA",
+      "role": "envelope",
+      "asset_class": "专用模型",
+      "family": null,
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "ZG-SUPPORT",
+      "role": "relationship_proxy",
+      "asset_class": "研究辅助对象",
+      "family": null,
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "DL-SHUA",
+      "role": "envelope",
+      "asset_class": "专用模型",
+      "family": null,
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "DL-SUPPORT",
+      "role": "relationship_proxy",
+      "asset_class": "研究辅助对象",
+      "family": null,
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "BG-SHUA",
+      "role": "envelope",
+      "asset_class": "专用模型",
+      "family": null,
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "BG-SUPPORT",
+      "role": "relationship_proxy",
+      "asset_class": "研究辅助对象",
+      "family": null,
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "FG-SHUA",
+      "role": "envelope",
+      "asset_class": "专用模型",
+      "family": null,
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "FG-SUPPORT",
+      "role": "relationship_proxy",
+      "asset_class": "研究辅助对象",
+      "family": null,
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "DOU-004",
+      "role": "component_research",
+      "asset_class": "可复用标准构件",
+      "family": "STD-DOU-CROSS",
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    },
+    {
+      "id": "CHEN-101",
+      "role": "component_research",
+      "asset_class": "标准构件",
+      "family": "STD-TIMBER",
+      "symmetric_volume_difference_mm3": 0.0,
+      "evidence_retained": true,
+      "current_card_written": true
+    }
+  ],
+  "native_families_checked": 7,
+  "shared_specs_rebuilt": 9,
+  "role_objects_rebuilt": 8,
+  "handwritten_notes_preserved_on_real_rebuild": [
+    "ZG-FANG",
+    "BG-SUPPORT"
+  ],
+  "corrupt_metadata_rejected_before_any_write": true,
+  "repeated_migration_entry_points_rejected": 4,
+  "canonical_families_unchanged": true,
+  "source_data_and_geometry_files_unchanged": 1169,
+  "retained_d1_files_unchanged": 32,
+  "metadata_unit_tests": 12,
+  "printed": false
+}
