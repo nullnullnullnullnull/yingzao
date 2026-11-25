@@ -31,7 +31,7 @@ class Study(Building):
   self.groups=[]
   for i,label in enumerate(LAYERS):
    g=self.doc.addObject('App::DocumentObjectGroup',f'Layer{i}');g.Label=label;self.root.addObject(g);self.groups.append(g)
-  self.construction=self.doc.addObject('App::DocumentObjectGroup','Construction');self.members=[];self.prototypes={}
+  self.construction=self.doc.addObject('App::DocumentObjectGroup','Construction');self.members=[];self.prototypes={};self.bracket_specs=[]
   self.doc.recompute()
  def member(self,obj,ident,name,layer,geometry='D',sources=None,notes='',gaps=None,parameters=None,connection='D'):
   sources=sources or [self.version['basis']];gaps=gaps or [self.case+'-G01',self.case+'-G02',self.case+'-G03']
@@ -46,36 +46,8 @@ class Study(Building):
   return obj
  def x(self,i):return ['-HallWidth/2','-MidBay/2','MidBay/2','HallWidth/2'][i]
  def y(self,j):return ['-HallDepth/2','-DepthMid/2','DepthMid/2','HallDepth/2'][j] if self.zg else ['-DepthMid','0','DepthMid'][j]
- def bracket_template(self,kind):
-  if kind in self.prototypes:return self.prototypes[kind]
-  bits=[];n=4 if self.zg and kind!='INTER' else 2
-  def block(tag,l,w,h,x,y,z):
-   b=self.raw_box('T_'+kind+'_'+tag,l,w,h,x,y,z);bits.append(b)
-  block('Root','3*MaterialWidth','3*MaterialWidth','0.16*BracketHeight','-1.5*MaterialWidth','-1.5*MaterialWidth','0')
-  for k in range(n):
-   reach=f'Reach*{k+1}/{n}';z=f'BracketHeight*{.16+.64*k/max(n-1,1)}'
-   angled=self.zg and kind!='INTER' and k>=2
-   pts=[('-0.55*Reach',f'({z})'+('+0.25*Module' if angled else '+0.18*Module')),(f'({reach})-0.15*Module',z),(reach,f'({z})+0.18*Module'),(reach,f'({z})+0.65*Module'),('-0.55*Reach',f'({z})'+('+1.05*Module' if angled else '+0.65*Module'))]
-   sk=profile(self.doc,'T_'+kind+f'_Profile{k}',[(self.formula(x).replace('Params.','P.'),self.formula(zv).replace('Params.','P.')) for x,zv in pts],vertical=True)
-   arm=self.doc.addObject('Part::Extrusion','T_'+kind+f'_Arm{k}');arm.Base=sk;arm.DirMode='Normal';arm.Solid=True;self.set(arm,'LengthFwd','MaterialWidth')
-   self.construction.addObject(sk);self.construction.addObject(arm);bits.append(arm)
-   if k==n-1 or k==1 and kind!='INTER':
-    block(f'Cross{k}','MaterialWidth','3*Module','0.5*Module',f'({reach})-MaterialWidth/2','-1.5*Module',z)
-   block(f'Dou{k}','1.1*Module','1.1*Module','0.22*Module',f'({reach})-0.55*Module','-0.55*Module',f'({z})+0.65*Module')
-  block('Bearing','1.55*Reach','MaterialWidth','0.13*BracketHeight','-0.55*Reach','-MaterialWidth/2','0.87*BracketHeight')
-  block('Ti','0.9*Module','1.8*Module','0.13*BracketHeight','Reach-0.45*Module','-0.9*Module','0.87*BracketHeight')
-  if kind in ['CORNER','INNER']:
-   for angle in ([90,45] if kind=='CORNER' else [180]):
-    for k,b in enumerate(list(bits)):
-     l=self.doc.addObject('App::Link',f'T_{kind}_Rot{angle}_{k}');l.setLink(b);l.LinkTransform=False;l.LinkPlacement.Rotation=App.Rotation(App.Vector(0,0,1),angle);self.construction.addObject(l);bits.append(l)
-  o=self.doc.addObject('Part::Compound','Template_'+kind);o.Links=bits;self.construction.addObject(o);self.prototypes[kind]=o
-  return o
  def bracket(self,ident,kind,x,y,z,angle):
-  o=self.doc.addObject('App::Link',ident);o.setLink(self.bracket_template(kind));o.LinkTransform=True
-  for axis,e in zip('xyz',[x,y,z]):self.set(o,'LinkPlacement.Base.'+axis,e)
-  o.LinkPlacement.Rotation=App.Rotation(App.Vector(0,0,1),angle)
-  names={'HEAD':'柱头','INTER':'补间','CORNER':'转角','INNER':'分心槽内柱'}
-  return self.member(o,ident,names[kind]+'铺作 · 类型化候选',1,notes=('七铺作双抄双下昂；补间五铺作双抄的类型区分。' if self.zg else '五铺作双抄类型；内柱两向承接为图线解释。')+'内部形状、槽口、昂尾、转角汇交为D，未认证现有单朵模型全殿适用。')
+  self.bracket_specs.append(dict(id=ident,kind=kind,x=x,y=y,z=z,angle=angle))
  def columns(self):
   count=4 if self.zg else 3
   for j in range(count):
@@ -83,7 +55,12 @@ class Study(Building):
     if self.zg and i not in [0,3] and j not in [0,3]:continue
     x,y=self.x(i),self.y(j);outer=i in [0,3] or j in [0,count-1];corner=i in [0,3] and j in [0,count-1]
     lx='SideLean' if i==0 else '-SideLean' if i==3 else '0';ly='SideLean' if j==0 else '-SideLean' if j==count-1 else '0';birth='RiseAtCorner' if corner else '0'
-    self.round(f'COL_X{i}_Y{j}','外檐柱' if outer else '分心槽内柱',0,[f'({x})-({lx})',f'({y})-({ly})','0'],[x,y,f'ColumnHeight+({birth})'],'ColumnRadius',top_radius='ColumnRadius-10',geometry='C',notes='以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。')
+    column=self.round(f'COL_X{i}_Y{j}','外檐柱' if outer else '分心槽内柱',0,[f'({x})-({lx})',f'({y})-({ly})','0'],[f'({x})+({lx})*10/(ColumnHeight+({birth}))',f'({y})+({ly})*10/(ColumnHeight+({birth}))',f'ColumnHeight+({birth})+10'],'ColumnRadius',top_radius='ColumnRadius-10',geometry='C',notes='以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。')
+    meta=self.members.pop();self.construction.addObject(column)
+    clip=self.raw_box(f'ColumnClip_{i}_{j}','HallWidth+10000','HallDepth+10000','5000','-HallWidth/2-5000','-HallDepth/2-5000',f'ColumnHeight+({birth})')
+    cut=self.doc.addObject('Part::Cut',f'ColumnHead_{i}_{j}');cut.Base=column;cut.Tool=clip;cut.Refine=True
+    self.member(cut,meta['id'],meta['name'],0,geometry='C',notes=meta['notes']+'柱头以原生水平截口对齐承斗面；加工解释D。')
+    self.members[-1]['columnHeadDatum']=[x,y,f'ColumnHeight+({birth})']
     self.bracket(f'DG_X{i}_Y{j}','CORNER' if corner else 'HEAD' if outer else 'INNER',x,y,f'ColumnHeight+({birth})',((-90 if i==3 else 180) if j==0 else (0 if i==3 else 90)) if corner else -90 if j==0 else 90 if j==count-1 else 180 if i==0 else -90 if not outer else 0)
   for j in [0,count-1]:
    for i in range(3):
@@ -97,6 +74,16 @@ class Study(Building):
     self.bracket(f'DG_BETWEEN_Y{j}_X{i}','INTER',x,f'(({a})+({b}))/2','ColumnHeight',180 if i==0 else 0)
   if not self.zg:
    for i in range(3):self.beam(f'INNER_FANG_X{i}','分心槽内额',0,[self.x(i),'0','ColumnHeight-150'],[self.x(i+1),'0','ColumnHeight-150'],'MaterialWidth','300')
+ def beam(self,ident,name,layer,a,b,width='BeamWidth',height='BeamHeight',moon_span=None,**meta):
+  raw=super().beam(ident,name,layer,a,b,width,height,moon_span,**meta)
+  if not moon_span:return raw
+  entry=self.members.pop();self.construction.addObject(raw);current=raw
+  for sy in [-1,1]:
+   tool=self.raw_box(ident+f'_SeatTool{sy}','BeamWidth+2','2*MaterialWidth','SeatZ+10000',f'({a[0]})-BeamWidth/2-1',f'{sy}*HallDepth/2-MaterialWidth','-10000')
+   cut=self.doc.addObject('Part::Cut',ident+f'_Heel{sy}');cut.Base=current;cut.Tool=tool;cut.Refine=True;self.construction.addObject(cut);current=cut
+  self.member(current,ident,name,layer,notes=entry['notes']+'端部底面以原生切削表达水平平座，承座范围2倍材厚为D级加工候选，不是实测梁端或历史榫卯。')
+  self.members[-1]['endSeatInterpretation']=dict(grade='D',source='PROJECT',datum='SeatZ',toolWidth='2*MaterialWidth',method='native subtractive end heel; not added support mass',historical_joinery_verified=False)
+  return current
  def frames(self):
   for i in [1,2]:
    x=self.x(i)
@@ -127,11 +114,22 @@ class Study(Building):
  def ridge_frame(self,ident,x):
   self.post('RIDGE_POST_'+ident,x,'0','UpperZ-PurlinRadius','RidgeZ-PurlinRadius')
   for sy in [-1,1]:self.beam(f'FORK_{ident}_{sy}','叉手 · 接头待核',3,[x,f'{sy}*UpperY','UpperZ-PurlinRadius'],[x,'0','RidgeZ-PurlinRadius'],'MaterialWidth','0.6*Module')
- def z(self,y,fold=False):return f'EaveZ+RoofRise*(1-({y})/RoofHalfY)'+('-RoofFold' if fold else '')
+ def z(self,y,fold=False):
+  # Piecewise slopes share exact purlin datums, including the explicit D fold.
+  upper=f'RidgeZ+(UpperZ-RidgeZ)*min(({y});UpperY)/UpperY'
+  if self.zg:return upper+f'+(LowerZ-UpperZ)*min(max(({y})-UpperY;0);LowerY-UpperY)/(LowerY-UpperY)+(EaveZ-LowerZ)*max(({y})-LowerY;0)/(RoofHalfY-LowerY)'
+  return upper+f'+(EaveZ-UpperZ)*max(({y})-UpperY;0)/(RoofHalfY-UpperY)'
  def extent(self,y):
   return f'RidgeHalf+(RoofHalfX-RidgeHalf)*max(0;(({y})-LowerY)/(RoofHalfY-LowerY))' if self.zg else f'RidgeHalf+({y})'
+ def rafter(self,ident,name,layer,a,b,radius,**meta):
+  # Research stock laps across nominal support axes. End machining is separate.
+  delta=[f'(({v})-({u}))' for u,v in zip(a,b)];length='sqrt('+ '+'.join(f'({d})^2' for d in delta)+')'
+  aa=[f'({v})-2*RafterRadius*({d})/({length})' for v,d in zip(a,delta)]
+  bb=[f'({v})+2*RafterRadius*({d})/({length})' for v,d in zip(b,delta)]
+  self.round(ident,name,layer,aa,bb,radius,**meta)
+  self.members[-1]['nominalSupportAxes']=[a,b];self.members[-1]['stockEndLap']=dict(formula='2*RafterRadius',grade='D',source='PROJECT',note='各段椽料跨过支点的研究备料余长；非实测椽长或已加工接头。净支点间距保持文献尺度，不能作为施工料长。')
  def roof(self):
-  rows=['0','UpperY','LowerY','HallDepth/2','RoofHalfY'] if self.zg else ['0','UpperY','RoofHalfY']
+  rows=['0','UpperY','LowerY','RoofHalfY'] if self.zg else ['0','UpperY','RoofHalfY']
   # ZG upper/lower rows are distinct; DL has four rafters plus eave reach.
   for k,y in enumerate(rows):
    x=self.extent(y);z=self.z(y,k==1)
@@ -145,7 +143,9 @@ class Study(Building):
     self.round(f'END_PURLIN_{sx}_{k}','山面槫 · 推断',4,[f'{sx}*({x})',f'-({y})',z],[f'{sx}*({x})',y,z],'PurlinRadius')
    for sy in [-1,1]:
     start='LowerY' if self.zg else 'UpperY'
-    self.beam(f'HIP_{sx}_{sy}','大角梁 · 下檐角候选',4,[f'{sx}*({self.extent(start)})',f'{sy}*({start})',f'({self.z(start)})-150'],[f'{sx}*RoofHalfX',f'{sy}*RoofHalfY','EaveZ-100'],'350','400')
+    self.beam(f'HIP_{sx}_{sy}','大角梁 · 下檐角候选',4,[f'{sx}*({self.extent(start)})',f'{sy}*({start})',f'({self.z(start)})+PurlinRadius-150'],[f'{sx}*RoofHalfX',f'{sy}*RoofHalfY','EaveZ+PurlinRadius-150'],'350','400',notes='檐角承椽候选；截面及落点D，未查逐件角梁图，不作历史角梁认证。')
+    if not self.zg:
+     self.beam(f'UPPER_HIP_{sx}_{sy}','上段屋脊承椽材 · D级研究候选',4,[f'{sx}*RidgeHalf','0','RidgeZ+PurlinRadius-150'],[f'{sx}*(RidgeHalf+UpperY)',f'{sy}*UpperY','UpperZ+PurlinRadius-150'],'250','400',notes='为当前截椽布局明确建立的上段承椽候选，原图未取得，不能据几何补足断言实物存在此独立构件。')
     self.beam(f'CHILD_HIP_{sx}_{sy}','仔角梁 · 起翘暂拟',4,[f'{sx}*(RoofHalfX-1200)',f'{sy}*(RoofHalfY-1200)','EaveZ+300'],[f'{sx}*(RoofHalfX+200)',f'{sy}*(RoofHalfY+200)','EaveZ+120'],'200','220')
   n=math.ceil(2*self.p.RoofHalfX/self.p.RafterSpacing)
   for index in range(n):
@@ -155,18 +155,27 @@ class Study(Building):
    for k,(a,b) in enumerate(zip(rows,rows[1:])):
     if cut>=self.eval(b)-1:continue
     start=f'max({a};{boundary})'
-    for sy in [-1,1]:self.round(f'RAF_FB_{index}_{k}_{sy}','前后坡圆椽 · 间距/端接推断',5,[x,f'{sy}*({start})',f'({self.z(start,k==1)})+PurlinRadius+RafterRadius'],[x,f'{sy}*({b})',f'({self.z(b,k+1==1)})+PurlinRadius+RafterRadius'],'RafterRadius')
+    for sy in [-1,1]:self.rafter(f'RAF_FB_{index}_{k}_{sy}','前后坡圆椽 · 间距/端接推断',5,[x,f'{sy}*({start})',f'({self.z(start,k==1)})+PurlinRadius+RafterRadius'],[x,f'{sy}*({b})',f'({self.z(b,k+1==1)})+PurlinRadius+RafterRadius'],'RafterRadius')
   for index in range(-12,13):
    y=f'{index}/13*'+('LowerY' if self.zg else 'RoofHalfY');ya=f'abs({y})'
    for sx in [-1,1]:
     x0='RidgeHalf' if self.zg else self.extent(ya);z0=self.z('LowerY') if self.zg else self.z(ya)
-    self.round(f'RAF_END_{sx}_{index+12}','山面椽 · 椽列推断',5,[f'{sx}*({x0})',y,f'({z0})+PurlinRadius+RafterRadius'],[f'{sx}*RoofHalfX',y,'EaveZ+PurlinRadius+RafterRadius'],'RafterRadius')
+    if not self.zg and abs(index/13*self.p.RoofHalfY)<self.p.UpperY:
+     self.rafter(f'RAF_END_UP_{sx}_{index+12}','山面上段椽 · 折线/端接D',5,[f'{sx}*({x0})',y,f'({z0})+PurlinRadius+RafterRadius'],[f'{sx}*(RidgeHalf+UpperY)',y,'UpperZ+PurlinRadius+RafterRadius'],'RafterRadius')
+     x0='RidgeHalf+UpperY';z0='UpperZ'
+    self.rafter(f'RAF_END_{sx}_{index+12}','山面椽 · 椽列推断',5,[f'{sx}*({x0})',y,f'({z0})+PurlinRadius+RafterRadius'],[f'{sx}*RoofHalfX',y,'EaveZ+PurlinRadius+RafterRadius'],'RafterRadius')
   for sy in [-1,1]:
    for k,(a,b) in enumerate(zip(rows,rows[1:])):
     self.roof_panel(f'ROOF_FB_{sy}_{k}',[(f'-({self.extent(a)})',f'{sy}*({a})',self.z(a,k==1)),(self.extent(a),f'{sy}*({a})',self.z(a,k==1)),(self.extent(b),f'{sy}*({b})',self.z(b,k+1==1)),(f'-({self.extent(b)})',f'{sy}*({b})',self.z(b,k+1==1))])
   for sx in [-1,1]:
    points=[(f'{sx}*RidgeHalf','-LowerY',self.z('LowerY')),(f'{sx}*RidgeHalf','LowerY',self.z('LowerY')),(f'{sx}*RoofHalfX','RoofHalfY','EaveZ'),(f'{sx}*RoofHalfX','-RoofHalfY','EaveZ')] if self.zg else [(f'{sx}*RidgeHalf','0','RidgeZ'),(f'{sx}*RoofHalfX','-RoofHalfY','EaveZ'),(f'{sx}*RoofHalfX','RoofHalfY','EaveZ')]
-   self.roof_panel(f'ROOF_END_{sx}',points)
+   if self.zg:self.roof_panel(f'ROOF_END_{sx}',points)
+   else:
+    self.roof_panel(f'ROOF_END_UP_{sx}',[(f'{sx}*RidgeHalf','0','RidgeZ'),(f'{sx}*(RidgeHalf+UpperY)','-UpperY','UpperZ'),(f'{sx}*(RidgeHalf+UpperY)','UpperY','UpperZ')])
+    self.roof_panel(f'ROOF_END_{sx}',[(f'{sx}*(RidgeHalf+UpperY)','-UpperY','UpperZ'),(f'{sx}*(RidgeHalf+UpperY)','UpperY','UpperZ'),(f'{sx}*RoofHalfX','RoofHalfY','EaveZ'),(f'{sx}*RoofHalfX','-RoofHalfY','EaveZ')])
+ def roof_panel(self,ident,points):
+  super().roof_panel(ident,points)
+  m=self.members[-1];m['gaps']=[self.case+'-G04'];self.doc.getObject(m['object']).GapIds=','.join(m['gaps'])
  def enclosure(self):
   self.box('BASE','台基 · 示意',7,'HallWidth+1000','HallDepth+1000','450','-HallWidth/2-500','-HallDepth/2-500','-450',sources=['PROJECT'],gaps=[self.case+'-G04'])
   for sx in [-1,1]:self.box(f'WALL_SIDE_{sx}','山墙 · 示意',7,'WallThickness','HallDepth','ColumnHeight',f'{sx}*HallWidth/2-WallThickness/2','-HallDepth/2','0',sources=['PROJECT'],gaps=[self.case+'-G04'])
@@ -178,7 +187,9 @@ class Study(Building):
    for k in range(9):self.box(f'WINDOW_{i}_{k}','直棂窗 · 位置/截面推断',6,'50','70','ColumnHeight-1800',f'({self.x(i)})+EndBay*({k}+1)/10','-HallDepth/2','1400',gaps=[self.case+'-G04'])
   for sx in [-1,1]:self.round(f'FINIAL_{sx}','脊端饰物 · 包络示意',7,[f'{sx}*RidgeHalf','0','RidgeZ'],[f'{sx}*RidgeHalf','0','RidgeZ+1000'],'250',top_radius='80',sources=['PROJECT'],gaps=[self.case+'-G04'])
  def build(self):
-  self.columns();self.doc.recompute();self.frames();self.doc.recompute();self.roof();self.enclosure();self.doc.recompute()
+  self.columns();self.doc.recompute();
+  from building_brackets import build_brackets
+  build_brackets(self);self.doc.recompute();self.frames();self.doc.recompute();self.roof();self.enclosure();self.doc.recompute()
   for m in self.members:
    o=self.doc.getObject(m['object']);prop='LinkPlacement.Base.z' if o.TypeId=='App::Link' else 'Placement.Base.z'
    old={k.lstrip('.'):v for k,v in o.ExpressionEngine}.get(prop,'0')
@@ -191,7 +202,7 @@ class Study(Building):
   for m in self.members:self.doc.getObject(m['object']).Visibility=True
   folder=ROOT/'assemblies/buildings'/self.version['id'];folder.mkdir(parents=True,exist_ok=True)
   self.doc.saveAs(str(folder/(self.version['id']+'.FCStd')))
-  dump(folder/'members.json',dict(building=self.config['id'],variant=self.version['id'],revision=self.version['revision'],layers=LAYERS,members=self.members,historical_inventory_verified=False,historical_joinery_verified=False,printed=False))
+  dump(folder/'members.json',dict(building=self.config['id'],variant=self.version['id'],revision=self.version['revision'],layers=LAYERS,members=self.members,bracket_recipe=self.bracket_recipe,brackets=self.bracket_checks,bracket_members=self.bracket_parts,seat_candidates=self.bracket_seats,continuous_fang_runs=self.fang_runs,historical_inventory_verified=False,historical_joinery_verified=False,printed=False))
   (folder/'README.md').write_text(f'# {self.doc.Label}\n\n专用参数化整殿研究草模；{len(self.members)}个建模实例，不是实物历史件数。自包含原生FreeCAD装配，内部链接无外部源依赖。\n\nParams尺寸为实物mm，OutputScale默认1:50，原生Explode支持分层。主体木构参数驱动；示意屋面轮廓、椽列数量随脚本重建。形制、尺寸、位置、连接分别标注，见members.json与data/buildings/{self.case}.json。未核的接头保留交叠，不是加工生产件。\n\n全部原始来源/缺口见docs/buildings/{self.case}.md；STEP/STL从对应保存源文件导出。未做历史榫卯认证、承载分析或实物打印。\n')
   print('SAVED',self.version['id'],len(self.members),flush=True);App.closeDocument(self.doc.Name)
 

@@ -49,7 +49,7 @@
       "id": "ZG-RECORD",
       "name": "测绘转引研究基线",
       "revision": "0.2.0",
-      "status": "整殿研究草模 · 含推断/未加工节点",
+      "status": "v0.2逐件整改研究候选 · 含推断/未加工节点",
       "basis": "ZG-2024",
       "parameters": {
         "MidBay": {
@@ -312,7 +312,7 @@
       "id": "ZG-ZUCAI",
       "name": "2024足材解释版",
       "revision": "0.2.0",
-      "status": "整殿研究草模 · 含推断/未加工节点",
+      "status": "v0.2逐件整改研究候选 · 含推断/未加工节点",
       "basis": "ZG-2024",
       "parameters": {
         "MidBay": {

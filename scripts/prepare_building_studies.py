@@ -49,7 +49,7 @@ def make(case):
    params[key]=p(value,names[key]+'；'+note,paper,loc,grade,status)
   assumptions={'Fen':(vals['Module']/21,'仅作为铺作几何构形辅助单位，不代表两案单材均15分'), 'ColumnRadius':(230 if zg else 255,'柱半径约数与统一重复；非逐柱实测'), 'BeamWidth':(330 if zg else 380,'统一梁厚补足'), 'BeamHeight':(650 if zg else 550,'主梁研究截面'), 'PurlinRadius':(130 if zg else 140,'檩半径统一补足'), 'RafterRadius':(55 if zg else 60,'椽半径补足'), 'RafterSpacing':(420,'椽列间距；拓扑变化重运行脚本'), 'RoofThickness':(80,'瓦面示意厚度'), 'WallThickness':(400,'围护示意厚度'), 'SideLean':(45,'固定柱头坐标，柱脚向外偏移；D级侧脚候选'), 'RiseAtCorner':(0,'逐柱生起数据未取得；默认0，不擅加统一90毫米'), 'GableOverhang':(300,'镇国寺歇山出际暂拟；独乐寺不使用'), 'RoofFold':(100,'上段檩位下折暂拟'), 'OutputScale':(.02,'默认1:50输出缩尺，与历史尺寸独立')}
   for key,(v,desc) in assumptions.items():params[key]=p(v,desc,'PROJECT','首版补足规则；模型与网页明确D',status='schematic' if key in ['RoofThickness','WallThickness','OutputScale'] else 'inferred',unit='ratio' if key=='OutputScale' else 'mm')
-  versions.append(dict(id=variant,name=('测绘转引研究基线' if not ideal else '2024足材解释版' if zg else '2023大尺解释版'),revision='0.2.0',status='整殿研究草模 · 含推断/未加工节点',basis=paper,parameters=params,notes=['规整柱网，非逐柱现状点云；RECORD不等于本项目实测。','结构类型有资料依据；细部轮廓、屋角和多数接头仍为D级推断。']))
+  versions.append(dict(id=variant,name=('测绘转引研究基线' if not ideal else '2024足材解释版' if zg else '2023大尺解释版'),revision='0.2.0',status='v0.2逐件整改研究候选 · 含推断/未加工节点',basis=paper,parameters=params,notes=['规整柱网，非逐柱现状点云；RECORD不等于本项目实测。','结构类型有资料依据；细部轮廓、屋角和多数接头仍为D级推断。']))
  allv=[v['id'] for v in versions]
  gaps=[]
  def gap(i,state,title,scope,completion,source,locator,alternative):gaps.append(dict(id=case+'-'+i,status=state,title=title,scope=scope,completion=completion,source=source,locator=locator,alternative=alternative,versions=allv))
@@ -67,6 +67,9 @@ def make(case):
  dump(ROOT/'data/buildings'/(case+'.json'),cfg)
  text=f"# {cfg['id']} · {cfg['name']}整殿研究\n\n{cfg['geometryScope']}。{cfg['historicalState']}。现有{cfg['relatedAssembly']}只作为关联资料，不直接认证全殿适用性，不修改既有源件或生产接口。\n\n## 版本\n\n"+'\n'.join(f"- {v['id']}：{v['name']}。RECORD保留转引来源属性；未取得原书部分不提升证据。" for v in versions)+"\n\n## 来源与取得状态\n\n"+'\n'.join(f"- [{s['id']} {s['title']}]({s['url']})：{s['status']}；{s['locator']}。" for s in cfg['sources'])+"\n\n## 缺口与补足\n\n"+'\n'.join(f"- {g['id']}【{LABELS[g['status']]}】{g['title']}：{g['completion']}；替代解释/下一步：{g['alternative']}。" for g in gaps)+"\n\n全部默认值、单位、定位、等级与有效范围见data/buildings/"+case+".json。原文PDF仅在忽略的tmp/pdfs中研究，不分发版权整书。照片只登记出处，不分发。每个构件的尺寸、轮廓、位置和连接分别记录；未加工交口不作加工或承载依据。\n"
  (ROOT/'docs/buildings'/(case+'.md')).write_text(text)
+ with (ROOT/'docs/buildings'/(case+'.md')).open('a') as f:
+  f.write('\n## v0.2整改与边界\n\n旧v0.1源、参数及报告保存在archives/buildings/v0.1；网页可切换旧版和同资料整改前后对照。旧版已知有铺作断开、错误朝向和标高基准混用，不能以其旧检查宣称构造正确。\n\n新模型铺作逐件编号，连续扶壁按柱间分段并共享端面；隐刻与连续枋合并表达，不重复叠加独立慢栱。复用既有案例尺寸及原生斗/栱族构形原则，标准共享源、生产件保持只读。坐斗槽深、栱卷杀、补间精确层高、长昂斜率及角部汇交均为D级候选。原生族参数及每件配方、公式和值见members.json的bracket_recipe与properties.localDimensions。\n\n以柱头坐标控制跨度，柱脚侧脚D级独立；生起无逐柱数据默认0。柱头水平截口为研究加工解释。整改核查对向水平接触面，侧碰/交叠/空隙分别列出；未加工交口不得称作传统榫卯。各段椽料附加2倍半径的D级研究备料搭接，净支点间距与料长分开，端部局部支承不等于加工或结构合格。\n')
+  f.write('镇国寺保留六椽对应的脊/上平/下平/橑檐槫序列，撤去首版在檐柱缝上无据添加的檩；檐椽支点跨度仍联系4.5M外跳+5.5M里跳。文献给补间错层关系，具体坐斗/华栱起点和内部层高仍为D级，不宣称已取得原测图。\n' if zg else '独乐寺铺作层高包含替木与檩，檩上皮/下皮/中心分开；山面椽与示意瓦面同样按檩位分段折坡。当前截椽布置所需上段承椽材新增为D级候选：原图未取得，几何补足不能证明实物确有此独立构件。\n')
  return cfg
 if __name__=='__main__':
  for case in ['ZG','DL']:

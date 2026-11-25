@@ -19,6 +19,7 @@ def broad(a,b,tol=1e-5):
 
 def verify(cfg,v):
  ident=v['id'];folder=ROOT/'assemblies/buildings'/ident;path=folder/(ident+'.FCStd');reg=json.loads((folder/'members.json').read_text())
+ checked_source_sha=sha(path)
  doc=App.openDocument(str(path));doc.recompute();assert doc.Assembly.TypeId=='Assembly::AssemblyObject';assert doc.Params.Explode==0
  errors=[o.Name for o in doc.Objects if 'Invalid' in o.State or 'Error' in o.State];assert not errors,errors
  for k,p in v['parameters'].items():assert abs(getattr(doc.Params,k)-p['value'])<1e-7,k
@@ -47,37 +48,30 @@ def verify(cfg,v):
   assert all(abs(b[i]-boxes[k][i]-(expected if i in [2,5] else 0))<1e-4 for i in range(6)),('explode',k)
   assert abs(objects[k].Shape.Volume/vols[k]-1)<1e-6,k
  doc.Params.Explode=0;doc.recompute()
- primary=[m for m in reg['members'] if m['layer'] in [0,1,2,3,4]]
- intersects=[];edges=[];neighbors={m['id']:set() for m in primary}
- for a,b in combinations(primary,2):
-  ka,kb=a['id'],b['id'];sa,sb=shapes[ka],shapes[kb]
-  if not broad(sa,sb):continue
-  distance=sa.distToShape(sb)[0]
-  if distance<1e-5:
-   neighbors[ka].add(kb);neighbors[kb].add(ka);edges.append(dict(a=ka,b=kb,distance_at_output_scale_mm=distance,status='接触或相交候选，不等于承压足迹认证'))
-  if a['layer']!=1 and b['layer']!=1:
-   vol=sa.common(sb).Volume
-   if vol>1e-5:intersects.append(dict(a=ka,b=kb,volume_at_output_scale_mm3=vol,status='保留未加工交叠；待节点图复核'))
- reachable={k for k in neighbors if k.startswith('COL_')};todo=list(reachable)
- while todo:
-  k=todo.pop()
-  for peer in neighbors[k]-reachable:reachable.add(peer);todo.append(peer)
- floating=sorted(set(neighbors)-reachable)
+ from check_building_brackets import audit,horizontal_area
+ detail=audit(doc,reg)
+ intersects=detail['positive_volume_primary_intersections'];edges=detail['contact_candidates'];floating=detail['primary_floating_candidates']
  supports=[]
  for i in [1,2]:
   for j in ([0,3] if cfg['id']=='BLD-ZG' else [0,2]):
-   a,b=f'MAIN_X{i}',f'DG_X{i}_Y{j}';distance=shapes[a].distToShape(shapes[b])[0]
-   supports.append(dict(member=a,support=b,distance_at_output_scale_mm=distance,candidate_contact=distance<1e-5,footprint_verified=False))
- assert all(s['candidate_contact'] for s in supports),supports
+   a,b=f'MAIN_X{i}',f'DG_X{i}_Y{j}_A_InnerTi';distance=shapes[a].distToShape(shapes[b])[0]
+   area=horizontal_area(shapes[b],shapes[a]);supports.append(dict(member=a,support=b,distance_at_output_scale_mm=distance,candidate_contact=distance<1e-5,opposed_horizontal_area_at_output_scale_mm2=area,footprint_verified=False))
+ assert all(s['candidate_contact'] and s['opposed_horizontal_area_at_output_scale_mm2']>1e-6 for s in supports),supports
  comp=Part.makeCompound(list(shapes.values()))
- result=dict(variant=ident,member_count=len(objects),columns=12,native_assembly=True,self_contained_internal_links=True,source_sha256=sha(path),all_saved_members_valid_closed=True,all_sketches_fully_constrained=True,source_scale=scale,half_scale_coordinates_and_volumes=True,parameter_checks=tests,native_explosion_preserves_shapes=True,bbox_at_output_scale_mm=bbox(comp),primary_support_candidates=supports,contact_candidates=edges,primary_floating_candidates=floating,all_primary_connected_to_column_candidates=not floating,positive_volume_primary_intersections=intersects,
- collision_scope='柱额/主梁/上架/檩角梁全对；铺作作为整体检查接触，不验证其内部榫卯；椽列、门窗、围护不作承压认证。',historical_joinery_verified=False,historical_inventory_verified=False,structural_analysis=False,printed=False,baseline_assets_unchanged=baseline(),roof_outline_and_rafter_topology_require_script_rebuild=True)
+ result=dict(variant=ident,member_count=len(objects),columns=12,native_assembly=True,self_contained_internal_links=True,source_sha256=checked_source_sha,all_saved_members_valid_closed=True,all_sketches_fully_constrained=True,source_scale=scale,half_scale_coordinates_and_volumes=True,parameter_checks=tests,native_explosion_preserves_shapes=True,bbox_at_output_scale_mm=bbox(comp),primary_support_candidates=supports,contact_candidates=edges,primary_floating_candidates=floating,all_primary_connected_to_column_candidates=not floating,positive_volume_primary_intersections=intersects,
+ collision_scope='柱额/铺作每个子件/连续枋/主梁/上架/檩角梁全对；水平对向承托面、侧碰与交叠分别报告；椽列门窗围护另列，不作承压认证。',historical_joinery_verified=False,historical_inventory_verified=False,structural_analysis=False,printed=False,baseline_assets_unchanged=baseline(),roof_outline_and_rafter_topology_require_script_rebuild=True)
+ result.update(detail)
+ from check_building_connections import check_interfaces
+ result.update(check_interfaces(doc,reg,cfg["id"].split("-")[1]))
+ assert not floating, floating
+ assert detail["seat_status_counts"]["gap"]==0 and detail["seat_status_counts"]["side_contact_only"]==0
  saved_names={k:o.Name for k,o in objects.items()};saved_types={k:o.TypeId for k,o in objects.items()}
  App.closeDocument(doc.Name)
  with tempfile.TemporaryDirectory(prefix='yingzao-zgdl-move-') as tmp:
   new=Path(tmp)/ident;shutil.copytree(folder,new);moved=App.openDocument(str(new/path.name));moved.recompute()
   for k,name in saved_names.items():assert moved.getObject(name).Shape.isValid()
   App.closeDocument(moved.Name)
+ assert sha(path)==checked_source_sha,'source changed during validation'
  result['moved_directory_reopen']=True
  dump(ROOT/'reports/buildings'/(ident+'-validation.json'),result)
  print('VERIFIED',ident,len(objects),'members;',len(intersects),'unmachined intersections;',len(floating),'floating candidates',flush=True)
