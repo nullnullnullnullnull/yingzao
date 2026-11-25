@@ -1,0 +1,1186 @@
+{
+  "nodes": [
+    {
+      "assembly": "ASM-006",
+      "instance": "HuaHead",
+      "construction_error": null,
+      "regions": [
+        {
+          "id": "J0058",
+          "a": "D2O",
+          "b": "HuaHead",
+          "face_a": 14,
+          "face_b": 15,
+          "status": "pending_native_boolean_limit",
+          "male": "HuaHead",
+          "female": "D2O",
+          "male_face": 15,
+          "female_face": 14,
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "sample": [
+            40.8025,
+            -3.825,
+            42.372
+          ],
+          "area_mm2": 8.329950000000006,
+          "patch_bounds": [
+            39.9375,
+            -3.825,
+            40.232,
+            42.532500000000006,
+            -3.825,
+            43.442
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 0.5,
+          "gap_definition": "opposed walls: half total per side",
+          "candidate_male": "HuaHead",
+          "candidate_female": "D2O",
+          "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+        },
+        {
+          "id": "J0059",
+          "a": "D2O",
+          "b": "HuaHead",
+          "face_a": 15,
+          "face_b": 14,
+          "status": "pending_native_boolean_limit",
+          "male": "HuaHead",
+          "female": "D2O",
+          "male_face": 14,
+          "female_face": 15,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "sample": [
+            40.8025,
+            3.825,
+            42.372
+          ],
+          "area_mm2": 8.329950000000006,
+          "patch_bounds": [
+            39.9375,
+            3.8249999999999997,
+            40.232,
+            42.532500000000006,
+            3.825,
+            43.442
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 0.5,
+          "gap_definition": "opposed walls: half total per side",
+          "candidate_male": "HuaHead",
+          "candidate_female": "D2O",
+          "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+        },
+        {
+          "id": "J0060",
+          "a": "D2O",
+          "b": "HuaHead",
+          "face_a": 18,
+          "face_b": 14,
+          "status": "pending_native_boolean_limit",
+          "male": "HuaHead",
+          "female": "D2O",
+          "male_face": 14,
+          "female_face": 18,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "sample": [
+            32.09125,
+            3.825,
+            41.302
+          ],
+          "area_mm2": 1.8898875000000002,
+          "patch_bounds": [
+            31.698750000000004,
+            3.8249999999999997,
+            40.232,
+            32.28750000000001,
+            3.825,
+            43.442
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 0.5,
+          "gap_definition": "opposed walls: half total per side",
+          "candidate_male": "HuaHead",
+          "candidate_female": "D2O",
+          "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+        },
+        {
+          "id": "J0061",
+          "a": "D2O",
+          "b": "HuaHead",
+          "face_a": 19,
+          "face_b": 15,
+          "status": "pending_native_boolean_limit",
+          "male": "HuaHead",
+          "female": "D2O",
+          "male_face": 15,
+          "female_face": 19,
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "sample": [
+            32.09125,
+            -3.825,
+            41.302
+          ],
+          "area_mm2": 1.8898875000000002,
+          "patch_bounds": [
+            31.698750000000004,
+            -3.825,
+            40.232,
+            32.28750000000001,
+            -3.825,
+            43.442
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 0.5,
+          "gap_definition": "opposed walls: half total per side",
+          "candidate_male": "HuaHead",
+          "candidate_female": "D2O",
+          "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+        },
+        {
+          "id": "J0073",
+          "a": "Cross2O",
+          "b": "HuaHead",
+          "face_a": 7,
+          "face_b": 15,
+          "status": "pending_native_boolean_limit",
+          "male": "HuaHead",
+          "female": "Cross2O",
+          "male_face": 15,
+          "female_face": 7,
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "sample": [
+            37.3875,
+            -3.825,
+            44.3336666667
+          ],
+          "area_mm2": 40.927500000000016,
+          "patch_bounds": [
+            32.2875,
+            -3.825,
+            40.767,
+            39.93750000000001,
+            -3.8249999999999993,
+            46.117000000000004
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 0.5,
+          "gap_definition": "opposed walls: half total per side",
+          "candidate_male": "HuaHead",
+          "candidate_female": "Cross2O",
+          "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+        },
+        {
+          "id": "J0075",
+          "a": "Cross2O",
+          "b": "HuaHead",
+          "face_a": 9,
+          "face_b": 5,
+          "status": "pending_native_boolean_limit",
+          "male": "HuaHead",
+          "female": "Cross2O",
+          "male_face": 5,
+          "female_face": 9,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "sample": [
+            36.1125,
+            0.0,
+            45.2253333333
+          ],
+          "area_mm2": 17.537624999998815,
+          "patch_bounds": [
+            32.287499999999994,
+            -4.2e-16,
+            43.44200000000001,
+            39.9375,
+            0.0,
+            46.11699999999998
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 0.5,
+          "gap_definition": "opposed walls: half total per side",
+          "candidate_male": "HuaHead",
+          "candidate_female": "Cross2O",
+          "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+        },
+        {
+          "id": "J0077",
+          "a": "Cross2O",
+          "b": "HuaHead",
+          "face_a": 11,
+          "face_b": 14,
+          "status": "pending_native_boolean_limit",
+          "male": "HuaHead",
+          "female": "Cross2O",
+          "male_face": 14,
+          "female_face": 11,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "sample": [
+            36.1125,
+            3.825,
+            41.6586666667
+          ],
+          "area_mm2": 23.38987500000026,
+          "patch_bounds": [
+            32.2875,
+            3.825,
+            40.767,
+            39.93750000000001,
+            3.825000000000003,
+            44.97200000000004
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 0.5,
+          "gap_definition": "opposed walls: half total per side",
+          "candidate_male": "HuaHead",
+          "candidate_female": "Cross2O",
+          "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+        },
+        {
+          "id": "J0086",
+          "a": "HuaHead",
+          "b": "Ang1",
+          "face_a": 5,
+          "face_b": 8,
+          "status": "pending_native_boolean_limit",
+          "male": "HuaHead",
+          "female": "Ang1",
+          "male_face": 5,
+          "female_face": 8,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "sample": [
+            32.09125,
+            0.0,
+            45.4321666667
+          ],
+          "area_mm2": 0.604793437499878,
+          "patch_bounds": [
+            31.69875,
+            -4.2e-16,
+            44.972000000000115,
+            32.28750000000002,
+            0.0,
+            46.11699999999999
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 1,
+          "gap_definition": "single wall: full total",
+          "candidate_male": "HuaHead",
+          "candidate_female": "Ang1",
+          "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+        },
+        {
+          "id": "J0087",
+          "a": "HuaHead",
+          "b": "Ang1",
+          "face_a": 5,
+          "face_b": 21,
+          "status": "pending_native_boolean_limit",
+          "male": "HuaHead",
+          "female": "Ang1",
+          "male_face": 5,
+          "female_face": 21,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "sample": [
+            53.639695122,
+            0.0,
+            44.3336666667
+          ],
+          "area_mm2": 55.168723719509984,
+          "patch_bounds": [
+            39.93749999999997,
+            0.0,
+            43.44200000000001,
+            60.588750000000005,
+            0.0,
+            46.11700000000001
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 1,
+          "gap_definition": "single wall: full total",
+          "candidate_male": "HuaHead",
+          "candidate_female": "Ang1",
+          "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+        }
+      ],
+      "states": [
+        {
+          "gap": 0,
+          "scale": 1,
+          "result": {
+            "null": false,
+            "valid": true,
+            "volume_mm3": 1605.3414562614562,
+            "solids": [
+              {
+                "volume_mm3": 1605.3414562614562,
+                "bounds": [
+                  31.69875,
+                  -6.018750000000001,
+                  35.417,
+                  60.588750000000005,
+                  6.018750000000001,
+                  46.11700000000001
+                ]
+              }
+            ]
+          },
+          "first_invalid": null,
+          "invalid_features": [],
+          "measurements": [
+            {
+              "interface": "J0058",
+              "target_mm": 0.0,
+              "nearest_mm": 1.7763568394002505e-15
+            },
+            {
+              "interface": "J0059",
+              "target_mm": 0.0,
+              "nearest_mm": 8.881784197001252e-16
+            },
+            {
+              "interface": "J0060",
+              "target_mm": 0.0,
+              "nearest_mm": 8.881784197001252e-16
+            },
+            {
+              "interface": "J0061",
+              "target_mm": 0.0,
+              "nearest_mm": 1.7763568394002505e-15
+            },
+            {
+              "interface": "J0073",
+              "target_mm": 0.0,
+              "nearest_mm": 1.7763568394002505e-15
+            },
+            {
+              "interface": "J0075",
+              "target_mm": 0.0,
+              "nearest_mm": 0.0
+            },
+            {
+              "interface": "J0077",
+              "target_mm": 0.0,
+              "nearest_mm": 8.881784197001252e-16
+            },
+            {
+              "interface": "J0086",
+              "target_mm": 0,
+              "nearest_mm": 0.0
+            },
+            {
+              "interface": "J0087",
+              "target_mm": 0,
+              "nearest_mm": 0.0
+            }
+          ]
+        },
+        {
+          "gap": 0.2,
+          "scale": 1,
+          "result": {
+            "null": false,
+            "valid": true,
+            "volume_mm3": 1583.0500363181443,
+            "solids": [
+              {
+                "volume_mm3": 1583.0500363181443,
+                "bounds": [
+                  31.598750000000003,
+                  -6.018750000000001,
+                  35.417,
+                  60.688750000000006,
+                  6.018750000000001,
+                  46.217000000000006
+                ]
+              }
+            ]
+          },
+          "first_invalid": null,
+          "invalid_features": [],
+          "measurements": [
+            {
+              "interface": "J0058",
+              "target_mm": 0.1,
+              "nearest_mm": 0.10000000000000053
+            },
+            {
+              "interface": "J0059",
+              "target_mm": 0.1,
+              "nearest_mm": 0.09999999999999742
+            },
+            {
+              "interface": "J0060",
+              "target_mm": 0.1,
+              "nearest_mm": 0.09999999999999742
+            },
+            {
+              "interface": "J0061",
+              "target_mm": 0.1,
+              "nearest_mm": 0.10000000000000053
+            },
+            {
+              "interface": "J0073",
+              "target_mm": 0.1,
+              "nearest_mm": 0.10000000000000053
+            },
+            {
+              "interface": "J0075",
+              "target_mm": 0.1,
+              "nearest_mm": 0.1
+            },
+            {
+              "interface": "J0077",
+              "target_mm": 0.1,
+              "nearest_mm": 0.09999999999999742
+            },
+            {
+              "interface": "J0086",
+              "target_mm": 0.2,
+              "nearest_mm": 0.2
+            },
+            {
+              "interface": "J0087",
+              "target_mm": 0.2,
+              "nearest_mm": 0.2
+            }
+          ]
+        },
+        {
+          "gap": 0.2,
+          "scale": 0.5,
+          "result": {
+            "null": false,
+            "valid": true,
+            "volume_mm3": 194.87133603456311,
+            "solids": [
+              {
+                "volume_mm3": 194.83643940952356,
+                "bounds": [
+                  15.749375000000002,
+                  -3.0093750000000004,
+                  17.7085,
+                  30.394374999999943,
+                  3.0093750000000004,
+                  23.15850000000011
+                ]
+              },
+              {
+                "volume_mm3": 0.034896620750757903,
+                "bounds": [
+                  19.86875,
+                  0.010000000000000009,
+                  21.621000000000006,
+                  30.394374999999943,
+                  1.9125000000000012,
+                  23.15850000000011
+                ]
+              }
+            ]
+          },
+          "first_invalid": null,
+          "invalid_features": [],
+          "measurements": [
+            {
+              "interface": "J0058",
+              "target_mm": 0.1,
+              "nearest_mm": 0.10000000000000031
+            },
+            {
+              "interface": "J0059",
+              "target_mm": 0.1,
+              "nearest_mm": 0.09999999999999876
+            },
+            {
+              "interface": "J0060",
+              "target_mm": 0.1,
+              "nearest_mm": 0.09999999999999876
+            },
+            {
+              "interface": "J0061",
+              "target_mm": 0.1,
+              "nearest_mm": 0.10000000000000031
+            },
+            {
+              "interface": "J0073",
+              "target_mm": 0.1,
+              "nearest_mm": 0.10000000000000031
+            },
+            {
+              "interface": "J0075",
+              "target_mm": 0.1,
+              "nearest_mm": 0.1
+            },
+            {
+              "interface": "J0077",
+              "target_mm": 0.1,
+              "nearest_mm": 0.09999999999999876
+            },
+            {
+              "interface": "J0086",
+              "target_mm": 0.2,
+              "nearest_mm": 0.17746626954269815
+            },
+            {
+              "interface": "J0087",
+              "target_mm": 0.2,
+              "nearest_mm": 0.2
+            }
+          ]
+        },
+        {
+          "gap": 0.3,
+          "scale": 1,
+          "result": {
+            "null": false,
+            "valid": true,
+            "volume_mm3": 1571.2527321204827,
+            "solids": [
+              {
+                "volume_mm3": 1571.2527321204827,
+                "bounds": [
+                  31.548750000000005,
+                  -6.018750000000001,
+                  35.417,
+                  60.73875,
+                  6.018750000000001,
+                  46.267
+                ]
+              }
+            ]
+          },
+          "first_invalid": null,
+          "invalid_features": [],
+          "measurements": [
+            {
+              "interface": "J0058",
+              "target_mm": 0.15,
+              "nearest_mm": 0.15000000000000036
+            },
+            {
+              "interface": "J0059",
+              "target_mm": 0.15,
+              "nearest_mm": 0.14999999999999725
+            },
+            {
+              "interface": "J0060",
+              "target_mm": 0.15,
+              "nearest_mm": 0.14999999999999725
+            },
+            {
+              "interface": "J0061",
+              "target_mm": 0.15,
+              "nearest_mm": 0.15000000000000036
+            },
+            {
+              "interface": "J0073",
+              "target_mm": 0.15,
+              "nearest_mm": 0.15000000000000036
+            },
+            {
+              "interface": "J0075",
+              "target_mm": 0.15,
+              "nearest_mm": 0.15
+            },
+            {
+              "interface": "J0077",
+              "target_mm": 0.15,
+              "nearest_mm": 0.14999999999999725
+            },
+            {
+              "interface": "J0086",
+              "target_mm": 0.3,
+              "nearest_mm": 0.3
+            },
+            {
+              "interface": "J0087",
+              "target_mm": 0.3,
+              "nearest_mm": 0.3
+            }
+          ]
+        }
+      ],
+      "diagnostic_cad": "tmp/fit06-diagnosis/production/ASM-006/diagnostic.FCStd"
+    },
+    {
+      "assembly": "ASM-008",
+      "instance": "Ang1",
+      "construction_error": "('Ang1', 'combined compensation invalid')",
+      "regions": [
+        {
+          "id": "J0073",
+          "a": "D2O",
+          "b": "Ang1",
+          "face_a": 15,
+          "face_b": 6,
+          "status": "pending_native_boolean_limit",
+          "male": "Ang1",
+          "female": "D2O",
+          "male_face": 6,
+          "female_face": 15,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "sample": [
+            55.7083333333,
+            3.625,
+            42.2833333333
+          ],
+          "area_mm2": 3.8281250000000937,
+          "patch_bounds": [
+            53.625,
+            3.625,
+            41.87499999999997,
+            56.75,
+            3.625,
+            43.1
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 1,
+          "gap_definition": "single wall: full total",
+          "candidate_male": "Ang1",
+          "candidate_female": "D2O",
+          "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
+        }
+      ],
+      "states": [
+        {
+          "gap": 0,
+          "scale": 1,
+          "result": {
+            "null": true,
+            "valid": false,
+            "solids": []
+          },
+          "first_invalid": {
+            "feature": "CombinedTools_Ang1",
+            "type": "Part::MultiFuse",
+            "state": [
+              "Touched",
+              "Invalid"
+            ],
+            "shape": {
+              "null": true,
+              "valid": false,
+              "solids": []
+            }
+          },
+          "invalid_features": [
+            {
+              "feature": "CombinedTools_Ang1",
+              "type": "Part::MultiFuse",
+              "state": [
+                "Touched",
+                "Invalid"
+              ],
+              "shape": {
+                "null": true,
+                "valid": false,
+                "solids": []
+              }
+            },
+            {
+              "feature": "Fit_Ang1",
+              "type": "Part::Cut",
+              "state": [
+                "Touched"
+              ],
+              "shape": {
+                "null": true,
+                "valid": false,
+                "solids": []
+              }
+            }
+          ],
+          "measurements": []
+        },
+        {
+          "gap": 0.2,
+          "scale": 1,
+          "result": {
+            "null": true,
+            "valid": false,
+            "solids": []
+          },
+          "first_invalid": {
+            "feature": "CombinedTools_Ang1",
+            "type": "Part::MultiFuse",
+            "state": [
+              "Touched",
+              "Invalid"
+            ],
+            "shape": {
+              "null": true,
+              "valid": false,
+              "solids": []
+            }
+          },
+          "invalid_features": [
+            {
+              "feature": "CombinedTools_Ang1",
+              "type": "Part::MultiFuse",
+              "state": [
+                "Touched",
+                "Invalid"
+              ],
+              "shape": {
+                "null": true,
+                "valid": false,
+                "solids": []
+              }
+            },
+            {
+              "feature": "Fit_Ang1",
+              "type": "Part::Cut",
+              "state": [
+                "Touched"
+              ],
+              "shape": {
+                "null": true,
+                "valid": false,
+                "solids": []
+              }
+            }
+          ],
+          "measurements": []
+        },
+        {
+          "gap": 0.2,
+          "scale": 0.5,
+          "result": {
+            "null": true,
+            "valid": false,
+            "solids": []
+          },
+          "first_invalid": {
+            "feature": "CombinedTools_Ang1",
+            "type": "Part::MultiFuse",
+            "state": [
+              "Touched",
+              "Invalid"
+            ],
+            "shape": {
+              "null": true,
+              "valid": false,
+              "solids": []
+            }
+          },
+          "invalid_features": [
+            {
+              "feature": "CombinedTools_Ang1",
+              "type": "Part::MultiFuse",
+              "state": [
+                "Touched",
+                "Invalid"
+              ],
+              "shape": {
+                "null": true,
+                "valid": false,
+                "solids": []
+              }
+            },
+            {
+              "feature": "Fit_Ang1",
+              "type": "Part::Cut",
+              "state": [
+                "Touched"
+              ],
+              "shape": {
+                "null": true,
+                "valid": false,
+                "solids": []
+              }
+            }
+          ],
+          "measurements": []
+        },
+        {
+          "gap": 0.3,
+          "scale": 1,
+          "result": {
+            "null": true,
+            "valid": false,
+            "solids": []
+          },
+          "first_invalid": {
+            "feature": "CombinedTools_Ang1",
+            "type": "Part::MultiFuse",
+            "state": [
+              "Touched",
+              "Invalid"
+            ],
+            "shape": {
+              "null": true,
+              "valid": false,
+              "solids": []
+            }
+          },
+          "invalid_features": [
+            {
+              "feature": "CombinedTools_Ang1",
+              "type": "Part::MultiFuse",
+              "state": [
+                "Touched",
+                "Invalid"
+              ],
+              "shape": {
+                "null": true,
+                "valid": false,
+                "solids": []
+              }
+            },
+            {
+              "feature": "Fit_Ang1",
+              "type": "Part::Cut",
+              "state": [
+                "Touched"
+              ],
+              "shape": {
+                "null": true,
+                "valid": false,
+                "solids": []
+              }
+            }
+          ],
+          "measurements": []
+        }
+      ],
+      "diagnostic_cad": "tmp/fit06-diagnosis/production/ASM-008/diagnostic.FCStd"
+    },
+    {
+      "assembly": "ASM-009",
+      "instance": "Ang1",
+      "construction_error": null,
+      "regions": [
+        {
+          "id": "J0073",
+          "a": "D2O",
+          "b": "Ang1",
+          "face_a": 15,
+          "face_b": 6,
+          "status": "supported_planar_transverse_wall",
+          "male": "Ang1",
+          "female": "D2O",
+          "male_face": 6,
+          "female_face": 15,
+          "normal": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "sample": [
+            56.7,
+            5.25,
+            60.9
+          ],
+          "area_mm2": 9.922500000000102,
+          "patch_bounds": [
+            54.599999999999994,
+            5.25,
+            59.84999999999997,
+            57.75,
+            5.25,
+            63.00000000000001
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 0.5,
+          "gap_definition": "opposed walls: half total per side",
+          "candidate_male": "Ang1",
+          "candidate_female": "D2O"
+        },
+        {
+          "id": "J0074",
+          "a": "D2O",
+          "b": "Ang1",
+          "face_a": 18,
+          "face_b": 6,
+          "status": "supported_planar_transverse_wall",
+          "male": "Ang1",
+          "female": "D2O",
+          "male_face": 6,
+          "female_face": 18,
+          "normal": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "sample": [
+            43.5,
+            5.25,
+            62.7319148936
+          ],
+          "area_mm2": 0.7238297872341093,
+          "patch_bounds": [
+            42.29999999999993,
+            5.25,
+            62.19574468085101,
+            44.10000000000006,
+            5.25,
+            63.00000000000001
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 0.5,
+          "gap_definition": "opposed walls: half total per side",
+          "candidate_male": "Ang1",
+          "candidate_female": "D2O"
+        },
+        {
+          "id": "J0075",
+          "a": "D2O",
+          "b": "Ang1",
+          "face_a": 19,
+          "face_b": 10,
+          "status": "pending_native_boolean_limit",
+          "male": "Ang1",
+          "female": "D2O",
+          "male_face": 10,
+          "female_face": 19,
+          "normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "sample": [
+            42.8,
+            -5.25,
+            62.8882978723
+          ],
+          "area_mm2": 0.1256648936170466,
+          "patch_bounds": [
+            42.29999999999993,
+            -5.25,
+            62.66489361702122,
+            43.05000000000006,
+            -5.25,
+            63.00000000000001
+          ],
+          "insertion_axis": "X",
+          "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+          "clearance_fraction": 0.5,
+          "gap_definition": "opposed walls: half total per side",
+          "candidate_male": "Ang1",
+          "candidate_female": "D2O",
+          "reason": "0.3mm时最近材料间隙0.13691mm小于要求0.15mm；微小斜边接触区需专门切口，不认定补偿完成"
+        }
+      ],
+      "states": [
+        {
+          "gap": 0,
+          "scale": 1,
+          "result": {
+            "null": false,
+            "valid": true,
+            "volume_mm3": 26784.845674818418,
+            "solids": [
+              {
+                "volume_mm3": 26784.845674818418,
+                "bounds": [
+                  -110.25,
+                  -5.25,
+                  59.849999999999966,
+                  82.95000000000005,
+                  5.2500000000000195,
+                  146.91063829787234
+                ]
+              }
+            ]
+          },
+          "first_invalid": null,
+          "invalid_features": [],
+          "measurements": [
+            {
+              "interface": "J0073",
+              "target_mm": 0.0,
+              "nearest_mm": 2.6645352591003757e-15
+            },
+            {
+              "interface": "J0074",
+              "target_mm": 0.0,
+              "nearest_mm": 2.6645352591003757e-15
+            },
+            {
+              "interface": "J0075",
+              "target_mm": 0.0,
+              "nearest_mm": 8.881784197001252e-16
+            }
+          ]
+        },
+        {
+          "gap": 0.2,
+          "scale": 1,
+          "result": {
+            "null": false,
+            "valid": true,
+            "volume_mm3": 26783.681501946063,
+            "solids": [
+              {
+                "volume_mm3": 26783.681501946063,
+                "bounds": [
+                  -110.25,
+                  -5.250000000000014,
+                  59.74999999999997,
+                  82.95000000000005,
+                  5.2500000000000195,
+                  146.91063829787234
+                ]
+              }
+            ]
+          },
+          "first_invalid": null,
+          "invalid_features": [],
+          "measurements": [
+            {
+              "interface": "J0073",
+              "target_mm": 0.1,
+              "nearest_mm": 0.10000000000000142
+            },
+            {
+              "interface": "J0074",
+              "target_mm": 0.1,
+              "nearest_mm": 0.10000000000000053
+            },
+            {
+              "interface": "J0075",
+              "target_mm": 0.1,
+              "nearest_mm": 0.09999999999999876
+            }
+          ]
+        },
+        {
+          "gap": 0.2,
+          "scale": 0.5,
+          "result": {
+            "null": false,
+            "valid": true,
+            "volume_mm3": 3347.791922783151,
+            "solids": [
+              {
+                "volume_mm3": 3347.791922783151,
+                "bounds": [
+                  -55.125,
+                  -2.625000000000007,
+                  29.824999999999985,
+                  41.47500000000002,
+                  2.6250000000000098,
+                  73.45531914893617
+                ]
+              }
+            ]
+          },
+          "first_invalid": null,
+          "invalid_features": [],
+          "measurements": [
+            {
+              "interface": "J0073",
+              "target_mm": 0.1,
+              "nearest_mm": 0.10000000000000098
+            },
+            {
+              "interface": "J0074",
+              "target_mm": 0.1,
+              "nearest_mm": 0.10000000000000053
+            },
+            {
+              "interface": "J0075",
+              "target_mm": 0.1,
+              "nearest_mm": 0.0684549876313065
+            }
+          ]
+        },
+        {
+          "gap": 0.3,
+          "scale": 1,
+          "result": {
+            "null": false,
+            "valid": true,
+            "volume_mm3": 26783.031935456704,
+            "solids": [
+              {
+                "volume_mm3": 26783.031935456704,
+                "bounds": [
+                  -110.25,
+                  -5.250000000000014,
+                  59.69999999999996,
+                  82.95000000000005,
+                  5.2500000000000195,
+                  146.91063829787234
+                ]
+              }
+            ]
+          },
+          "first_invalid": null,
+          "invalid_features": [],
+          "measurements": [
+            {
+              "interface": "J0073",
+              "target_mm": 0.15,
+              "nearest_mm": 0.15000000000000213
+            },
+            {
+              "interface": "J0074",
+              "target_mm": 0.15,
+              "nearest_mm": 0.15000000000000124
+            },
+            {
+              "interface": "J0075",
+              "target_mm": 0.15,
+              "nearest_mm": 0.13690997526263604
+            }
+          ]
+        }
+      ],
+      "diagnostic_cad": "tmp/fit06-diagnosis/production/ASM-009/diagnostic.FCStd"
+    }
+  ],
+  "maintained_assets_unchanged": true
+}
