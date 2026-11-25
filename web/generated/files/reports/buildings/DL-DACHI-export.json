@@ -1,12 +1,12 @@
 {
   "variant": "DL-DACHI",
-  "source_sha256": "d3044839ebe886b5723812458ad27f4db9e1fb2d8ed7682cccd2969aa45b10c1",
-  "step_solids": 595,
+  "source_sha256": "0b6f8bbe10c411decf761fd4b716aa30f019fc3598ea8a3d676e1f06ce1ad948",
+  "step_solids": 875,
   "step_volume_matches": true,
-  "mesh_member_count": 329,
+  "mesh_member_count": 875,
   "actual_zip_reopened": true,
   "self_contained": true,
-  "bundle_sha256": "2fc7046c5f6bc2cd9209ae1ae0c1c9b5e7a614f8e9f939515eeebfb3ba811a7c",
+  "bundle_sha256": "673d0abf4e341573012f43f34ba5ff7312394c78467385123c897820c9b308f0",
   "stl_scope": "整殿未加工研究几何，含交叠；不是直接可装配的打印生产包",
   "printed": false
 }

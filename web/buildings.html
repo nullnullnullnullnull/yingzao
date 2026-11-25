@@ -17,13 +17,15 @@
   <main id="building-main" tabindex="-1">
     <section class="page-intro"><div><p class="eyebrow">WHOLE BUILDING · EVIDENCE & INTERPRETATION</p><h1>循其文献，复其构架。</h1><p>以木造结构为主，保留不同资料的解释；缺失与推断，随模型一起呈现。</p></div></section>
     <section class="building-heading"><div><p id="building-code" class="model-code">专题 / BLD-FG</p><h2 id="building-name">佛光寺东大殿</h2><p id="building-description">七间四进 · 明栿与草栿 · 单檐四阿顶</p></div><a id="related-assembly" class="inline-link" href="index.html#/assemblies/ASM-009">关联：现有柱头铺作研究 ↗</a></section>
-    <p class="scope-note">研究复原 · 两版均为规整解释形态，含推断与简化。构件有效性检查不代表历史榫卯、承载或实物打印已验证。</p>
+    <p id="revision-warning" class="scope-note">研究复原 · 两版均为规整解释形态，含推断与简化。构件有效性检查不代表历史榫卯、承载或实物打印已验证。</p>
     <div id="loading" role="status">正在读取专题资料与 FreeCAD 导出模型…</div>
     <div id="building-content" hidden>
       <section class="building-controls" aria-label="版本与观察方式">
         <label>建筑 <select id="building"></select></label>
+        <label>模型修订 <select id="edition"></select></label>
         <label>复原版本 <select id="variant"></select></label>
-        <label class="check-label"><input type="checkbox" id="compare">并排比较另一版本</label>
+        <label class="check-label"><input type="checkbox" id="compare">并排比较</label>
+        <label>对照对象 <select id="compare-target"><option value="source">另一资料版本</option><option value="previous">同资料整改前 v0.1</option></select></label>
         <label>高亮 <select id="highlight"><option value="normal">按结构层着色</option><option value="inferred">推断形状（D级）</option><option value="difference">全部版本差异</option><option value="assumed">尺寸或位置含推断</option><option value="dimensions">尺寸差异</option><option value="position">位置差异</option><option value="interpretation">解释差异</option><option value="topology">增删构件</option></select></label>
         <label class="check-label"><input type="checkbox" id="section"><span id="section-label">剖切：隐藏南半部</span></label>
       </section>

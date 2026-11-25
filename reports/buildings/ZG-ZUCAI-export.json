@@ -1,12 +1,12 @@
 {
   "variant": "ZG-ZUCAI",
-  "source_sha256": "b6872c237e9e3a65e3779beaacd669f743813fc5bfdf1822cbdc21b3cde8cc64",
-  "step_solids": 800,
+  "source_sha256": "9dfe6832f4fc833a72a229cbb2c03c3f32b7932cc08c8c2141139079d589263d",
+  "step_solids": 1084,
   "step_volume_matches": true,
-  "mesh_member_count": 416,
+  "mesh_member_count": 1084,
   "actual_zip_reopened": true,
   "self_contained": true,
-  "bundle_sha256": "d9a9a0bc2a15b8798a4d6cf9ed783ab5eb2116045667e367411ba095fea94580",
+  "bundle_sha256": "6cbd226c8c50c8334c45a3d6cfc99a1f04accda689a3b8c3cfc8cae190de7f93",
   "stl_scope": "整殿未加工研究几何，含交叠；不是直接可装配的打印生产包",
   "printed": false
 }

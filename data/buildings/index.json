@@ -13,14 +13,38 @@
       "code": "ZG",
       "name": "镇国寺万佛殿",
       "data": "generated/buildings/ZG-index.json",
-      "defaultVariant": "ZG-RECORD"
+      "defaultVariant": "ZG-RECORD",
+      "revisions": [
+        {
+          "id": "0.2.0",
+          "name": "v0.2 整改研究候选",
+          "data": "generated/buildings/ZG-index.json"
+        },
+        {
+          "id": "0.1.0",
+          "name": "v0.1 整改前（已知缺件/错误）",
+          "data": "generated/archive/v0.1/ZG-index.json"
+        }
+      ]
     },
     {
       "id": "BLD-DL",
       "code": "DL",
       "name": "独乐寺山门",
       "data": "generated/buildings/DL-index.json",
-      "defaultVariant": "DL-RECORD"
+      "defaultVariant": "DL-RECORD",
+      "revisions": [
+        {
+          "id": "0.2.0",
+          "name": "v0.2 整改研究候选",
+          "data": "generated/buildings/DL-index.json"
+        },
+        {
+          "id": "0.1.0",
+          "name": "v0.1 整改前（已知缺件/错误）",
+          "data": "generated/archive/v0.1/DL-index.json"
+        }
+      ]
     }
   ]
 }

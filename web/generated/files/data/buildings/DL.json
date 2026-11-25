@@ -47,8 +47,8 @@
     {
       "id": "DL-RECORD",
       "name": "测绘转引研究基线",
-      "revision": "0.1.0",
-      "status": "整殿研究草模 · 含推断/未加工节点",
+      "revision": "0.2.0",
+      "status": "v0.2逐件整改研究候选 · 含推断/未加工节点",
       "basis": "DL-2023",
       "parameters": {
         "MidBay": {
@@ -93,7 +93,7 @@
         },
         "ColumnHeight": {
           "value": 4340,
-          "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+          "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
           "source": "DL-2023",
           "locator": "表3/4/8及图8–9",
           "grade": "A",
@@ -133,7 +133,7 @@
         },
         "BracketHeight": {
           "value": 1650,
-          "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+          "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
           "source": "DL-2023",
           "locator": "表3/4/8及图8–9",
           "grade": "A",
@@ -263,7 +263,7 @@
         },
         "SideLean": {
           "value": 45,
-          "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+          "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
           "source": "PROJECT",
           "locator": "首版补足规则；模型与网页明确D",
           "grade": "D",
@@ -272,8 +272,8 @@
           "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
         },
         "RiseAtCorner": {
-          "value": 90,
-          "description": "统一生起补足；不冒称逐柱实测",
+          "value": 0,
+          "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
           "source": "PROJECT",
           "locator": "首版补足规则；模型与网页明确D",
           "grade": "D",
@@ -320,8 +320,8 @@
     {
       "id": "DL-DACHI",
       "name": "2023大尺解释版",
-      "revision": "0.1.0",
-      "status": "整殿研究草模 · 含推断/未加工节点",
+      "revision": "0.2.0",
+      "status": "v0.2逐件整改研究候选 · 含推断/未加工节点",
       "basis": "DL-2023",
       "parameters": {
         "MidBay": {
@@ -366,7 +366,7 @@
         },
         "ColumnHeight": {
           "value": 4342,
-          "description": "平柱高；ZG记录为约数且原地面未明；作者研究解释，非现状实测",
+          "description": "平柱高；论文转引记录；作者研究解释，非现状实测",
           "source": "DL-2023",
           "locator": "表3/4/8及图8–9",
           "grade": "B",
@@ -406,7 +406,7 @@
         },
         "BracketHeight": {
           "value": 1670,
-          "description": "柱头至铺作承檩层控制高；作者研究解释，非现状实测",
+          "description": "栌斗底至橑檐槫上皮；含替木及檩径；作者研究解释，非现状实测",
           "source": "DL-2023",
           "locator": "表3/4/8及图8–9",
           "grade": "B",
@@ -536,7 +536,7 @@
         },
         "SideLean": {
           "value": 45,
-          "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+          "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
           "source": "PROJECT",
           "locator": "首版补足规则；模型与网页明确D",
           "grade": "D",
@@ -545,8 +545,8 @@
           "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
         },
         "RiseAtCorner": {
-          "value": 90,
-          "description": "统一生起补足；不冒称逐柱实测",
+          "value": 0,
+          "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
           "source": "PROJECT",
           "locator": "首版补足规则；模型与网页明确D",
           "grade": "D",

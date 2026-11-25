@@ -1,12 +1,12 @@
 {
   "variant": "DL-RECORD",
-  "source_sha256": "a645c81c3e75de11e8858f3ae82e0944259b2b762dac4a7d38b36847fbe90a9e",
-  "step_solids": 595,
+  "source_sha256": "4a7cf1069fe7d165afb6b232a8b389efdfc5d5c817302022c18ec4b54d1cd481",
+  "step_solids": 875,
   "step_volume_matches": true,
-  "mesh_member_count": 329,
+  "mesh_member_count": 875,
   "actual_zip_reopened": true,
   "self_contained": true,
-  "bundle_sha256": "2192040794ec5805403fe7ec85c4e2e1fcdb28d83b0c1cb011560161e78e97d6",
+  "bundle_sha256": "cd3d02963253c38f52272422a51ee3250227652bc35d859700a976fce6221d8d",
   "stl_scope": "整殿未加工研究几何，含交叠；不是直接可装配的打印生产包",
   "printed": false
 }

@@ -19,7 +19,12 @@ for(const code of ['ZG','DL']){
   if(code==='ZG')assert.equal(data.gaps.find(g=>g.id==='ZG-G05').status,'explicit_gap');
   for(const v of data.variants){
    assert.deepEqual(v.parameters,authority.variants.find(a=>a.id===v.id).parameters);
-   assert.equal(v.instances.length,code==='ZG'?416:329);
+   assert.equal(v.revision,'0.2.0');
+   assert.ok(v.instances.length>(code==='ZG'?416:329));
+   assert.ok(v.instances.some(m=>m.componentRole==='连续柱头枋'));
+   assert.ok(v.instances.some(m=>m.componentRole?.includes('华栱')));
+   assert.ok(v.instances.filter(m=>m.bracketId).every(m=>m.geometryRecipe && m.properties.localDimensions));
+   assert.equal(v.parameters.RiseAtCorner.value,0);
    assert.ok(v.instances.every(m=>m.sources.length&&m.gaps.length&&m.properties?.connection.grade==='D'));
    assert.ok(v.instances.some(m=>Object.values(m.properties.dimensions).some(p=>p.grade==='D')));
   }
@@ -50,7 +55,17 @@ for(const code of ['ZG','DL']){
    assert.equal(v.exportValidation.step_volume_matches,true);
    const report=await read(v.downloads.report);
    assert.equal(report.source_sha256,v.sourceSha256);
-   assert.equal(report.positive_volume_primary_intersections.length,code==='ZG'?136:120);
+   assert.ok(report.positive_volume_primary_intersections.length>0);
+   assert.deepEqual(report.primary_floating_candidates,[]);
+   assert.equal(report.logical_brackets_not_used_as_graph_nodes,true);
+   assert.equal(report.seat_status_counts.gap,0);
+   assert.equal(report.seat_status_counts.side_contact_only,0);
+   assert.ok(report.column_head_seats.every(s=>s.horizontal_contact_area_at_output_scale_mm2>0 && s.top_datum_matches));
+   assert.ok(report.continuous_fang_checks.every(r=>r.continuous));
+   assert.equal(report.source_height_datum.matches,true);
+   assert.ok(v.instances.filter(m=>m.layer===5).every(m=>m.stockEndLap?.grade==='D'));
+   assert.ok(!v.instances.some(m=>m.id==='PURLIN_4_1'));
+   if(code==='DL') assert.equal(report.source_height_datum.actual_mm,v.id==='DL-RECORD'?8570:8684);
    assert.equal(v.exportValidation.printed,false);
   }
  });
@@ -59,4 +74,22 @@ test('292 locked shared, research and production assets remain byte-identical',a
  const base=await read('../reports/buildings/ZG-DL-baseline.json');
  assert.equal(Object.keys(base.locked_assets).length,292);
  for(const [p,h] of Object.entries(base.locked_assets))assert.equal(hash(await bytes('../'+p)),h,p);
+});
+
+test('frozen v0.1 authoritative assets retain exact hashes and archived web sources',async()=>{
+ const frozen=await read('../archives/buildings/v0.1/manifest.json');
+ for(const [p,h] of Object.entries(frozen.files))assert.equal(hash(await bytes('../archives/buildings/v0.1/'+p)),h,p);
+ for(const code of ['ZG','DL']){
+  const old=await read(`generated/archive/v0.1/${code}-index.json`);
+  assert.match(old.revisionWarning,/断开/);
+  for(const v of old.variants){
+   assert.equal(v.revision,'0.1.0');
+   assert.equal(v.instances.length,code==='ZG'?416:329);
+   assert.equal(hash(await bytes(`../archives/buildings/v0.1/assemblies/buildings/${v.id}/${v.id}.FCStd`)),v.sourceSha256);
+   assert.equal(hash(await bytes(v.downloads.bundle)),v.exportValidation.bundle_sha256);
+   for(const m of v.instances)assert.ok(m.mesh.startsWith('generated/archive/v0.1/'));
+  }
+  const entry=registry.buildings.find(b=>b.code===code);
+  assert.deepEqual(entry.revisions.map(r=>r.id),['0.2.0','0.1.0']);
+ }
 });

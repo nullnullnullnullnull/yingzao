@@ -55,7 +55,7 @@ def export_buildings(case="FG"):
         bundle=ROOT/'web/generated/files'/f'{ident}-FreeCAD.zip';bundle.parent.mkdir(parents=True,exist_ok=True)
         files=[source,folder/'members.json',folder/'README.md',ROOT/'data/buildings'/(case+'.json'),ROOT/'docs/buildings'/(case+'.md'),ROOT/'docs/buildings/README.md',reportpath,ROOT/'reports/buildings'/(case+'-differences.json'),ROOT/'scripts/build_buildings.py',ROOT/'scripts/build_models.py']
         if case!='FG':
-            files=[p for p in files if p.name!='build_buildings.py']+[ROOT/'scripts/build_buildings.py',ROOT/'scripts/building_study_core.py',ROOT/'scripts'/('build_'+case.lower()+'_building.py'),ROOT/'scripts/validate_building_studies.py',ROOT/'scripts/validate_buildings.py']
+            files=[p for p in files if p.name!='build_buildings.py']+[ROOT/'scripts/build_buildings.py',ROOT/'scripts/building_study_core.py',ROOT/'scripts'/('build_'+case.lower()+'_building.py'),ROOT/'scripts/validate_building_studies.py',ROOT/'scripts/validate_buildings.py',ROOT/'scripts/building_brackets.py',ROOT/'scripts/check_building_brackets.py',ROOT/'scripts/check_building_connections.py',ROOT/'docs/buildings/ZG-DL-remediation.md',ROOT/'docs/buildings/ZG-DL-remediation-delivery.md',ROOT/'reports/buildings/ZG-DL-remediation-validation.json']
         builder='build_buildings.py' if case=='FG' else 'build_'+case.lower()+'_building.py'
         with zipfile.ZipFile(bundle,'w') as z:
             for path in files:zip_entry(z,path.relative_to(ROOT).as_posix(),path.read_bytes())
@@ -78,7 +78,7 @@ def export_buildings(case="FG"):
         downloads={'bundle':f'generated/files/{bundle.name}','step':copy_asset(step),'stl':copy_asset(stl),'members':copy_asset(folder/'members.json'),
                    'report':copy_asset(reportpath),'exportReport':copy_asset(exportreport),'evidence':copy_asset(ROOT/'data/buildings'/(case+'.json')),'notes':copy_asset(ROOT/'docs/buildings'/(case+'.md'))}
         result['variants'].append({**variant,'instances':instances,'layers':reg['layers'],'bounds':[compound.BoundBox.XLength,compound.BoundBox.YLength,compound.BoundBox.ZLength],
-                                   'sourceSha256':sha(source),'preview':f'generated/buildings/{preview.name}','downloads':downloads,
+                                   'bracketRecipe':reg.get('bracket_recipe'),'connectionSummary':{k:report.get(k) for k in ['seat_status_counts','continuous_fang_checks','source_height_datum','rafter_end_zone_gaps','bracket_children_checked']},'sourceSha256':sha(source),'preview':f'generated/buildings/{preview.name}','downloads':downloads,
                                    'validation':{k:report[k] for k in ['all_saved_members_valid_closed','half_scale_coordinates_and_volumes','native_explosion_preserves_shapes','moved_directory_reopen']},
                                    'intersectionCount':len(report['positive_volume_primary_intersections']),'exportValidation':output_report})
         App.closeDocument(doc.Name)

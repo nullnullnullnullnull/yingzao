@@ -1,3 +1,5 @@
+> 本文为v0.1历史交付记录。其铺作内部和接口检查范围不足，已由后续整改核查指出；当前结果见ZG-DL-remediation-delivery.md，不应沿用本文旧检查结论认证构造。
+
 # 两案整殿研究复原交付记录
 
 本次实施位于 `/Users/charles/.codex/worktrees/zhenguo-dule-buildings/营造`，分支 `codex/zhenguo-dule-buildings`，基线 a128b60。保持独立，不合并 main、不推送，不改变主工作区的文件、索引或服务。主工作区已继续产生提交和未提交修改，不能用本分支文件覆盖回去。

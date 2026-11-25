@@ -1,0 +1,95 @@
+{
+  "remediation_revision": "0.2.0",
+  "frozen_v01_hashes_unchanged": true,
+  "native_variants": [
+    {
+      "id": "ZG-RECORD",
+      "source_sha256": "2af6f699634220d24a6c149198917445505e0f1b94e9e4d730768b6ab8c3faf3",
+      "members": 1084,
+      "bracket_seats": {
+        "horizontal_face_candidate": 472,
+        "overlap_requires_joint_review": 0,
+        "side_contact_only": 0,
+        "gap": 0
+      },
+      "unmachined_pairs": 852
+    },
+    {
+      "id": "ZG-ZUCAI",
+      "source_sha256": "9dfe6832f4fc833a72a229cbb2c03c3f32b7932cc08c8c2141139079d589263d",
+      "members": 1084,
+      "bracket_seats": {
+        "horizontal_face_candidate": 472,
+        "overlap_requires_joint_review": 0,
+        "side_contact_only": 0,
+        "gap": 0
+      },
+      "unmachined_pairs": 862
+    },
+    {
+      "id": "DL-RECORD",
+      "source_sha256": "4a7cf1069fe7d165afb6b232a8b389efdfc5d5c817302022c18ec4b54d1cd481",
+      "members": 875,
+      "bracket_seats": {
+        "horizontal_face_candidate": 352,
+        "overlap_requires_joint_review": 0,
+        "side_contact_only": 0,
+        "gap": 0
+      },
+      "unmachined_pairs": 470
+    },
+    {
+      "id": "DL-DACHI",
+      "source_sha256": "0b6f8bbe10c411decf761fd4b716aa30f019fc3598ea8a3d676e1f06ce1ad948",
+      "members": 875,
+      "bracket_seats": {
+        "horizontal_face_candidate": 352,
+        "overlap_requires_joint_review": 0,
+        "side_contact_only": 0,
+        "gap": 0
+      },
+      "unmachined_pairs": 482
+    }
+  ],
+  "base_commit": "a128b60ba6a9919e02ca2c4c0e9c3c1d4e7d2c89",
+  "task_head": "f8e19fac92c79a82f71bea9365354a39992dabb2",
+  "main_head_read_only": "0301660f1ff2578a9134e61a7af92ebeb3ea9fc6",
+  "locked_asset_count": 292,
+  "locked_assets_unchanged": true,
+  "old_generated_assets_unchanged_except": [
+    "web/generated/catalog.json",
+    "web/generated/files/docs/buildings/README.md"
+  ],
+  "catalog_non_building_fields_unchanged": true,
+  "committed_path_overlap_with_main": [
+    "web/buildings.js",
+    "web/generated/catalog.json"
+  ],
+  "main_worktree_has_uncommitted_work": true,
+  "main_written_by_this_audit": false,
+  "merged": false,
+  "pushed": false,
+  "preview": "http://localhost:4191/buildings.html?building=BLD-ZG",
+  "web_tests_passed": 27,
+  "browser_checks": [
+    "ZG/DL/FG selection",
+    "v0.1 archive with warning and current v0.2 switch",
+    "same-source before/after comparison",
+    "source variants retained independently",
+    "busy controls and view direction preserved when switching",
+    "both new source variants",
+    "side-by-side synchronized view",
+    "difference categories and inferred attributes",
+    "clipping and native explosion",
+    "member property evidence after picking",
+    "390 CSS pixel width without horizontal overflow",
+    "FreeCAD download links and actual ZIP reopen"
+  ],
+  "limitations": [
+    "core survey monographs not fully acquired",
+    "corner and intercolumn exact topology, end heels and rafter laps remain declared D-grade candidates",
+    "hidden historical joinery unverified",
+    "unmachined pairs include individual bracket nodes in v0.2; not directly comparable to v0.1 counts",
+    "contact candidates do not certify bearing footprint or structural safety"
+  ]
+}
