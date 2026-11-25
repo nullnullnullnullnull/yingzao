@@ -1,0 +1,770 @@
+[
+  {
+    "id": "REF-001",
+    "status": "比例示意模型；非古建构件复原",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          30.0,
+          10.0,
+          15.0
+        ],
+        "volume_mm3": 4500.0,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          60.0,
+          20.0,
+          30.0
+        ],
+        "volume_mm3": 36000.0,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          30.0,
+          10.0,
+          15.0
+        ],
+        "volume_mm3": 4500.0,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          60.0,
+          20.0,
+          30.0
+        ],
+        "volume_mm3": 36000.0,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  },
+  {
+    "id": "REF-002",
+    "status": "比例示意模型；非古建构件复原",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          30.0,
+          4.0,
+          6.0
+        ],
+        "volume_mm3": 720.0,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          60.0,
+          8.0,
+          12.0
+        ],
+        "volume_mm3": 5760.0,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          30.0,
+          4.0,
+          6.0
+        ],
+        "volume_mm3": 720.0,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          60.0,
+          8.0,
+          12.0
+        ],
+        "volume_mm3": 5760.0,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  },
+  {
+    "id": "REF-003",
+    "status": "比例示意模型；非古建构件复原",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          30.0,
+          10.0,
+          21.0
+        ],
+        "volume_mm3": 5220.0,
+        "valid_brep": true,
+        "closed_solids": 2,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          60.0,
+          20.0,
+          42.0
+        ],
+        "volume_mm3": 41760.0,
+        "valid_brep": true,
+        "closed_solids": 2,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          30.0,
+          10.0,
+          21.0
+        ],
+        "volume_mm3": 5220.0,
+        "valid_brep": true,
+        "closed_solids": 2,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          60.0,
+          20.0,
+          42.0
+        ],
+        "volume_mm3": 41760.0,
+        "valid_brep": true,
+        "closed_solids": 2,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  },
+  {
+    "id": "DOU-001",
+    "status": "研究草模；形制未定稿",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          16.0,
+          14.0,
+          10.0
+        ],
+        "volume_mm3": 1461.3333333333335,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          32.0,
+          28.0,
+          20.0
+        ],
+        "volume_mm3": 11690.666666666668,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          16.0,
+          14.0,
+          10.0
+        ],
+        "volume_mm3": 1461.3333333333335,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          32.0,
+          28.0,
+          20.0
+        ],
+        "volume_mm3": 11690.666666666668,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  },
+  {
+    "id": "DOU-002",
+    "status": "研究草模；形制未定稿",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          16.0,
+          16.0,
+          10.0
+        ],
+        "volume_mm3": 1685.3333333333333,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          32.0,
+          32.0,
+          20.0
+        ],
+        "volume_mm3": 13482.666666666666,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          16.0,
+          16.0,
+          10.0
+        ],
+        "volume_mm3": 1685.3333333333333,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          32.0,
+          32.0,
+          20.0
+        ],
+        "volume_mm3": 13482.666666666666,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  },
+  {
+    "id": "DOU-003",
+    "status": "研究草模；形制未定稿",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          18.0,
+          16.0,
+          10.0
+        ],
+        "volume_mm3": 1669.3333333333328,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          36.0,
+          32.0,
+          20.0
+        ],
+        "volume_mm3": 13354.666666666662,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          18.0,
+          16.0,
+          10.0
+        ],
+        "volume_mm3": 1669.3333333333328,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          36.0,
+          32.0,
+          20.0
+        ],
+        "volume_mm3": 13354.666666666662,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  },
+  {
+    "id": "DOU-004",
+    "status": "研究草模；形制未定稿",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          32.0,
+          32.0,
+          20.0
+        ],
+        "volume_mm3": 14282.666666666672,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          64.0,
+          64.0,
+          40.0
+        ],
+        "volume_mm3": 114261.33333333337,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          32.0,
+          32.0,
+          20.0
+        ],
+        "volume_mm3": 14282.666666666672,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          64.0,
+          64.0,
+          40.0
+        ],
+        "volume_mm3": 114261.33333333337,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  },
+  {
+    "id": "GONG-001",
+    "status": "研究草模；形制未定稿",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          72.0,
+          10.000000000000005,
+          21.000000000000004
+        ],
+        "volume_mm3": 9350.000000000004,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          144.0,
+          20.00000000000001,
+          42.00000000000001
+        ],
+        "volume_mm3": 74800.00000000003,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          72.0,
+          10.000000000000005,
+          21.000000000000004
+        ],
+        "volume_mm3": 9350.000000000004,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          144.0,
+          20.00000000000001,
+          42.00000000000001
+        ],
+        "volume_mm3": 74800.00000000003,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  },
+  {
+    "id": "GONG-002",
+    "status": "研究草模；形制未定稿",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          62.0,
+          10.000000000000004,
+          15.000000000000004
+        ],
+        "volume_mm3": 6673.749999999998,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          124.0,
+          20.000000000000007,
+          30.000000000000007
+        ],
+        "volume_mm3": 53389.999999999985,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          62.0,
+          10.000000000000004,
+          15.000000000000004
+        ],
+        "volume_mm3": 6673.749999999998,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          124.0,
+          20.000000000000007,
+          30.000000000000007
+        ],
+        "volume_mm3": 53389.999999999985,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  },
+  {
+    "id": "GONG-003",
+    "status": "研究草模；形制未定稿",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          62.0,
+          10.000000000000004,
+          15.000000000000004
+        ],
+        "volume_mm3": 6549.999999999998,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          124.0,
+          20.000000000000007,
+          30.000000000000007
+        ],
+        "volume_mm3": 52399.999999999985,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          62.0,
+          10.000000000000004,
+          15.000000000000004
+        ],
+        "volume_mm3": 6549.999999999998,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          124.0,
+          20.000000000000007,
+          30.000000000000007
+        ],
+        "volume_mm3": 52399.999999999985,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  },
+  {
+    "id": "GONG-004",
+    "status": "研究草模；形制未定稿",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          72.0,
+          10.000000000000005,
+          15.000000000000004
+        ],
+        "volume_mm3": 7515.999999999999,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          144.0,
+          20.00000000000001,
+          30.000000000000007
+        ],
+        "volume_mm3": 60127.99999999999,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          72.0,
+          10.000000000000005,
+          15.000000000000004
+        ],
+        "volume_mm3": 7515.999999999999,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          144.0,
+          20.00000000000001,
+          30.000000000000007
+        ],
+        "volume_mm3": 60127.99999999999,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  },
+  {
+    "id": "GONG-005",
+    "status": "研究草模；形制未定稿",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "checks": [
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          92.0,
+          10.000000000000005,
+          15.000000000000004
+        ],
+        "volume_mm3": 10397.499999999998,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          184.0,
+          20.00000000000001,
+          30.000000000000007
+        ],
+        "volume_mm3": 83179.99999999999,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true
+      },
+      {
+        "mm_per_fen": 1.0,
+        "bbox_mm": [
+          92.0,
+          10.000000000000005,
+          15.000000000000004
+        ],
+        "volume_mm3": 10397.499999999998,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      },
+      {
+        "mm_per_fen": 2.0,
+        "bbox_mm": [
+          184.0,
+          20.00000000000001,
+          30.000000000000007
+        ],
+        "volume_mm3": 83179.99999999999,
+        "valid_brep": true,
+        "closed_solids": 1,
+        "fully_constrained_sketches": true,
+        "reopened": true
+      }
+    ],
+    "stl_mesh_solid": true,
+    "historical_fidelity": "research draft; assumptions in component card",
+    "print_verified": false
+  }
+]

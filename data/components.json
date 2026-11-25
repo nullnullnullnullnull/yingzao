@@ -1,0 +1,759 @@
+[
+  {
+    "id": "REF-001",
+    "name": "材截面样块",
+    "english": "Cai proportion",
+    "kind": "reference",
+    "evidence": "EV-001 / EV-002",
+    "source_pages": "PDF 149；书内 75",
+    "status": "比例示意模型；非古建构件复原",
+    "asset_class": "不可复用的专用模型（研究辅助样块）",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 30,
+        "unit": "材分",
+        "description": "自定的样块展示长度，非文献规定"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "横截面厚度；EV-001 / EV-002"
+      },
+      "HeightFen": {
+        "value": 15,
+        "unit": "材分",
+        "description": "横截面高度；EV-001 / EV-002"
+      }
+    },
+    "assumptions": [
+      "本件是现代比例示意物，长度与配色为展示选择，不是实际建筑构件。"
+    ],
+    "axes": "X 为自定样块长向，Y 为截面厚度，Z 为截面高度；原点为底面中心。"
+  },
+  {
+    "id": "REF-002",
+    "name": "栔截面样块",
+    "english": "Qi proportion",
+    "kind": "reference",
+    "evidence": "EV-001 / EV-002",
+    "source_pages": "PDF 149；书内 75",
+    "status": "比例示意模型；非古建构件复原",
+    "asset_class": "不可复用的专用模型（研究辅助样块）",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 30,
+        "unit": "材分",
+        "description": "自定的样块展示长度，非文献规定"
+      },
+      "ThicknessFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "横截面厚度；EV-001 / EV-002"
+      },
+      "HeightFen": {
+        "value": 6,
+        "unit": "材分",
+        "description": "横截面高度；EV-001 / EV-002"
+      }
+    },
+    "assumptions": [
+      "本件是现代比例示意物，长度与配色为展示选择，不是实际建筑构件。"
+    ],
+    "axes": "X 为自定样块长向，Y 为截面厚度，Z 为截面高度；原点为底面中心。"
+  },
+  {
+    "id": "REF-003",
+    "name": "足材高度关系示意",
+    "english": "Full-cai illustration",
+    "kind": "reference",
+    "evidence": "EV-001 / EV-002",
+    "source_pages": "PDF 149；书内 75",
+    "status": "比例示意模型；非古建构件复原",
+    "asset_class": "不可复用的专用模型（研究辅助样块）",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 30,
+        "unit": "材分",
+        "description": "自定的样块展示长度，非文献规定"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "横截面厚度；EV-001 / EV-002"
+      },
+      "HeightFen": {
+        "value": 15,
+        "unit": "材分",
+        "description": "横截面高度；EV-001 / EV-002"
+      },
+      "QiWidthFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "栔示意截面厚度；居中放置仅为展示假设"
+      },
+      "QiHeightFen": {
+        "value": 6,
+        "unit": "材分",
+        "description": "栔示意高度；EV-002"
+      }
+    },
+    "assumptions": [
+      "本件是现代比例示意物，长度与配色为展示选择，不是实际建筑构件。",
+      "栔样块置于材样块上方居中，仅说明 15+6=21 的高度关系；不代表所有足材构件的真实截面或节点。"
+    ],
+    "axes": "X 为自定样块长向，Y 为截面厚度，Z 为截面高度；原点为底面中心。"
+  },
+  {
+    "id": "DOU-001",
+    "name": "散枓",
+    "english": "San dou",
+    "kind": "dou",
+    "evidence": "EV-003",
+    "source_pages": "PDF 162；书内 88",
+    "status": "研究草模；形制未定稿",
+    "asset_class": "可复用标准构件",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 16,
+        "unit": "材分",
+        "description": "普通型长；扫描原文"
+      },
+      "WidthFen": {
+        "value": 14,
+        "unit": "材分",
+        "description": "普通型广；扫描原文"
+      },
+      "HeightFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "普通型总高；扫描原文"
+      },
+      "SlopeHeightFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "下部欹段高度；扫描原文"
+      },
+      "InsetFen": {
+        "value": 2,
+        "unit": "材分",
+        "description": "底面各面收杀量；扫描原文"
+      },
+      "SlotWidthFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "开口宽；扫描原文"
+      },
+      "SlotDepthFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "开口深；扫描原文"
+      }
+    },
+    "assumptions": [
+      "本版用直纹放样表达底面收杀，尚未实现原文的欹凹（小枓半分、栌枓一分），不能当作定稿形制。",
+      "槽向映射为当前独立构件坐标下的研究解释，尚未与图样、建筑朝向及相交件完成核对。",
+      "本轮仅默认普通非角部形式；不包含圆形、角柱、平盘或交栿等变体。"
+    ],
+    "axes": "X 对应条文长，Y 对应条文广，Z 向上；底面中心为原点。槽向仅按研究解释，非既定建筑内外向。",
+    "slot_axis": "Y",
+    "cross_slot": false
+  },
+  {
+    "id": "DOU-002",
+    "name": "齐心枓",
+    "english": "Qixin dou",
+    "kind": "dou",
+    "evidence": "EV-004",
+    "source_pages": "PDF 161–162；书内 87–88",
+    "status": "研究草模；形制未定稿",
+    "asset_class": "可复用标准构件",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 16,
+        "unit": "材分",
+        "description": "普通型长；扫描原文"
+      },
+      "WidthFen": {
+        "value": 16,
+        "unit": "材分",
+        "description": "普通型广；扫描原文"
+      },
+      "HeightFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "普通型总高；扫描原文"
+      },
+      "SlopeHeightFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "下部欹段高度；扫描原文"
+      },
+      "InsetFen": {
+        "value": 2,
+        "unit": "材分",
+        "description": "底面各面收杀量；扫描原文"
+      },
+      "SlotWidthFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "开口宽；扫描原文"
+      },
+      "SlotDepthFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "开口深；扫描原文"
+      }
+    },
+    "assumptions": [
+      "本版用直纹放样表达底面收杀，尚未实现原文的欹凹（小枓半分、栌枓一分），不能当作定稿形制。",
+      "槽向映射为当前独立构件坐标下的研究解释，尚未与图样、建筑朝向及相交件完成核对。",
+      "本轮仅默认普通非角部形式；不包含圆形、角柱、平盘或交栿等变体。"
+    ],
+    "axes": "X 对应条文长，Y 对应条文广，Z 向上；底面中心为原点。槽向仅按研究解释，非既定建筑内外向。",
+    "slot_axis": "X",
+    "cross_slot": false
+  },
+  {
+    "id": "DOU-003",
+    "name": "交互枓",
+    "english": "Jiaohu dou",
+    "kind": "dou",
+    "evidence": "EV-005",
+    "source_pages": "PDF 161–162；书内 87–88",
+    "status": "研究草模；形制未定稿",
+    "asset_class": "可复用标准构件",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 18,
+        "unit": "材分",
+        "description": "普通型长；扫描原文"
+      },
+      "WidthFen": {
+        "value": 16,
+        "unit": "材分",
+        "description": "普通型广；扫描原文"
+      },
+      "HeightFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "普通型总高；扫描原文"
+      },
+      "SlopeHeightFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "下部欹段高度；扫描原文"
+      },
+      "InsetFen": {
+        "value": 2,
+        "unit": "材分",
+        "description": "底面各面收杀量；扫描原文"
+      },
+      "SlotWidthFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "开口宽；扫描原文"
+      },
+      "SlotDepthFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "开口深；扫描原文"
+      }
+    },
+    "assumptions": [
+      "本版用直纹放样表达底面收杀，尚未实现原文的欹凹（小枓半分、栌枓一分），不能当作定稿形制。",
+      "槽向映射为当前独立构件坐标下的研究解释，尚未与图样、建筑朝向及相交件完成核对。",
+      "本轮仅默认普通非角部形式；不包含圆形、角柱、平盘或交栿等变体。",
+      "十字槽已表达；隔口包耳尚未实现，其位置与局部剖面须再核图样。"
+    ],
+    "axes": "X 对应条文长，Y 对应条文广，Z 向上；底面中心为原点。槽向仅按研究解释，非既定建筑内外向。",
+    "slot_axis": "X",
+    "cross_slot": true
+  },
+  {
+    "id": "DOU-004",
+    "name": "栌枓",
+    "english": "Lu dou",
+    "kind": "dou",
+    "evidence": "EV-006",
+    "source_pages": "PDF 160–162；书内 86–88",
+    "status": "研究草模；形制未定稿",
+    "asset_class": "可复用标准构件",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 32,
+        "unit": "材分",
+        "description": "普通型长；扫描原文"
+      },
+      "WidthFen": {
+        "value": 32,
+        "unit": "材分",
+        "description": "普通型广；扫描原文"
+      },
+      "HeightFen": {
+        "value": 20,
+        "unit": "材分",
+        "description": "普通型总高；扫描原文"
+      },
+      "SlopeHeightFen": {
+        "value": 8,
+        "unit": "材分",
+        "description": "下部欹段高度；扫描原文"
+      },
+      "InsetFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "底面各面收杀量；扫描原文"
+      },
+      "SlotWidthFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "开口宽；扫描原文"
+      },
+      "SlotDepthFen": {
+        "value": 8,
+        "unit": "材分",
+        "description": "开口深；扫描原文"
+      }
+    },
+    "assumptions": [
+      "本版用直纹放样表达底面收杀，尚未实现原文的欹凹（小枓半分、栌枓一分），不能当作定稿形制。",
+      "槽向映射为当前独立构件坐标下的研究解释，尚未与图样、建筑朝向及相交件完成核对。",
+      "本轮仅默认普通非角部形式；不包含圆形、角柱、平盘或交栿等变体。",
+      "十字槽已表达；隔口包耳尚未实现，其位置与局部剖面须再核图样。"
+    ],
+    "axes": "X 对应条文长，Y 对应条文广，Z 向上；底面中心为原点。槽向仅按研究解释，非既定建筑内外向。",
+    "slot_axis": "X",
+    "cross_slot": true
+  },
+  {
+    "id": "GONG-001",
+    "name": "华栱",
+    "english": "Hua gong",
+    "kind": "gong",
+    "evidence": "EV-007",
+    "source_pages": "PDF 150、152–154；书内 76、78–80",
+    "status": "研究草模；形制未定稿",
+    "asset_class": "可复用标准构件",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 72,
+        "unit": "材分",
+        "description": "所选普通型条文长度；不含特定条件减长"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "如材厚十；EV-001 / EV-007"
+      },
+      "HeightFen": {
+        "value": 21,
+        "unit": "材分",
+        "description": "华栱选足材高度21；其他选普通单材15"
+      },
+      "RollCount": {
+        "value": 4,
+        "unit": "瓣",
+        "description": "每头卷杀瓣数；整数，修改需重新生成草图拓扑"
+      },
+      "RollStepFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "每瓣长；原文"
+      },
+      "RollDropFen": {
+        "value": 9,
+        "unit": "材分",
+        "description": "下杀九；通则，几何实现仍为研究假设"
+      },
+      "EndSeatFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "端部坐枓处长度暂拟，非已核文献尺寸"
+      },
+      "CentreSeatFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "中心坐枓处长度暂拟，非已核文献尺寸"
+      },
+      "EyeDepthFen": {
+        "value": 9,
+        "unit": "材分",
+        "description": "单材栱眼深3；足材上部另加6为本版解释"
+      },
+      "NotchWidthFen": {
+        "value": 20,
+        "unit": "材分",
+        "description": "华栱底口宽20；余栱上口宽8；原文"
+      },
+      "NotchDepthFen": {
+        "value": 5,
+        "unit": "材分",
+        "description": "华栱底口深5；余栱上口深10；原文"
+      }
+    },
+    "assumptions": [
+      "卷杀端部采用分瓣折线的二次采样草模：向内第 i 瓣端点的下缘高度为 9×(1−i/n)²；这不是已考证的历史卷杀作图法，仍待图样核验。",
+      "坐枓处暂以中心与端部各10材分作为参数化占位；栱眼长度随此推导，不能视作历史尺寸结论。",
+      "本版未实现子荫、隐出细部及条件性卯口；不包含角部、骑栿、减长或其他组合变体。",
+      "本件仅为独立研究草模，不能据此认定其与枓的接口及整组装配已经成立。",
+      "华栱选择足材高度，足材增加部分与栱眼的表达仍为暂拟，未完成隐出细部。"
+    ],
+    "axes": "X 为栱主长向，Y 为材厚，Z 为条文广/高度；底面外包盒中心为原点。"
+  },
+  {
+    "id": "GONG-002",
+    "name": "泥道栱",
+    "english": "Nidao gong",
+    "kind": "gong",
+    "evidence": "EV-007",
+    "source_pages": "PDF 151–154；书内 77–80",
+    "status": "研究草模；形制未定稿",
+    "asset_class": "可复用标准构件",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 62,
+        "unit": "材分",
+        "description": "所选普通型条文长度；不含特定条件减长"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "如材厚十；EV-001 / EV-007"
+      },
+      "HeightFen": {
+        "value": 15,
+        "unit": "材分",
+        "description": "华栱选足材高度21；其他选普通单材15"
+      },
+      "RollCount": {
+        "value": 4,
+        "unit": "瓣",
+        "description": "每头卷杀瓣数；整数，修改需重新生成草图拓扑"
+      },
+      "RollStepFen": {
+        "value": 3.5,
+        "unit": "材分",
+        "description": "每瓣长；原文"
+      },
+      "RollDropFen": {
+        "value": 9,
+        "unit": "材分",
+        "description": "下杀九；通则，几何实现仍为研究假设"
+      },
+      "EndSeatFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "端部坐枓处长度暂拟，非已核文献尺寸"
+      },
+      "CentreSeatFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "中心坐枓处长度暂拟，非已核文献尺寸"
+      },
+      "EyeDepthFen": {
+        "value": 3,
+        "unit": "材分",
+        "description": "单材栱眼深3；足材上部另加6为本版解释"
+      },
+      "NotchWidthFen": {
+        "value": 8,
+        "unit": "材分",
+        "description": "华栱底口宽20；余栱上口宽8；原文"
+      },
+      "NotchDepthFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "华栱底口深5；余栱上口深10；原文"
+      }
+    },
+    "assumptions": [
+      "卷杀端部采用分瓣折线的二次采样草模：向内第 i 瓣端点的下缘高度为 9×(1−i/n)²；这不是已考证的历史卷杀作图法，仍待图样核验。",
+      "坐枓处暂以中心与端部各10材分作为参数化占位；栱眼长度随此推导，不能视作历史尺寸结论。",
+      "本版未实现子荫、隐出细部及条件性卯口；不包含角部、骑栿、减长或其他组合变体。",
+      "本件仅为独立研究草模，不能据此认定其与枓的接口及整组装配已经成立。"
+    ],
+    "axes": "X 为栱主长向，Y 为材厚，Z 为条文广/高度；底面外包盒中心为原点。"
+  },
+  {
+    "id": "GONG-003",
+    "name": "瓜子栱",
+    "english": "Guazi gong",
+    "kind": "gong",
+    "evidence": "EV-007",
+    "source_pages": "PDF 151–154；书内 77–80",
+    "status": "研究草模；形制未定稿",
+    "asset_class": "可复用标准构件",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 62,
+        "unit": "材分",
+        "description": "所选普通型条文长度；不含特定条件减长"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "如材厚十；EV-001 / EV-007"
+      },
+      "HeightFen": {
+        "value": 15,
+        "unit": "材分",
+        "description": "华栱选足材高度21；其他选普通单材15"
+      },
+      "RollCount": {
+        "value": 4,
+        "unit": "瓣",
+        "description": "每头卷杀瓣数；整数，修改需重新生成草图拓扑"
+      },
+      "RollStepFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "每瓣长；原文"
+      },
+      "RollDropFen": {
+        "value": 9,
+        "unit": "材分",
+        "description": "下杀九；通则，几何实现仍为研究假设"
+      },
+      "EndSeatFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "端部坐枓处长度暂拟，非已核文献尺寸"
+      },
+      "CentreSeatFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "中心坐枓处长度暂拟，非已核文献尺寸"
+      },
+      "EyeDepthFen": {
+        "value": 3,
+        "unit": "材分",
+        "description": "单材栱眼深3；足材上部另加6为本版解释"
+      },
+      "NotchWidthFen": {
+        "value": 8,
+        "unit": "材分",
+        "description": "华栱底口宽20；余栱上口宽8；原文"
+      },
+      "NotchDepthFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "华栱底口深5；余栱上口深10；原文"
+      }
+    },
+    "assumptions": [
+      "卷杀端部采用分瓣折线的二次采样草模：向内第 i 瓣端点的下缘高度为 9×(1−i/n)²；这不是已考证的历史卷杀作图法，仍待图样核验。",
+      "坐枓处暂以中心与端部各10材分作为参数化占位；栱眼长度随此推导，不能视作历史尺寸结论。",
+      "本版未实现子荫、隐出细部及条件性卯口；不包含角部、骑栿、减长或其他组合变体。",
+      "本件仅为独立研究草模，不能据此认定其与枓的接口及整组装配已经成立。"
+    ],
+    "axes": "X 为栱主长向，Y 为材厚，Z 为条文广/高度；底面外包盒中心为原点。"
+  },
+  {
+    "id": "GONG-004",
+    "name": "令栱",
+    "english": "Ling gong",
+    "kind": "gong",
+    "evidence": "EV-007",
+    "source_pages": "PDF 152–154；书内 78–80",
+    "status": "研究草模；形制未定稿",
+    "asset_class": "可复用标准构件",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 72,
+        "unit": "材分",
+        "description": "所选普通型条文长度；不含特定条件减长"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "如材厚十；EV-001 / EV-007"
+      },
+      "HeightFen": {
+        "value": 15,
+        "unit": "材分",
+        "description": "华栱选足材高度21；其他选普通单材15"
+      },
+      "RollCount": {
+        "value": 5,
+        "unit": "瓣",
+        "description": "每头卷杀瓣数；整数，修改需重新生成草图拓扑"
+      },
+      "RollStepFen": {
+        "value": 4,
+        "unit": "材分",
+        "description": "每瓣长；原文"
+      },
+      "RollDropFen": {
+        "value": 9,
+        "unit": "材分",
+        "description": "下杀九；通则，几何实现仍为研究假设"
+      },
+      "EndSeatFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "端部坐枓处长度暂拟，非已核文献尺寸"
+      },
+      "CentreSeatFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "中心坐枓处长度暂拟，非已核文献尺寸"
+      },
+      "EyeDepthFen": {
+        "value": 3,
+        "unit": "材分",
+        "description": "单材栱眼深3；足材上部另加6为本版解释"
+      },
+      "NotchWidthFen": {
+        "value": 8,
+        "unit": "材分",
+        "description": "华栱底口宽20；余栱上口宽8；原文"
+      },
+      "NotchDepthFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "华栱底口深5；余栱上口深10；原文"
+      }
+    },
+    "assumptions": [
+      "卷杀端部采用分瓣折线的二次采样草模：向内第 i 瓣端点的下缘高度为 9×(1−i/n)²；这不是已考证的历史卷杀作图法，仍待图样核验。",
+      "坐枓处暂以中心与端部各10材分作为参数化占位；栱眼长度随此推导，不能视作历史尺寸结论。",
+      "本版未实现子荫、隐出细部及条件性卯口；不包含角部、骑栿、减长或其他组合变体。",
+      "本件仅为独立研究草模，不能据此认定其与枓的接口及整组装配已经成立。"
+    ],
+    "axes": "X 为栱主长向，Y 为材厚，Z 为条文广/高度；底面外包盒中心为原点。"
+  },
+  {
+    "id": "GONG-005",
+    "name": "慢栱",
+    "english": "Man gong",
+    "kind": "gong",
+    "evidence": "EV-007",
+    "source_pages": "PDF 152–154；书内 78–80",
+    "status": "研究草模；形制未定稿",
+    "asset_class": "可复用标准构件",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "unit": "mm/材分",
+        "description": "展示输出尺度；只验证 1 与 2，不是历史材等"
+      },
+      "LengthFen": {
+        "value": 92,
+        "unit": "材分",
+        "description": "所选普通型条文长度；不含特定条件减长"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "如材厚十；EV-001 / EV-007"
+      },
+      "HeightFen": {
+        "value": 15,
+        "unit": "材分",
+        "description": "华栱选足材高度21；其他选普通单材15"
+      },
+      "RollCount": {
+        "value": 4,
+        "unit": "瓣",
+        "description": "每头卷杀瓣数；整数，修改需重新生成草图拓扑"
+      },
+      "RollStepFen": {
+        "value": 3,
+        "unit": "材分",
+        "description": "每瓣长；原文"
+      },
+      "RollDropFen": {
+        "value": 9,
+        "unit": "材分",
+        "description": "下杀九；通则，几何实现仍为研究假设"
+      },
+      "EndSeatFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "端部坐枓处长度暂拟，非已核文献尺寸"
+      },
+      "CentreSeatFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "中心坐枓处长度暂拟，非已核文献尺寸"
+      },
+      "EyeDepthFen": {
+        "value": 3,
+        "unit": "材分",
+        "description": "单材栱眼深3；足材上部另加6为本版解释"
+      },
+      "NotchWidthFen": {
+        "value": 8,
+        "unit": "材分",
+        "description": "华栱底口宽20；余栱上口宽8；原文"
+      },
+      "NotchDepthFen": {
+        "value": 10,
+        "unit": "材分",
+        "description": "华栱底口深5；余栱上口深10；原文"
+      }
+    },
+    "assumptions": [
+      "卷杀端部采用分瓣折线的二次采样草模：向内第 i 瓣端点的下缘高度为 9×(1−i/n)²；这不是已考证的历史卷杀作图法，仍待图样核验。",
+      "坐枓处暂以中心与端部各10材分作为参数化占位；栱眼长度随此推导，不能视作历史尺寸结论。",
+      "本版未实现子荫、隐出细部及条件性卯口；不包含角部、骑栿、减长或其他组合变体。",
+      "本件仅为独立研究草模，不能据此认定其与枓的接口及整组装配已经成立。"
+    ],
+    "axes": "X 为栱主长向，Y 为材厚，Z 为条文广/高度；底面外包盒中心为原点。"
+  }
+]

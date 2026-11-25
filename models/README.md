@@ -1,0 +1,59 @@
+# 首轮 FreeCAD 模型
+
+模型版本：0.1.0。当前为可展示、可编辑的首轮研究成果，尚未完成历史形制定稿或打印验证。
+
+## 模型索引
+
+| ID | 对象 | 类别 | 构件卡与源文件 |
+| --- | --- | --- | --- |
+| REF-001 | 材截面样块 | 专用研究示意物 | [构件卡](REF-001/README.md) · [FreeCAD](REF-001/REF-001.FCStd) |
+| REF-002 | 栔截面样块 | 专用研究示意物 | [构件卡](REF-002/README.md) · [FreeCAD](REF-002/REF-002.FCStd) |
+| REF-003 | 足材高度关系示意 | 专用研究示意物 | [构件卡](REF-003/README.md) · [FreeCAD](REF-003/REF-003.FCStd) |
+| DOU-001 | 散枓 | 可复用标准构件草模 | [构件卡](DOU-001/README.md) · [FreeCAD](DOU-001/DOU-001.FCStd) |
+| DOU-002 | 齐心枓 | 可复用标准构件草模 | [构件卡](DOU-002/README.md) · [FreeCAD](DOU-002/DOU-002.FCStd) |
+| DOU-003 | 交互枓 | 可复用标准构件草模 | [构件卡](DOU-003/README.md) · [FreeCAD](DOU-003/DOU-003.FCStd) |
+| DOU-004 | 栌枓 | 可复用标准构件草模 | [构件卡](DOU-004/README.md) · [FreeCAD](DOU-004/DOU-004.FCStd) |
+| GONG-001 | 华栱 | 可复用标准构件草模 | [构件卡](GONG-001/README.md) · [FreeCAD](GONG-001/GONG-001.FCStd) |
+| GONG-002 | 泥道栱 | 可复用标准构件草模 | [构件卡](GONG-002/README.md) · [FreeCAD](GONG-002/GONG-002.FCStd) |
+| GONG-003 | 瓜子栱 | 可复用标准构件草模 | [构件卡](GONG-003/README.md) · [FreeCAD](GONG-003/GONG-003.FCStd) |
+| GONG-004 | 令栱 | 可复用标准构件草模 | [构件卡](GONG-004/README.md) · [FreeCAD](GONG-004/GONG-004.FCStd) |
+| GONG-005 | 慢栱 | 可复用标准构件草模 | [构件卡](GONG-005/README.md) · [FreeCAD](GONG-005/GONG-005.FCStd) |
+
+## 查看与修改
+
+在 FreeCAD 打开 `.FCStd` 文件，使用“适合全部”查看。模型树保留原生草图、放样、拉伸及布尔运算；仅最终结果设为可见。
+
+选择 `Params` 查看参数。`MmPerFen` 控制输出尺度；长宽高、槽口、收杀等参数均通过表达式驱动特征。修改后重计算，检查无错误再导出。`RollCount` 决定草图拓扑，在单个源模型中只读；不同栱类型分别建文件。
+
+参数的含义、默认值、依据、可用范围和推定内容见各构件卡。S / M 是展示尺度，不是八等材的历史尺寸规格；当前未交付完整历史材等规格表。
+
+## 阶段展示
+
+- [首轮模型总览](../previews/overview.png)。
+- 各件有等轴图与三视图，链接见构件卡；图像由 FreeCAD 生成的几何投影绘制，不是正式尺寸工程图。
+- FreeCAD 源文件可旋转查看；STEP / STL 是相同版本的展示导出，均未打印验证。
+- 此处仅有独立构件及比例示意，没有整组斗拱或装配交付。
+
+## 复现生成
+
+本机已验证 FreeCAD 1.1.4 的内置 Python 3.11 环境：
+
+```sh
+/Applications/FreeCAD.app/Contents/Resources/bin/python scripts/build_models.py
+/Applications/FreeCAD.app/Contents/Resources/bin/python scripts/validate_models.py
+/Applications/FreeCAD.app/Contents/Resources/bin/python scripts/make_overview.py
+```
+
+也可只重建指定对象：
+
+```sh
+/Applications/FreeCAD.app/Contents/Resources/bin/python scripts/build_models.py --only DOU-001
+```
+
+从项目根目录运行；数据来源为 [参数与证据配置](../data/components.json)。脚本通过 FreeCAD 创建所有 3D 几何，不需要安装其他 CAD 内核或插件；保存后的源模型不依赖 Python 几何代理即可修改尺寸。
+
+若安装路径不同，通过环境变量 `YINGZAO_FREECAD_LIB` 指向对应 FreeCAD 库目录，并使用能够加载该 FreeCAD 的 Python。生成过程覆盖同 ID 的输出，应先确认待保留的手工修改已经保存或提交。
+
+当前构建走纯 FreeCAD App 接口，避开本机离屏 GUI 的退出崩溃；可见性通过原生 `Visibility` 属性保存。图像绘制使用随 FreeCAD 提供的 Matplotlib，只读取 FreeCAD 的几何数据。
+
+验证报告见 [生成验证](../reports/validation.json) 与 [独立重开验证](../reports/independent-validation.json)。后者另外检查长度参数修改、最终对象可见性及 STEP/STL 一致性。报告记录实际运行版本，不把几何有效性检查等同于历史复原或实物验证。
