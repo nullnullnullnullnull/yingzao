@@ -1,213 +1,24 @@
 [
   {
-    "id": "ZG-ROOT",
+    "id": "BG-ANG1",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          23.2725002,
-          22.470000199999998,
-          14.445000199999999
+          344.75,
+          7.2500000000000275,
+          124.15000000000003
         ],
-        "volume_mm3": 5016.029879306248
+        "volume_mm3": 26799.452359375013
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          46.545000200000004,
-          44.9400002,
-          28.890000200000003
+          689.5,
+          14.500000000000055,
+          248.30000000000007
         ],
-        "volume_mm3": 40128.23903444999
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "ZG-SMALL",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          12.840000200000002,
-          12.037500200000002,
-          8.0250002
-        ],
-        "volume_mm3": 674.3234460937502
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          25.680000200000002,
-          24.0750002,
-          16.050000200000003
-        ],
-        "volume_mm3": 5394.587568750002
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "ZG-HUA1",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          50.557500000000005,
-          7.650000000000004,
-          16.050000000000004
-        ],
-        "volume_mm3": 4263.183058106251
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          101.11500000000001,
-          15.300000000000008,
-          32.10000000000001
-        ],
-        "volume_mm3": 34105.46446485001
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "ZG-HUA2",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          80.25,
-          7.650000000000004,
-          16.050000000000004
-        ],
-        "volume_mm3": 6672.7408145625
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          160.5,
-          15.300000000000008,
-          32.10000000000001
-        ],
-        "volume_mm3": 53381.9265165
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "ZG-MUD",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          50.557500000000005,
-          7.650000000000002,
-          10.700000000000003
-        ],
-        "volume_mm3": 3950.087683106251
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          101.11500000000001,
-          15.300000000000004,
-          21.400000000000006
-        ],
-        "volume_mm3": 31600.701464850008
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "ZG-SLOW",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          81.05250000000001,
-          7.650000000000002,
-          10.700000000000003
-        ],
-        "volume_mm3": 6425.334077062502
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          162.10500000000002,
-          15.300000000000004,
-          21.400000000000006
-        ],
-        "volume_mm3": 51402.67261650001
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "ZG-LING",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          44.94,
-          7.650000000000002,
-          10.700000000000003
-        ],
-        "volume_mm3": 3511.189051650001
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          89.88,
-          15.300000000000004,
-          21.400000000000006
-        ],
-        "volume_mm3": 28089.51241320001
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "ZG-HUAHEAD",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          28.89,
-          7.650000000000002,
-          10.700000000000003
-        ],
-        "volume_mm3": 2155.5726395625006
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          57.78,
-          15.300000000000004,
-          21.400000000000006
-        ],
-        "volume_mm3": 17244.581116500005
+        "volume_mm3": 214395.61887500001
       }
     ],
     "perturbed_parameter": "Rear",
@@ -216,133 +27,25 @@
     "printed": false
   },
   {
-    "id": "ZG-FANG",
+    "id": "BG-ANG2",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          81.05250000000001,
-          7.65,
-          5.3500000000000005
+          369.75,
+          7.25000000000003,
+          133.15
         ],
-        "volume_mm3": 3317.2761937500013
+        "volume_mm3": 28747.889859375016
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          162.10500000000002,
-          15.3,
-          10.700000000000001
+          739.5,
+          14.50000000000006,
+          266.3
         ],
-        "volume_mm3": 26538.20955000001
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "ZG-TI",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          35.952,
-          7.65,
-          5.3500000000000005
-        ],
-        "volume_mm3": 1471.4254800000003
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          71.904,
-          15.3,
-          10.700000000000001
-        ],
-        "volume_mm3": 11771.403840000003
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "ZG-SHUA",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          115.98750000000001,
-          7.65,
-          10.700000000000001
-        ],
-        "volume_mm3": 9494.156812500001
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          231.97500000000002,
-          15.3,
-          21.400000000000002
-        ],
-        "volume_mm3": 75953.25450000001
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "ZG-SUPPORT",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          7.65,
-          7.65,
-          5.3500000000000005
-        ],
-        "volume_mm3": 313.09537500000005
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          15.3,
-          15.3,
-          10.700000000000001
-        ],
-        "volume_mm3": 2504.7630000000004
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "ZG-ANG1",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          140.83875,
-          7.650000000000013,
-          57.24500000000001
-        ],
-        "volume_mm3": 11451.334419000004
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          281.6775,
-          15.300000000000026,
-          114.49000000000002
-        ],
-        "volume_mm3": 91610.67535200005
+        "volume_mm3": 229983.11887500013
       }
     ],
     "perturbed_parameter": "Rear",
@@ -351,376 +54,25 @@
     "printed": false
   },
   {
-    "id": "ZG-ANG2",
+    "id": "BG-FANG",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          156.88875000000002,
-          7.650000000000015,
-          65.27000000000001
+          90.0,
+          7.25,
+          4.3500000000000005
         ],
-        "volume_mm3": 12765.107169
+        "volume_mm3": 2838.3750000000005
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          313.77750000000003,
-          15.30000000000003,
-          130.54000000000002
+          180.0,
+          14.5,
+          8.700000000000001
         ],
-        "volume_mm3": 102120.85735200005
-      }
-    ],
-    "perturbed_parameter": "Rear",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "DL-ROOT",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          26.0000002,
-          25.0000002,
-          15.500000199999999
-        ],
-        "volume_mm3": 6822.5
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          52.0000002,
-          50.0000002,
-          31.000000200000002
-        ],
-        "volume_mm3": 54580.0
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "DL-SMALL",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          14.0000002,
-          13.0000002,
-          9.000000199999999
-        ],
-        "volume_mm3": 986.3999999999999
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          28.0000002,
-          26.0000002,
-          18.000000200000002
-        ],
-        "volume_mm3": 7891.199999999999
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "DL-HUA1",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          53.25,
-          8.500000000000004,
-          18.000000000000004
-        ],
-        "volume_mm3": 5617.86675
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          106.5,
-          17.000000000000007,
-          36.00000000000001
-        ],
-        "volume_mm3": 44942.934
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "DL-HUA2",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          96.75,
-          8.500000000000004,
-          18.000000000000004
-        ],
-        "volume_mm3": 10030.23375
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          193.5,
-          17.000000000000007,
-          36.00000000000001
-        ],
-        "volume_mm3": 80241.87
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "DL-MUD",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          52.0,
-          8.500000000000004,
-          12.000000000000002
-        ],
-        "volume_mm3": 5062.668
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          104.0,
-          17.000000000000007,
-          24.000000000000004
-        ],
-        "volume_mm3": 40501.344
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "DL-SLOW",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          87.0,
-          8.500000000000004,
-          12.000000000000002
-        ],
-        "volume_mm3": 8602.23375
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          174.0,
-          17.000000000000007,
-          24.000000000000004
-        ],
-        "volume_mm3": 68817.87
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "DL-LING",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          52.0,
-          8.500000000000004,
-          12.000000000000002
-        ],
-        "volume_mm3": 5062.668
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          104.0,
-          17.000000000000007,
-          24.000000000000004
-        ],
-        "volume_mm3": 40501.344
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "DL-FANG",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          87.0,
-          8.5,
-          6.0
-        ],
-        "volume_mm3": 4437.0
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          174.0,
-          17.0,
-          12.0
-        ],
-        "volume_mm3": 35496.0
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "DL-TI",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          41.6,
-          8.5,
-          6.0
-        ],
-        "volume_mm3": 2121.6
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          83.2,
-          17.0,
-          12.0
-        ],
-        "volume_mm3": 16972.8
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "DL-SHUA",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          95.5,
-          8.5,
-          12.0
-        ],
-        "volume_mm3": 9741.0
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          191.0,
-          17.0,
-          24.0
-        ],
-        "volume_mm3": 77928.0
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "DL-SUPPORT",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          8.5,
-          8.5,
-          6.0
-        ],
-        "volume_mm3": 433.5
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          17.0,
-          17.0,
-          12.0
-        ],
-        "volume_mm3": 3468.0
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "BG-ROOT",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          28.493051328974005,
-          28.493051328974005,
-          15.500000199999999
-        ],
-        "volume_mm3": 6129.069234978676
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          56.98610245794801,
-          56.986102457948014,
-          31.000000200000002
-        ],
-        "volume_mm3": 49032.55387982941
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "BG-SMALL",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          13.5000002,
-          12.5000002,
-          7.750000200000001
-        ],
-        "volume_mm3": 705.1562500000005
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          27.0000002,
-          25.0000002,
-          15.500000199999999
-        ],
-        "volume_mm3": 5641.250000000004
+        "volume_mm3": 22707.000000000004
       }
     ],
     "perturbed_parameter": "Length",
@@ -783,55 +135,28 @@
     "printed": false
   },
   {
-    "id": "BG-MUD",
+    "id": "BG-HUAHEAD",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          56.5,
+          34.5,
           7.250000000000002,
           10.750000000000002
         ],
-        "volume_mm3": 4203.110921875
+        "volume_mm3": 2450.1601562499995
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          113.0,
+          69.0,
           14.500000000000004,
           21.500000000000004
         ],
-        "volume_mm3": 33624.887375
+        "volume_mm3": 19601.281249999996
       }
     ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "BG-SLOW",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          90.0,
-          7.250000000000002,
-          10.750000000000002
-        ],
-        "volume_mm3": 6775.69140625
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          180.0,
-          14.500000000000004,
-          21.500000000000004
-        ],
-        "volume_mm3": 54205.53125
-      }
-    ],
-    "perturbed_parameter": "Length",
+    "perturbed_parameter": "Rear",
     "fully_constrained": true,
     "valid": true,
     "printed": false
@@ -864,52 +189,25 @@
     "printed": false
   },
   {
-    "id": "BG-HUAHEAD",
+    "id": "BG-MUD",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          34.5,
+          56.5,
           7.250000000000002,
           10.750000000000002
         ],
-        "volume_mm3": 2450.1601562499995
+        "volume_mm3": 4203.110921875
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          69.0,
+          113.0,
           14.500000000000004,
           21.500000000000004
         ],
-        "volume_mm3": 19601.281249999996
-      }
-    ],
-    "perturbed_parameter": "Rear",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "BG-FANG",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          90.0,
-          7.25,
-          4.3500000000000005
-        ],
-        "volume_mm3": 2838.3750000000005
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          180.0,
-          14.5,
-          8.700000000000001
-        ],
-        "volume_mm3": 22707.000000000004
+        "volume_mm3": 33624.887375
       }
     ],
     "perturbed_parameter": "Length",
@@ -918,25 +216,25 @@
     "printed": false
   },
   {
-    "id": "BG-TI",
+    "id": "BG-ROOT",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          45.2,
-          7.25,
-          4.3500000000000005
+          28.493051328974005,
+          28.493051328974005,
+          15.500000199999999
         ],
-        "volume_mm3": 1425.4950000000003
+        "volume_mm3": 6129.069234978676
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          90.4,
-          14.5,
-          8.700000000000001
+          56.98610245794801,
+          56.986102457948014,
+          31.000000200000002
         ],
-        "volume_mm3": 11403.960000000003
+        "volume_mm3": 49032.55387982941
       }
     ],
     "perturbed_parameter": "Length",
@@ -972,6 +270,60 @@
     "printed": false
   },
   {
+    "id": "BG-SLOW",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          90.0,
+          7.250000000000002,
+          10.750000000000002
+        ],
+        "volume_mm3": 6775.69140625
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          180.0,
+          14.500000000000004,
+          21.500000000000004
+        ],
+        "volume_mm3": 54205.53125
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "BG-SMALL",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          13.5000002,
+          12.5000002,
+          7.750000200000001
+        ],
+        "volume_mm3": 705.1562500000005
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          27.0000002,
+          25.0000002,
+          15.500000199999999
+        ],
+        "volume_mm3": 5641.250000000004
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
     "id": "BG-SUPPORT",
     "cases": [
       {
@@ -999,79 +351,25 @@
     "printed": false
   },
   {
-    "id": "BG-ANG1",
+    "id": "BG-TI",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          344.75,
-          7.2500000000000275,
-          124.15000000000003
+          45.2,
+          7.25,
+          4.3500000000000005
         ],
-        "volume_mm3": 26799.452359375013
+        "volume_mm3": 1425.4950000000003
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          689.5,
-          14.500000000000055,
-          248.30000000000007
+          90.4,
+          14.5,
+          8.700000000000001
         ],
-        "volume_mm3": 214395.61887500001
-      }
-    ],
-    "perturbed_parameter": "Rear",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "BG-ANG2",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          369.75,
-          7.25000000000003,
-          133.15
-        ],
-        "volume_mm3": 28747.889859375016
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          739.5,
-          14.50000000000006,
-          266.3
-        ],
-        "volume_mm3": 229983.11887500013
-      }
-    ],
-    "perturbed_parameter": "Rear",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "FG-ROOT",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          33.60000020000001,
-          33.60000020000001,
-          21.000000200000002
-        ],
-        "volume_mm3": 16052.400000000003
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          67.2000002,
-          67.2000002,
-          42.0000002
-        ],
-        "volume_mm3": 128419.20000000003
+        "volume_mm3": 11403.960000000003
       }
     ],
     "perturbed_parameter": "Length",
@@ -1080,25 +378,376 @@
     "printed": false
   },
   {
-    "id": "FG-SMALL",
+    "id": "DL-FANG",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          16.8000002,
-          16.8000002,
-          12.6000002
+          87.0,
+          8.5,
+          6.0
         ],
-        "volume_mm3": 1702.1718000000003
+        "volume_mm3": 4437.0
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          33.600000200000004,
-          33.600000200000004,
-          25.200000200000005
+          174.0,
+          17.0,
+          12.0
         ],
-        "volume_mm3": 13617.374400000002
+        "volume_mm3": 35496.0
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "DL-HUA1",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          53.25,
+          8.500000000000004,
+          18.000000000000004
+        ],
+        "volume_mm3": 5617.86675
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          106.5,
+          17.000000000000007,
+          36.00000000000001
+        ],
+        "volume_mm3": 44942.934
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "DL-HUA2",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          96.75,
+          8.500000000000004,
+          18.000000000000004
+        ],
+        "volume_mm3": 10030.23375
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          193.5,
+          17.000000000000007,
+          36.00000000000001
+        ],
+        "volume_mm3": 80241.87
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "DL-LING",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          52.0,
+          8.500000000000004,
+          12.000000000000002
+        ],
+        "volume_mm3": 5062.668
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          104.0,
+          17.000000000000007,
+          24.000000000000004
+        ],
+        "volume_mm3": 40501.344
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "DL-MUD",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          52.0,
+          8.500000000000004,
+          12.000000000000002
+        ],
+        "volume_mm3": 5062.668
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          104.0,
+          17.000000000000007,
+          24.000000000000004
+        ],
+        "volume_mm3": 40501.344
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "DL-ROOT",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          26.0000002,
+          25.0000002,
+          15.500000199999999
+        ],
+        "volume_mm3": 6822.5
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          52.0000002,
+          50.0000002,
+          31.000000200000002
+        ],
+        "volume_mm3": 54580.0
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "DL-SHUA",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          95.5,
+          8.5,
+          12.0
+        ],
+        "volume_mm3": 9741.0
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          191.0,
+          17.0,
+          24.0
+        ],
+        "volume_mm3": 77928.0
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "DL-SLOW",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          87.0,
+          8.500000000000004,
+          12.000000000000002
+        ],
+        "volume_mm3": 8602.23375
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          174.0,
+          17.000000000000007,
+          24.000000000000004
+        ],
+        "volume_mm3": 68817.87
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "DL-SMALL",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          14.0000002,
+          13.0000002,
+          9.000000199999999
+        ],
+        "volume_mm3": 986.3999999999999
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          28.0000002,
+          26.0000002,
+          18.000000200000002
+        ],
+        "volume_mm3": 7891.199999999999
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "DL-SUPPORT",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          8.5,
+          8.5,
+          6.0
+        ],
+        "volume_mm3": 433.5
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          17.0,
+          17.0,
+          12.0
+        ],
+        "volume_mm3": 3468.0
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "DL-TI",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          41.6,
+          8.5,
+          6.0
+        ],
+        "volume_mm3": 2121.6
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          83.2,
+          17.0,
+          12.0
+        ],
+        "volume_mm3": 16972.8
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "FG-ANG1",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          193.2,
+          10.50000000000002,
+          87.06063829787234
+        ],
+        "volume_mm3": 31736.86818750001
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          386.4,
+          21.00000000000004,
+          174.1212765957447
+        ],
+        "volume_mm3": 253894.94549999997
+      }
+    ],
+    "perturbed_parameter": "Rear",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "FG-ANG2",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          215.25,
+          10.500000000000021,
+          99.25851063829788
+        ],
+        "volume_mm3": 35383.3869375
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          430.5,
+          21.000000000000043,
+          198.51702127659576
+        ],
+        "volume_mm3": 283067.0955
+      }
+    ],
+    "perturbed_parameter": "Rear",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "FG-FANG",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          109.2,
+          10.5,
+          6.300000000000001
+        ],
+        "volume_mm3": 7223.580000000001
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          218.4,
+          21.0,
+          12.600000000000001
+        ],
+        "volume_mm3": 57788.64000000001
       }
     ],
     "perturbed_parameter": "Length",
@@ -1161,55 +810,28 @@
     "printed": false
   },
   {
-    "id": "FG-MUD",
+    "id": "FG-HUAHEAD",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          65.10000000000001,
-          10.500000000000004,
-          15.750000000000005
-        ],
-        "volume_mm3": 10276.063481250003
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          130.20000000000002,
-          21.000000000000007,
-          31.500000000000007
-        ],
-        "volume_mm3": 82208.50785000002
-      }
-    ],
-    "perturbed_parameter": "Length",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "FG-SLOW",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          109.2,
+          39.9,
           10.500000000000004,
           15.750000000000004
         ],
-        "volume_mm3": 17505.894656250002
+        "volume_mm3": 6045.407156249999
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          218.4,
+          79.8,
           21.000000000000007,
           31.500000000000007
         ],
-        "volume_mm3": 140047.15725
+        "volume_mm3": 48363.257249999995
       }
     ],
-    "perturbed_parameter": "Length",
+    "perturbed_parameter": "Rear",
     "fully_constrained": true,
     "valid": true,
     "printed": false
@@ -1242,52 +864,25 @@
     "printed": false
   },
   {
-    "id": "FG-HUAHEAD",
+    "id": "FG-MUD",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          39.9,
+          65.10000000000001,
           10.500000000000004,
-          15.750000000000004
+          15.750000000000005
         ],
-        "volume_mm3": 6045.407156249999
+        "volume_mm3": 10276.063481250003
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          79.8,
+          130.20000000000002,
           21.000000000000007,
           31.500000000000007
         ],
-        "volume_mm3": 48363.257249999995
-      }
-    ],
-    "perturbed_parameter": "Rear",
-    "fully_constrained": true,
-    "valid": true,
-    "printed": false
-  },
-  {
-    "id": "FG-FANG",
-    "cases": [
-      {
-        "output_scale": 0.05,
-        "bbox_mm": [
-          109.2,
-          10.5,
-          6.300000000000001
-        ],
-        "volume_mm3": 7223.580000000001
-      },
-      {
-        "output_scale": 0.1,
-        "bbox_mm": [
-          218.4,
-          21.0,
-          12.600000000000001
-        ],
-        "volume_mm3": 57788.64000000001
+        "volume_mm3": 82208.50785000002
       }
     ],
     "perturbed_parameter": "Length",
@@ -1296,25 +891,25 @@
     "printed": false
   },
   {
-    "id": "FG-TI",
+    "id": "FG-ROOT",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          48.720000000000006,
-          10.5,
-          6.300000000000001
+          33.60000020000001,
+          33.60000020000001,
+          21.000000200000002
         ],
-        "volume_mm3": 3222.828
+        "volume_mm3": 16052.400000000003
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          97.44000000000001,
-          21.0,
-          12.600000000000001
+          67.2000002,
+          67.2000002,
+          42.0000002
         ],
-        "volume_mm3": 25782.624
+        "volume_mm3": 128419.20000000003
       }
     ],
     "perturbed_parameter": "Length",
@@ -1350,6 +945,60 @@
     "printed": false
   },
   {
+    "id": "FG-SLOW",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          109.2,
+          10.500000000000004,
+          15.750000000000004
+        ],
+        "volume_mm3": 17505.894656250002
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          218.4,
+          21.000000000000007,
+          31.500000000000007
+        ],
+        "volume_mm3": 140047.15725
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "FG-SMALL",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          16.8000002,
+          16.8000002,
+          12.6000002
+        ],
+        "volume_mm3": 1702.1718000000003
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          33.600000200000004,
+          33.600000200000004,
+          25.200000200000005
+        ],
+        "volume_mm3": 13617.374400000002
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
     "id": "FG-SUPPORT",
     "cases": [
       {
@@ -1377,25 +1026,52 @@
     "printed": false
   },
   {
-    "id": "FG-ANG1",
+    "id": "FG-TI",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          193.2,
-          10.50000000000002,
-          87.06063829787234
+          48.720000000000006,
+          10.5,
+          6.300000000000001
         ],
-        "volume_mm3": 31736.86818750001
+        "volume_mm3": 3222.828
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          386.4,
-          21.00000000000004,
-          174.1212765957447
+          97.44000000000001,
+          21.0,
+          12.600000000000001
         ],
-        "volume_mm3": 253894.94549999997
+        "volume_mm3": 25782.624
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-ANG1",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          140.83875,
+          7.650000000000013,
+          57.24500000000001
+        ],
+        "volume_mm3": 11451.334419000004
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          281.6775,
+          15.300000000000026,
+          114.49000000000002
+        ],
+        "volume_mm3": 91610.67535200005
       }
     ],
     "perturbed_parameter": "Rear",
@@ -1404,28 +1080,352 @@
     "printed": false
   },
   {
-    "id": "FG-ANG2",
+    "id": "ZG-ANG2",
     "cases": [
       {
         "output_scale": 0.05,
         "bbox_mm": [
-          215.25,
-          10.500000000000021,
-          99.25851063829788
+          156.88875000000002,
+          7.650000000000015,
+          65.27000000000001
         ],
-        "volume_mm3": 35383.3869375
+        "volume_mm3": 12765.107169
       },
       {
         "output_scale": 0.1,
         "bbox_mm": [
-          430.5,
-          21.000000000000043,
-          198.51702127659576
+          313.77750000000003,
+          15.30000000000003,
+          130.54000000000002
         ],
-        "volume_mm3": 283067.0955
+        "volume_mm3": 102120.85735200005
       }
     ],
     "perturbed_parameter": "Rear",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-FANG",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          81.05250000000001,
+          7.65,
+          5.3500000000000005
+        ],
+        "volume_mm3": 3317.2761937500013
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          162.10500000000002,
+          15.3,
+          10.700000000000001
+        ],
+        "volume_mm3": 26538.20955000001
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-HUA1",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          50.557500000000005,
+          7.650000000000004,
+          16.050000000000004
+        ],
+        "volume_mm3": 4263.183058106251
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          101.11500000000001,
+          15.300000000000008,
+          32.10000000000001
+        ],
+        "volume_mm3": 34105.46446485001
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-HUA2",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          80.25,
+          7.650000000000004,
+          16.050000000000004
+        ],
+        "volume_mm3": 6672.7408145625
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          160.5,
+          15.300000000000008,
+          32.10000000000001
+        ],
+        "volume_mm3": 53381.9265165
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-HUAHEAD",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          28.89,
+          7.650000000000002,
+          10.700000000000003
+        ],
+        "volume_mm3": 2155.5726395625006
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          57.78,
+          15.300000000000004,
+          21.400000000000006
+        ],
+        "volume_mm3": 17244.581116500005
+      }
+    ],
+    "perturbed_parameter": "Rear",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-LING",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          44.94,
+          7.650000000000002,
+          10.700000000000003
+        ],
+        "volume_mm3": 3511.189051650001
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          89.88,
+          15.300000000000004,
+          21.400000000000006
+        ],
+        "volume_mm3": 28089.51241320001
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-MUD",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          50.557500000000005,
+          7.650000000000002,
+          10.700000000000003
+        ],
+        "volume_mm3": 3950.087683106251
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          101.11500000000001,
+          15.300000000000004,
+          21.400000000000006
+        ],
+        "volume_mm3": 31600.701464850008
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-ROOT",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          23.2725002,
+          22.470000199999998,
+          14.445000199999999
+        ],
+        "volume_mm3": 5016.029879306248
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          46.545000200000004,
+          44.9400002,
+          28.890000200000003
+        ],
+        "volume_mm3": 40128.23903444999
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-SHUA",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          115.98750000000001,
+          7.65,
+          10.700000000000001
+        ],
+        "volume_mm3": 9494.156812500001
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          231.97500000000002,
+          15.3,
+          21.400000000000002
+        ],
+        "volume_mm3": 75953.25450000001
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-SLOW",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          81.05250000000001,
+          7.650000000000002,
+          10.700000000000003
+        ],
+        "volume_mm3": 6425.334077062501
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          162.10500000000002,
+          15.300000000000004,
+          21.400000000000006
+        ],
+        "volume_mm3": 51402.67261650001
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-SMALL",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          12.840000200000002,
+          12.037500200000002,
+          8.0250002
+        ],
+        "volume_mm3": 674.3234460937502
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          25.680000200000002,
+          24.0750002,
+          16.050000200000003
+        ],
+        "volume_mm3": 5394.587568750002
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-SUPPORT",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          7.65,
+          7.65,
+          5.3500000000000005
+        ],
+        "volume_mm3": 313.09537500000005
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          15.3,
+          15.3,
+          10.700000000000001
+        ],
+        "volume_mm3": 2504.7630000000004
+      }
+    ],
+    "perturbed_parameter": "Length",
+    "fully_constrained": true,
+    "valid": true,
+    "printed": false
+  },
+  {
+    "id": "ZG-TI",
+    "cases": [
+      {
+        "output_scale": 0.05,
+        "bbox_mm": [
+          35.952,
+          7.65,
+          5.3500000000000005
+        ],
+        "volume_mm3": 1471.4254800000003
+      },
+      {
+        "output_scale": 0.1,
+        "bbox_mm": [
+          71.904,
+          15.3,
+          10.700000000000001
+        ],
+        "volume_mm3": 11771.403840000003
+      }
+    ],
+    "perturbed_parameter": "Length",
     "fully_constrained": true,
     "valid": true,
     "printed": false

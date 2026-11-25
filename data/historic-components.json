@@ -54,7 +54,7 @@
         "value": 153,
         "label": "Slot",
         "unit": "mm",
-        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+        "description": "D · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
       },
       "OutputScale": {
         "value": 0.05,
@@ -136,7 +136,7 @@
         "value": 153,
         "label": "Slot",
         "unit": "mm",
-        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+        "description": "D · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
       },
       "OutputScale": {
         "value": 0.05,
@@ -270,13 +270,13 @@
         "value": 146.055,
         "label": "Roll",
         "unit": "mm",
-        "description": "B · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
       },
       "Drop": {
         "value": 74.89999999999999,
         "label": "Drop",
         "unit": "mm",
-        "description": "B · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
       },
       "OutputScale": {
         "value": 0.05,
@@ -340,13 +340,13 @@
         "value": 131.4495,
         "label": "Roll",
         "unit": "mm",
-        "description": "B · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
       },
       "Drop": {
         "value": 74.89999999999999,
         "label": "Drop",
         "unit": "mm",
-        "description": "B · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
       },
       "OutputScale": {
         "value": 0.05,
@@ -410,13 +410,13 @@
         "value": 146.055,
         "label": "Roll",
         "unit": "mm",
-        "description": "B · 镇国寺正心慢栱实际与柱头枋隐刻关系未完整复原，本件仅展示横向占位。"
+        "description": "D · 镇国寺正心慢栱实际与柱头枋隐刻关系未完整复原，本件仅展示横向占位。"
       },
       "Drop": {
         "value": 74.89999999999999,
         "label": "Drop",
         "unit": "mm",
-        "description": "B · 镇国寺正心慢栱实际与柱头枋隐刻关系未完整复原，本件仅展示横向占位。"
+        "description": "D · 镇国寺正心慢栱实际与柱头枋隐刻关系未完整复原，本件仅展示横向占位。"
       },
       "OutputScale": {
         "value": 0.05,

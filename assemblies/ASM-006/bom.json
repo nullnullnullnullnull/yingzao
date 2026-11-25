@@ -3,7 +3,7 @@
     "part": "ZG-ROOT",
     "quantity": 1,
     "source": "models/ZG-ROOT/ZG-ROOT.FCStd",
-    "sha256": "16ae5295831cbff9e769fb3bb69ea79585739aed87dac4b5c99e5d4b6da87075",
+    "sha256": "3b5ff8bb9ffac6840bfb307869e499c2dc07eacd6cf715985b33c0e7a028c0b6",
     "instances": [
       "LuDou"
     ],
@@ -25,7 +25,7 @@
     "part": "ZG-MUD",
     "quantity": 1,
     "source": "models/ZG-MUD/ZG-MUD.FCStd",
-    "sha256": "3c923078672afe0d8436153b92bb40aa357a562924d8ef91c0d65e4093742174",
+    "sha256": "0ebe14139449ecfdf91c01278b804f66f9b9bfe65b5edd0bf1d127ddcd264ad2",
     "instances": [
       "Mud"
     ],
@@ -36,7 +36,7 @@
     "part": "ZG-SMALL",
     "quantity": 16,
     "source": "models/ZG-SMALL/ZG-SMALL.FCStd",
-    "sha256": "617fb180a6e88bbe2f375abbf076f8e98b240cd80a014f7fd77cc7c6033e2bb0",
+    "sha256": "509bf5920db866b2c0e7eddde007a5fcbd086fc8a02a21be2b9a40a4b09fe4bd",
     "instances": [
       "D1I",
       "D1O",
@@ -62,7 +62,7 @@
     "part": "ZG-HUA2",
     "quantity": 1,
     "source": "models/ZG-HUA2/ZG-HUA2.FCStd",
-    "sha256": "c674fb5d088c9377b51c088f2116678093290bd6285f87308d26cf58a20c5149",
+    "sha256": "3b133cddb24d97b1c61f2d091ae7e34bfcd2b1ff76ba2655fa2ba1d375f884fa",
     "instances": [
       "Hua2"
     ],
@@ -73,7 +73,7 @@
     "part": "ZG-SLOW",
     "quantity": 1,
     "source": "models/ZG-SLOW/ZG-SLOW.FCStd",
-    "sha256": "5e00020bdba1d6023493e48212c675e6f88da932e672798b149935babe446a0b",
+    "sha256": "d09e547bf5fa33e674364912050d829f12d0ab43db98877f70eaa47b0259dece",
     "instances": [
       "Slow"
     ],

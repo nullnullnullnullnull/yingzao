@@ -37,7 +37,8 @@ def prepare(c):
    proof=c['evidence'].get({'Height':'MaterialHeight','Thickness':'MaterialWidth','Length':'MudLength' if suffix=='MUD' else 'SlowLength' if suffix=='SLOW' else '', 'Slope':'AngSlope','Rear':'AngTail'}.get(key,''))
    if key=='Height' and geometry=='gong' and abs(v-(h+q))<1e-6:proof=c['evidence'].get('ModuleHeight')
    if geometry in ['dou','lobed','box']:proof=None
-   params[key]=dict(value=v,label={'Length':'长度','Thickness':'厚度','Height':'高度','Rear':'后尾投影','Front':'前出投影','Slope':'斜率','OutputScale':'输出缩尺'}.get(key,key),unit='倍' if key=='OutputScale' else '比' if key=='Slope' else 'mm',description=f"{proof['grade']} · {proof['source']} · {proof['note']}" if proof else f'{grade} · {note}')
+   parameter_grade='D' if key in ['Roll','Drop','Slot'] else grade
+   params[key]=dict(value=v,label={'Length':'长度','Thickness':'厚度','Height':'高度','Rear':'后尾投影','Front':'前出投影','Slope':'斜率','OutputScale':'输出缩尺'}.get(key,key),unit='倍' if key=='OutputScale' else '比' if key=='Slope' else 'mm',description=f"{proof['grade']} · {proof['source']} · {proof['note']}" if proof else f'{parameter_grade} · {note}')
   params['OutputScale']=dict(value=.05,label='输出缩尺',unit='倍',description='独立输出缩尺1:20；另验证1:10，不改变历史尺寸')
   spec=dict(id=ident,name=c['building']+'·'+name,kind='dou' if geometry in ['dou','lobed'] else 'ang' if geometry=='ang' else 'gong' if geometry=='gong' else 'accessory',geometry=geometry,asset_class='专用模型',status='实物案例研究件 / 待核实',tradition=c['building']+' / 实物研究',parameters=params,evidence=c['source'],source_pages=c['pages'],source_references=refs,geometry_scope='该案例专用未加工模板；内部接头含暂拟',scale_note='历史尺寸单位毫米；默认1:20，另验1:10。',assumptions=COMMON+[note])
   PARTS.append(spec);return ident

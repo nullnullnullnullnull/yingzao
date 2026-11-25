@@ -59,9 +59,10 @@ def card(s):
  rows+=['','所有尺寸在Params修改，使用原生草图/拉伸/放样/布尔树。OutputScale独立控制缩尺；隐藏的MmPerFen仅为旧脚本兼容别名，等于OutputScale，不表示材分。', '',f"[案例与集中核实项](../../docs/cases/{s['id'].split('-')[0]}.md)",'']+['- '+a for a in s['assumptions']]
  return '\n'.join(rows)+'\n'
 
-def templates():
+def templates(only=None):
  results=[]
  for s in json.loads(REGISTRY.read_text()):
+  if only and s['id'] not in only:continue
   i=s['id'];doc=App.newDocument(i.replace('-','_'));doc.Label=s['name'];p=doc.addObject('App::FeaturePython','Params')
   for k,v in s['parameters'].items():p.addProperty('App::PropertyFloat',k,'Dimensions',v['description']);setattr(p,k,v['value'])
   for k,e in [('MmPerFen','OutputScale'),('ThicknessFen','Thickness' if hasattr(p,'Thickness') else 'Slot')]:
@@ -88,6 +89,8 @@ def templates():
   doc.save();export_step(final.Shape,out/f'{i}.step');m=MeshPart.meshFromShape(Shape=final.Shape,LinearDeflection=.06,AngularDeflection=.2,Relative=False);assert m.isSolid();m.write(str(out/f'{i}.stl'))
   render(final.Shape,pre/'views.png',i+' | physical mm / scale 1:20 | RESEARCH')
   (folder/'README.md').write_text(card(s));results.append(dict(id=i,cases=cases,perturbed_parameter=key,fully_constrained=True,valid=True,printed=False));App.closeDocument(doc.Name);print('TEMPLATE',i,flush=True)
+ if only:
+  previous=json.loads((ROOT/'reports/historic-templates-validation.json').read_text());results=[r for r in previous if r['id'] not in only]+results;results.sort(key=lambda r:r['id'])
  dump(ROOT/'reports/historic-templates-validation.json',results)
 
 def assembly(ident):
@@ -171,6 +174,6 @@ Layout.OutputScale独立控制1:20/1:10缩尺；ExplodeFen为兼容旧图录的�
 
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--parts',action='store_true');p.add_argument('--only',nargs='*');a=p.parse_args()
- if a.parts:templates()
+ if a.parts:templates(a.only)
  else:
   for i in a.only or ['ASM-006','ASM-007','ASM-008','ASM-009']:assembly(i)
