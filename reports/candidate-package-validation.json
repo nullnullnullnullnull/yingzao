@@ -1,0 +1,118 @@
+{
+  "packages": [
+    {
+      "model": "BG-SHUA",
+      "version": "profile-d1",
+      "archive": "web/generated/files/BG-SHUA-candidate-FreeCAD.zip",
+      "sha256": "14a52aaff1a76decc0d9b8948617fe1fdd348d1449ec2a472b28a5857e700635",
+      "native_reopened": true
+    },
+    {
+      "model": "BG-SHUA",
+      "version": "profile-d2",
+      "archive": "web/generated/files/BG-SHUA-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "a24eeb1d4a45b7e878d4219ed0c97ad31a55bf095a794046878b79da8106a226",
+      "native_reopened": true
+    },
+    {
+      "model": "DL-SHUA",
+      "version": "profile-d1",
+      "archive": "web/generated/files/DL-SHUA-candidate-FreeCAD.zip",
+      "sha256": "807ae1aad44866e900c7cbdf77b1958487a1ec858b6eccc7dfecc19566476827",
+      "native_reopened": true
+    },
+    {
+      "model": "DL-SHUA",
+      "version": "profile-d2",
+      "archive": "web/generated/files/DL-SHUA-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "797d7173bb2e7addffbb7bb381ce93377f4eeaa247807069818832783d871316",
+      "native_reopened": true
+    },
+    {
+      "model": "FG-SHUA",
+      "version": "profile-d1",
+      "archive": "web/generated/files/FG-SHUA-candidate-FreeCAD.zip",
+      "sha256": "cd11c2abb9ce2e96efbcaf3c18ccdefd14d22ba9f3504fcaee00ecfa00dd5276",
+      "native_reopened": true
+    },
+    {
+      "model": "FG-SHUA",
+      "version": "profile-d2",
+      "archive": "web/generated/files/FG-SHUA-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "773fc9500737e030920bc00b297a1d6d4be4f974e3ad48b9b2d99946a6f2c299",
+      "native_reopened": true
+    },
+    {
+      "model": "ZG-SHUA",
+      "version": "profile-d1",
+      "archive": "web/generated/files/ZG-SHUA-candidate-FreeCAD.zip",
+      "sha256": "7122e0c839d9b2d8eadc0d72f1821d97c356e3ca6253e1ce641dd67891e515c2",
+      "native_reopened": true
+    },
+    {
+      "model": "ZG-SHUA",
+      "version": "profile-d2",
+      "archive": "web/generated/files/ZG-SHUA-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "7fa46a3b119935e854a2cd99c183bb7b9d10e07618413b72f27c7e254f903ba1",
+      "native_reopened": true
+    },
+    {
+      "model": "ASM-006",
+      "version": "profile-d1",
+      "archive": "web/generated/files/ASM-006-candidate-FreeCAD.zip",
+      "sha256": "f2d45e82643441e846e97ec0a5fa1df64311f2b2ed31e8eb4eefc7e7911a9b03",
+      "native_reopened": true
+    },
+    {
+      "model": "ASM-006",
+      "version": "profile-d2",
+      "archive": "web/generated/files/ASM-006-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "d9991498e8c5fc174d117827d43e410ac107a384a16c297a719c4335cc84bd73",
+      "native_reopened": true
+    },
+    {
+      "model": "ASM-007",
+      "version": "profile-d1",
+      "archive": "web/generated/files/ASM-007-candidate-FreeCAD.zip",
+      "sha256": "b5fc1cc0ab9e7524ae9907fa7a74d8af5d125e8f8d1a2c6f7fe41ed49185315c",
+      "native_reopened": true
+    },
+    {
+      "model": "ASM-007",
+      "version": "profile-d2",
+      "archive": "web/generated/files/ASM-007-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "1513dca144b4d969928519a2bf68253238a6a761a5e9fff2044bd2f1e7730e80",
+      "native_reopened": true
+    },
+    {
+      "model": "ASM-008",
+      "version": "profile-d1",
+      "archive": "web/generated/files/ASM-008-candidate-FreeCAD.zip",
+      "sha256": "8ba4f1adf6f21bcfd7a4247a0f0f872c66ecaa541005a1a08331c75d18c8834e",
+      "native_reopened": true
+    },
+    {
+      "model": "ASM-008",
+      "version": "profile-d2",
+      "archive": "web/generated/files/ASM-008-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "9f0f0f1c1aac32c22a5450f00cd0c7ba3f4988c4e4fa0b148fd14a44ba2012f9",
+      "native_reopened": true
+    },
+    {
+      "model": "ASM-009",
+      "version": "profile-d1",
+      "archive": "web/generated/files/ASM-009-candidate-FreeCAD.zip",
+      "sha256": "2be0d545aea51f3bfd038c35de71c8dc7e1bca3ea03b0596f8cfc2a54a91ec38",
+      "native_reopened": true
+    },
+    {
+      "model": "ASM-009",
+      "version": "profile-d2",
+      "archive": "web/generated/files/ASM-009-profile-d2-candidate-FreeCAD.zip",
+      "sha256": "eb6c495477529eab4c13f9f6f73ca7bf7b4ba829becf68292541754a07a79cdc",
+      "native_reopened": true
+    }
+  ],
+  "payload_matches_source": true,
+  "dependencies_inside_extraction": true
+}

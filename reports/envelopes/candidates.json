@@ -123,7 +123,9 @@
         "new_distance_mm": 0.0,
         "new_overlap_mm3": 0.0
       }
-    ]
+    ],
+    "superseded_by": "profile-d2",
+    "review_status": "lost_contact_research_only"
   },
   {
     "part": "DL-SHUA",
@@ -245,7 +247,9 @@
         "new_distance_mm": 8.881784197001252e-16,
         "new_overlap_mm3": 0.0
       }
-    ]
+    ],
+    "superseded_by": "profile-d2",
+    "review_status": "lost_contact_research_only"
   },
   {
     "part": "BG-SHUA",
@@ -1465,6 +1469,720 @@
         "instance": "BearingI",
         "old_distance_mm": 1.4210854715202004e-14,
         "new_distance_mm": 1.4210854715202004e-14,
+        "new_overlap_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "part": "ZG-SHUA",
+    "assembly": "ASM-006",
+    "id": "profile-d2",
+    "grade": "D",
+    "historical_shape_verified": false,
+    "default_replaced": false,
+    "production_eligible": false,
+    "cad": "models/ZG-SHUA/candidates/profile-d2/ZG-SHUA-candidate.FCStd",
+    "assembly_cad": "assemblies/ASM-006/candidates/profile-d2/ASM-006-candidate.FCStd",
+    "parameter_tests": [
+      "Length",
+      "Thickness",
+      "Height",
+      "HeadLength",
+      "HeadDrop",
+      "RearLength",
+      "RearLift",
+      "OutputScale",
+      "SeatMargin"
+    ],
+    "parameter_effects": {
+      "Length": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "Thickness": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "Height": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "HeadLength": {
+        "stock_changed": false,
+        "profile_changed": true
+      },
+      "HeadDrop": {
+        "stock_changed": false,
+        "profile_changed": true
+      },
+      "RearLength": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "RearLift": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "OutputScale": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "SeatMargin": {
+        "stock_changed": true,
+        "profile_changed": false
+      }
+    },
+    "protected_zones": [
+      {
+        "id": "Seat01",
+        "peer": "Ang1",
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "original_contact_area_mm2": 102.31874999999971,
+        "physical_xy_mm": {
+          "XMin": -1110.1249999999982,
+          "XMax": -575.1249999999941,
+          "YMin": -4.799999999999952e-15,
+          "YMax": 76.5
+        }
+      },
+      {
+        "id": "Seat02",
+        "peer": "Ang1",
+        "normal": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "original_contact_area_mm2": 102.31874999999977,
+        "physical_xy_mm": {
+          "XMin": -575.1249999999977,
+          "XMax": -40.12499999999409,
+          "YMin": 0.0,
+          "YMax": 76.5
+        }
+      },
+      {
+        "id": "Seat03",
+        "peer": "Ang1",
+        "normal": [
+          0.37139067635410367,
+          2.0999999999999999e-16,
+          0.9284766908852594
+        ],
+        "original_contact_area_mm2": 110.20066632199895,
+        "physical_xy_mm": {
+          "XMin": -1110.1249999999986,
+          "XMax": -575.1249999999937,
+          "YMin": -76.5,
+          "YMax": 1.1520000000000003e-13
+        }
+      },
+      {
+        "id": "Seat04",
+        "peer": "Ang1",
+        "normal": [
+          -0.3713906763541038,
+          -2.0999999999999999e-16,
+          -0.9284766908852594
+        ],
+        "original_contact_area_mm2": 110.20066632199902,
+        "physical_xy_mm": {
+          "XMin": -575.125,
+          "XMax": -40.12499999999335,
+          "YMin": -76.5,
+          "YMax": 8e-14
+        }
+      },
+      {
+        "id": "Seat05",
+        "peer": "Ang1",
+        "normal": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "original_contact_area_mm2": 286.2249999999973,
+        "physical_xy_mm": {
+          "XMin": -1110.124999999994,
+          "XMax": -40.12499999999335,
+          "YMin": -8.4e-15,
+          "YMax": 153.0
+        }
+      },
+      {
+        "id": "Seat06",
+        "peer": "Ang2",
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "original_contact_area_mm2": 102.31874999999975,
+        "physical_xy_mm": {
+          "XMin": 93.62500000000199,
+          "XMax": 628.6250000000025,
+          "YMin": -3.000000000000088e-15,
+          "YMax": 76.50000000000001
+        }
+      },
+      {
+        "id": "Seat07",
+        "peer": "Ang2",
+        "normal": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "original_contact_area_mm2": 101.60156249999946,
+        "physical_xy_mm": {
+          "XMin": 628.6250000000019,
+          "XMax": 1159.8750000000002,
+          "YMin": -9.999999999999453e-16,
+          "YMax": 76.5
+        }
+      },
+      {
+        "id": "Seat08",
+        "peer": "Ang2",
+        "normal": [
+          -0.3713906763541038,
+          -2.0999999999999999e-16,
+          -0.9284766908852594
+        ],
+        "original_contact_area_mm2": 27.550166580499596,
+        "physical_xy_mm": {
+          "XMin": 628.6249999999997,
+          "XMax": 762.3750000000016,
+          "YMin": -76.50000000000001,
+          "YMax": 8.881784197001252e-15
+        }
+      },
+      {
+        "id": "Seat09",
+        "peer": "Ang2",
+        "normal": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "original_contact_area_mm2": 359.65602833945877,
+        "physical_xy_mm": {
+          "XMin": 93.6250000000025,
+          "XMax": 1159.8750000000002,
+          "YMin": -8.4e-15,
+          "YMax": 153.0
+        }
+      },
+      {
+        "id": "Seat10",
+        "peer": "Ang2",
+        "normal": [
+          0.3713906763541036,
+          2.1000000000000004e-16,
+          0.9284766908852594
+        ],
+        "original_contact_area_mm2": 110.20066632199898,
+        "physical_xy_mm": {
+          "XMin": 93.62500000000125,
+          "XMax": 628.6250000000039,
+          "YMin": -76.5,
+          "YMax": 5.699999999999991e-14
+        }
+      },
+      {
+        "id": "Seat11",
+        "peer": "Ang2",
+        "normal": [
+          1.0,
+          0.0,
+          -0.0
+        ],
+        "original_contact_area_mm2": 5.744562499999981,
+        "physical_xy_mm": {
+          "XMin": 1006.8749999999995,
+          "XMax": 1159.8750000000002,
+          "YMin": -6.600000000000001e-15,
+          "YMax": 76.5
+        }
+      },
+      {
+        "id": "Seat12",
+        "peer": "Ang2",
+        "normal": [
+          -0.0,
+          -2.2e-16,
+          -1.0
+        ],
+        "original_contact_area_mm2": 44.50865624999997,
+        "physical_xy_mm": {
+          "XMin": 762.375,
+          "XMax": 995.0999999999999,
+          "YMin": -76.5,
+          "YMax": 8.881784197001252e-15
+        }
+      },
+      {
+        "id": "Seat13",
+        "peer": "Ang2",
+        "normal": [
+          -0.9674519629000862,
+          -6e-17,
+          -0.25305473613582163
+        ],
+        "original_contact_area_mm2": 25.79049240357667,
+        "physical_xy_mm": {
+          "XMin": 1125.75,
+          "XMax": 1159.8750000000002,
+          "YMin": -76.5,
+          "YMax": 1.34e-14
+        }
+      },
+      {
+        "id": "Seat14",
+        "peer": "DAng2",
+        "normal": [
+          0.8479983040050879,
+          0.0,
+          0.5299989400031799
+        ],
+        "original_contact_area_mm2": 24.131828900872883,
+        "physical_xy_mm": {
+          "XMin": 961.6624979999997,
+          "XMax": 995.1000019999999,
+          "YMin": -76.500002,
+          "YMax": 76.500002
+        }
+      },
+      {
+        "id": "Seat15",
+        "peer": "DAng2",
+        "normal": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "original_contact_area_mm2": 38.03962500000019,
+        "physical_xy_mm": {
+          "XMin": 995.0999999999995,
+          "XMax": 1159.8750000000002,
+          "YMin": -76.5,
+          "YMax": 76.5
+        }
+      }
+    ],
+    "scale_volume_ratio": 8,
+    "stock_delta": {
+      "old_volume_mm3": 9494.156812500001,
+      "new_volume_mm3": 9480.872762416973,
+      "removed_mm3": 13.284050083027225,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -57.993750000000006,
+        -3.825,
+        0.0,
+        57.993750000000006,
+        3.825,
+        10.700000000000001
+      ],
+      "new_bounds": [
+        -57.993750000000006,
+        -3.8250000000000006,
+        0.0,
+        57.993750000000006,
+        3.825000000000003,
+        10.700000000000003
+      ]
+    },
+    "assembly_delta": {
+      "old_volume_mm3": 6837.959742474569,
+      "new_volume_mm3": 6824.675692350375,
+      "removed_mm3": 13.284050083027221,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -39.9375001,
+        -3.8250001000000005,
+        62.1669999,
+        76.0500001,
+        3.8250001,
+        72.86700010000001
+      ],
+      "new_bounds": [
+        -39.9375001,
+        -3.8250001000000005,
+        62.16699989999999,
+        76.0500001,
+        3.8250001000000022,
+        72.86700010000001
+      ]
+    },
+    "unchanged_other_instances": [
+      "LuDou",
+      "Hua1",
+      "Mud",
+      "D1I",
+      "D1O",
+      "Hua2",
+      "Slow",
+      "DMudN1",
+      "DSlowN1",
+      "DMud1",
+      "DSlow1",
+      "RootFang",
+      "D2I",
+      "D2O",
+      "Cross2I",
+      "DCrossN1N1",
+      "DCrossN11",
+      "Cross2O",
+      "DCross1N1",
+      "DCross11",
+      "HuaHead",
+      "Ang1",
+      "DAng1",
+      "Ang2",
+      "DAng2",
+      "OuterLing",
+      "DOuterN1",
+      "DOuter1",
+      "TailSeat1",
+      "TailSeat2",
+      "BearingI",
+      "BearingO"
+    ],
+    "contacts": [
+      {
+        "instance": "Ang1",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "DAng1",
+        "old_distance_mm": 7.105427357601002e-15,
+        "new_distance_mm": 7.105427357601002e-15,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "Ang2",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "DAng2",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "part": "DL-SHUA",
+    "assembly": "ASM-007",
+    "id": "profile-d2",
+    "grade": "D",
+    "historical_shape_verified": false,
+    "default_replaced": false,
+    "production_eligible": false,
+    "cad": "models/DL-SHUA/candidates/profile-d2/DL-SHUA-candidate.FCStd",
+    "assembly_cad": "assemblies/ASM-007/candidates/profile-d2/ASM-007-candidate.FCStd",
+    "parameter_tests": [
+      "Length",
+      "Thickness",
+      "Height",
+      "HeadLength",
+      "HeadDrop",
+      "RearLength",
+      "RearLift",
+      "OutputScale",
+      "SeatMargin"
+    ],
+    "parameter_effects": {
+      "Length": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "Thickness": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "Height": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "HeadLength": {
+        "stock_changed": false,
+        "profile_changed": true
+      },
+      "HeadDrop": {
+        "stock_changed": false,
+        "profile_changed": true
+      },
+      "RearLength": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "RearLift": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "OutputScale": {
+        "stock_changed": true,
+        "profile_changed": true
+      },
+      "SeatMargin": {
+        "stock_changed": true,
+        "profile_changed": false
+      }
+    },
+    "protected_zones": [
+      {
+        "id": "Seat01",
+        "peer": "RootFang",
+        "normal": [
+          1.0,
+          -0.0,
+          -0.0
+        ],
+        "original_contact_area_mm2": 51.0,
+        "physical_xy_mm": {
+          "XMin": -255.0,
+          "XMax": -85.0,
+          "YMin": -85.0,
+          "YMax": 85.0
+        }
+      },
+      {
+        "id": "Seat02",
+        "peer": "RootFang",
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ],
+        "original_contact_area_mm2": 72.25,
+        "physical_xy_mm": {
+          "XMin": -85.00000000000007,
+          "XMax": 85.0,
+          "YMin": -85.0,
+          "YMax": 85.0
+        }
+      },
+      {
+        "id": "Seat03",
+        "peer": "RootFang",
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "original_contact_area_mm2": 51.0,
+        "physical_xy_mm": {
+          "XMin": 85.0,
+          "XMax": 255.0,
+          "YMin": -85.0,
+          "YMax": 85.0
+        }
+      },
+      {
+        "id": "Seat04",
+        "peer": "Cross2I",
+        "normal": [
+          2.2e-16,
+          0.0,
+          -1.0
+        ],
+        "original_contact_area_mm2": 72.24999999999997,
+        "physical_xy_mm": {
+          "XMin": -955.0,
+          "XMax": -785.0,
+          "YMin": -85.0,
+          "YMax": 85.0
+        }
+      },
+      {
+        "id": "Seat05",
+        "peer": "Cross2I",
+        "normal": [
+          -1.0,
+          0.0,
+          -2.2e-16
+        ],
+        "original_contact_area_mm2": 50.99999999999999,
+        "physical_xy_mm": {
+          "XMin": -785.0,
+          "XMax": -615.0,
+          "YMin": -85.0,
+          "YMax": 85.0
+        }
+      },
+      {
+        "id": "Seat06",
+        "peer": "Cross2O",
+        "normal": [
+          1.0,
+          -0.0,
+          2.2e-16
+        ],
+        "original_contact_area_mm2": 50.999999999999986,
+        "physical_xy_mm": {
+          "XMin": 615.0,
+          "XMax": 785.0,
+          "YMin": -85.0,
+          "YMax": 85.0
+        }
+      },
+      {
+        "id": "Seat07",
+        "peer": "Cross2O",
+        "normal": [
+          2.2e-16,
+          0.0,
+          -1.0
+        ],
+        "original_contact_area_mm2": 72.25000000000006,
+        "physical_xy_mm": {
+          "XMin": 784.9999999999998,
+          "XMax": 955.0,
+          "YMin": -85.0,
+          "YMax": 85.0
+        }
+      },
+      {
+        "id": "Seat08",
+        "peer": "BearingI",
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "original_contact_area_mm2": 72.24999999999999,
+        "physical_xy_mm": {
+          "XMin": -955.0,
+          "XMax": -785.0,
+          "YMin": -85.0,
+          "YMax": 85.0
+        }
+      },
+      {
+        "id": "Seat09",
+        "peer": "BearingO",
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "original_contact_area_mm2": 72.25,
+        "physical_xy_mm": {
+          "XMin": 785.0,
+          "XMax": 955.0,
+          "YMin": -85.0,
+          "YMax": 85.0
+        }
+      }
+    ],
+    "scale_volume_ratio": 8,
+    "stock_delta": {
+      "old_volume_mm3": 9741.0,
+      "new_volume_mm3": 9733.890546596858,
+      "removed_mm3": 7.109453403141408,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -47.75,
+        -4.25,
+        0.0,
+        47.75,
+        4.25,
+        12.0
+      ],
+      "new_bounds": [
+        -47.75,
+        -4.25,
+        0.0,
+        47.75,
+        4.250000000000003,
+        12.000000000000002
+      ]
+    },
+    "assembly_delta": {
+      "old_volume_mm3": 8440.5,
+      "new_volume_mm3": 8433.390546596858,
+      "removed_mm3": 7.109453403141411,
+      "added_mm3": 0.0,
+      "old_bounds": [
+        -47.75,
+        -4.25,
+        51.5,
+        47.75,
+        4.25,
+        63.5
+      ],
+      "new_bounds": [
+        -47.75,
+        -4.25,
+        51.5,
+        47.75,
+        4.250000000000003,
+        63.5
+      ]
+    },
+    "unchanged_other_instances": [
+      "LuDou",
+      "Hua1",
+      "Mud",
+      "D1I",
+      "D1O",
+      "Hua2",
+      "Slow",
+      "DMudN1",
+      "DSlowN1",
+      "DMud1",
+      "DSlow1",
+      "RootFang",
+      "D2I",
+      "D2O",
+      "Cross2I",
+      "DCrossN1N1",
+      "DCrossN11",
+      "Cross2O",
+      "DCross1N1",
+      "DCross11",
+      "BearingI",
+      "BearingO"
+    ],
+    "contacts": [
+      {
+        "instance": "RootFang",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "Cross2I",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "Cross2O",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 0.0,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "BearingI",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 8.881784197001252e-16,
+        "new_overlap_mm3": 0.0
+      },
+      {
+        "instance": "BearingO",
+        "old_distance_mm": 0.0,
+        "new_distance_mm": 8.881784197001252e-16,
         "new_overlap_mm3": 0.0
       }
     ]

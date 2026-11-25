@@ -82,16 +82,16 @@ def build(spec,asm,revision='profile-d1',protect_seats=False):
  result=dict(part=ident,assembly=asm,id=revision,grade='D',historical_shape_verified=False,default_replaced=False,production_eligible=False,cad=path.relative_to(ROOT).as_posix(),assembly_cad=(out/f'{asm}-candidate.FCStd').relative_to(ROOT).as_posix(),parameter_tests=tests,parameter_effects=effects,protected_zones=zones,scale_volume_ratio=8,stock_delta=delta,assembly_delta=world_delta,unchanged_other_instances=compare,contacts=contact)
  print('CANDIDATE',ident,'verified',flush=True);return result
 if __name__=='__main__':
- parser=argparse.ArgumentParser();parser.add_argument('--repair-seats',action='store_true');args=parser.parse_args()
+ parser=argparse.ArgumentParser();parser.add_argument('--repair-seats',action='store_true');parser.add_argument('--only',nargs='+',choices=['ZG','DL','BG','FG']);args=parser.parse_args()
  if not args.repair_seats and (ROOT/'data/envelopes/seat-repair-baseline.json').exists():parser.error('D1 is an archived baseline and cannot be overwritten; use --repair-seats to rebuild D2')
  parts={p['id']:p for p in json.loads((ROOT/'data/historic-components.json').read_text())}
  results=json.loads((ROOT/'reports/envelopes/candidates.json').read_text()) if args.repair_seats else []
- selected=[('BG','ASM-008'),('FG','ASM-009')] if args.repair_seats else list(zip(['ZG','DL','BG','FG'],['ASM-006','ASM-007','ASM-008','ASM-009']))
+ selected=[(c,a) for c,a in zip(['ZG','DL','BG','FG'],['ASM-006','ASM-007','ASM-008','ASM-009']) if not args.only or c in args.only]
  for case,asm in selected:
   revision='profile-d2' if args.repair_seats else 'profile-d1'
   results=[r for r in results if not(r['part']==case+'-SHUA' and r['id']==revision)]
   results.append(build(parts[case+'-SHUA'],asm,revision,args.repair_seats))
  if args.repair_seats:
   for r in results:
-   if r['assembly'] in ['ASM-008','ASM-009'] and r['id']=='profile-d1':r['superseded_by']='profile-d2';r['review_status']='lost_contact_research_only'
+   if r['part'].split('-')[0] in {c for c,a in selected} and r['id']=='profile-d1':r['superseded_by']='profile-d2';r['review_status']='lost_contact_research_only'
  dump(ROOT/'reports/envelopes/candidates.json',results)

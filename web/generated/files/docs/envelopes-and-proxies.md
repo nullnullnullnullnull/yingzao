@@ -61,3 +61,5 @@ D2 从原研究装配逐面取得 Shua 与真实构件的接触范围，建立�
 运行 `scripts/build_envelope_candidates.py --repair-seats` 创建两个D2；运行 `scripts/validate_envelopes.py --require-protected --packages` 检查原版、旧候选、新候选及下载包。单独同步候选展示可运行 `scripts/export_envelopes.py`（FreeCAD Python）；纯报告更新可加 `--reports-only`。完整项目仍用 `scripts/export_web.py`。
 
 D2参数效应另行记录：HeadLength/HeadDrop在当前默认邻域被保护区覆盖，只改变隐藏原始轮廓，不改变最终实体；后尾收杀及SeatMargin仍影响最终形状。此遮蔽为保护接触的预期结果，在参数说明与生成报告中明确列出。
+
+统一整改02补齐ZG/DL：四案例现在都保留D1与D2。`--repair-seats --only ZG DL`可选择修订对象；完整足迹检查涵盖侧向接触，反例按实际丢失最多的接触区选择，不再只限BearingI。新旧候选共16个依赖包；默认仍为原包络，全部候选继续禁止自动进入生产。
