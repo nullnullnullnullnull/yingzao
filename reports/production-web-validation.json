@@ -1,12 +1,12 @@
 {
   "research_models": 95,
   "assemblies": 9,
-  "local_assets": 1563,
-  "http_assets_checked": 1563,
+  "local_assets": 1597,
+  "http_assets_checked": 1597,
   "production_instance_stls_payload_matched": 359,
-  "packaged_cad_payloads_matched": 159,
+  "packaged_cad_payloads_matched": 176,
   "calibration_native_files": 16,
-  "research_files_sha256_unchanged": 648,
+  "research_files_sha256_unchanged": 653,
   "native_zip_reopening": "See reports/shared-templates-package-validation.json",
   "printed": false,
   "calibrated": false

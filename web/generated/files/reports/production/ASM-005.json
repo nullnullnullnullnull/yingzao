@@ -1201,9 +1201,9 @@
     "ChenFang": 2.0
   },
   "wall_assessment": "Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.",
-  "original_files_unchanged": 648,
+  "original_files_unchanged": 653,
   "source_files": {
-    "assemblies/ASM-005/ASM-005.FCStd": "5bca931c0a83d97e6296a53971edc5c93ad4484431f36df42cce099b14d44b3e",
+    "assemblies/ASM-005/ASM-005.FCStd": "e899a24f913771acd68a125b094e78005162641d6bcc62bcad17f4413facaaa9",
     "models/ACC-101/ACC-101.FCStd": "8ad444bf5b383bcc5e78638d7fc7ebc3bb9fa7b1a6c5aa62e4dad817da702b95",
     "models/ANG-107A/ANG-107A.FCStd": "34fc46c1653e15080b383d49a6cd452aedda5701c41c35d715e30cfee3e9162c",
     "models/ANG-107B/ANG-107B.FCStd": "db230903ecdd071a95736387f1d69d3fe7defdeb2488dd38ac273cc1f546ab1d",
@@ -1212,7 +1212,7 @@
     "models/DOU-001/DOU-001.FCStd": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
     "models/DOU-002/DOU-002.FCStd": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
     "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
-    "models/DOU-004/DOU-004.FCStd": "641095ce10474971333e1beccc0ab678a1919c44883a7e18cc9beac21a3ba0b3",
+    "models/DOU-004/DOU-004.FCStd": "13faf102bb4e2a2f13cad9848e5142cf09801b9d7b374afc129be1b47ce43656",
     "models/FANG-101/FANG-101.FCStd": "937221ff4f6814786c66c8929a79a12aa193581fc4e7996463ec23a718871aee",
     "models/GONG-002/GONG-002.FCStd": "0cc43af6f00f3e19dac699ff93a43d8518c57985282510d617b3e384596a06c9",
     "models/GONG-003/GONG-003.FCStd": "d7d81c9f1cf822a663dda1735a68d0c5b16fe97ccc1f4c89ccbda84675222541",
@@ -1224,7 +1224,7 @@
     "models/TIE-101/TIE-101.FCStd": "5170d1a1e4db57d768c9c49cbaf3f9c509894b4d6203bd8d7097ea653d1f4ced",
     "models/TIE-102/TIE-102.FCStd": "865d8ce483aa8528abf2bc5c2e841335cd9f72e77b89d649b6b158bda533b5e6",
     "models/TIE-103/TIE-103.FCStd": "df0d9a81a7049d91163b612451eaa93dd66fa93a457ddc526e28c25de5fe807b",
-    "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "10212d9838e1188328c7b4ff2474495f6ae2f1fb30614536866b9723d77def63"
+    "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "2c9e5fbc4f8e48e76fa5ce2b7c1f98eac68df84ddf171c58c9155431c9263cb2"
   },
   "native_production_file": true,
   "printed": false,

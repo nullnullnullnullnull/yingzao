@@ -70,7 +70,7 @@ def make_link(doc,ident,original_params,final_name):
   if family=='STD-DOU-CROSS':
    # The v2 family allows independent bottom dimensions; remove v1 equal-inset alias.
    p.setExpression('BottomWidth',None);p.setEditorMode('BottomWidth',0)
-  if family=='STD-DOU-LOBED':
+  if family=='STD-DOU-LOBED' and 'LobeInsetRatio' not in p.PropertiesList:
    p.addProperty('App::PropertyFloat','LobeInsetRatio','ShapeAssumptions','D · 当前研究近似凹入比例，不是实测');p.LobeInsetRatio=.07
  link=doc.addObject('App::Link',final_name);link.setLink(target);link.LinkTransform=True;link.LinkCopyOnChange='Tracking'
  # Materialize the native variant before binding expressions, including defaults.
@@ -152,6 +152,7 @@ def rebuild_variant(ident):
  # A metadata-only temporary document provides the same Params schema as legacy sources.
  meta=App.newDocument('Specification_'+ident.replace('-','_'));p=meta.addObject('App::FeaturePython','Params')
  for key,entry in spec['parameters'].items():p.addProperty('App::PropertyFloat',key,'Dimensions',entry['description']);setattr(p,key,entry['value'])
+ for key,entry in spec.get('shape_controls',{}).items():p.addProperty('App::PropertyFloat',key,'ShapeAssumptions',entry['description']);setattr(p,key,entry['value'])
  for key,value in [('ModelVersion',FAMILIES[family]['version']),('CoordinateUnit','mm' if ident in CASE_IDS else 'fen'),('ComponentID',ident),('Status',spec.get('status','研究草模')),('AssetClass',spec['asset_class']),('Evidence',spec.get('evidence','')),('Assumptions','\n'.join(spec['assumptions']))]:p.addProperty('App::PropertyString',key,'Evidence');setattr(p,key,value)
  if ident in CASE_IDS:
   for key,exp in [('MmPerFen','OutputScale'),('ThicknessFen','Thickness' if 'Thickness' in p.PropertiesList else 'Slot')]:p.addProperty('App::PropertyFloat',key,'Compatibility');p.setExpression(key,exp);p.setEditorMode(key,2)

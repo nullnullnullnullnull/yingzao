@@ -52,13 +52,13 @@
       "patch": "Contact_J0003",
       "fraction": 0.5,
       "normal": [
-        -0.0,
-        -1.0,
-        0.0
+        0.0,
+        1.0,
+        -0.0
       ],
       "sample": [
         -28.0,
-        -10.0,
+        10.0,
         32.6666666667
       ]
     },
@@ -71,13 +71,13 @@
       "patch": "Contact_J0004",
       "fraction": 0.5,
       "normal": [
-        0.0,
-        1.0,
-        -0.0
+        -0.0,
+        -1.0,
+        0.0
       ],
       "sample": [
         -28.0,
-        10.0,
+        -10.0,
         32.6666666667
       ]
     },
@@ -90,12 +90,12 @@
       "patch": "Contact_J0007",
       "fraction": 0.5,
       "normal": [
-        1.0,
-        -0.0,
-        0.0
+        -1.0,
+        0.0,
+        -0.0
       ],
       "sample": [
-        10.0,
+        -10.0,
         -17.3333333333,
         29.3333333333
       ]
@@ -109,12 +109,12 @@
       "patch": "Contact_J0008",
       "fraction": 0.5,
       "normal": [
-        -1.0,
-        0.0,
-        -0.0
+        1.0,
+        -0.0,
+        0.0
       ],
       "sample": [
-        -10.0,
+        10.0,
         -17.3333333333,
         29.3333333333
       ]
@@ -134,7 +134,7 @@
       ],
       "sample": [
         10.0,
-        17.3333333333,
+        24.6666666667,
         29.3333333333
       ]
     },
@@ -153,7 +153,7 @@
       ],
       "sample": [
         -10.0,
-        17.3333333333,
+        24.6666666667,
         29.3333333333
       ]
     },
@@ -4213,7 +4213,7 @@
   "original_instance_count": 68,
   "supported_wall_regions": 221,
   "source_files": {
-    "assemblies/ASM-004/ASM-004.FCStd": "ff34b535c1c57e58ea1df553a50ea068d49fe1fc18fe74e4eff4d15fc078d3dc",
+    "assemblies/ASM-004/ASM-004.FCStd": "f0d7e9438dcdcfce08271e06fc17a1b8e19edf27b081501402322d0f4ee5736b",
     "models/ACC-101/ACC-101.FCStd": "8ad444bf5b383bcc5e78638d7fc7ebc3bb9fa7b1a6c5aa62e4dad817da702b95",
     "models/ANG-106A/ANG-106A.FCStd": "c345e3370c8b73cdd148245747f0e0fefbfaea7156d96fb65a96f8a10d510a2a",
     "models/ANG-106B/ANG-106B.FCStd": "a81219c529ce501cf512a0d6405b558c505d65d516882c216245f1c44a002e69",
@@ -4222,7 +4222,7 @@
     "models/DOU-001/DOU-001.FCStd": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
     "models/DOU-002/DOU-002.FCStd": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
     "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
-    "models/DOU-004/DOU-004.FCStd": "641095ce10474971333e1beccc0ab678a1919c44883a7e18cc9beac21a3ba0b3",
+    "models/DOU-004/DOU-004.FCStd": "13faf102bb4e2a2f13cad9848e5142cf09801b9d7b374afc129be1b47ce43656",
     "models/FANG-101/FANG-101.FCStd": "937221ff4f6814786c66c8929a79a12aa193581fc4e7996463ec23a718871aee",
     "models/GONG-002/GONG-002.FCStd": "0cc43af6f00f3e19dac699ff93a43d8518c57985282510d617b3e384596a06c9",
     "models/GONG-003/GONG-003.FCStd": "d7d81c9f1cf822a663dda1735a68d0c5b16fe97ccc1f4c89ccbda84675222541",
@@ -4232,10 +4232,10 @@
     "models/PIN-106/PIN-106.FCStd": "8a7aa9136f4cded8a91705b8b74a127303d34ed2a6a679a10791b58d290e1199",
     "models/TIE-101/TIE-101.FCStd": "5170d1a1e4db57d768c9c49cbaf3f9c509894b4d6203bd8d7097ea653d1f4ced",
     "models/TIE-102/TIE-102.FCStd": "865d8ce483aa8528abf2bc5c2e841335cd9f72e77b89d649b6b158bda533b5e6",
-    "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "10212d9838e1188328c7b4ff2474495f6ae2f1fb30614536866b9723d77def63",
+    "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "2c9e5fbc4f8e48e76fa5ce2b7c1f98eac68df84ddf171c58c9155431c9263cb2",
     "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
   },
-  "registry_sha256": "c2ac34db1ceea210dacb1892dc964e06fe4a62969e93f0e42077b846f23b5185",
+  "registry_sha256": "92c59a41a2156f8d562b469483caf23de646ac4e3de9124d0effe475bb1d3a50",
   "calibrated": false,
   "printed": false,
   "blind_interfaces_registered": 0,

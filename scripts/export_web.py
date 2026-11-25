@@ -111,8 +111,8 @@ def main():
         kind="special" if is_special else source["kind"]
         params=[]
         for key in p.PropertiesList:
-            if (key in source.get("parameters",{}) if ident in historic_ids else key=="MmPerFen" or key.endswith("Fen") or key=="RollCount" or key in source.get("parameters",{})):
-                meta=source.get("parameters",{}).get(key,{})
+            if (key in source.get("parameters",{}) or key in source.get("shape_controls",{}) if ident in historic_ids else key=="MmPerFen" or key.endswith("Fen") or key=="RollCount" or key in source.get("parameters",{})):
+                meta=source.get("parameters",{}).get(key,source.get("shape_controls",{}).get(key,{}))
                 if not isinstance(meta,dict):meta={}
                 params.append({"key":key,"label":meta.get("label",LABELS.get(key,key)),"value":getattr(p,key),
                                "unit":meta.get("unit","mm/材分" if key=="MmPerFen" else "瓣" if key=="RollCount" else "材分"),
@@ -147,7 +147,9 @@ def main():
                 zip_entry(z,dep.relative_to(ROOT).as_posix(),dep.read_bytes())
                 note=dep.parent/'README.md'
                 if note.exists():zip_entry(z,note.relative_to(ROOT).as_posix(),note.read_bytes())
-            for dep in [ROOT/'data/shared-templates.json',ROOT/'docs/shared-templates.md']:
+                params=dep.parent/'parameters.json'
+                if params.exists():zip_entry(z,params.relative_to(ROOT).as_posix(),params.read_bytes())
+            for dep in [ROOT/'data/shared-templates.json',ROOT/'docs/shared-templates.md',ROOT/'docs/shared-templates-round-two.md']:
                 zip_entry(z,dep.relative_to(ROOT).as_posix(),dep.read_bytes())
             zip_entry(z,'打开说明.txt','保留目录，打开models/'+part['id']+'/'+part['id']+'.FCStd。共享形制源位于models/templates。Params为独立规格，修改后重算并重新导出。无生产补偿，未实物验证。\n')
         part['downloads']['bundle']='generated/files/'+bundle.name
@@ -183,8 +185,10 @@ def main():
                 zip_entry(archive,dep.relative_to(ROOT).as_posix(),dep.read_bytes())
                 note=dep.parent/'README.md'
                 if note.exists():zip_entry(archive,note.relative_to(ROOT).as_posix(),note.read_bytes())
+                params=dep.parent/'parameters.json'
+                if params.exists():zip_entry(archive,params.relative_to(ROOT).as_posix(),params.read_bytes())
             if any(entry['part'] in VARIANTS for entry in bom):
-                for dep in [ROOT/'data/shared-templates.json',ROOT/'docs/shared-templates.md']:zip_entry(archive,dep.relative_to(ROOT).as_posix(),dep.read_bytes())
+                for dep in [ROOT/'data/shared-templates.json',ROOT/'docs/shared-templates.md',ROOT/'docs/shared-templates-round-two.md']:zip_entry(archive,dep.relative_to(ROOT).as_posix(),dep.read_bytes())
             if cfg.get('coordinate_unit')=='mm' and cfg.get('research_doc'):
                 note=ROOT/'docs'/cfg['research_doc'];zip_entry(archive,note.relative_to(ROOT).as_posix(),note.read_bytes())
                 zip_entry(archive,'data/cases/sources.json',(ROOT/'data/cases/sources.json').read_bytes())
@@ -220,7 +224,7 @@ def main():
                                          "portable":report['relative_links_portable'],"printed":False},
                            "notes":copy_asset(folder/'README.md')})
     docs=[]
-    for filename,title in [('shared-templates.md','共享形制与建筑尺寸规格'),('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究'),('assemblies/upper-ang-node.md','上昂—靴楔具体节点'),('assemblies/complex-dougong.md','五六七铺作清单与加工研究'),('cases/round-one.md','四处实物古建第一轮'),('cases/review.md','四案例集中核实清单'),('cases/ZG.md','镇国寺尺寸与待核项'),('cases/DL.md','独乐寺尺寸与待核项'),('cases/BG.md','保国寺尺寸与待核项'),('cases/FG.md','佛光寺尺寸与待核项')]:
+    for filename,title in [('shared-templates-round-two.md','第二轮斗栱昂共享形制'),('shared-templates.md','共享形制与建筑尺寸规格'),('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究'),('assemblies/upper-ang-node.md','上昂—靴楔具体节点'),('assemblies/complex-dougong.md','五六七铺作清单与加工研究'),('cases/round-one.md','四处实物古建第一轮'),('cases/review.md','四案例集中核实清单'),('cases/ZG.md','镇国寺尺寸与待核项'),('cases/DL.md','独乐寺尺寸与待核项'),('cases/BG.md','保国寺尺寸与待核项'),('cases/FG.md','佛光寺尺寸与待核项')]:
         docs.append({'title':title,'url':copy_asset(ROOT/'docs'/filename)})
     sources=[{"title":"《营造法式》卷四","url":"https://zh.wikisource.org/wiki/營造法式/第四卷"},
              {"title":"《营造法式》卷十七","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"}]

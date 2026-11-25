@@ -21,11 +21,14 @@ def package(ident,cfg,manifest):
  for dep in dependency_closure([p for p in files if p.suffix=='.FCStd']):
   files.add(dep)
   if (dep.parent/'README.md').exists():files.add(dep.parent/'README.md')
+  if (dep.parent/'parameters.json').exists():files.add(dep.parent/'parameters.json')
  files.add(ROOT/'data/shared-templates.json')
  for p in (ROOT/'docs').rglob('*.md'):files.add(p)
  for name in ['profiles.json','policy.json','coverage.json','research-lock.json','research-lock.before-shared-templates.json',f'interfaces/{ident}.json']:files.add(ROOT/'data/production'/name)
  files.add(ROOT/'reports/production'/f'{ident}.json')
  files.add(ROOT/'reports/shared-templates-validation.json')
+ for report in (ROOT/'reports').glob('shared-round-two-*.json'):
+  if report.name!='shared-round-two-delivery.json':files.add(report)
  with zipfile.ZipFile(path,'w',zipfile.ZIP_DEFLATED) as z:
   for p in sorted(files):zip_entry(z,p.relative_to(ROOT).as_posix(),p.read_bytes())
   zip_entry(z,'打开生产试样.txt',f'保留目录。在FreeCAD1.1.4打开production/{ident}/{ident}-production.FCStd，默认总间隙0；{ident}-gap020.FCStd为0.2mm试样。PrintProfile参数以最终毫米计算，改后须重新导出。来源research版在assemblies和models。尚未进行设备和材料校准；不是整组装配顺序证明。\n')

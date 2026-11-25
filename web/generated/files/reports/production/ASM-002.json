@@ -125,9 +125,9 @@
     "CrossGong": 1.9999999999999982
   },
   "wall_assessment": "Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.",
-  "original_files_unchanged": 648,
+  "original_files_unchanged": 653,
   "source_files": {
-    "assemblies/ASM-002/ASM-002.FCStd": "88347ded06d123a94916a4ed21a5a498ef3af0e1b828a36506d0266243c5f9c7",
+    "assemblies/ASM-002/ASM-002.FCStd": "d0663d721588e07670480179c7ce377d267ab93e69b07e05a29e1fcaf4780082",
     "models/ACC-004/ACC-004.FCStd": "e74c083dabb558db989fac855becd2ae4f455666781b77680916a14dcf31c8f6",
     "models/ANG-003/ANG-003.FCStd": "d4170c11e4f0646f2f3a08b6bf491619fbe29ec8a93fc30fc8593d3664410588",
     "models/DOU-002/DOU-002.FCStd": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",

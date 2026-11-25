@@ -22,3 +22,11 @@
 - 浏览器工具不可用时明示未做交互实测，不用数据检查冒充；所有配置未实物打印校准。
 
 共享源变更后必须重新生成并保存受影响规格。Params仍为规格入口，单位及输出缩尺分别管理。新版矩形族保留旧单收分参数到独立底面长宽的规格适配。
+
+## 实施结果
+
+阶段A基线6e27d3e、阶段B斗类26a77da、阶段C栱类9256ae9、阶段D昂类c915a9a。33件新规格和5件旧斗回归全部通过；9组349实例默认与第二尺度都与基线等价，六种形制完成隔离再生。全部53案原参数值、来源、假设未改；七套源、45建筑规格＋2默认规格。剩余8件SHUA/SUPPORT源件保留。
+
+Params与根形制字段的适配由scripts/shared_templates.py统一维护。平顶TipHeight绑定Height，非对称前段Length绑定Rear+Front，矩形斗底面长宽独立。瓜瓣LobeInsetRatio以shape_controls单独记录D级假设，默认0.07；8瓣/64采样是版本拓扑。参数有效范围为各族parameters.json对应规格、两种尺度及阶段报告中的扰动点，不承诺任意组合。
+
+详细检查见reports/shared-round-two-{dou,gong,ang}.json及各阶段assemblies报告、reports/shared-round-two-final.json；生产及网页交付见reports/shared-round-two-delivery.json。修改共享形制后必须重建相关规格及派生装配/生产件。

@@ -4,10 +4,11 @@
     "quantity": 1,
     "class": "standard",
     "source": "models/DOU-004/DOU-004.FCStd",
-    "sha256": "641095ce10474971333e1beccc0ab678a1919c44883a7e18cc9beac21a3ba0b3",
+    "sha256": "13faf102bb4e2a2f13cad9848e5142cf09801b9d7b374afc129be1b47ce43656",
     "instances": [
       "LuDou"
-    ]
+    ],
+    "shared_template": "STD-DOU-CROSS"
   },
   {
     "part": "GONG-004",

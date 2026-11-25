@@ -89,7 +89,9 @@ def migrate(stage):
    if ident not in ids:continue
    family=CASE_IDS.get(ident,'STD-DOU-CROSS');spec['shared_template']=dict(id=family,source=template_path(family).relative_to(ROOT).as_posix(),default_spec=FAMILIES[family]['prototype'],role='通用默认规格' if ident=='DOU-004' else '建筑尺寸规格');spec['version']='0.3.0'
    if ident!='DOU-004':spec['asset_class']='标准构件';spec['geometry_scope']='共享研究形制的建筑尺寸规格；原证据等级保留，未加工'
-   if ident=='BG-ROOT':spec['shared_template']['evidence_scope']='单案例D级轮廓近似；8瓣/64采样为当前拓扑版本'
+   if ident=='BG-ROOT':
+    spec['shared_template']['evidence_scope']='单案例D级轮廓近似；8瓣/64采样为当前拓扑版本'
+    spec['shape_controls']={'LobeInsetRatio':dict(value=.07,label='瓣形凹入比例',unit='比例',description='D · 当前研究近似，不是实测尺寸；当前8瓣/64采样拓扑')}
    card=ROOT/'models'/ident/'README.md';text=card.read_text().replace('专用参数研究模板，未加工、未实物验证。','共享研究形制的建筑尺寸规格，未加工、未实物验证。').replace('版本0.1.0','版本0.3.0').replace('模型版本：0.2.0','模型版本：0.3.0');text+='\n## 第二轮共享参数形制\n\n版本0.3.0，标准构件的独立建筑规格（DOU-004为通用默认规格）。共享源：'+family+'。使用FreeCAD原生Tracking链接；Params编辑尺寸，OutputScale独立控制输出。原参数值、来源和研究假设不变；此分类不代表历史形制已核验。源件必须连同models/templates依赖交付。\n'
    if stage=='dou':text+='\n新版矩形斗支持独立底面长宽；旧等收分建筑规格默认值不变，DOU-004的InsetFen仍适配为两方向相同收分。瓜瓣轮廓8瓣/64采样仅是当前D级研究拓扑，LobeInsetRatio默认0.07；改变瓣数须建立新形制并重新检查。\n'
    if stage=='gong':text+='\n中央加高、平顶、非对称前段是独立形制。平顶的TipHeight随Height，非对称前段Length由Rear+Front驱动；Rear保留原有有符号坐标含义。\n'

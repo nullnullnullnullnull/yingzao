@@ -3,7 +3,7 @@
     "part": "FG-ROOT",
     "quantity": 1,
     "source": "models/FG-ROOT/FG-ROOT.FCStd",
-    "sha256": "f1c919308bc9f507e4d637884cceac2af3e17aaac26c99c883df3e7d52d54fd0",
+    "sha256": "b0a47b292997a725821abee950414c908e6f2b0bc6a610ef84d7dc90ed8cc154",
     "instances": [
       "LuDou"
     ],
@@ -15,29 +15,31 @@
     "part": "FG-HUA1",
     "quantity": 1,
     "source": "models/FG-HUA1/FG-HUA1.FCStd",
-    "sha256": "791540686e502f0b8c028ee14481c45faf68838d13e6f94945259b39d479eb33",
+    "sha256": "41a319bc9fb2eb593ecfcf2faa7195b9c961b150c0c001bcb92c2960d8f95c71",
     "instances": [
       "Hua1"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-RAISED"
   },
   {
     "part": "FG-MUD",
     "quantity": 1,
     "source": "models/FG-MUD/FG-MUD.FCStd",
-    "sha256": "04bae667c620bb55be18c69fba0a5db87f20f2bf11317402a0dfe495730fa43f",
+    "sha256": "9504fe22fda0bd0e453132e169857e87ddfc4729420ae652de45760e5ebf2485",
     "instances": [
       "Mud"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "FG-SMALL",
     "quantity": 16,
     "source": "models/FG-SMALL/FG-SMALL.FCStd",
-    "sha256": "dbc9a60bd68b3e94b1fb00ecb4d61ed130aa7feddbe4a35036f81d29ffe44bf8",
+    "sha256": "2f25889997695cf155b271e42ba0a1d9e560e74c14fca2d7855c9d5b828112ac",
     "instances": [
       "D1I",
       "D1O",
@@ -64,23 +66,25 @@
     "part": "FG-HUA2",
     "quantity": 1,
     "source": "models/FG-HUA2/FG-HUA2.FCStd",
-    "sha256": "a2ad30f665457de3da3f15e87e2d888b0f8352a346639e771a036ebe306978b1",
+    "sha256": "e8ea99894c104b2d7cc41a4a0a3f8c68cab8949e4d957ae15a71d7a307d5997a",
     "instances": [
       "Hua2"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-RAISED"
   },
   {
     "part": "FG-SLOW",
     "quantity": 1,
     "source": "models/FG-SLOW/FG-SLOW.FCStd",
-    "sha256": "ebb6ee0c60e6db98e0c2fb0870782646b18544b1eb4a764ff9f2ab21bdfa4020",
+    "sha256": "d61671ac747ad02bc50f4c72572526c863817f9a9548e8bfaaa9bfdd57bbc37d",
     "instances": [
       "Slow"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "FG-FANG",
@@ -98,47 +102,51 @@
     "part": "FG-LING",
     "quantity": 3,
     "source": "models/FG-LING/FG-LING.FCStd",
-    "sha256": "d95090c3f71644a49ede0b8fabe2754c77fae434302f2126b06f75ac9745fe77",
+    "sha256": "3df83720dcf7cb8649bc067a53360b0e739cf592e9e9d59b7213a0114cbde878",
     "instances": [
       "Cross2I",
       "Cross2O",
       "OuterLing"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "FG-HUAHEAD",
     "quantity": 1,
     "source": "models/FG-HUAHEAD/FG-HUAHEAD.FCStd",
-    "sha256": "dfa4af5817f1fc2cf037d7ab2354885f93789fd3b74c4c4316af3b5bf48eb94a",
+    "sha256": "ef78d9a7d63ff103ed31cce68b06d466746c13cc175f652e68123e173fb2cafd",
     "instances": [
       "HuaHead"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-HUAHEAD-FRONT"
   },
   {
     "part": "FG-ANG1",
     "quantity": 1,
     "source": "models/FG-ANG1/FG-ANG1.FCStd",
-    "sha256": "41cc7760a565e7ffaa092856d0caa0935d070acddf0423d1c4a6e080e8263ce6",
+    "sha256": "c90aa3969f456c1b0b99c3d841b42ab97711ec2a395cfb2bebe4d5af0b5f2956",
     "instances": [
       "Ang1"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-ANG-LONG"
   },
   {
     "part": "FG-ANG2",
     "quantity": 1,
     "source": "models/FG-ANG2/FG-ANG2.FCStd",
-    "sha256": "667b10f02d8d838db623142dc3f5c8ab3dcaa80e428448855a36ec57ee12c129",
+    "sha256": "6788767da217eb7e7a78e9312dd86869fc7b6cff8a8fae4b98c20d1f67c8c053",
     "instances": [
       "Ang2"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-ANG-LONG"
   },
   {
     "part": "FG-SUPPORT",

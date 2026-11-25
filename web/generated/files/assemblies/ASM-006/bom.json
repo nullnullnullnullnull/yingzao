@@ -3,7 +3,7 @@
     "part": "ZG-ROOT",
     "quantity": 1,
     "source": "models/ZG-ROOT/ZG-ROOT.FCStd",
-    "sha256": "95358d142f0103adbf61add5dccc80772bd7b596fe8398c7c3422093c9637fdf",
+    "sha256": "c729900e1145ddbea6cf41a14ee6e23dd65c4bd87c6a58ef1f9ab3ad28a8b182",
     "instances": [
       "LuDou"
     ],
@@ -15,29 +15,31 @@
     "part": "ZG-HUA1",
     "quantity": 1,
     "source": "models/ZG-HUA1/ZG-HUA1.FCStd",
-    "sha256": "b91556a0c41ae8fd66ae6e1247a8ce38cbeaec2c076818ffca8af026eb4fa04b",
+    "sha256": "83ea4f3bfa67c8264e64dfb3c0726857e089fc88e4e1caa918a7d0cf5b98dd7a",
     "instances": [
       "Hua1"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-RAISED"
   },
   {
     "part": "ZG-MUD",
     "quantity": 1,
     "source": "models/ZG-MUD/ZG-MUD.FCStd",
-    "sha256": "0ebe14139449ecfdf91c01278b804f66f9b9bfe65b5edd0bf1d127ddcd264ad2",
+    "sha256": "95fd01ee60b8cf4fb9e8ffc8affd9a97b78a2427093248e6a4c018deb621cd37",
     "instances": [
       "Mud"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "ZG-SMALL",
     "quantity": 16,
     "source": "models/ZG-SMALL/ZG-SMALL.FCStd",
-    "sha256": "a3cba42d35dc6fc9ecb68fcc6b78a3dd16f718368d7147dc7d21ca288c878297",
+    "sha256": "4c2f4dfe51e11e9c9c9aa9c8b747a8682a4ba967a92d4d9ebc254bbd8ef8c08c",
     "instances": [
       "D1I",
       "D1O",
@@ -64,23 +66,25 @@
     "part": "ZG-HUA2",
     "quantity": 1,
     "source": "models/ZG-HUA2/ZG-HUA2.FCStd",
-    "sha256": "3b133cddb24d97b1c61f2d091ae7e34bfcd2b1ff76ba2655fa2ba1d375f884fa",
+    "sha256": "a6152b0f02a28275288975cc48a3686c38746ecc2b66a1aeae8745217fb11cc2",
     "instances": [
       "Hua2"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-RAISED"
   },
   {
     "part": "ZG-SLOW",
     "quantity": 1,
     "source": "models/ZG-SLOW/ZG-SLOW.FCStd",
-    "sha256": "d09e547bf5fa33e674364912050d829f12d0ab43db98877f70eaa47b0259dece",
+    "sha256": "6daf6d8ce68e33a8c965ef3ab5713a5f9747bac1e793f16ef6edd13b56fd43a4",
     "instances": [
       "Slow"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "ZG-FANG",
@@ -98,47 +102,51 @@
     "part": "ZG-LING",
     "quantity": 3,
     "source": "models/ZG-LING/ZG-LING.FCStd",
-    "sha256": "d50e69bfb28694afbfe06a2d50ac04ea538e9d38285061aab8468286cb3223e2",
+    "sha256": "12b7a52f29ff2eee3d72e069bcd5e51fe1d940b37475eade81b130a6ff333d51",
     "instances": [
       "Cross2I",
       "Cross2O",
       "OuterLing"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "ZG-HUAHEAD",
     "quantity": 1,
     "source": "models/ZG-HUAHEAD/ZG-HUAHEAD.FCStd",
-    "sha256": "04bb6ea7345c427628f14bc99a48d77a3c9ee7b45dbd55e71c89ea99d772a223",
+    "sha256": "803a0f94fbe23fbba577438b5b4cf2a196d3da50c3766859574524c58224e532",
     "instances": [
       "HuaHead"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-HUAHEAD-FRONT"
   },
   {
     "part": "ZG-ANG1",
     "quantity": 1,
     "source": "models/ZG-ANG1/ZG-ANG1.FCStd",
-    "sha256": "f5c8e20669e0367f989499d24ea03786c7ad0b5cef080b9eae25a8fefb90a78b",
+    "sha256": "4323cedb19fafe19a0b88aa7265612a5e69674c6095125446ddb00e11ba92b63",
     "instances": [
       "Ang1"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-ANG-LONG"
   },
   {
     "part": "ZG-ANG2",
     "quantity": 1,
     "source": "models/ZG-ANG2/ZG-ANG2.FCStd",
-    "sha256": "9c7bb65e2a55f0c08f0f5e60aff49c249eb7d970330800ea6018f4210ad7387f",
+    "sha256": "0d185240b6e9ef8a098c6190f1d6b1e230057767bab5979f1f47fe44b306b61c",
     "instances": [
       "Ang2"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-ANG-LONG"
   },
   {
     "part": "ZG-SUPPORT",

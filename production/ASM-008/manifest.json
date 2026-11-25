@@ -96,7 +96,7 @@
       ],
       "sample": [
         3.625,
-        9.8530233601,
+        6.7390116801,
         14.95
       ]
     },
@@ -115,8 +115,8 @@
       ],
       "sample": [
         -3.625,
-        9.8546443071,
-        14.4
+        6.7398221535,
+        14.95
       ]
     },
     {
@@ -134,8 +134,8 @@
       ],
       "sample": [
         -3.625,
-        -6.7390116801,
-        14.4
+        -9.8530233601,
+        14.95
       ]
     },
     {
@@ -172,8 +172,8 @@
       ],
       "sample": [
         3.625,
-        1.2083333333,
-        15.9833333333
+        -1.2083333333,
+        18.1166666667
       ]
     },
     {
@@ -1288,24 +1288,30 @@
   "original_instance_count": 33,
   "supported_wall_regions": 67,
   "source_files": {
-    "assemblies/ASM-008/ASM-008.FCStd": "44492a1af0e53e67d42967db950e0254ff679cb0eeceed62a9ec495ffe1f72d8",
-    "models/BG-ANG1/BG-ANG1.FCStd": "244c07625a8611fee360cd6e1f6b7a2c173145d2732ca18bb8df004437b02322",
-    "models/BG-ANG2/BG-ANG2.FCStd": "5d295a91d90a75c0b65ee6c83778e345254e207cb16b3fb360ae142d186b23a3",
+    "assemblies/ASM-008/ASM-008.FCStd": "f6effab71406657491dd7d0ec028f7195c25ea366c551f220f9b7b94dbb646f5",
+    "models/BG-ANG1/BG-ANG1.FCStd": "60926d627fd3c68d33dceecd48c72050f2dd4347eec25e0836120b30d99a3563",
+    "models/BG-ANG2/BG-ANG2.FCStd": "75d32a1944efbb4863cd59e9f60d7d00c1149e9d296ab72c34fe0fdb53b47fc5",
     "models/BG-FANG/BG-FANG.FCStd": "752a00ca665866be91e40f0260be58d06018e9a0c4c8aa0f5304d54407c2e286",
-    "models/BG-HUA1/BG-HUA1.FCStd": "f70bcf091a19098757e48a81c1e8f1f553888428cf32047316c7877d1e4b0c7a",
-    "models/BG-HUA2/BG-HUA2.FCStd": "465ebc7c5ca9b9703b891cdf7da32bca70c8791b515ca4762a3d45e1eded9ff5",
-    "models/BG-HUAHEAD/BG-HUAHEAD.FCStd": "9e1c132182f583a0eb79f8475228ef3ed6d4418147645de5b7b2e32eaf9509fb",
-    "models/BG-LING/BG-LING.FCStd": "bb76a94523e280b059eb38e9b2bed82d69483c0d6e3118d718df743a6fa83dd9",
-    "models/BG-MUD/BG-MUD.FCStd": "3420caaaabcf19975c5a3c515c4c451b8c31efcc5f0a1669096ac5d19ecfcd74",
-    "models/BG-ROOT/BG-ROOT.FCStd": "1089c15915fdd5dbebf368b17d67b3b4b17b044d936b93257ce6b22a67a3e912",
+    "models/BG-HUA1/BG-HUA1.FCStd": "7bfec29e1d78b499bf7b5a5f2df1092ca6a0c7d148fdeae9a2131993733681ba",
+    "models/BG-HUA2/BG-HUA2.FCStd": "1987f9f41907fc8e46783bc07fa93946322df9e9d4666e7643e5463c5106459e",
+    "models/BG-HUAHEAD/BG-HUAHEAD.FCStd": "55b36da82edbde4a632186b424d11f8954eece7210f47db6423bfdf33db7d3fc",
+    "models/BG-LING/BG-LING.FCStd": "369b5849c01545c7ca303d8015676095e0f49fb2e90bd01be11bb198d0a3068c",
+    "models/BG-MUD/BG-MUD.FCStd": "70b5757749bcef773745b884b6e62caed31db508759a198537aa18ecb2efdb16",
+    "models/BG-ROOT/BG-ROOT.FCStd": "ce0c2be4b7edbe837dcb4726d473607b56be6b6461835bf2d484b5ad4f3c6631",
     "models/BG-SHUA/BG-SHUA.FCStd": "f0a00c3b96f95fd3b55acf1352fe53ff1724a1f3350139ee1914f824f4d46898",
-    "models/BG-SLOW/BG-SLOW.FCStd": "9af933e7d20f60897a7342209403fb930ae24ed00e9e70b9bd07435f3340a564",
-    "models/BG-SMALL/BG-SMALL.FCStd": "2d21f57e59bc7821220cc7eb6b7131cc530c942abe33da1e166e41cfa4d85b6c",
+    "models/BG-SLOW/BG-SLOW.FCStd": "39083b856e9ab807912a5fe2748f11f0e5c91f7e3b1d18cc7990f295706f54ba",
+    "models/BG-SMALL/BG-SMALL.FCStd": "f9cbb4b79e4820b86dd5fcc8d6891434b1a0df566730f8db95fdba9cba897874",
     "models/BG-SUPPORT/BG-SUPPORT.FCStd": "44164adfcab04f80bac48d5040d57b5e2b773ac1bf276d2d22a63ad3a82766c8",
     "models/BG-TI/BG-TI.FCStd": "06bacec286e21e1b4ce3d2132685ed64ab96b989c38ddd074057b923c56f9bb8",
+    "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd": "a053e405207174a67afd6831d7df5681f1359c639b091ac4f89d4b3906b54707",
+    "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "2c9e5fbc4f8e48e76fa5ce2b7c1f98eac68df84ddf171c58c9155431c9263cb2",
+    "models/templates/STD-DOU-LOBED/STD-DOU-LOBED.FCStd": "5e2fef33c2a1b01dcf09f1d45ad8b6fbad7274c84269f4307a99cb35169487cc",
+    "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd": "52bf1240c212e10e2c4a017790e99f0da827d09a844960add890d2fd57cd6b65",
+    "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd": "2fdc4a9e1491a308aecb47d920b4c76a93f39796d85672650fe51fe8a95a36e9",
+    "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd": "3ac2ad592c2770f3bc3d1892be2d23e90fdd4fbcde5ba9847264d6ed226cc478",
     "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
   },
-  "registry_sha256": "4b2608cd77e9ca6f1474b8246d4cb38efb3007a78bf88b18c5daca9dc3f18251",
+  "registry_sha256": "db0e4b0cabb92899ce7a4a6826bd4409b9ca2898212a89f369c0c395bcc366b2",
   "calibrated": false,
   "printed": false,
   "blind_interfaces_registered": 0,

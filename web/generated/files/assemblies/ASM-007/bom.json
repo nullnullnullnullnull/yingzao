@@ -3,40 +3,43 @@
     "part": "DL-ROOT",
     "quantity": 1,
     "source": "models/DL-ROOT/DL-ROOT.FCStd",
-    "sha256": "f4c9fdeff159af324de8826b899a1db54f72ef764d7e7b3ea4ef3b0dca41e28a",
+    "sha256": "e9e4eceb242ab51d033e5caaef580a6930ea5b84b8c1bf137867e746821049eb",
     "instances": [
       "LuDou"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-DOU-CROSS"
   },
   {
     "part": "DL-HUA1",
     "quantity": 1,
     "source": "models/DL-HUA1/DL-HUA1.FCStd",
-    "sha256": "fb509d51139902850ed8e2b41827f1eec86a8ac21c277173398b3dabb134a61a",
+    "sha256": "c7f731c380f8b95e076578ae4768432b00200ee2dfa5ae0774501084c75c4f5c",
     "instances": [
       "Hua1"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-RAISED"
   },
   {
     "part": "DL-MUD",
     "quantity": 1,
     "source": "models/DL-MUD/DL-MUD.FCStd",
-    "sha256": "339652e6f6a5dbe8b57b7ba8e6840606799efd15e99889d32a5cf98c701147f5",
+    "sha256": "9793fdc9a3f1d705743b5632dcc4c55fae3434cd3a288d2c43cf72a0fb548c37",
     "instances": [
       "Mud"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "DL-SMALL",
     "quantity": 12,
     "source": "models/DL-SMALL/DL-SMALL.FCStd",
-    "sha256": "68678a03b263f273a487dac203f7c19e491ab8f28edbf913053717954f329020",
+    "sha256": "c5a3f20dc1cc2012c6c49bc3273c67d5ddf72bdf3bb370139a0e4be1a263ad1c",
     "instances": [
       "D1I",
       "D1O",
@@ -52,29 +55,32 @@
       "DCross11"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-DOU-CROSS"
   },
   {
     "part": "DL-HUA2",
     "quantity": 1,
     "source": "models/DL-HUA2/DL-HUA2.FCStd",
-    "sha256": "7836b68771cae2aec2cc0b514363fc9d83ef07ccfd7460d0d47562fa73648553",
+    "sha256": "0bf973f1c96dd1e95e4a73d0343646edfc3e485a1b627e13b949a33473c5f993",
     "instances": [
       "Hua2"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-RAISED"
   },
   {
     "part": "DL-SLOW",
     "quantity": 1,
     "source": "models/DL-SLOW/DL-SLOW.FCStd",
-    "sha256": "10bfb4d29a2d5fae6f4419f6139e5a77c18d6de51e6b0038d590199d215a4ecf",
+    "sha256": "26072db459192a299471fc14ac89e9bce9aa89602ec702f4197a615e772038e8",
     "instances": [
       "Slow"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "DL-FANG",
@@ -92,13 +98,14 @@
     "part": "DL-LING",
     "quantity": 2,
     "source": "models/DL-LING/DL-LING.FCStd",
-    "sha256": "caa861dded641d073e6e7edcd2f2b6fad345eab2c889e914f68324a42bb3053e",
+    "sha256": "4fa53ce5cf725ebf8b3b4eeddffaaba218c41c7f1db10ac6cc894a9de28e210f",
     "instances": [
       "Cross2I",
       "Cross2O"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "DL-SHUA",

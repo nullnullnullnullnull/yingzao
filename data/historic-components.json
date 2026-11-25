@@ -1916,7 +1916,15 @@
       "role": "建筑尺寸规格",
       "evidence_scope": "单案例D级轮廓近似；8瓣/64采样为当前拓扑版本"
     },
-    "version": "0.3.0"
+    "version": "0.3.0",
+    "shape_controls": {
+      "LobeInsetRatio": {
+        "value": 0.07,
+        "label": "瓣形凹入比例",
+        "unit": "比例",
+        "description": "D · 当前研究近似，不是实测尺寸；当前8瓣/64采样拓扑"
+      }
+    }
   },
   {
     "id": "BG-SMALL",

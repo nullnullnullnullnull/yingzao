@@ -99,4 +99,4 @@ npm --prefix web run check
 
 ## 共享标准形制与建筑规格
 
-12个案例件现为标准形制的建筑尺寸规格，连同2个通用默认规格共用两套原生FreeCAD形制。图录保留95个模型/规格入口，标准构件筛选为35项；规格详情显示共享形制、默认规格关联和独立出处。共享规格的FreeCAD下载使用ZIP，必须保留models/templates依赖，不能单独传递规格FCStd。见[共享约定](../docs/shared-templates.md)。
+45个案例件现为共享研究形制的建筑尺寸规格，连同2个通用默认规格共用七套原生FreeCAD形制。图录保留95个模型/规格入口，标准构件筛选为68项；规格详情显示共享形制、默认规格关联和独立出处。共享规格的FreeCAD下载使用ZIP，必须保留models/templates依赖，不能单独传递规格FCStd。见[共享约定](../docs/shared-templates.md)。
