@@ -2504,9 +2504,9 @@
       "b": "HuaHead",
       "face_a": 14,
       "face_b": 15,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "D2O",
       "male_face": 15,
       "female_face": 14,
       "normal": [
@@ -2534,7 +2534,19 @@
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "HuaHead",
       "candidate_female": "D2O",
-      "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "D2O",
+        "male_face": 15,
+        "female_face": 14,
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0059",
@@ -2542,9 +2554,9 @@
       "b": "HuaHead",
       "face_a": 15,
       "face_b": 14,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "D2O",
       "male_face": 14,
       "female_face": 15,
       "normal": [
@@ -2572,7 +2584,19 @@
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "HuaHead",
       "candidate_female": "D2O",
-      "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "D2O",
+        "male_face": 14,
+        "female_face": 15,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0060",
@@ -2580,9 +2604,9 @@
       "b": "HuaHead",
       "face_a": 18,
       "face_b": 14,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "D2O",
       "male_face": 14,
       "female_face": 18,
       "normal": [
@@ -2610,7 +2634,19 @@
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "HuaHead",
       "candidate_female": "D2O",
-      "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "D2O",
+        "male_face": 14,
+        "female_face": 18,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0061",
@@ -2618,9 +2654,9 @@
       "b": "HuaHead",
       "face_a": 19,
       "face_b": 15,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "D2O",
       "male_face": 15,
       "female_face": 19,
       "normal": [
@@ -2648,7 +2684,19 @@
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "HuaHead",
       "candidate_female": "D2O",
-      "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "D2O",
+        "male_face": 15,
+        "female_face": 19,
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0062",
@@ -3027,9 +3075,9 @@
       "b": "HuaHead",
       "face_a": 7,
       "face_b": 15,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "Cross2O",
       "male_face": 15,
       "female_face": 7,
       "normal": [
@@ -3057,7 +3105,19 @@
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "HuaHead",
       "candidate_female": "Cross2O",
-      "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "Cross2O",
+        "male_face": 15,
+        "female_face": 7,
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0074",
@@ -3098,9 +3158,9 @@
       "b": "HuaHead",
       "face_a": 9,
       "face_b": 5,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "Cross2O",
       "male_face": 5,
       "female_face": 9,
       "normal": [
@@ -3128,7 +3188,19 @@
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "HuaHead",
       "candidate_female": "Cross2O",
-      "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "Cross2O",
+        "male_face": 5,
+        "female_face": 9,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0076",
@@ -3169,9 +3241,9 @@
       "b": "HuaHead",
       "face_a": 11,
       "face_b": 14,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "Cross2O",
       "male_face": 14,
       "female_face": 11,
       "normal": [
@@ -3199,7 +3271,19 @@
       "gap_definition": "opposed walls: half total per side",
       "candidate_male": "HuaHead",
       "candidate_female": "Cross2O",
-      "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "Cross2O",
+        "male_face": 14,
+        "female_face": 11,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0078",
@@ -3475,9 +3559,9 @@
       "b": "Ang1",
       "face_a": 5,
       "face_b": 8,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "HuaHead",
+      "female": "Ang1",
       "male_face": 5,
       "female_face": 8,
       "normal": [
@@ -3505,7 +3589,19 @@
       "gap_definition": "single wall: full total",
       "candidate_male": "HuaHead",
       "candidate_female": "Ang1",
-      "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "Ang1",
+        "male_face": 5,
+        "female_face": 8,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0087",
@@ -3513,15 +3609,15 @@
       "b": "Ang1",
       "face_a": 5,
       "face_b": 21,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
-      "male_face": 5,
-      "female_face": 21,
+      "status": "supported_planar_transverse_wall",
+      "male": "Ang1",
+      "female": "HuaHead",
+      "male_face": 21,
+      "female_face": 5,
       "normal": [
-        0.0,
-        1.0,
-        0.0
+        -0.0,
+        -1.0,
+        -0.0
       ],
       "sample": [
         53.639695122,
@@ -3541,9 +3637,21 @@
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 1,
       "gap_definition": "single wall: full total",
-      "candidate_male": "HuaHead",
-      "candidate_female": "Ang1",
-      "reason": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
+      "candidate_male": "Ang1",
+      "candidate_female": "HuaHead",
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "Ang1",
+        "male_face": 5,
+        "female_face": 21,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原自动优先级选择会切断华头子；同一内部搭接界面改加工昂侧，保持原单侧总间隙及原始分配追溯"
     },
     {
       "id": "J0088",
@@ -4239,10 +4347,9 @@
     }
   ],
   "summary": {
-    "supported_planar_transverse_wall": 62,
+    "supported_planar_transverse_wall": 71,
     "protected_bearing_or_inclined_seat": 34,
-    "protected_axial_stop_or_unclassified": 2,
-    "pending_native_boolean_limit": 9
+    "protected_axial_stop_or_unclassified": 2
   },
   "fit_clearance_default_mm": 0,
   "blind_interfaces": [],

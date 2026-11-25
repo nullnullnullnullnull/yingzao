@@ -1,5 +1,5 @@
 """Pure metadata guards for named production trials; no CAD is opened or saved."""
-import hashlib,json,math,zipfile,xml.etree.ElementTree as ET
+import copy,hashlib,json,math,zipfile,xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 SCHEMA=2
@@ -24,8 +24,13 @@ def context(ident,root=ROOT):
  included,_=split_instances(cfg['instances'],root)
  assert included==reg['instances'],'Instance placement or metadata changed; re-register and rebuild'
  for path,digest in reg['source_files'].items():assert sha(root/path)==digest,('Stale research source',path)
- policy=read(root/'data/production/policy.json');local_policy=policy.get('disabled_males',{}).get(ident,{})
- if policy.get('disabled_interfaces',{}).get(ident):local_policy=dict(disabled_males=local_policy,disabled_interfaces=policy['disabled_interfaces'][ident],regional_source_files=policy.get('regional_source_files',{}).get(ident))
+ policy=read(root/'data/production/policy.json')
+ from production_policy import apply
+ assert apply(copy.deepcopy(reg),policy)==reg,'Registry does not match current machining policy; re-register and rebuild'
+ local_policy=policy.get('disabled_males',{}).get(ident,{})
+ if policy.get('disabled_interfaces',{}).get(ident) or policy.get('interface_overrides',{}).get(ident):
+  local_policy=dict(disabled_males=local_policy,disabled_interfaces=policy.get('disabled_interfaces',{}).get(ident,{}),regional_source_files=policy.get('regional_source_files',{}).get(ident))
+  if policy.get('interface_overrides',{}).get(ident):local_policy['interface_overrides']=policy['interface_overrides'][ident]
  roles=[dict(id=i['id'],part=i['part'],role=specs.get(i['part'],{}).get('object_role','component_research'),manufacturing_role=specs.get(i['part'],{}).get('manufacturing_role','component_trial')) for i in cfg['instances']]
  return dict(schema=SCHEMA,assembly=ident,policy=local_policy,registry_sha256=sha(regpath),base_cad_sha256=sha(folder/f'{ident}-production.FCStd'),source_files=reg['source_files'],roles=roles,eligible_instances=[i['id'] for i in reg['instances']],excluded_instances=reg.get('excluded_instances',[]))
 

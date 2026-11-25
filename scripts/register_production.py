@@ -79,14 +79,8 @@ def register(ident):
  dump(OUT/'interfaces'/f'{ident}.json',result);close_all();print('REGISTERED',ident,summary,flush=True);return result
 
 def apply_policy(reg):
- policy=json.loads((OUT/'policy.json').read_text());disabled=policy['disabled_males'].get(reg['assembly'],{});regions=policy.get('disabled_interfaces',{}).get(reg['assembly'],{})
- if regions:assert policy.get('regional_source_files',{}).get(reg['assembly'])==reg['source_files'],'Regional policy references changed CAD; re-audit face selection'
- for r in reg['contacts']:
-  candidate=r.get('candidate_male',r['male'])
-  if candidate in disabled or r['id'] in regions:
-   r['candidate_male']=candidate;r['candidate_female']=r.get('candidate_female',r['female']);r['male']=None;r['female']=None;r['status']='pending_native_boolean_limit';r['reason']=regions.get(r['id'],disabled.get(candidate))
- reg['summary']=dict(Counter(r['status'] for r in reg['contacts']))
- return reg
+ from production_policy import apply
+ return apply(reg,json.loads((OUT/'policy.json').read_text()))
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--only',nargs='*');p.add_argument('--refresh-policy',action='store_true');args=p.parse_args();assert_research_unchanged()

@@ -1,0 +1,1743 @@
+[
+  {
+    "assembly": "ASM-006",
+    "method": "rect",
+    "cases": [
+      {
+        "gap": 0,
+        "scale": 0.5,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 200.66000822579065,
+            "solids": [
+              {
+                "volume_mm3": 200.6251115946358,
+                "bounds": [
+                  15.849375,
+                  -3.0093750000000004,
+                  17.7085,
+                  30.294375000000002,
+                  3.0093750000000004,
+                  23.05850000000001
+                ]
+              },
+              {
+                "volume_mm3": 0.034896620750761484,
+                "bounds": [
+                  30.196417682926832,
+                  0.009999999999999787,
+                  22.684000000000005,
+                  30.294375000000002,
+                  1.9125000000000012,
+                  23.058500000000006
+                ]
+              }
+            ]
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 8.881784197001252e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0059",
+            "actual": 8.881784197001252e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0060",
+            "actual": 8.881784197001252e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0061",
+            "actual": 8.881784197001252e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0073",
+            "actual": 8.881784197001252e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0075",
+            "actual": 1.0277542372881614e-17,
+            "target": 0.0
+          },
+          {
+            "interface": "J0077",
+            "actual": 8.881784197001252e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0086",
+            "actual": 1.0277542372881614e-17,
+            "target": 0
+          },
+          {
+            "interface": "J0087",
+            "actual": 1.0277542372881614e-17,
+            "target": 0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 0.5,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 197.82697227254286,
+            "solids": [
+              {
+                "volume_mm3": 197.7920756470026,
+                "bounds": [
+                  15.849374999999968,
+                  -3.0093750000000004,
+                  17.7085,
+                  30.294375000000002,
+                  3.0093750000000004,
+                  23.058500000000006
+                ]
+              },
+              {
+                "volume_mm3": 0.03489662075076151,
+                "bounds": [
+                  30.196417682926832,
+                  0.009999999999999985,
+                  22.684000000000005,
+                  30.294375000000006,
+                  1.9125000000000012,
+                  23.058500000000013
+                ]
+              }
+            ]
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.0499999999999996,
+            "target": 0.05
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.049999999999999156,
+            "target": 0.05
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.049999999999999156,
+            "target": 0.05
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.0499999999999996,
+            "target": 0.05
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.0499999999999996,
+            "target": 0.05
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.05000000000000011,
+            "target": 0.05
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.049999999999999156,
+            "target": 0.05
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.10000000000000012,
+            "target": 0.1
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.1,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.2,
+        "scale": 0.5,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 194.77030508516765,
+            "solids": [
+              {
+                "volume_mm3": 194.73540845963652,
+                "bounds": [
+                  15.849374999999972,
+                  -3.0093750000000004,
+                  17.7085,
+                  30.294375000000002,
+                  3.0093750000000004,
+                  23.058500000000006
+                ]
+              },
+              {
+                "volume_mm3": 0.03489662075076155,
+                "bounds": [
+                  30.196417682926825,
+                  0.00999999999999999,
+                  22.684000000000005,
+                  30.294375000000002,
+                  1.9125000000000012,
+                  23.05850000000001
+                ]
+              }
+            ]
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.17746626954270076,
+            "target": 0.2
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.10000000000000075,
+            "target": 0.1
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.09999999999999987,
+            "target": 0.1
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.09999999999999987,
+            "target": 0.1
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.10000000000000075,
+            "target": 0.1
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.10000000000000075,
+            "target": 0.1
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.10000000000000012,
+            "target": 0.1
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.09999999999999987,
+            "target": 0.1
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.17746626954270076,
+            "target": 0.2
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.2,
+            "target": 0.2
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.3,
+        "scale": 0.5,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 191.49135664779246,
+            "solids": [
+              {
+                "volume_mm3": 191.4564600222705,
+                "bounds": [
+                  15.849374999999972,
+                  -3.0093750000000004,
+                  17.7085,
+                  30.294375000000002,
+                  3.0093750000000004,
+                  23.058500000000006
+                ]
+              },
+              {
+                "volume_mm3": 0.03489662075076154,
+                "bounds": [
+                  30.19641768292683,
+                  0.009999999999999992,
+                  22.684000000000005,
+                  30.294375000000002,
+                  1.9125000000000012,
+                  23.05850000000001
+                ]
+              }
+            ]
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.17746626954269945,
+            "target": 0.3
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.14999999999999947,
+            "target": 0.15
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.14999999999999947,
+            "target": 0.15
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.14999999999999947,
+            "target": 0.15
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.14999999999999947,
+            "target": 0.15
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.14999999999999947,
+            "target": 0.15
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.1500000000000001,
+            "target": 0.15
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.14999999999999947,
+            "target": 0.15
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.17746626954269945,
+            "target": 0.3
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.3,
+            "target": 0.3
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0,
+        "scale": 1,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 1605.310754009823,
+            "solids": [
+              {
+                "volume_mm3": 1605.0308472602646,
+                "bounds": [
+                  31.69875,
+                  -6.018750000000001,
+                  35.417,
+                  60.588750000000005,
+                  6.018750000000001,
+                  46.11700000000002
+                ]
+              },
+              {
+                "volume_mm3": 0.27990666631097033,
+                "bounds": [
+                  60.392835365853664,
+                  0.009999999999999787,
+                  45.36800000000001,
+                  60.588750000000005,
+                  3.8250000000000024,
+                  46.11700000000001
+                ]
+              }
+            ]
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 1.7763568394002505e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0059",
+            "actual": 1.3322676295501878e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0060",
+            "actual": 1.3322676295501878e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0061",
+            "actual": 1.7763568394002505e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0073",
+            "actual": 1.7763568394002505e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0075",
+            "actual": 2.055508474576323e-17,
+            "target": 0.0
+          },
+          {
+            "interface": "J0077",
+            "actual": 1.3322676295501878e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0086",
+            "actual": 2.055508474576323e-17,
+            "target": 0
+          },
+          {
+            "interface": "J0087",
+            "actual": 2.055508474576323e-17,
+            "target": 0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 1,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 1594.2181263833045,
+            "solids": [
+              {
+                "volume_mm3": 1593.938219678633,
+                "bounds": [
+                  31.698749999999947,
+                  -6.018750000000001,
+                  35.417,
+                  60.588750000000005,
+                  6.018750000000001,
+                  46.117000000000004
+                ]
+              },
+              {
+                "volume_mm3": 0.2799066663109708,
+                "bounds": [
+                  60.39283536585366,
+                  0.009999999999999787,
+                  45.36800000000001,
+                  60.588750000000005,
+                  3.8250000000000024,
+                  46.11700000000002
+                ]
+              }
+            ]
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.05000000000000071,
+            "target": 0.05
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.05000000000000071,
+            "target": 0.05
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.05000000000000071,
+            "target": 0.05
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.05000000000000071,
+            "target": 0.05
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.05000000000000071,
+            "target": 0.05
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.05000000000000021,
+            "target": 0.05
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.05000000000000071,
+            "target": 0.05
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.10000000000000021,
+            "target": 0.1
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.1,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.2,
+        "scale": 1,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 1582.6768863838038,
+            "solids": [
+              {
+                "volume_mm3": 1582.3969796791691,
+                "bounds": [
+                  31.698749999999936,
+                  -6.018750000000001,
+                  35.417,
+                  60.588750000000005,
+                  6.018750000000001,
+                  46.117000000000004
+                ]
+              },
+              {
+                "volume_mm3": 0.2799066663109705,
+                "bounds": [
+                  60.392835365853664,
+                  0.009999999999999787,
+                  45.36800000000001,
+                  60.58875000000001,
+                  3.8250000000000024,
+                  46.117000000000026
+                ]
+              }
+            ]
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.0999999999999992,
+            "target": 0.1
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.09999999999999831,
+            "target": 0.1
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.09999999999999831,
+            "target": 0.1
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.0999999999999992,
+            "target": 0.1
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.0999999999999992,
+            "target": 0.1
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.10000000000000021,
+            "target": 0.1
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.09999999999999831,
+            "target": 0.1
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.20000000000000023,
+            "target": 0.2
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.2,
+            "target": 0.2
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.3,
+        "scale": 1,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 1570.6883838843025,
+            "solids": [
+              {
+                "volume_mm3": 1570.4084771797054,
+                "bounds": [
+                  31.69874999999994,
+                  -6.018750000000001,
+                  35.417,
+                  60.588750000000005,
+                  6.018750000000001,
+                  46.117000000000004
+                ]
+              },
+              {
+                "volume_mm3": 0.2799066663109708,
+                "bounds": [
+                  60.39283536585366,
+                  0.009999999999999787,
+                  45.36800000000001,
+                  60.588750000000005,
+                  3.8250000000000024,
+                  46.11700000000002
+                ]
+              }
+            ]
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.14999999999999947,
+            "target": 0.15
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.1499999999999999,
+            "target": 0.15
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.1499999999999999,
+            "target": 0.15
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.14999999999999947,
+            "target": 0.15
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.14999999999999947,
+            "target": 0.15
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.15000000000000022,
+            "target": 0.15
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.1499999999999999,
+            "target": 0.15
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.3000000000000002,
+            "target": 0.3
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.3,
+            "target": 0.3
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0,
+        "scale": 2,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 12842.608784892578,
+            "solids": [
+              {
+                "volume_mm3": 12840.366596094836,
+                "bounds": [
+                  63.3975,
+                  -12.037500000000001,
+                  70.834,
+                  121.17750000000001,
+                  12.037500000000001,
+                  92.23400000000004
+                ]
+              },
+              {
+                "volume_mm3": 2.242188131707287,
+                "bounds": [
+                  120.78567073170733,
+                  0.00999999999999958,
+                  90.73600000000002,
+                  121.17750000000001,
+                  7.650000000000005,
+                  92.23400000000002
+                ]
+              }
+            ]
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 3.552713678800501e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0059",
+            "actual": 3.552713678800501e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0060",
+            "actual": 3.552713678800501e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0061",
+            "actual": 3.552713678800501e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0073",
+            "actual": 3.552713678800501e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0075",
+            "actual": 4.111016949152646e-17,
+            "target": 0.0
+          },
+          {
+            "interface": "J0077",
+            "actual": 3.552713678800501e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0086",
+            "actual": 4.111016949152646e-17,
+            "target": 0
+          },
+          {
+            "interface": "J0087",
+            "actual": 4.111016949152646e-17,
+            "target": 0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 2,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 12798.717981378284,
+            "solids": [
+              {
+                "volume_mm3": 12796.475792939516,
+                "bounds": [
+                  63.397499999999894,
+                  -12.037500000000001,
+                  70.834,
+                  121.17750000000001,
+                  12.037500000000001,
+                  92.23400000000002
+                ]
+              },
+              {
+                "volume_mm3": 2.242188131707292,
+                "bounds": [
+                  120.7856707317073,
+                  0.009999999999999787,
+                  90.73600000000002,
+                  121.17750000000001,
+                  7.650000000000005,
+                  92.23400000000004
+                ]
+              }
+            ]
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.049999999999998046,
+            "target": 0.05
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.04999999999999716,
+            "target": 0.05
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.04999999999999716,
+            "target": 0.05
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.049999999999998046,
+            "target": 0.05
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.049999999999998046,
+            "target": 0.05
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.050000000000000426,
+            "target": 0.05
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.04999999999999716,
+            "target": 0.05
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.10000000000000042,
+            "target": 0.1
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.1,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.2,
+        "scale": 2,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 12753.928603880275,
+            "solids": [
+              {
+                "volume_mm3": 12751.686415441656,
+                "bounds": [
+                  63.397499999999894,
+                  -12.037500000000001,
+                  70.834,
+                  121.17750000000001,
+                  12.037500000000001,
+                  92.23400000000002
+                ]
+              },
+              {
+                "volume_mm3": 2.24218813170729,
+                "bounds": [
+                  120.78567073170731,
+                  0.009999999999999787,
+                  90.73600000000002,
+                  121.17750000000001,
+                  7.650000000000005,
+                  92.23400000000004
+                ]
+              }
+            ]
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.10000000000000142,
+            "target": 0.1
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.10000000000000142,
+            "target": 0.1
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.10000000000000142,
+            "target": 0.1
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.10000000000000142,
+            "target": 0.1
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.10000000000000142,
+            "target": 0.1
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.10000000000000042,
+            "target": 0.1
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.10000000000000142,
+            "target": 0.1
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.20000000000000043,
+            "target": 0.2
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.2,
+            "target": 0.2
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.3,
+        "scale": 2,
+        "errors": [
+          {
+            "part": "HuaHead",
+            "null": false,
+            "valid": true,
+            "volume_mm3": 12708.242001382274,
+            "solids": [
+              {
+                "volume_mm3": 12705.999812943799,
+                "bounds": [
+                  63.397499999999894,
+                  -12.037500000000001,
+                  70.834,
+                  121.17750000000001,
+                  12.037500000000001,
+                  92.23400000000002
+                ]
+              },
+              {
+                "volume_mm3": 2.2421881317072905,
+                "bounds": [
+                  120.78567073170731,
+                  0.009999999999999787,
+                  90.73600000000002,
+                  121.17750000000001,
+                  7.650000000000005,
+                  92.23400000000004
+                ]
+              }
+            ]
+          }
+        ],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.15000000000000302,
+            "target": 0.15
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.1499999999999977,
+            "target": 0.15
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.1499999999999977,
+            "target": 0.15
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.15000000000000302,
+            "target": 0.15
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.15000000000000302,
+            "target": 0.15
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.1500000000000004,
+            "target": 0.15
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.1499999999999977,
+            "target": 0.15
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.30000000000000043,
+            "target": 0.3
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.3,
+            "target": 0.3
+          }
+        ],
+        "lost_footprints": []
+      }
+    ],
+    "all_numeric_pass": false
+  },
+  {
+    "assembly": "ASM-008",
+    "method": "rect",
+    "cases": [
+      {
+        "gap": 0,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 4.440892098500626e-16,
+            "target": 0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.09999999999999698,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0093",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 23.67578125,
+            "lost_area": 0.1612499999999955
+          }
+        ]
+      },
+      {
+        "gap": 0.2,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.19999999999999685,
+            "target": 0.2
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0093",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 23.67578125,
+            "lost_area": 0.3324999999999946
+          }
+        ]
+      },
+      {
+        "gap": 0.3,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.29999999999999694,
+            "target": 0.3
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0093",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 23.67578125,
+            "lost_area": 0.5137499999999957
+          }
+        ]
+      },
+      {
+        "gap": 0,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 8.881784197001252e-16,
+            "target": 0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.09999999999999387,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0093",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 94.703125,
+            "lost_area": 0.31749999999998224
+          }
+        ]
+      },
+      {
+        "gap": 0.2,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.19999999999999396,
+            "target": 0.2
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0093",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 94.703125,
+            "lost_area": 0.644999999999982
+          }
+        ]
+      },
+      {
+        "gap": 0.3,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.2999999999999936,
+            "target": 0.3
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0093",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 94.703125,
+            "lost_area": 0.98249999999998
+          }
+        ]
+      },
+      {
+        "gap": 0,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 2.6645352591003757e-15,
+            "target": 0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.09999999999998721,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0093",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 378.8125,
+            "lost_area": 0.6299999999999245
+          }
+        ]
+      },
+      {
+        "gap": 0.2,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.19999999999998774,
+            "target": 0.2
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0093",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 378.8125,
+            "lost_area": 1.269999999999929
+          }
+        ]
+      },
+      {
+        "gap": 0.3,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.2999999999999874,
+            "target": 0.3
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0093",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 378.8125,
+            "lost_area": 1.9199999999999224
+          }
+        ]
+      }
+    ],
+    "all_numeric_pass": true
+  },
+  {
+    "assembly": "ASM-009",
+    "method": "rect",
+    "cases": [
+      {
+        "gap": 0,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 1.3322676295501878e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0074",
+            "actual": 1.3322676295501878e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0075",
+            "actual": 4.440892098500626e-16,
+            "target": 0.0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.050000000000000266,
+            "target": 0.05
+          },
+          {
+            "interface": "J0074",
+            "actual": 0.04999999999999982,
+            "target": 0.05
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.050000000000000266,
+            "target": 0.05
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0095",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 37.209375,
+            "lost_area": 0.08125000000000078
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0101",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 1.509432477451925,
+            "lost_area": 0.02875109480860815
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0102",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 2.5070146276596343,
+            "lost_area": 0.010877659574469239
+          }
+        ]
+      },
+      {
+        "gap": 0.2,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.10000000000000053,
+            "target": 0.1
+          },
+          {
+            "interface": "J0074",
+            "actual": 0.10000000000000009,
+            "target": 0.1
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.10000000000000009,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0095",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 37.209375,
+            "lost_area": 0.16750000000000095
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0101",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 1.509432477451925,
+            "lost_area": 0.0575021896172163
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0102",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 2.5070146276596343,
+            "lost_area": 0.026755319148938417
+          }
+        ]
+      },
+      {
+        "gap": 0.3,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.15000000000000036,
+            "target": 0.15
+          },
+          {
+            "interface": "J0074",
+            "actual": 0.1499999999999999,
+            "target": 0.15
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.15000000000000036,
+            "target": 0.15
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0095",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 37.209375,
+            "lost_area": 0.25875000000000115
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0101",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 1.509432477451925,
+            "lost_area": 0.0862532844258242
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0102",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 2.5070146276596343,
+            "lost_area": 0.04763297872340815
+          }
+        ]
+      },
+      {
+        "gap": 0,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 2.6645352591003757e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0074",
+            "actual": 2.6645352591003757e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0075",
+            "actual": 8.881784197001252e-16,
+            "target": 0.0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.05000000000000071,
+            "target": 0.05
+          },
+          {
+            "interface": "J0074",
+            "actual": 0.04999999999999982,
+            "target": 0.05
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.04999999999999982,
+            "target": 0.05
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0095",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 148.8375,
+            "lost_area": 0.1600000000000038
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0101",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 6.037729909807551,
+            "lost_area": 0.05750218961721539
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0102",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 10.028058510638537,
+            "lost_area": 0.019255319148938285
+          }
+        ]
+      },
+      {
+        "gap": 0.2,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.10000000000000053,
+            "target": 0.1
+          },
+          {
+            "interface": "J0074",
+            "actual": 0.09999999999999964,
+            "target": 0.1
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.10000000000000053,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0095",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 148.8375,
+            "lost_area": 0.3250000000000031
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0101",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 6.037729909807551,
+            "lost_area": 0.11500437923442976
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0102",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 10.028058510638537,
+            "lost_area": 0.043510638297876957
+          }
+        ]
+      },
+      {
+        "gap": 0.3,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.15000000000000124,
+            "target": 0.15
+          },
+          {
+            "interface": "J0074",
+            "actual": 0.15000000000000036,
+            "target": 0.15
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.15000000000000036,
+            "target": 0.15
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0095",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 148.8375,
+            "lost_area": 0.495000000000005
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0101",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 6.037729909807551,
+            "lost_area": 0.17250656885164514
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0102",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 10.028058510638537,
+            "lost_area": 0.07276595744681542
+          }
+        ]
+      },
+      {
+        "gap": 0,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 5.329070518200751e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0074",
+            "actual": 5.329070518200751e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0075",
+            "actual": 1.7763568394002505e-15,
+            "target": 0.0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.05000000000000249,
+            "target": 0.05
+          },
+          {
+            "interface": "J0074",
+            "actual": 0.05000000000000071,
+            "target": 0.05
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.05000000000000071,
+            "target": 0.05
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0095",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 595.35,
+            "lost_area": 0.31750000000002104
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0101",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 24.1509196392308,
+            "lost_area": 0.11500437923443771
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0102",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 40.11223404255415,
+            "lost_area": 0.036010638297877345
+          }
+        ]
+      },
+      {
+        "gap": 0.2,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.10000000000000142,
+            "target": 0.1
+          },
+          {
+            "interface": "J0074",
+            "actual": 0.09999999999999964,
+            "target": 0.1
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.09999999999999964,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0095",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 595.35,
+            "lost_area": 0.6400000000000152
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0101",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 24.1509196392308,
+            "lost_area": 0.23000875846886723
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0102",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 40.11223404255415,
+            "lost_area": 0.07702127659575314
+          }
+        ]
+      },
+      {
+        "gap": 0.3,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0073",
+            "actual": 0.15000000000000213,
+            "target": 0.15
+          },
+          {
+            "interface": "J0074",
+            "actual": 0.15000000000000036,
+            "target": 0.15
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.15000000000000036,
+            "target": 0.15
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "Ang1",
+            "interface": "J0095",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 595.35,
+            "lost_area": 0.9675000000000175
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0101",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 24.1509196392308,
+            "lost_area": 0.3450131377033009
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0102",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 40.11223404255415,
+            "lost_area": 0.12303191489363138
+          }
+        ]
+      }
+    ],
+    "all_numeric_pass": true
+  }
+]

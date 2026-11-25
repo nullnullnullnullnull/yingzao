@@ -230,5 +230,7 @@
   "printer_and_material_calibrated": false,
   "all_historical_details_finalized": false,
   "all_issues_resolved": false,
-  "remaining_report": "docs/remaining-issues.md"
+  "remaining_report": "docs/remaining-issues.md",
+  "current_validation": false,
+  "archive_note": "前一轮全项目复检的生产版本快照；06专项已改变生产源，新的06交付与关联审计见reports/issues/06-repair。原检查结果保留，不自动当作新版本验收。"
 }

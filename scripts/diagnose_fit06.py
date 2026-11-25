@@ -9,7 +9,11 @@ def main():
  original=baseline();base=prepare(ROOT/'tmp/fit06-diagnosis');rows=[]
  for ident,key in TARGETS.items():
   d,g,refs=document(base,ident);regions=contacts(ident);finals={k:v for k,v in refs.items()};failure=None
-  try:apply_compensation(d,g,refs,finals,regions)
+  try:
+   apply_compensation(d,g,refs,finals,regions)
+   if ident=='ASM-008':
+    # Recreate the frozen old single-input merge, not the repaired factory.
+    old=d.addObject('Part::MultiFuse','CombinedTools_Ang1');old.Shapes=[d.getObject('Fit_Ang1').Tool];old.Refine=True;g.addObject(old);d.getObject('Fit_Ang1').Tool=old;d.recompute();failure='legacy single-input MultiFuse'
   except Exception as e:failure=str(e)
   states=[]
   for gap,scale in [(0,1),(.2,1),(.2,.5),(.3,1)]:
@@ -40,5 +44,7 @@ def main():
  assert rows[1]['states'][0]['first_invalid']['feature']=='CombinedTools_Ang1'
  failed=next(r for r in rows[2]['states'][3]['measurements'] if r['interface']=='J0075');assert failed['nearest_mm']<failed['target_mm']-1e-4
  assert baseline()==original,'Maintained assets changed during diagnosis'
- folder=ROOT/'reports/issues/06-repair';(folder/'baseline.json').write_text(json.dumps(original,ensure_ascii=False,indent=2)+'\n');(folder/'diagnosis.json').write_text(json.dumps(dict(nodes=rows,maintained_assets_unchanged=True),ensure_ascii=False,indent=2)+'\n')
+ folder=ROOT/'reports/issues/06-repair';
+ if not (folder/'baseline.json').exists():(folder/'baseline.json').write_text(json.dumps(original,ensure_ascii=False,indent=2)+'\n')
+ (folder/'diagnosis.json').write_text(json.dumps(dict(nodes=rows,maintained_assets_unchanged=True),ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':main()

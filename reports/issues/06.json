@@ -1,16 +1,10 @@
 {
   "issue": "06",
   "status": "partial",
-  "restored_regions": 14,
-  "remaining_regions": 11,
+  "restored_regions": 23,
+  "remaining_regions": 2,
   "validated_states_per_affected_assembly": 6,
   "remaining": [
-    {
-      "assembly": "ASM-006",
-      "instance": "HuaHead",
-      "regions": 9,
-      "reason": "Disconnected microscopic offcuts at factor .5"
-    },
     {
       "assembly": "ASM-008",
       "instance": "Ang1",
@@ -25,5 +19,8 @@
     }
   ],
   "nominal_research_modified": false,
-  "checks": "All six parameter states passed in isolated copies; promoted native CAD, interface registry and source stamps verified"
+  "checks": "Original recovery: six states. ASM-006 nine-region repair: twelve primary combinations, ten supplementary/reversal states, dense patches, protected cores, serialized reopen and six legacy assembly checks.",
+  "repair_stage_receipts": {
+    "ASM-006": "reports/issues/06-repair/ASM-006-validation.json"
+  }
 }

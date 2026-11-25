@@ -27,24 +27,32 @@ def apply_compensation(doc,group,refs,finals,contacts):
   return binders[key]
  for r in contacts:
   if not r['male']:continue
+  assert r.get('compensation_method','face_affine') in ['face_affine','rounded_patch'],'Unknown machining strategy'
   k=r['male'];j=r['id'];male=bind(k,r['male_face']);female=bind(r['female'],r['female_face']);doc.recompute()
   patch=doc.addObject('Part::Common','Contact_'+j);patch.Base=male;patch.Tool=female;patch.Refine=True;group.addObject(patch);doc.recompute();assert patch.Shape.Area>1e-6,(j,'empty binding')
   # A face-face common may also contain loose edge intersections. Extruding
   # those would add open shells to the cutter. Bind FACES ONLY, natively.
   region=doc.addObject('PartDesign::SubShapeBinder','PatchFaces_'+j);region.Support=[(patch,['Face'+str(i+1) for i in range(len(patch.Shape.Faces))])];group.addObject(region);doc.recompute()
-  bb=region.Shape.optimalBoundingBox(False);centre=bb.Center
-  expanded=doc.addObject('App::Link','EdgeRelief_'+j);expanded.setLink(region);expanded.LinkTransform=True;group.addObject(expanded)
-  for ax,n in zip('xyz',r['normal']):
-   size=getattr(bb,ax.upper()+'Length')
-   e=f'1+2*PrintProfile.FitClearanceMm*PrintProfile.EdgeReliefFactor/({size}*PrintProfile.OutputScaleFactor)' if abs(n)<1e-6 and size>1e-6 else '1'
-   expanded.setExpression('ScaleVector.'+ax,e)
-   expanded.setExpression('LinkPlacement.Base.'+ax,f'{getattr(centre,ax)}*PrintProfile.OutputScaleFactor*(1-EdgeRelief_{j}.ScaleVector.{ax})')
-  tool=doc.addObject('Part::Extrusion','GapTool_'+j);tool.Base=expanded;tool.DirMode='Custom';tool.Dir=App.Vector(*r['normal']);tool.Solid=True
-  tool.setExpression('LengthFwd',f'PrintProfile.FitClearanceMm*{r["clearance_fraction"]}+PrintProfile.ToolOutwardMm')
-  for ax,n in zip('xyz',r['normal']):tool.setExpression('Placement.Base.'+ax,f'{n}*(PrintProfile.FitClearanceMm==0 ? 0.00001 : -PrintProfile.FitClearanceMm*{r["clearance_fraction"]})')
-  group.addObject(tool);tools.setdefault(k,[]).append(tool);operations.append(dict(interface=j,male=k,female=r['female'],feature='Fit_'+k,tool=tool.Name,patch=patch.Name,fraction=r['clearance_fraction'],normal=r['normal'],sample=r['sample']))
+  if r.get('compensation_method')=='rounded_patch':
+   from local_fit_tools import rounded_patch
+   tool=rounded_patch(doc,group,region,refs[k].Shape,r)
+  else:
+   bb=region.Shape.optimalBoundingBox(False);centre=bb.Center
+   expanded=doc.addObject('App::Link','EdgeRelief_'+j);expanded.setLink(region);expanded.LinkTransform=True;group.addObject(expanded)
+   for ax,n in zip('xyz',r['normal']):
+    size=getattr(bb,ax.upper()+'Length')
+    e=f'1+2*PrintProfile.FitClearanceMm*PrintProfile.EdgeReliefFactor/({size}*PrintProfile.OutputScaleFactor)' if abs(n)<1e-6 and size>1e-6 else '1'
+    expanded.setExpression('ScaleVector.'+ax,e)
+    expanded.setExpression('LinkPlacement.Base.'+ax,f'{getattr(centre,ax)}*PrintProfile.OutputScaleFactor*(1-EdgeRelief_{j}.ScaleVector.{ax})')
+   tool=doc.addObject('Part::Extrusion','GapTool_'+j);tool.Base=expanded;tool.DirMode='Custom';tool.Dir=App.Vector(*r['normal']);tool.Solid=True
+   tool.setExpression('LengthFwd',f'PrintProfile.FitClearanceMm*{r["clearance_fraction"]}+PrintProfile.ToolOutwardMm')
+   for ax,n in zip('xyz',r['normal']):tool.setExpression('Placement.Base.'+ax,f'{n}*(PrintProfile.FitClearanceMm==0 ? 0.00001 : -PrintProfile.FitClearanceMm*{r["clearance_fraction"]})')
+   group.addObject(tool)
+  tools.setdefault(k,[]).append(tool);operations.append(dict(interface=j,male=k,female=r['female'],feature='Fit_'+k,method=r.get('compensation_method','face_affine'),machining_reason=r.get('machining_reason'),automatic_assignment=r.get('automatic_assignment'),tool=tool.Name,patch=patch.Name,fraction=r['clearance_fraction'],normal=r['normal'],sample=r['sample']))
  for k,cutters in tools.items():
-  combined=doc.addObject('Part::MultiFuse','CombinedTools_'+k);combined.Shapes=cutters;combined.Refine=True;group.addObject(combined);doc.recompute()
+  if len(cutters)==1:combined=cutters[0]
+  else:
+   combined=doc.addObject('Part::MultiFuse','CombinedTools_'+k);combined.Shapes=cutters;combined.Refine=True;group.addObject(combined);doc.recompute()
   cut=doc.addObject('Part::Cut','Fit_'+k);cut.Base=finals[k];cut.Tool=combined;cut.Refine=True;group.addObject(cut);doc.recompute();assert valid(cut.Shape),(k,'combined compensation invalid')
   finals[k]=cut
  return operations

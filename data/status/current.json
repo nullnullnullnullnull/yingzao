@@ -1,7 +1,11 @@
 {
-  "schema": 2,
-  "continuous_pending_pairs": 35,
-  "feature_warning_instances": 8,
+  "schema": 3,
+  "continuous_audit_current": false,
+  "continuous_pending_pairs": null,
+  "continuous_last_audited_pending_pairs": 35,
+  "feature_audit_current": false,
+  "feature_warning_instances": null,
+  "feature_last_audited_warning_instances": 8,
   "building_cross_member_overlaps": {
     "FG-2007": 3327,
     "FG-TALK": 3333
@@ -33,10 +37,10 @@
   "shared_specs": 47,
   "candidate_versions": 8,
   "interface_summary": {
-    "supported_planar_transverse_wall": 889,
+    "supported_planar_transverse_wall": 898,
     "protected_bearing_or_inclined_seat": 594,
     "protected_axial_stop_or_unclassified": 113,
-    "pending_native_boolean_limit": 11
+    "pending_native_boolean_limit": 2
   },
   "pending_paths_by_assembly": {
     "ASM-001": 1,
@@ -44,12 +48,12 @@
     "ASM-003": 8,
     "ASM-004": 14,
     "ASM-005": 9,
-    "ASM-006": 0,
+    "ASM-006": 2,
     "ASM-007": 0,
     "ASM-008": 1,
     "ASM-009": 2
   },
-  "pending_pair_paths": 35,
+  "pending_pair_paths": 37,
   "named_profiles": 1,
   "physical_printing_verified": false,
   "calibrated": false,
@@ -72,7 +76,7 @@
     "data/production/interfaces/ASM-003.json": "a3d5a0ee38007965b69b5766b7f0589c3a3f45bcf964dcf5650d6a2d27028889",
     "data/production/interfaces/ASM-004.json": "92c59a41a2156f8d562b469483caf23de646ac4e3de9124d0effe475bb1d3a50",
     "data/production/interfaces/ASM-005.json": "cf9f0d82bd455af1fdeaa03394e15d2a4d1c40153d4d166d7cdc1c948c1af87f",
-    "data/production/interfaces/ASM-006.json": "463441f9dc9719e7610f93397bcdaa1df84ace7365218ddf42e87bc8fe28d56c",
+    "data/production/interfaces/ASM-006.json": "cf1bb3a76309cbb642d003fc9b1407778040148104199c3d1dafb26ca3c4b153",
     "data/production/interfaces/ASM-007.json": "23e539f017b4d607db6cbc77634445f1f3db0b95aa9144f560d7abb33c5ae267",
     "data/production/interfaces/ASM-008.json": "aa4455607b7d03a647984fb54458e281be52a750f2ccd226e2dbb5ee3dafc4df",
     "data/production/interfaces/ASM-009.json": "076a694ad2e88e5e3c1bddea13b8d94022617811c09fb3e7e1fbdc75e2057db6",
@@ -81,7 +85,7 @@
     "reports/production/ASM-003.json": "6dae33b2ca51e880e274930f5cabf151cd64dd43d9867e387c639516cadff814",
     "reports/production/ASM-004.json": "43e278a0334db42768da895f11116fcc99af562297e7bdd414e473dc5e38f3e0",
     "reports/production/ASM-005.json": "861ed94957beb391a5e7504df4c611b027c6c4c68dbecc5a4e9fd2a0792c54e9",
-    "reports/production/ASM-006.json": "69b16248630024d69c23af4400596b81e94d4e4d4371f5b1fe1ce1a0dbfb67ab",
+    "reports/production/ASM-006.json": "2773ee3216c0addd7740adcfc49896ac05b4815e58bb9a7bed63a2d49c267142",
     "reports/production/ASM-007.json": "5e500b05831c32ed99798f95792416c3849649764b4e42800068c9a159865408",
     "reports/production/ASM-008.json": "9c7e71652c9d1d934c9d9188ece282caf3ab31f3096019d37605c43350b2ca2f",
     "reports/production/ASM-009.json": "cd83b5fb06ac192986c98b8994910a8a115897095849d9f36d641e704ccc1df1",

@@ -7,10 +7,10 @@ import AssemblyApp
 TARGETS={'ASM-006':'HuaHead','ASM-008':'Ang1','ASM-009':'Ang1'}
 STATES=[(gap,scale) for scale in [.5,1,2] for gap in [0,.1,.2,.3]]
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
-def registry(ident):return json.loads((ROOT/f'data/production/interfaces/{ident}.json').read_text())
+def registry(ident,original=False):return json.loads((ROOT/f'reports/issues/06-repair/registries/{ident}.json' if original else ROOT/f'data/production/interfaces/{ident}.json').read_text())
 def contacts(ident):
  key=TARGETS[ident]
- return [dict(r,male=r.get('candidate_male',r['male']),female=r.get('candidate_female',r['female'])) for r in registry(ident)['contacts'] if r.get('candidate_male',r['male'])==key]
+ return [dict(r,male=r.get('candidate_male',r['male']),female=r.get('candidate_female',r['female'])) for r in registry(ident,original=True)['contacts'] if r.get('candidate_male',r['male'])==key]
 def prepare(base):
  base=Path(base).resolve();base.mkdir(parents=True,exist_ok=True)
  for relative in json.loads((ROOT/'data/production/research-lock.json').read_text()):

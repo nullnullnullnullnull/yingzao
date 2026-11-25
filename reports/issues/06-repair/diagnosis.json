@@ -650,7 +650,7 @@
     {
       "assembly": "ASM-008",
       "instance": "Ang1",
-      "construction_error": "('Ang1', 'combined compensation invalid')",
+      "construction_error": "legacy single-input MultiFuse",
       "regions": [
         {
           "id": "J0073",
@@ -696,9 +696,22 @@
           "gap": 0,
           "scale": 1,
           "result": {
-            "null": true,
-            "valid": false,
-            "solids": []
+            "null": false,
+            "valid": true,
+            "volume_mm3": 24892.990679639788,
+            "solids": [
+              {
+                "volume_mm3": 24892.990679639788,
+                "bounds": [
+                  -265.0,
+                  -3.625,
+                  41.87499999999996,
+                  79.75000000000003,
+                  3.6250000000000275,
+                  166.025
+                ]
+              }
+            ]
           },
           "first_invalid": {
             "feature": "CombinedTools_Ang1",
@@ -726,29 +739,36 @@
                 "valid": false,
                 "solids": []
               }
-            },
-            {
-              "feature": "Fit_Ang1",
-              "type": "Part::Cut",
-              "state": [
-                "Touched"
-              ],
-              "shape": {
-                "null": true,
-                "valid": false,
-                "solids": []
-              }
             }
           ],
-          "measurements": []
+          "measurements": [
+            {
+              "interface": "J0073",
+              "target_mm": 0,
+              "nearest_mm": 8.881784197001252e-16
+            }
+          ]
         },
         {
           "gap": 0.2,
           "scale": 1,
           "result": {
-            "null": true,
-            "valid": false,
-            "solids": []
+            "null": false,
+            "valid": true,
+            "volume_mm3": 24892.990679639788,
+            "solids": [
+              {
+                "volume_mm3": 24892.990679639788,
+                "bounds": [
+                  -265.0,
+                  -3.625,
+                  41.87499999999996,
+                  79.75000000000003,
+                  3.6250000000000275,
+                  166.025
+                ]
+              }
+            ]
           },
           "first_invalid": {
             "feature": "CombinedTools_Ang1",
@@ -776,29 +796,36 @@
                 "valid": false,
                 "solids": []
               }
-            },
-            {
-              "feature": "Fit_Ang1",
-              "type": "Part::Cut",
-              "state": [
-                "Touched"
-              ],
-              "shape": {
-                "null": true,
-                "valid": false,
-                "solids": []
-              }
             }
           ],
-          "measurements": []
+          "measurements": [
+            {
+              "interface": "J0073",
+              "target_mm": 0.2,
+              "nearest_mm": 8.881784197001252e-16
+            }
+          ]
         },
         {
           "gap": 0.2,
           "scale": 0.5,
           "result": {
-            "null": true,
-            "valid": false,
-            "solids": []
+            "null": false,
+            "valid": true,
+            "volume_mm3": 24892.990679639788,
+            "solids": [
+              {
+                "volume_mm3": 24892.990679639788,
+                "bounds": [
+                  -265.0,
+                  -3.625,
+                  41.87499999999996,
+                  79.75000000000003,
+                  3.6250000000000275,
+                  166.025
+                ]
+              }
+            ]
           },
           "first_invalid": {
             "feature": "CombinedTools_Ang1",
@@ -826,29 +853,36 @@
                 "valid": false,
                 "solids": []
               }
-            },
-            {
-              "feature": "Fit_Ang1",
-              "type": "Part::Cut",
-              "state": [
-                "Touched"
-              ],
-              "shape": {
-                "null": true,
-                "valid": false,
-                "solids": []
-              }
             }
           ],
-          "measurements": []
+          "measurements": [
+            {
+              "interface": "J0073",
+              "target_mm": 0.2,
+              "nearest_mm": 27.00895723055634
+            }
+          ]
         },
         {
           "gap": 0.3,
           "scale": 1,
           "result": {
-            "null": true,
-            "valid": false,
-            "solids": []
+            "null": false,
+            "valid": true,
+            "volume_mm3": 24892.990679639788,
+            "solids": [
+              {
+                "volume_mm3": 24892.990679639788,
+                "bounds": [
+                  -265.0,
+                  -3.625,
+                  41.87499999999996,
+                  79.75000000000003,
+                  3.6250000000000275,
+                  166.025
+                ]
+              }
+            ]
           },
           "first_invalid": {
             "feature": "CombinedTools_Ang1",
@@ -876,21 +910,15 @@
                 "valid": false,
                 "solids": []
               }
-            },
-            {
-              "feature": "Fit_Ang1",
-              "type": "Part::Cut",
-              "state": [
-                "Touched"
-              ],
-              "shape": {
-                "null": true,
-                "valid": false,
-                "solids": []
-              }
             }
           ],
-          "measurements": []
+          "measurements": [
+            {
+              "interface": "J0073",
+              "target_mm": 0.3,
+              "nearest_mm": 8.881784197001252e-16
+            }
+          ]
         }
       ],
       "diagnostic_cad": "tmp/fit06-diagnosis/production/ASM-008/diagnostic.FCStd"
