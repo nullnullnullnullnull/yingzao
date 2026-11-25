@@ -1,0 +1,57 @@
+[
+  {
+    "id": "SRC-012",
+    "title": "肖旻《镇国寺大殿尺度规律研究》",
+    "publication": "建筑史学刊，2024年第2期，53–68",
+    "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf",
+    "pages": "PDF7–9表2–4；PDF14附表1",
+    "sha256": "d5782b216a4c4b5ad2c88ab034aa4e271c9c964e31bcbe21e0a9bb13c47bd643",
+    "retrieved": "2026-11-25",
+    "local_research_file": "tmp/pdfs/zhenguo.pdf",
+    "status": "完整论文已下载；不能称已查阅2013测绘专著全文"
+  },
+  {
+    "id": "SRC-013",
+    "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+    "publication": "故宫博物院院刊，2023年第12期，24–47",
+    "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf",
+    "pages": "PDF7表四；PDF12–13山门尺度分析与图八、九",
+    "sha256": "7daa2f8f78d2d184da3e469e2b3325048c11a230122db99b4307dc87b8aeff3a",
+    "retrieved": "2026-11-25",
+    "local_research_file": "tmp/pdfs/dule.pdf",
+    "status": "完整论文已下载；表四实测与后文理想设计值分别使用"
+  },
+  {
+    "id": "SRC-014",
+    "title": "佛光寺东大殿研究讲稿",
+    "publication": "韩国建筑历史学会公开学术讲稿；作者署名以原件封面核对",
+    "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf",
+    "pages": "PDF17形制图；26–28用材、出跳、斜率",
+    "sha256": "26dc883207ce05d48c77018dd11825a33eca670ae60f02dbfbf9f6f4776e069b",
+    "retrieved": "2026-11-25",
+    "local_research_file": "tmp/pdfs/foguang-talk.pdf",
+    "status": "完整讲稿已下载；2007院刊T00028_00实际仅1页，不能冒充完整论文"
+  },
+  {
+    "id": "SRC-015",
+    "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+    "publication": "建筑史学刊公开作者论文，2021-04-13",
+    "url": "https://www.thepaper.cn/newsDetail_forward_12176809",
+    "pages": "图2当心间西视现状横剖面、图5–9柱斗分瓣、图12复原剖面",
+    "sha256": "ea693778352a1232340d8c108b81f1aa31fcf903c702d58d830fa9047a5bb863",
+    "retrieved": "2026-11-25",
+    "local_research_file": "tmp/pdfs/baoguo-plan.html",
+    "status": "公开正文及图版已查；尺寸读图须记录像素和比例尺，未查阅2012专著全文"
+  },
+  {
+    "id": "SRC-016",
+    "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+    "publication": "建筑史学刊公开作者论文，2021-04-20",
+    "url": "https://www.thepaper.cn/newsDetail_forward_12289941",
+    "pages": "图1–2及柱斗榫卯讨论",
+    "sha256": "35fac01a095cd0c1a5ddc94e2b39f084fa399fddc5328cc797e8709a4c85f9fb",
+    "retrieved": "2026-11-25",
+    "local_research_file": "tmp/pdfs/baoguo-column.html",
+    "status": "公开正文及图版已查；内柱榫卯数据不套用于外檐柱头"
+  }
+]
