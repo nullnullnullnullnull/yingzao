@@ -2,7 +2,7 @@ import { ModelViewer } from './viewer.js';
 import { kinds, kindNames, filterParts, escapeHtml as esc, formatNumber as number, parseRoute } from './catalog.js';
 
 const $ = id => document.getElementById(id);
-const state = { mode: 'parts', kind: 'all', asset: 'all', query: '', tab: 'primary', selected: null, instance: null, preview: false };
+const state = { mode: 'parts', kind: 'all', asset: 'all', tradition: 'all', query: '', tab: 'primary', selected: null, instance: null, preview: false };
 let catalog, viewer, revision = 0;
 let noticeTimer;
 function toast(message) { $('toast').textContent = message; $('toast').hidden = false; clearTimeout(noticeTimer); noticeTimer = setTimeout(() => { $('toast').hidden = true; }, 3500); }
@@ -33,7 +33,8 @@ function renderDetailContent() {
   renderTabs();
   if (state.tab === 'sources') {
     const sourceIndex = model.id.startsWith('ASM') || model.id.startsWith('SP') ? 1 : 0;
-    $('detail-content').innerHTML = `<h3>文献定位</h3><div class="source-title">${esc(model.sourcePages)}</div><p><a class="inline-link" href="${esc(catalog.sources[sourceIndex].url)}" target="_blank" rel="noopener">查阅${esc(catalog.sources[sourceIndex].title)}</a></p><p class="parameter-note">依据编号：${esc(model.evidence)}。条文核验与形制考证分别记录。</p><h3>推定与待考证内容</h3><ul class="assumption-list">${model.assumptions.map(note => `<li>${esc(note)}</li>`).join('')}</ul><p style="margin-top:18px"><a class="inline-link" href="${esc(model.notes)}" target="_blank" rel="noopener">查看完整构件说明</a></p>`;
+    const references = model.sourceReferences || [catalog.sources[sourceIndex]];
+    $('detail-content').innerHTML = `<h3>文献定位</h3><div class="source-title">${esc(model.sourcePages)}</div>${references.map(ref => `<p><a class="inline-link" href="${esc(ref.url)}" target="_blank" rel="noopener">查阅${esc(ref.title)}</a></p>`).join('')}<p class="parameter-note">依据编号：${esc(model.evidence)}。条文核验与形制考证分别记录。</p><h3>推定与待考证内容</h3><ul class="assumption-list">${model.assumptions.map(note => `<li>${esc(note)}</li>`).join('')}</ul><p style="margin-top:18px"><a class="inline-link" href="${esc(model.notes)}" target="_blank" rel="noopener">查看完整构件说明</a></p>`;
   } else if (state.tab === 'downloads') {
     const assembly = state.mode === 'assemblies';
     const links = assembly ? [['bundle', 'FreeCAD 装配包', 'ZIP · 含全部源件'], ['step', '整体 STEP', '10 个独立实体'], ['bom', '构件清单', 'JSON']] : [['FCStd', 'FreeCAD 源模型', '.FCStd'], ['step', 'STEP 交换文件', '.step'], ['stl', 'STL 网格文件', '.stl · 毫米']];
@@ -44,7 +45,7 @@ function renderDetailContent() {
       return `<p class="bom-group">${names[layer]}</p>${model.instances.filter(instance => instance.layer === layer).map(instance => `<div class="bom-row ${state.instance === instance.id ? 'selected' : ''}"><label><input type="checkbox" data-visible="${esc(instance.id)}" aria-label="显示${esc(instance.name)}" ${!viewer || viewer.isVisible(instance.id) ? 'checked' : ''}></label><button data-instance="${esc(instance.id)}">${esc(instance.name)}</button><small>${esc(instance.part)}</small></div>`).join('')}`;
     }).join('')}`;
   } else {
-    $('detail-content').innerHTML = `<table class="param-table"><thead><tr><th scope="col">参数</th><th scope="col">当前值</th><th scope="col">单位</th></tr></thead><tbody>${model.parameters.map(parameter => `<tr><td title="${esc(parameter.key + '：' + parameter.description)}">${esc(parameter.label)}</td><td>${number(parameter.value)}</td><td>${esc(parameter.unit)}</td></tr>`).join('')}</tbody></table><p class="parameter-note">当前为只读参数。${model.id === 'SP-001' ? '长度参数 72 为双头原型长度，截取后的实际长度为 52 材分。' : ''}1、2 mm/材分为已验证展示尺度，不表示历史材等；实际模型外包尺寸见上方。</p>`;
+    $('detail-content').innerHTML = `<p class="model-scope"><strong>${esc(model.tradition)}</strong><br>${esc(model.geometryScope)}</p><table class="param-table"><thead><tr><th scope="col">参数</th><th scope="col">当前值</th><th scope="col">单位</th></tr></thead><tbody>${model.parameters.map(parameter => `<tr><td title="${esc(parameter.key + '：' + parameter.description)}">${esc(parameter.label)}</td><td>${number(parameter.value)}</td><td>${esc(parameter.unit)}</td></tr>`).join('')}</tbody></table><p class="parameter-note">当前为只读参数。${model.id === 'SP-001' ? '长度参数 72 为双头原型长度，截取后的实际长度为 52 材分。' : ''}${esc(model.scaleNote)}实际模型外包尺寸见上方。</p>`;
   }
 }
 
@@ -134,6 +135,7 @@ async function route() {
   if (changed) state.tab = 'primary';
   $('search-row').hidden = state.mode === 'assemblies';
   $('categories').hidden = state.mode === 'assemblies';
+  $('tradition-row').hidden = state.mode === 'assemblies';
   $('library-title').textContent = state.mode === 'assemblies' ? '斗拱设计' : '构件图录';
   renderCards();
   if (changed) await renderSelection();
@@ -147,14 +149,14 @@ document.addEventListener('click', event => {
     location.hash = `/${state.mode}/${button.dataset.model}`;
     if (matchMedia('(max-width:850px)').matches) $('inspector').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
   } else if (button.dataset.kind) { state.kind = button.dataset.kind; renderCards(); }
-  else if (button.hasAttribute('data-clear')) { state.kind = state.asset = 'all'; state.query = ''; $('search').value = ''; $('asset-filter').value = 'all'; renderCards(); }
+  else if (button.hasAttribute('data-clear')) { state.kind = state.asset = state.tradition = 'all'; state.query = ''; $('search').value = ''; $('asset-filter').value = 'all'; $('tradition-filter').value = 'all'; renderCards(); }
   else if (button.dataset.tab) { state.tab = button.dataset.tab; renderDetailContent(); $('detail-tabs').querySelector('[aria-selected=true]').focus({ preventScroll: true }); }
   else if (button.dataset.view) {
     viewer?.setView(button.dataset.view);
     document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
   } else if (button.dataset.instance) selectInstance(button.dataset.instance);
   else if (button.dataset.openPart) {
-    state.kind = state.asset = 'all'; state.query = ''; $('search').value = ''; $('asset-filter').value = 'all';
+    state.kind = state.asset = state.tradition = 'all'; state.query = ''; $('search').value = ''; $('asset-filter').value = 'all'; $('tradition-filter').value = 'all';
     location.hash = `/parts/${button.dataset.openPart}`;
   }
 });
@@ -162,6 +164,7 @@ $('search').addEventListener('input', event => { state.query = event.target.valu
 document.querySelector('.skip-link').addEventListener('click', event => {
   event.preventDefault(); $('main').focus(); $('main').scrollIntoView({ block: 'start' });
 });
+$('tradition-filter').addEventListener('change', event => { state.tradition = event.target.value; renderCards(); });
 $('asset-filter').addEventListener('change', event => { state.asset = event.target.value; renderCards(); });
 $('reset-view').addEventListener('click', () => { viewer?.setView('iso'); document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === 'iso'))); });
 $('explode').addEventListener('input', event => { const value = Number(event.target.value); $('explode-value').textContent = `${value}%`; viewer?.explode(value / 100); });
@@ -189,6 +192,7 @@ try {
   const response = await fetch('./generated/catalog.json');
   if (!response.ok) throw new Error('请先运行项目的网页数据导出脚本。');
   catalog = await response.json();
+  $('tradition-filter').innerHTML = '<option value="all">全部体系</option>' + [...new Set(catalog.parts.map(p => p.tradition))].sort().map(value => `<option value="${esc(value)}">${esc(value)}</option>`).join('');
   $('stats').innerHTML = [[catalog.parts.length, '独立构件'], [catalog.parts.filter(p => p.assetClass === '标准构件').length, '标准构件'], [catalog.assemblies.length, '斗拱设计']].map(([value, label]) => `<div class="stat"><strong>${value}</strong><span>${label}</span></div>`).join('');
   await route();
 } catch (error) {

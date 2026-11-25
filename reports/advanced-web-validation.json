@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-25",
+  "parts": 21,
+  "assemblies": 1,
+  "http_resources_checked": 188,
+  "http_all_200": true,
+  "node_tests_passed": 7,
+  "browser_checks": [
+    "Desktop: ANG-002 native-derived mesh visibly rendered",
+    "Ang category returned 2 models",
+    "Fengguosi tradition filter returned FG-001 only",
+    "FG-001 paper URL points to its measured source, not generic Song text",
+    "FG-001 native millimetres and OutputScale=.05 displayed, bbox101.5x10x21 mm",
+    "390x844 viewport: model renders; no horizontal overflow",
+    "Existing assembly route hides tradition filter and renders canvas",
+    "No browser error or warning logs during functional checks"
+  ],
+  "browser_viewport_reset": true,
+  "published": false,
+  "geometry_authority": "saved FreeCAD FCStd",
+  "limitations": [
+    "No physical printing, joint fit or structural validation",
+    "Full upper-ang and shoe wedge remain pending node selection"
+  ]
+}

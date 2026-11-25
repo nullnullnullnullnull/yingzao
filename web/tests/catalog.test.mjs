@@ -12,6 +12,8 @@ const catalog = JSON.parse(await readFile(resolve(root, 'generated/catalog.json'
 test('native model inventory and all geometry assets stay in sync', async () => {
   const source = JSON.parse(await readFile(resolve(root, '../data/components.json'), 'utf8'));
   const assembly = JSON.parse(await readFile(resolve(root, '../data/assemblies/ASM-001.json'), 'utf8'));
+  const advanced = JSON.parse(await readFile(resolve(root, '../data/advanced-components.json'), 'utf8'));
+  source.push(...advanced);
   const ids = [...source.map(part => part.id), ...Object.keys(assembly.special_components)].sort();
   assert.deepEqual(catalog.parts.map(part => part.id).sort(), ids);
   for (const model of [...catalog.parts, ...catalog.assemblies.flatMap(a => a.instances)]) {
@@ -54,7 +56,7 @@ test('search accepts traditional component spellings and combines filters', () =
   assert.equal(filterParts(catalog.parts, { query: '散斗' })[0].id, 'DOU-001');
   assert.equal(filterParts(catalog.parts, { query: '华拱', kind: 'gong' })[0].id, 'GONG-001');
   assert.equal(filterParts(catalog.parts, { query: 'SP-001', asset: '标准构件' }).length, 0);
-  assert.equal(filterParts(catalog.parts, { asset: '标准构件' }).length, 9);
+  assert.equal(filterParts(catalog.parts, { asset: '标准构件' }).length, 14);
   assert.equal(filterParts(catalog.parts, { kind: 'reference' }).length, 3);
   assert.equal(filterParts(catalog.parts, { query: 'not-a-model' }).length, 0);
 });
@@ -76,4 +78,18 @@ test('model routes work as direct bookmarks', () => {
   assert.deepEqual(parseRoute('#/assemblies/ASM-001'), { section: 'assemblies', id: 'ASM-001' });
   assert.deepEqual(parseRoute('#/parts/DOU-004'), { section: 'parts', id: 'DOU-004' });
   assert.equal(parseRoute('#/unknown').section, 'parts');
+});
+
+test('advanced models retain their own source, tradition and dimensional units', () => {
+  const measured = catalog.parts.find(p => p.id === 'FG-001');
+  assert.equal(measured.assetClass, '专用模型');
+  assert.deepEqual(measured.bounds, [101.5, 10, 21]);
+  assert.ok(measured.sourceReferences[0].url.includes('u5b23645d4749d.pdf'));
+  assert.equal(measured.parameters.find(p => p.key === 'OutputScale').unit, '倍');
+  assert.ok(!measured.parameters.some(p => p.key === 'MmPerFen'));
+  assert.deepEqual(filterParts(catalog.parts, { tradition: measured.tradition }).map(p => p.id), ['FG-001']);
+  assert.equal(filterParts(catalog.parts, { query: '奉国寺', kind: 'accessory' })[0].id, 'FG-001');
+  assert.equal(filterParts(catalog.parts, { kind: 'ang' }).length, 2);
+  assert.equal(filterParts(catalog.parts, { kind: 'accessory' }).length, 4);
+  for (const part of catalog.parts) assert.ok(part.sourceReferences.length && part.scaleNote && part.geometryScope);
 });

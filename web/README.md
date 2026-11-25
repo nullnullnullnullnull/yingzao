@@ -1,6 +1,6 @@
 # 营造 · 构件与斗拱图录
 
-本地静态网页，浏览项目现有的全部15个独立模型和1个斗拱设计。无需安装 npm 依赖，Three.js 已以固定版本保存在 `vendor/`，附 MIT 许可证；运行时不请求外部 CDN。
+本地静态网页，浏览项目现有的全部21个独立模型和1个斗拱设计。无需安装 npm 依赖，Three.js 已以固定版本保存在 `vendor/`，附 MIT 许可证；运行时不请求外部 CDN。
 
 ## 启动
 
@@ -16,7 +16,7 @@ npm --prefix web run dev
 
 ## 使用
 
-- **构件库**：按枓类、栱类、专用件和比例样块筛选，也可按标准 / 专用资产筛选；搜索兼容“斗/枓、拱/栱”。
+- **构件库**：按枓类、栱类、昂类、附属构件、专用件和比例样块筛选，也可按标准 / 专用资产及形制体系组合筛选；搜索兼容“斗/枓、拱/栱”。
 - **3D 检视**：拖动旋转、滚轮或触控缩放；支持视角复位、正面、侧面和俯视，并可切换既有三视图。浏览器无法显示3D时提供视图回退。
 - **构件详情**：查看只读参数、实际外包尺寸、文献定位和待考证内容；下载 `.FCStd`、STEP与STL。
 - **斗拱设计**：查看斗口跳的10个实例；分层展开、隐藏零件、选中高亮并跳转到对应构件。
@@ -34,7 +34,7 @@ npm --prefix web run dev
 npm --prefix web run check
 ```
 
-导出脚本从 `data/components.json`、`data/assemblies/*.json`、保存的 `.FCStd` 及构件说明中读取数据，更新：
+导出脚本从 `data/components.json`、`data/advanced-components.json`、`data/advanced-sources.json`、`data/assemblies/*.json`、保存的 `.FCStd` 及构件说明中读取数据，更新：
 
 - `generated/catalog.json`：构件、参数、出处、分类与装配清单。
 - `generated/meshes/`：FreeCAD 曲面离散后的浏览器只读网格；装配实例采用 FreeCAD 中的真实位置。
@@ -47,6 +47,8 @@ npm --prefix web run check
 
 ## 验证
 
-`npm --prefix web run check` 执行 JavaScript 语法和6项数据测试：资产清单同步、网格有效性及尺寸、下载路径、源文件校验值、组合搜索、装配关系和直达路由（部分检查合并在同一测试中）。
+`npm --prefix web run check` 执行 JavaScript 语法和7项数据测试：资产清单同步、网格有效性及尺寸、下载路径、源文件校验值、组合搜索、装配关系和直达路由（部分检查合并在同一测试中）。
 
 此外完成了本机浏览器检查：真实WebGL渲染、旋转、搜索与空结果、文献详情、分层滑块、实例隐藏和高亮、关联构件跳转、下载入口、项目资料、390px窄屏及无横向溢出。浏览器测试只验证网页表现，不改变原模型的研究或打印验证状态。
+
+第二批更新另核对了昂类筛选、奉国寺体系筛选、琴面昂和专用轮廓的真实3D显示、原论文出处链接、毫米参数与独立缩尺、390px窄屏及既有斗拱页面切换；无新增浏览器错误。数字模型独立检查见 `reports/advanced-independent-validation.json`，网页检查见 `reports/advanced-web-validation.json`。

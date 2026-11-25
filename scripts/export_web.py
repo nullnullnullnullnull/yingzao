@@ -88,6 +88,7 @@ def final(doc):
 def main():
     DEST.mkdir(parents=True,exist_ok=True)
     common=json.loads((ROOT/"data/components.json").read_text())
+    common+=json.loads((ROOT/"data/advanced-components.json").read_text())
     common_by_id={s["id"]:s for s in common}
     assembly_configs=[json.loads(p.read_text()) for p in sorted((ROOT/"data/assemblies").glob('*.json'))]
     special={k:v for a in assembly_configs for k,v in a['special_components'].items()}
@@ -101,17 +102,21 @@ def main():
         kind="special" if is_special else source["kind"]
         params=[]
         for key in p.PropertiesList:
-            if key=="MmPerFen" or key.endswith("Fen") or key=="RollCount":
+            if key=="MmPerFen" or key.endswith("Fen") or key=="RollCount" or key in source.get("parameters",{}):
                 meta=source.get("parameters",{}).get(key,{})
                 if not isinstance(meta,dict):meta={}
-                params.append({"key":key,"label":LABELS.get(key,key),"value":getattr(p,key),
+                params.append({"key":key,"label":meta.get("label",LABELS.get(key,key)),"value":getattr(p,key),
                                "unit":meta.get("unit","mm/材分" if key=="MmPerFen" else "瓣" if key=="RollCount" else "材分"),
                                "description":meta.get("description","专用变体参数，详见构件说明")})
         thumb=Path('thumbs')/f'{ident}.svg';thumbnail(shape,DEST/thumb,source['name'])
         parts.append({"id":ident,"name":source["name"],"kind":kind,
-                      "assetClass":"专用模型" if is_special or kind=="reference" else "标准构件",
-                      "status":"比例示意" if kind=="reference" else "研究草模",
-                      "version":getattr(p,"ModelVersion","0.1.0"),"scale":p.MmPerFen,
+                      "assetClass":("专用模型" if source.get("asset_class")=="专用模型" or is_special or kind=="reference" else "标准构件"),
+                      "status":source["status"] if "geometry" in source else "比例示意" if kind=="reference" else "研究草模",
+                      "tradition":source.get("tradition","宋式条文研究 / 营造法式"),
+                      "geometryScope":source.get("geometry_scope","比例示意" if kind=="reference" else "构件研究草模"),
+                      "scaleNote":source.get("scale_note","展示尺度1、2 mm/材分，不表示历史材等。"),
+                      "sourceReferences":source.get("source_references",[{"title":"《营造法式》卷十七" if is_special else "《营造法式》卷四","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17" if is_special else "https://zh.wikisource.org/wiki/營造法式/第四卷"}]),
+                      "version":getattr(p,"ModelVersion","0.1.0"),"scale":getattr(p,"MmPerFen",getattr(p,"OutputScale",None)),
                       "bounds":[round(bb.XLength,4),round(bb.YLength,4),round(bb.ZLength,4)],
                       "parameters":params,"assumptions":source["assumptions"],
                       "evidence":source.get("evidence","EV-009 / EV-011"),
@@ -159,10 +164,12 @@ def main():
                                          "portable":report['relative_links_portable'],"printed":False},
                            "notes":copy_asset(folder/'README.md')})
     docs=[]
-    for filename,title in [('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据')]:
+    for filename,title in [('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究')]:
         docs.append({'title':title,'url':copy_asset(ROOT/'docs'/filename)})
     sources=[{"title":"《营造法式》卷四","url":"https://zh.wikisource.org/wiki/營造法式/第四卷"},
              {"title":"《营造法式》卷十七","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"}]
+    sources+=json.loads((ROOT/"data/advanced-sources.json").read_text())
+    copy_asset(ROOT/"reports/advanced-independent-validation.json")
     scans=[{'name':path.stem,'url':copy_asset(path)} for path in sorted((ROOT/'references/scan-pages').glob('*.png'))]
     dump(DEST/'catalog.json',{'schemaVersion':1,'parts':parts,'assemblies':assemblies,'docs':docs,'sources':sources,'scans':scans,'geometrySource':'FreeCAD '+'.'.join(App.Version()[:3])})
     for name in list(App.listDocuments()):App.closeDocument(name)
