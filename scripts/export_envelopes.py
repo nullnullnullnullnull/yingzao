@@ -47,7 +47,9 @@ def export_candidates(parts,assemblies):
 
 
 def sync_documents(catalog):
- for path,title in [('docs/envelopes-and-proxies.md','耍头候选与关系辅助对象'),('docs/open-issues.md','统一问题台账'),('docs/rebuild-workflow.md','初始化与日常重建'),('reports/rebuild-workflow-validation.json','防覆盖与隔离重建检查'),('reports/envelopes/validation.json','候选接触与支承检查')]:
+ from update_status import update
+ update(ROOT)
+ for path,title in [('docs/envelopes-and-proxies.md','耍头候选与关系辅助对象'),('docs/open-issues.md','统一问题台账'),('docs/current-status.md','当前登记汇总'),('docs/rebuild-workflow.md','初始化与日常重建'),('reports/rebuild-workflow-validation.json','防覆盖与隔离重建检查'),('reports/envelopes/validation.json','候选接触与支承检查')]:
   url=copy_asset(ROOT/path)
   if not any(d['url']==url for d in catalog['docs']):catalog['docs'].append(dict(title=title,url=url))
  # Production packages include the complete documentation tree; rebuild their

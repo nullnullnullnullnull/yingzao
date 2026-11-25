@@ -1,0 +1,10 @@
+{
+  "issue": "05",
+  "status": "resolved",
+  "checks": [
+    "current counts match registrations",
+    "unchanged snapshot passes",
+    "modified registration makes check fail",
+    "regeneration reflects new counter"
+  ]
+}
