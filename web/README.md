@@ -43,7 +43,17 @@ npm --prefix web run check
 
 分层位移也从 FreeCAD 的分层状态读取。浏览器仅对这组展示位移作插值；不会重新计算榫卯或装配位置。`models/` 和 `assemblies/` 中的原件仍是权威源文件，下载副本不可作为新的维护入口。
 
-导出脚本使用与项目模型脚本相同的 FreeCAD 环境路径约定，支持 `YINGZAO_FREECAD_LIB`。网页代码为原生 HTML/CSS/ES Module，`server.mjs` 仅负责本地静态文件服务；也可将整个 `web/` 目录放在静态服务器运行。本次没有发布外网或推送远端。
+导出脚本使用与项目模型脚本相同的 FreeCAD 环境路径约定，支持 `YINGZAO_FREECAD_LIB`。网页代码为原生 HTML/CSS/ES Module，`server.mjs` 仅负责本地静态文件服务；也可将整个 `web/` 目录放在静态服务器运行。
+
+## GitHub Pages 部署
+
+公开仓库为 [nullnullnullnullnull/yingzao](https://github.com/nullnullnullnullnull/yingzao)，网站地址为 [在线图录](https://nullnullnullnullnull.github.io/yingzao/)，整体建筑专题为 [buildings.html](https://nullnullnullnullnull.github.io/yingzao/buildings.html)。
+
+仓库 Settings → Pages → Build and deployment 的 Source 选择 **GitHub Actions**。工作流位于 `.github/workflows/pages.yml`：推送 `main` 或手动运行时先执行 `npm --prefix web run check`，通过后上传静态文件并部署；拉取请求只执行检查。所有模型网格、缩略图、资料与下载包都来自已提交的 `web/generated/`，CI 不重新建模，不需要 FreeCAD 或 npm 依赖安装。
+
+部署目录以 `web/` 为基础，移除本地服务器、测试、npm 配置与开发说明，加入项目 MIT 许可证和第三方内容说明，保留 Three.js 自带许可证。页面资源采用相对路径，兼容 `/yingzao/` 仓库子路径；构件详情使用哈希路由，无需服务器重写。新增网页资源时继续使用相对路径。
+
+模型变更后，先运行 FreeCAD 导出脚本及网页检查，再将权威源文件和对应 `web/generated/` 一同提交、推送。部署失败可从 Actions 查看检查或 Pages 错误；修复后重新运行工作流。此流程不修改源模型的研究、加工或打印验证状态。
 
 ## 验证
 

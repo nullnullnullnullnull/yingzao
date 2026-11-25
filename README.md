@@ -1,5 +1,13 @@
 # 营造
 
+[GitHub 仓库](https://github.com/nullnullnullnullnull/yingzao) · [在线图录](https://nullnullnullnullnull.github.io/yingzao/) · [整体建筑专题](https://nullnullnullnullnull.github.io/yingzao/buildings.html) · [MIT 协议](LICENSE)
+
+## 开源与自动部署
+
+本项目原创代码、文档及模型采用 MIT 协议，Copyright (c) 2026 nullnullnullnullnull。第三方库、文献与扫描资料保留各自的许可和权利信息，见 [第三方内容说明](THIRD_PARTY_NOTICES.md)。
+
+GitHub Actions 在推送 `main` 后运行网页检查，通过后将静态图录部署到 GitHub Pages；拉取请求仅运行检查，也可从 Actions 手动触发部署。网页使用已提交的 FreeCAD 导出文件，日常部署无需安装 FreeCAD。模型更新和本地验证方法见 [网页说明](web/README.md)。
+
 当前已新增四处实物古建的首轮研究模型：**镇国寺万佛殿、独乐寺山门、保国寺大殿、佛光寺东大殿**，分别33、23、33、33个实例，共122个实例及53个案例模型/规格，其中12个已合并为共享标准形制的建筑尺寸规格。全项目现有**95个模型与尺寸规格、9个研究装配**，共享源包含两套原生参数形制。
 
 [四案方案与边界](docs/cases/round-one.md) · [集中核实清单](docs/cases/review.md) · [网页浏览](http://localhost:4173/#/assemblies/ASM-006)
