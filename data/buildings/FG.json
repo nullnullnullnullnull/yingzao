@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "id": "BLD-FG",
+  "name": "佛光寺东大殿",
+  "topic": "整体建筑复原",
+  "coordinate": "实物mm；X面阔向北，Y向东，前檐Y负；Z向上；模型网格非历史测绘轴号",
+  "assetClass": "专用模型",
+  "historicalState": "规整研究解释形态；不是现状或857年原状认证",
+  "sources": [
+    {
+      "id": "BFG-LIANG",
+      "title": "梁思成《记五台山佛光寺建筑》",
+      "url": "https://m.thepaper.cn/baijiahao_13478440",
+      "locator": "三：平面、横断面、纵断面、平闇、槫椽角梁；四：斗栱分类",
+      "status": "公开整理正文与配图已查；非现代逐件测图",
+      "role": "结构关系与约数"
+    },
+    {
+      "id": "BFG-2007",
+      "title": "张荣等《佛光寺东大殿实测数据解读》",
+      "url": "https://www.dpm.org.cn/Uploads/pdf/5075/T00028_00.pdf",
+      "locator": "故宫博物院院刊2007年第2期，第28页摘要",
+      "status": "仅首页，非全文",
+      "role": "尺度解释",
+      "sha256": "8c041164c03f7b11eeb3d076c61fe6f0de182e4cc8119314301b2f83679557e4"
+    },
+    {
+      "id": "BFG-TALK",
+      "title": "张荣《佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+      "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf",
+      "locator": "PDF17结构；26–28斗栱；31–34平面、生起、梁架及总结（以页面标题复核）",
+      "status": "完整讲稿已取得",
+      "role": "尺度及屋架研究解释",
+      "sha256": "26dc883207ce05d48c77018dd11825a33eca670ae60f02dbfbf9f6f4776e069b"
+    },
+    {
+      "id": "BFG-2011",
+      "title": "《佛光寺东大殿建筑勘察研究报告》，文物出版社2011",
+      "url": "https://icomoschina.org.cn/Upload/File/202108/20210804181048_6645.pdf",
+      "locator": "中国古迹遗址保护协会资料，第126页书目13",
+      "status": "仅核书目与介绍，未取得原书",
+      "role": "待取得的优先资料"
+    },
+    {
+      "id": "BFG-2019",
+      "title": "Monitoring of Deformation of the Foguang Temple’s East Main Hall under the Concept of Preventive Conservation",
+      "url": "https://isprs-archives.copernicus.org/articles/XLII-2-W15/675/2019/isprs-archives-XLII-2-W15-675-2019.pdf",
+      "locator": "PDF1：第2节，完整性局限；PDF2–4监测",
+      "status": "全文已查",
+      "role": "现状与测量局限"
+    },
+    {
+      "id": "BFG-2021",
+      "title": "Toward a Wider Audience: … the East Main Hall of Foguang Temple …",
+      "url": "https://isprs-archives.copernicus.org/articles/XLVI-M-1-2021/395/2021/isprs-archives-XLVI-M-1-2021-395-2021.pdf",
+      "locator": "PDF1–2：第2节数字记录、现状与理想形态、数据库",
+      "status": "全文已查；未取得可下载的逐件CAD或原始点云",
+      "role": "方法与展示背景，不独立生成尺寸版本"
+    }
+  ],
+  "variants": [
+    {
+      "id": "FG-2007",
+      "name": "2007摘要尺度解释版",
+      "revision": "0.1.0",
+      "status": "研究复原 · 含推断与简化",
+      "basis": "BFG-2007",
+      "parameters": {
+        "Chi": {
+          "value": 298,
+          "description": "该文献提出的营造尺",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-2007",
+          "locator": "第28页摘要",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "Fen": {
+          "value": 20.86,
+          "description": "该方案材分：材厚除10；2007版为本项目换算",
+          "unit": "mm",
+          "grade": "C",
+          "status": "documented",
+          "source": "BFG-2007",
+          "locator": "第28页摘要",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "MidBay": {
+          "value": 5066,
+          "description": "中五间单间跨度",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-2007",
+          "locator": "第28页摘要",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "EndBay": {
+          "value": 4410.4,
+          "description": "尽间跨度",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-2007",
+          "locator": "第28页摘要",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "DepthBay": {
+          "value": 4410.4,
+          "description": "进深各间跨度",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-2007",
+          "locator": "第28页摘要",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "ColumnHeight": {
+          "value": 5066,
+          "description": "平柱高度，非各柱现状高",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-2007",
+          "locator": "第28页摘要",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "MaterialWidth": {
+          "value": 208.6,
+          "description": "材厚/材宽（10分），不作全部梁截面",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-2007",
+          "locator": "第28页摘要",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "Reach": {
+          "value": 1960.84,
+          "description": "檐柱至撩檐槫水平出跳",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "BFG-TALK",
+          "locator": "讲稿：剖面梁架分析",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "BracketHeight": {
+          "value": 2440.62,
+          "description": "平柱柱头至撩檐槫标高差",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "BFG-TALK",
+          "locator": "讲稿：剖面梁架分析",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "RoofRise": {
+          "value": 4818.66,
+          "description": "撩檐槫至脊槫研究举高",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-2007",
+          "locator": "讲稿：剖面梁架分析；2007版摘要仅支持11×21分总举关系",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "PurlinStep": {
+          "value": 2190.3,
+          "description": "牛脊枋以内槫距",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "BFG-TALK",
+          "locator": "讲稿：剖面梁架分析",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "UpperFold": {
+          "value": 312.9,
+          "description": "上平槫相对直线下折",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "BFG-TALK",
+          "locator": "讲稿：剖面梁架分析",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "ColumnRadius": {
+          "value": 270,
+          "description": "外柱统一半径，原调查约径540",
+          "unit": "mm",
+          "grade": "C",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "InnerRadius": {
+          "value": 285,
+          "description": "内柱统一半径，原调查约径570",
+          "unit": "mm",
+          "grade": "C",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "BeamWidth": {
+          "value": 420,
+          "description": "梁栿统一展示厚度",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "BeamHeight": {
+          "value": 600,
+          "description": "四椽明栿约高；其他草梁统一截面为推断",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "PurlinRadius": {
+          "value": 150,
+          "description": "圆槫统一半径，原调查约径300",
+          "unit": "mm",
+          "grade": "C",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "RafterRadius": {
+          "value": 75,
+          "description": "圆椽统一半径，原调查约径150",
+          "unit": "mm",
+          "grade": "C",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "RafterSpacing": {
+          "value": 420,
+          "description": "椽列示意间距",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "CeilingHeight": {
+          "value": 1800,
+          "description": "平闇相对柱头暂拟高度",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "RidgeExtension": {
+          "value": 1000,
+          "description": "太平梁及脊端延出研究近似",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "SideLean": {
+          "value": 60,
+          "description": "外檐柱顶内倾的统一暂拟偏移",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "RoofThickness": {
+          "value": 100,
+          "description": "瓦面示意厚度",
+          "unit": "mm",
+          "grade": "D",
+          "status": "schematic",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "WallThickness": {
+          "value": 450,
+          "description": "墙体示意厚度",
+          "unit": "mm",
+          "grade": "D",
+          "status": "schematic",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "OutputScale": {
+          "value": 0.02,
+          "description": "输出缩尺1:50，与历史尺寸独立",
+          "unit": "ratio",
+          "grade": "D",
+          "status": "schematic",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        }
+      },
+      "notes": [
+        "使用规整柱网，不包含现状变形。",
+        "未证实的共同构造规则用于控制对比，不能算作相应论文的原结论。"
+      ]
+    },
+    {
+      "id": "FG-TALK",
+      "name": "公开讲稿尺度解释版",
+      "revision": "0.1.0",
+      "status": "研究复原 · 含推断与简化",
+      "basis": "BFG-TALK",
+      "parameters": {
+        "Chi": {
+          "value": 300,
+          "description": "该文献提出的营造尺",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：平面尺度分析/总结",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "Fen": {
+          "value": 21,
+          "description": "该方案材分：材厚除10；2007版为本项目换算",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：平面尺度分析/总结",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "MidBay": {
+          "value": 5040,
+          "description": "中五间单间跨度",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：平面尺度分析/总结",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "EndBay": {
+          "value": 4410,
+          "description": "尽间跨度",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：平面尺度分析/总结",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "DepthBay": {
+          "value": 4410,
+          "description": "进深各间跨度",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：平面尺度分析/总结",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "ColumnHeight": {
+          "value": 5040,
+          "description": "平柱高度，非各柱现状高",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：平面尺度分析/总结",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "MaterialWidth": {
+          "value": 210,
+          "description": "材厚/材宽（10分），不作全部梁截面",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：平面尺度分析/总结",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "Reach": {
+          "value": 1974,
+          "description": "檐柱至撩檐槫水平出跳",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：剖面梁架分析",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "BracketHeight": {
+          "value": 2457,
+          "description": "平柱柱头至撩檐槫标高差",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：剖面梁架分析",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "RoofRise": {
+          "value": 4851,
+          "description": "撩檐槫至脊槫研究举高",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：剖面梁架分析；2007版摘要仅支持11×21分总举关系",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "PurlinStep": {
+          "value": 2205,
+          "description": "牛脊枋以内槫距",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：剖面梁架分析",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "UpperFold": {
+          "value": 315,
+          "description": "上平槫相对直线下折",
+          "unit": "mm",
+          "grade": "B",
+          "status": "documented",
+          "source": "BFG-TALK",
+          "locator": "讲稿：剖面梁架分析",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "ColumnRadius": {
+          "value": 270,
+          "description": "外柱统一半径，原调查约径540",
+          "unit": "mm",
+          "grade": "C",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "InnerRadius": {
+          "value": 285,
+          "description": "内柱统一半径，原调查约径570",
+          "unit": "mm",
+          "grade": "C",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "BeamWidth": {
+          "value": 420,
+          "description": "梁栿统一展示厚度",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "BeamHeight": {
+          "value": 600,
+          "description": "四椽明栿约高；其他草梁统一截面为推断",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "PurlinRadius": {
+          "value": 150,
+          "description": "圆槫统一半径，原调查约径300",
+          "unit": "mm",
+          "grade": "C",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "RafterRadius": {
+          "value": 75,
+          "description": "圆椽统一半径，原调查约径150",
+          "unit": "mm",
+          "grade": "C",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "RafterSpacing": {
+          "value": 420,
+          "description": "椽列示意间距",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "CeilingHeight": {
+          "value": 1800,
+          "description": "平闇相对柱头暂拟高度",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "RidgeExtension": {
+          "value": 1000,
+          "description": "太平梁及脊端延出研究近似",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "BFG-LIANG",
+          "locator": "梁思成：相应章节约数；统一重复及定位由本项目解释",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "SideLean": {
+          "value": 60,
+          "description": "外檐柱顶内倾的统一暂拟偏移",
+          "unit": "mm",
+          "grade": "D",
+          "status": "inferred",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "RoofThickness": {
+          "value": 100,
+          "description": "瓦面示意厚度",
+          "unit": "mm",
+          "grade": "D",
+          "status": "schematic",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "WallThickness": {
+          "value": 450,
+          "description": "墙体示意厚度",
+          "unit": "mm",
+          "grade": "D",
+          "status": "schematic",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        },
+        "OutputScale": {
+          "value": 0.02,
+          "description": "输出缩尺1:50，与历史尺寸独立",
+          "unit": "ratio",
+          "grade": "D",
+          "status": "schematic",
+          "source": "PROJECT",
+          "locator": "首版补足规则",
+          "applicability": "建筑专用研究参数；正数；修改后重导出"
+        }
+      },
+      "notes": [
+        "使用规整柱网，不包含现状变形。",
+        "未证实的共同构造规则用于控制对比，不能算作相应论文的原结论。"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G01",
+      "status": "explicit_gap",
+      "title": "早期扫描梁上表面数据不完整",
+      "source": "BFG-2019",
+      "locator": "PDF1，第2节，第3项Completeness",
+      "scope": "2005年地面扫描可见的露明梁上部",
+      "completion": "首版按规则截面补足；不模拟残损表面",
+      "alternative": "取得后续扫描后替换",
+      "versions": [
+        "FG-2007",
+        "FG-TALK"
+      ]
+    },
+    {
+      "id": "G02",
+      "status": "not_acquired",
+      "title": "2011勘察报告及完整实测图未取得",
+      "source": "BFG-2011",
+      "locator": "仅书目信息",
+      "scope": "逐件尺寸、节点与现状坐标",
+      "completion": "依据已查原文关系建研究骨架，细部标D",
+      "alternative": "取得原书逐项转录",
+      "versions": [
+        "FG-2007",
+        "FG-TALK"
+      ]
+    },
+    {
+      "id": "G03",
+      "status": "not_acquired",
+      "title": "2007论文仅取得首页",
+      "source": "BFG-2007",
+      "locator": "第28页",
+      "scope": "全文图版及摘要未明尺寸",
+      "completion": "尺寸只转录摘要；额外关系采用讲稿并标D",
+      "alternative": "取得全文另修版本",
+      "versions": [
+        "FG-2007"
+      ]
+    },
+    {
+      "id": "G04",
+      "status": "not_acquired",
+      "title": "逐节点榫卯与完整昂尾未核",
+      "source": "PROJECT",
+      "locator": "项目现有docs/cases/FG.md及本轮资料核查",
+      "scope": "所有隐藏接头、斗栱尾部与梁枋搭接",
+      "completion": "保留形状包络及交叠，不制作伪精确榫卯",
+      "alternative": "逐节点图证与实物核验后加工",
+      "versions": [
+        "FG-2007",
+        "FG-TALK"
+      ]
+    },
+    {
+      "id": "G05",
+      "status": "inferred",
+      "title": "重复截面、柱倾、生起及屋角布置",
+      "source": "BFG-TALK",
+      "locator": "柱高生起分析、剖面梁架分析；梁思成槫椽角梁",
+      "scope": "统一截面、屋角椽列、节点标高和构件曲线",
+      "completion": "参数化规则补足，保留替换入口",
+      "alternative": "各件现状尺寸与节点详图",
+      "versions": [
+        "FG-2007",
+        "FG-TALK"
+      ]
+    },
+    {
+      "id": "G06",
+      "status": "schematic",
+      "title": "围护与装饰简化",
+      "source": "PROJECT",
+      "locator": "用户确认的木构重点范围",
+      "scope": "台基、墙、瓦面、脊饰；木门窗仅基本形制",
+      "completion": "低细节体量；不做彩塑壁画",
+      "alternative": "今后另定细化范围",
+      "versions": [
+        "FG-2007",
+        "FG-TALK"
+      ]
+    },
+    {
+      "id": "G07",
+      "status": "not_acquired",
+      "title": "2021资料未提供独立完整几何",
+      "source": "BFG-2021",
+      "locator": "PDF1–2",
+      "scope": "研究团队点云、逐件模型和数据库权限",
+      "completion": "仅关联方法，不生成2021尺寸版",
+      "alternative": "取得数据及授权后新建现状版本",
+      "versions": [
+        "FG-2007",
+        "FG-TALK"
+      ]
+    }
+  ],
+  "relatedAssembly": "ASM-009",
+  "evidenceGrades": {
+    "A": "文献实测转录",
+    "B": "文献研究复原",
+    "C": "图线、约数或关系推导",
+    "D": "本项目补足/示意"
+  },
+  "statusLabels": {
+    "documented": "文献有据",
+    "explicit_gap": "文献明确缺口",
+    "not_acquired": "本项目资料待取得/待核",
+    "inferred": "推断补足",
+    "schematic": "示意简化"
+  }
+}
