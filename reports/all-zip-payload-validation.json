@@ -7,7 +7,7 @@
     },
     {
       "file": "ASM-001-production-FreeCAD.zip",
-      "sha256": "9666c7eaf7f3630511451e6d2abccec87c5e51a16e2731e76f7dfd5ca41bcd50",
+      "sha256": "b9e0bee0a0b6c566ba0c93f27d697020e9e35c2b1267e59e0823078dfdbcc3ce",
       "source_entries_matched": 105
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "file": "ASM-002-production-FreeCAD.zip",
-      "sha256": "b5395a335dd4f2adc4ff20628580f346debc58974a0986716e674a7ba9a47af8",
+      "sha256": "1b94c7f23d5b297c659c0d2511763e4a15de81d190d05977e50c95dd6fed6c25",
       "source_entries_matched": 79
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "file": "ASM-003-production-FreeCAD.zip",
-      "sha256": "1b9289aa74108e49aa1f85e551b838f2f1d78e65b80e7cc7edbeda1f58e70541",
+      "sha256": "7988d457e35c0013b80254be942c031a57b01a902669258f814d70329f6a8670",
       "source_entries_matched": 157
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "file": "ASM-004-production-FreeCAD.zip",
-      "sha256": "81d6c7b03e8563ce8cbe5998b8757468392cbad4550163a88310c333488ca915",
+      "sha256": "a5ae4f07ce0ceadd5f8386da6a26e0a40a948e0122288fcbe56d93cfe303c237",
       "source_entries_matched": 173
     },
     {
@@ -87,7 +87,7 @@
     },
     {
       "file": "ASM-005-production-FreeCAD.zip",
-      "sha256": "14c11e5c7560d0437a8d435beaf9b24fc65717f4e8b3c924ea69991d13a8b5ed",
+      "sha256": "f18f99165b5087b3848733a057d62f234b4d7fd300a18ba71aab2b014933eb8d",
       "source_entries_matched": 197
     },
     {
@@ -112,7 +112,7 @@
     },
     {
       "file": "ASM-006-production-FreeCAD.zip",
-      "sha256": "3ef826b5f72967773ecd0783f9aecbb6b8c05307001753d36104266a15a2e7ed",
+      "sha256": "09ee9723c9f516dda4ae6c34a914439b1bcb87c881a4b4155712b390b23dd65a",
       "source_entries_matched": 139
     },
     {
@@ -142,7 +142,7 @@
     },
     {
       "file": "ASM-007-production-FreeCAD.zip",
-      "sha256": "009ded1bb5426a9e366021d61e94c8c7191cf9f766ed2a9fb5cf74eae19881d3",
+      "sha256": "fce5bcd0ba50e411e30808c6a62f5ff5dd9a989c38a737e039571b322d24c025",
       "source_entries_matched": 117
     },
     {
@@ -172,7 +172,7 @@
     },
     {
       "file": "ASM-008-production-FreeCAD.zip",
-      "sha256": "25ccb215a157fdcd0b6fdd9aab434b0e8e11b880019a05b417c80d263acad493",
+      "sha256": "f7d044d29220ff91495f4846f400e3f57b8fe094a392494cde58651da9210a20",
       "source_entries_matched": 142
     },
     {
@@ -202,7 +202,7 @@
     },
     {
       "file": "ASM-009-production-FreeCAD.zip",
-      "sha256": "d4159f69116c9305d6e1d567ac2e82040e62ca0c80a7fe33bd161b47d75000f1",
+      "sha256": "b912a6adb26cef19f06b3846958d1b56f7eb5cc6249034d58de5428c8afe204a",
       "source_entries_matched": 139
     },
     {
@@ -502,7 +502,7 @@
     },
     {
       "file": "fit-calibration-FreeCAD-STL.zip",
-      "sha256": "0d124d0b9dcb9360f1ff7b0a689a17052e89d3889dbee8f3d319176baca5f5ca",
+      "sha256": "ff5f2d69c795094e2a1aea432079b7576a4946c8b461b970cacedeeaf9aca1fd",
       "source_entries_matched": 77
     }
   ],
