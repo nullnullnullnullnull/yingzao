@@ -3,7 +3,7 @@
     "part": "FG-ROOT",
     "quantity": 1,
     "source": "models/FG-ROOT/FG-ROOT.FCStd",
-    "sha256": "f1c919308bc9f507e4d637884cceac2af3e17aaac26c99c883df3e7d52d54fd0",
+    "sha256": "b0a47b292997a725821abee950414c908e6f2b0bc6a610ef84d7dc90ed8cc154",
     "instances": [
       "LuDou"
     ],
@@ -37,7 +37,7 @@
     "part": "FG-SMALL",
     "quantity": 16,
     "source": "models/FG-SMALL/FG-SMALL.FCStd",
-    "sha256": "dbc9a60bd68b3e94b1fb00ecb4d61ed130aa7feddbe4a35036f81d29ffe44bf8",
+    "sha256": "2f25889997695cf155b271e42ba0a1d9e560e74c14fca2d7855c9d5b828112ac",
     "instances": [
       "D1I",
       "D1O",

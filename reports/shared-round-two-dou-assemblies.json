@@ -1,0 +1,52 @@
+{
+  "stage": "dou",
+  "instances": 349,
+  "assemblies": [
+    {
+      "id": "ASM-001",
+      "instances": 10,
+      "max_symmetric_volume_difference_mm3": 0
+    },
+    {
+      "id": "ASM-002",
+      "instances": 5,
+      "max_symmetric_volume_difference_mm3": 0
+    },
+    {
+      "id": "ASM-003",
+      "instances": 54,
+      "max_symmetric_volume_difference_mm3": 0
+    },
+    {
+      "id": "ASM-004",
+      "instances": 68,
+      "max_symmetric_volume_difference_mm3": 0
+    },
+    {
+      "id": "ASM-005",
+      "instances": 90,
+      "max_symmetric_volume_difference_mm3": 0
+    },
+    {
+      "id": "ASM-006",
+      "instances": 33,
+      "max_symmetric_volume_difference_mm3": 0
+    },
+    {
+      "id": "ASM-007",
+      "instances": 23,
+      "max_symmetric_volume_difference_mm3": 0
+    },
+    {
+      "id": "ASM-008",
+      "instances": 33,
+      "max_symmetric_volume_difference_mm3": 0
+    },
+    {
+      "id": "ASM-009",
+      "instances": 33,
+      "max_symmetric_volume_difference_mm3": 0
+    }
+  ],
+  "printed": false
+}

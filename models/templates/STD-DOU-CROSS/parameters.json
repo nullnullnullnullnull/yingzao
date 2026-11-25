@@ -1,0 +1,56 @@
+{
+  "fields": {
+    "LengthMm": {
+      "default": 64.0,
+      "unit": "mm"
+    },
+    "WidthMm": {
+      "default": 64.0,
+      "unit": "mm"
+    },
+    "BottomLengthMm": {
+      "default": 48.0,
+      "unit": "mm"
+    },
+    "BottomWidthMm": {
+      "default": 48.0,
+      "unit": "mm"
+    },
+    "HeightMm": {
+      "default": 40.0,
+      "unit": "mm"
+    },
+    "ShoulderHeightMm": {
+      "default": 16.0,
+      "unit": "mm"
+    },
+    "SlotWidthXMm": {
+      "default": 20.0,
+      "unit": "mm"
+    },
+    "SlotWidthYMm": {
+      "default": 20.0,
+      "unit": "mm"
+    },
+    "SlotDepthMm": {
+      "default": 16.0,
+      "unit": "mm"
+    }
+  },
+  "output_scale": {
+    "default": 1,
+    "unit": "ratio"
+  },
+  "supported_specs": [
+    "ZG-ROOT",
+    "ZG-SMALL",
+    "DL-ROOT",
+    "DL-SMALL",
+    "BG-SMALL",
+    "FG-ROOT",
+    "FG-SMALL",
+    "DOU-004"
+  ],
+  "validated_scale_cases": "historic .05/.1; DOU-004 1/2mm per fen",
+  "arbitrary_combinations_verified": false
+}

@@ -1,0 +1,191 @@
+{
+  "stage": "dou",
+  "new_case_specs": [
+    "DL-ROOT",
+    "DL-SMALL",
+    "BG-SMALL",
+    "BG-ROOT"
+  ],
+  "old_specs_regressed": [
+    "ZG-ROOT",
+    "ZG-SMALL",
+    "FG-ROOT",
+    "FG-SMALL",
+    "DOU-004"
+  ],
+  "checks": [
+    {
+      "id": "DL-ROOT",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "independent_bottom_width"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "DL-SMALL",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "independent_bottom_width"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "BG-SMALL",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "independent_bottom_width"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "BG-ROOT",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "lobed_inset_ratio_D_only"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "ZG-ROOT",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "ZG-SMALL",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "FG-ROOT",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "FG-SMALL",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "DOU-004",
+      "cases": [
+        {
+          "scale": 1,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 2,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    }
+  ],
+  "specifications_isolated": true,
+  "historical_values_and_evidence_unchanged": true,
+  "printed": false
+}

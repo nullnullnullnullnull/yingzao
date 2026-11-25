@@ -1,5 +1,15 @@
 # STD-DOU-CROSS
 
-可复用原生FreeCAD参数形制。Configuration输入为物理毫米与独立OutputScale；通过Tracking链接生成独立规格。Params是内部单位适配，不是新历史材等。源树使用原生草图/放样/布尔或Box，href仅引用用户输入，不读取几何反馈。
+共享原生FreeCAD研究形制，v0.3.0。Configuration长度为物理毫米，OutputScale独立；Tracking规格以各自Params驱动。只承诺reports/shared-round-two-dou.json中的规格、两种缩尺和扰动点，不保证任意参数组合。瓣数/采样拓扑不开放任意修改；轮廓假设保留原D级证据。
 
-适用范围为本轮已检查规格；不保证任意参数组合有效。依赖与验证见docs/shared-templates.md。
+- LengthMm: 64.0 mm
+- WidthMm: 64.0 mm
+- BottomLengthMm: 48.0 mm
+- BottomWidthMm: 48.0 mm
+- HeightMm: 40.0 mm
+- ShoulderHeightMm: 16.0 mm
+- SlotWidthXMm: 20.0 mm
+- SlotWidthYMm: 20.0 mm
+- SlotDepthMm: 16.0 mm
+
+几何源更新后须重建规格、装配及生产接口，完整依赖必须一起交付。

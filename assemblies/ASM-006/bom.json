@@ -3,7 +3,7 @@
     "part": "ZG-ROOT",
     "quantity": 1,
     "source": "models/ZG-ROOT/ZG-ROOT.FCStd",
-    "sha256": "95358d142f0103adbf61add5dccc80772bd7b596fe8398c7c3422093c9637fdf",
+    "sha256": "c729900e1145ddbea6cf41a14ee6e23dd65c4bd87c6a58ef1f9ab3ad28a8b182",
     "instances": [
       "LuDou"
     ],
@@ -37,7 +37,7 @@
     "part": "ZG-SMALL",
     "quantity": 16,
     "source": "models/ZG-SMALL/ZG-SMALL.FCStd",
-    "sha256": "a3cba42d35dc6fc9ecb68fcc6b78a3dd16f718368d7147dc7d21ca288c878297",
+    "sha256": "4c2f4dfe51e11e9c9c9aa9c8b747a8682a4ba967a92d4d9ebc254bbd8ef8c08c",
     "instances": [
       "D1I",
       "D1O",

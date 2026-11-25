@@ -1,0 +1,53 @@
+{
+  "fields": {
+    "LengthMm": {
+      "default": 570.0,
+      "unit": "mm"
+    },
+    "WidthMm": {
+      "default": 570.0,
+      "unit": "mm"
+    },
+    "BottomLengthMm": {
+      "default": 400.0,
+      "unit": "mm"
+    },
+    "BottomWidthMm": {
+      "default": 400.0,
+      "unit": "mm"
+    },
+    "HeightMm": {
+      "default": 310.0,
+      "unit": "mm"
+    },
+    "ShoulderHeightMm": {
+      "default": 124.0,
+      "unit": "mm"
+    },
+    "SlotWidthXMm": {
+      "default": 145.0,
+      "unit": "mm"
+    },
+    "SlotWidthYMm": {
+      "default": 145.0,
+      "unit": "mm"
+    },
+    "SlotDepthMm": {
+      "default": 120.0,
+      "unit": "mm"
+    },
+    "LobeInsetRatio": {
+      "default": 0.07,
+      "unit": "ratio"
+    }
+  },
+  "output_scale": {
+    "default": 1,
+    "unit": "ratio"
+  },
+  "supported_specs": [
+    "BG-ROOT"
+  ],
+  "validated_scale_cases": "historic .05/.1; DOU-004 1/2mm per fen",
+  "arbitrary_combinations_verified": false
+}

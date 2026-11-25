@@ -71,7 +71,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "共享标准形制的建筑尺寸规格；未加工，内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -86,7 +86,7 @@
       "default_spec": "DOU-004",
       "role": "建筑尺寸规格"
     },
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   {
     "id": "ZG-SMALL",
@@ -160,7 +160,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "共享标准形制的建筑尺寸规格；未加工，内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -175,7 +175,7 @@
       "default_spec": "DOU-004",
       "role": "建筑尺寸规格"
     },
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   {
     "id": "ZG-HUA1",
@@ -988,7 +988,7 @@
     "name": "独乐寺山门·柱头栌斗",
     "kind": "dou",
     "geometry": "dou",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "独乐寺山门 / 实物研究",
     "parameters": {
@@ -1055,7 +1055,7 @@
         "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1063,14 +1063,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd",
+      "default_spec": "DOU-004",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "DL-SMALL",
     "name": "独乐寺山门·长开小斗",
     "kind": "dou",
     "geometry": "dou",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "独乐寺山门 / 实物研究",
     "parameters": {
@@ -1137,7 +1144,7 @@
         "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1145,7 +1152,14 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd",
+      "default_spec": "DOU-004",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "DL-HUA1",
@@ -1724,7 +1738,7 @@
     "name": "保国寺大殿·瓜瓣栌斗",
     "kind": "dou",
     "geometry": "lobed",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "保国寺大殿 / 实物研究",
     "parameters": {
@@ -1795,7 +1809,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1803,14 +1817,22 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-DOU-LOBED",
+      "source": "models/templates/STD-DOU-LOBED/STD-DOU-LOBED.FCStd",
+      "default_spec": "BG-ROOT",
+      "role": "建筑尺寸规格",
+      "evidence_scope": "单案例D级轮廓近似；8瓣/64采样为当前拓扑版本"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "BG-SMALL",
     "name": "保国寺大殿·长开小斗",
     "kind": "dou",
     "geometry": "dou",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "保国寺大殿 / 实物研究",
     "parameters": {
@@ -1881,7 +1903,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1889,7 +1911,14 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd",
+      "default_spec": "DOU-004",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "BG-HUA1",
@@ -2821,7 +2850,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "共享标准形制的建筑尺寸规格；未加工，内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -2836,7 +2865,7 @@
       "default_spec": "DOU-004",
       "role": "建筑尺寸规格"
     },
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   {
     "id": "FG-SMALL",
@@ -2914,7 +2943,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "共享标准形制的建筑尺寸规格；未加工，内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -2929,7 +2958,7 @@
       "default_spec": "DOU-004",
       "role": "建筑尺寸规格"
     },
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   {
     "id": "FG-HUA1",

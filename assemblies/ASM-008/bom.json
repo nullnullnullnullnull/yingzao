@@ -3,12 +3,13 @@
     "part": "BG-ROOT",
     "quantity": 1,
     "source": "models/BG-ROOT/BG-ROOT.FCStd",
-    "sha256": "1089c15915fdd5dbebf368b17d67b3b4b17b044d936b93257ce6b22a67a3e912",
+    "sha256": "ce0c2be4b7edbe837dcb4726d473607b56be6b6461835bf2d484b5ad4f3c6631",
     "instances": [
       "LuDou"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-DOU-LOBED"
   },
   {
     "part": "BG-HUA1",
@@ -36,7 +37,7 @@
     "part": "BG-SMALL",
     "quantity": 16,
     "source": "models/BG-SMALL/BG-SMALL.FCStd",
-    "sha256": "2d21f57e59bc7821220cc7eb6b7131cc530c942abe33da1e166e41cfa4d85b6c",
+    "sha256": "f9cbb4b79e4820b86dd5fcc8d6891434b1a0df566730f8db95fdba9cba897874",
     "instances": [
       "D1I",
       "D1O",
@@ -56,7 +57,8 @@
       "DOuter1"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-DOU-CROSS"
   },
   {
     "part": "BG-HUA2",

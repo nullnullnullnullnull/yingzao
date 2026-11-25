@@ -3,12 +3,13 @@
     "part": "DL-ROOT",
     "quantity": 1,
     "source": "models/DL-ROOT/DL-ROOT.FCStd",
-    "sha256": "f4c9fdeff159af324de8826b899a1db54f72ef764d7e7b3ea4ef3b0dca41e28a",
+    "sha256": "e9e4eceb242ab51d033e5caaef580a6930ea5b84b8c1bf137867e746821049eb",
     "instances": [
       "LuDou"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-DOU-CROSS"
   },
   {
     "part": "DL-HUA1",
@@ -36,7 +37,7 @@
     "part": "DL-SMALL",
     "quantity": 12,
     "source": "models/DL-SMALL/DL-SMALL.FCStd",
-    "sha256": "68678a03b263f273a487dac203f7c19e491ab8f28edbf913053717954f329020",
+    "sha256": "c5a3f20dc1cc2012c6c49bc3273c67d5ddf72bdf3bb370139a0e4be1a263ad1c",
     "instances": [
       "D1I",
       "D1O",
@@ -52,7 +53,8 @@
       "DCross11"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-DOU-CROSS"
   },
   {
     "part": "DL-HUA2",

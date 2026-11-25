@@ -1,20 +1,32 @@
 {
-  "version": 1,
+  "version": 2,
   "case_variants": [
-    "ZG-FANG",
-    "ZG-TI",
-    "DL-FANG",
-    "DL-TI",
-    "BG-FANG",
-    "BG-TI",
-    "FG-FANG",
-    "FG-TI",
     "ZG-ROOT",
     "ZG-SMALL",
+    "ZG-FANG",
+    "ZG-TI",
+    "DL-ROOT",
+    "DL-SMALL",
+    "DL-FANG",
+    "DL-TI",
+    "BG-ROOT",
+    "BG-SMALL",
+    "BG-FANG",
+    "BG-TI",
     "FG-ROOT",
-    "FG-SMALL"
+    "FG-SMALL",
+    "FG-FANG",
+    "FG-TI"
   ],
   "variants": {
+    "ZG-ROOT": {
+      "family": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
+    "ZG-SMALL": {
+      "family": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
     "ZG-FANG": {
       "family": "STD-TIMBER",
       "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
@@ -22,6 +34,14 @@
     "ZG-TI": {
       "family": "STD-TIMBER",
       "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "DL-ROOT": {
+      "family": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
+    "DL-SMALL": {
+      "family": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
     },
     "DL-FANG": {
       "family": "STD-TIMBER",
@@ -31,6 +51,14 @@
       "family": "STD-TIMBER",
       "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
     },
+    "BG-ROOT": {
+      "family": "STD-DOU-LOBED",
+      "source": "models/templates/STD-DOU-LOBED/STD-DOU-LOBED.FCStd"
+    },
+    "BG-SMALL": {
+      "family": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
     "BG-FANG": {
       "family": "STD-TIMBER",
       "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
@@ -39,22 +67,6 @@
       "family": "STD-TIMBER",
       "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
     },
-    "FG-FANG": {
-      "family": "STD-TIMBER",
-      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
-    },
-    "FG-TI": {
-      "family": "STD-TIMBER",
-      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
-    },
-    "ZG-ROOT": {
-      "family": "STD-DOU-CROSS",
-      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
-    },
-    "ZG-SMALL": {
-      "family": "STD-DOU-CROSS",
-      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
-    },
     "FG-ROOT": {
       "family": "STD-DOU-CROSS",
       "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
@@ -62,6 +74,14 @@
     "FG-SMALL": {
       "family": "STD-DOU-CROSS",
       "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
+    "FG-FANG": {
+      "family": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "FG-TI": {
+      "family": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
     },
     "DOU-004": {
       "family": "STD-DOU-CROSS",
