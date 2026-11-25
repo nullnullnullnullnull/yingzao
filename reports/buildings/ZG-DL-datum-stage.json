@@ -1,0 +1,46 @@
+[
+  {
+    "variant": "ZG-RECORD",
+    "stage": "datum correction before bracket rebuild",
+    "source_sha256": "fcfadb0477275fd50075402f4d5a02211ed06d9d2e3f6d77eb6280ed2d418b9d",
+    "all_column_heads_match_bracket_anchors": true,
+    "all_corners_outward": true,
+    "inner_frame_direction": true,
+    "source_height_datum_matches": true,
+    "bracket_internals": "pending next stage",
+    "historical_joinery_verified": false
+  },
+  {
+    "variant": "ZG-ZUCAI",
+    "stage": "datum correction before bracket rebuild",
+    "source_sha256": "50f8e85b44b902d91141aa0a8ae7e0a76cc68e9b6b764eadc5ace3e669dd8acd",
+    "all_column_heads_match_bracket_anchors": true,
+    "all_corners_outward": true,
+    "inner_frame_direction": true,
+    "source_height_datum_matches": true,
+    "bracket_internals": "pending next stage",
+    "historical_joinery_verified": false
+  },
+  {
+    "variant": "DL-RECORD",
+    "stage": "datum correction before bracket rebuild",
+    "source_sha256": "8ffae3e1a294fe69148a5105ca1dbe0203c4f31ade7a3efb861cc7244237e59d",
+    "all_column_heads_match_bracket_anchors": true,
+    "all_corners_outward": true,
+    "inner_frame_direction": true,
+    "source_height_datum_matches": true,
+    "bracket_internals": "pending next stage",
+    "historical_joinery_verified": false
+  },
+  {
+    "variant": "DL-DACHI",
+    "stage": "datum correction before bracket rebuild",
+    "source_sha256": "786f6a1844fda44d318ca8d95536a53a370db07f26b640c8b18012df8f31d1eb",
+    "all_column_heads_match_bracket_anchors": true,
+    "all_corners_outward": true,
+    "inner_frame_direction": true,
+    "source_height_datum_matches": true,
+    "bracket_internals": "pending next stage",
+    "historical_joinery_verified": false
+  }
+]

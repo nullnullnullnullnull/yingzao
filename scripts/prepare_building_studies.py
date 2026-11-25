@@ -34,7 +34,7 @@ def make(case):
    vals={'MidBay':4494 if ideal else 4481.3,'EndBay':3531 if ideal else 3505.7,'DepthMid':3691.5 if ideal else 3676.8,'DepthEnd':3531 if ideal else 3505.7,'ColumnHeight':3531 if ideal else 3420,'Module':321,'MaterialWidth':153,'MaterialHeight':214,'BracketHeight':1605 if ideal else 1621.8,'RoofRise':3531 if ideal else 3534.3,'Reach':1444.5 if ideal else 1452}
   else:
    vals={'MidBay':6012 if ideal else 6060,'EndBay':5010 if ideal else 5060,'DepthMid':4342 if ideal else 4280,'DepthEnd':4342 if ideal else 4280,'ColumnHeight':4342 if ideal else 4340,'Module':364.73 if ideal else 360,'MaterialWidth':173.68 if ideal else 170,'MaterialHeight':260.52 if ideal else 240,'BracketHeight':1670 if ideal else 1650,'RoofRise':2672 if ideal else 2580,'Reach':868.4 if ideal else 870,'PurlinOffset':2421.5 if ideal else 2415}
-  names={'MidBay':'正面明间跨度','EndBay':'正面次间跨度','DepthMid':'进深中间跨度（DL为一间进深）','DepthEnd':'进深次间跨度（DL与一间进深一致）','ColumnHeight':'平柱高；ZG记录为约数且原地面未明','Module':'足材高研究模数','MaterialWidth':'材厚','MaterialHeight':'单材高','BracketHeight':'柱头至铺作承檩层控制高','RoofRise':'屋架举高；同直径檩上下皮差作一致换算','Reach':'柱心至橑檐槫水平出跳','PurlinOffset':'脊槫至平槫水平距离'}
+  names={'MidBay':'正面明间跨度','EndBay':'正面次间跨度','DepthMid':'进深中间跨度（DL为一间进深）','DepthEnd':'进深次间跨度（DL与一间进深一致）','ColumnHeight':('平柱高约数；原地面未明' if zg else '平柱高；论文转引记录'),'Module':'足材高研究模数','MaterialWidth':'材厚','MaterialHeight':'单材高','BracketHeight':('栌斗底至令栱所承替木顶；不含檩径' if zg else '栌斗底至橑檐槫上皮；含替木及檩径'),'RoofRise':'屋架举高；同直径檩上下皮差作一致换算','Reach':'柱心至橑檐槫水平出跳','PurlinOffset':'脊槫至平槫水平距离'}
   params={}
   for key,value in vals.items():
    loc='印刷54–55页§2及表1' if zg else '表3/4/8及图8–9'
@@ -47,9 +47,9 @@ def make(case):
     note='表8足材364.73；材高15×17.368、厚10×17.368为本项目按比例构形，不等于每件实测'
     if key!='Module':grade='D';status='inferred'
    params[key]=p(value,names[key]+'；'+note,paper,loc,grade,status)
-  assumptions={'Fen':(vals['Module']/21,'仅作为铺作几何构形辅助单位，不代表两案单材均15分'), 'ColumnRadius':(230 if zg else 255,'柱半径约数与统一重复；非逐柱实测'), 'BeamWidth':(330 if zg else 380,'统一梁厚补足'), 'BeamHeight':(650 if zg else 550,'主梁研究截面'), 'PurlinRadius':(130 if zg else 140,'檩半径统一补足'), 'RafterRadius':(55 if zg else 60,'椽半径补足'), 'RafterSpacing':(420,'椽列间距；拓扑变化重运行脚本'), 'RoofThickness':(80,'瓦面示意厚度'), 'WallThickness':(400,'围护示意厚度'), 'SideLean':(45,'柱顶统一内倾偏移；侧脚需逐柱图核'), 'RiseAtCorner':(90,'统一生起补足；不冒称逐柱实测'), 'GableOverhang':(300,'镇国寺歇山出际暂拟；独乐寺不使用'), 'RoofFold':(100,'上段檩位下折暂拟'), 'OutputScale':(.02,'默认1:50输出缩尺，与历史尺寸独立')}
+  assumptions={'Fen':(vals['Module']/21,'仅作为铺作几何构形辅助单位，不代表两案单材均15分'), 'ColumnRadius':(230 if zg else 255,'柱半径约数与统一重复；非逐柱实测'), 'BeamWidth':(330 if zg else 380,'统一梁厚补足'), 'BeamHeight':(650 if zg else 550,'主梁研究截面'), 'PurlinRadius':(130 if zg else 140,'檩半径统一补足'), 'RafterRadius':(55 if zg else 60,'椽半径补足'), 'RafterSpacing':(420,'椽列间距；拓扑变化重运行脚本'), 'RoofThickness':(80,'瓦面示意厚度'), 'WallThickness':(400,'围护示意厚度'), 'SideLean':(45,'固定柱头坐标，柱脚向外偏移；D级侧脚候选'), 'RiseAtCorner':(0,'逐柱生起数据未取得；默认0，不擅加统一90毫米'), 'GableOverhang':(300,'镇国寺歇山出际暂拟；独乐寺不使用'), 'RoofFold':(100,'上段檩位下折暂拟'), 'OutputScale':(.02,'默认1:50输出缩尺，与历史尺寸独立')}
   for key,(v,desc) in assumptions.items():params[key]=p(v,desc,'PROJECT','首版补足规则；模型与网页明确D',status='schematic' if key in ['RoofThickness','WallThickness','OutputScale'] else 'inferred',unit='ratio' if key=='OutputScale' else 'mm')
-  versions.append(dict(id=variant,name=('测绘转引研究基线' if not ideal else '2024足材解释版' if zg else '2023大尺解释版'),revision='0.1.0',status='整殿研究草模 · 含推断/未加工节点',basis=paper,parameters=params,notes=['规整柱网，非逐柱现状点云；RECORD不等于本项目实测。','结构类型有资料依据；细部轮廓、屋角和多数接头仍为D级推断。']))
+  versions.append(dict(id=variant,name=('测绘转引研究基线' if not ideal else '2024足材解释版' if zg else '2023大尺解释版'),revision='0.2.0',status='整殿研究草模 · 含推断/未加工节点',basis=paper,parameters=params,notes=['规整柱网，非逐柱现状点云；RECORD不等于本项目实测。','结构类型有资料依据；细部轮廓、屋角和多数接头仍为D级推断。']))
  allv=[v['id'] for v in versions]
  gaps=[]
  def gap(i,state,title,scope,completion,source,locator,alternative):gaps.append(dict(id=case+'-'+i,status=state,title=title,scope=scope,completion=completion,source=source,locator=locator,alternative=alternative,versions=allv))
@@ -72,5 +72,5 @@ if __name__=='__main__':
  for case in ['ZG','DL']:
   cfg=make(case)
   for v in cfg['variants']:
-   assert all(p['value']>0 and p['grade'] in 'ABCD' and p['status'] in LABELS for p in v['parameters'].values())
+   assert all(p['value']>=0 and p['grade'] in 'ABCD' and p['status'] in LABELS for p in v['parameters'].values())
   print(case,len(cfg['sources']),'sources',len(cfg['variants']),'variants')

@@ -15,8 +15,8 @@ class Study(Building):
   for k,p in v['parameters'].items():
    self.p.addProperty('App::PropertyFloat',k,'Historical_mm',p['description']);setattr(self.p,k,p['value'])
   derived={'MmPerFen':'OutputScale','ThicknessFen':'MaterialWidth','HallWidth':'MidBay+2*EndBay','HallDepth':'DepthMid+2*DepthEnd' if self.zg else '2*DepthMid',
-           'RoofHalfX':'HallWidth/2+Reach','RoofHalfY':'HallDepth/2+Reach','EaveZ':'ColumnHeight+BracketHeight+PurlinRadius',
-           'RidgeZ':'EaveZ+RoofRise','MainZ':'ColumnHeight+BracketHeight+0.15*BeamHeight',
+           'RoofHalfX':'HallWidth/2+Reach','RoofHalfY':'HallDepth/2+Reach','EaveZ':('ColumnHeight+BracketHeight+PurlinRadius' if self.zg else 'ColumnHeight+BracketHeight-PurlinRadius'),
+           'RidgeZ':'EaveZ+RoofRise','SeatZ':'EaveZ-PurlinRadius','MainZ':'EaveZ-PurlinRadius+0.15*BeamHeight',
            'LowerY':'DepthMid/2+DepthEnd/2' if self.zg else 'PurlinOffset',
            'UpperY':'DepthMid/2' if self.zg else 'PurlinOffset',
            'RidgeHalf':'HallWidth/2-EndBay/2+GableOverhang' if self.zg else 'RoofHalfX-RoofHalfY',
@@ -83,8 +83,8 @@ class Study(Building):
     if self.zg and i not in [0,3] and j not in [0,3]:continue
     x,y=self.x(i),self.y(j);outer=i in [0,3] or j in [0,count-1];corner=i in [0,3] and j in [0,count-1]
     lx='SideLean' if i==0 else '-SideLean' if i==3 else '0';ly='SideLean' if j==0 else '-SideLean' if j==count-1 else '0';birth='RiseAtCorner' if corner else '0'
-    self.round(f'COL_X{i}_Y{j}','外檐柱' if outer else '分心槽内柱',0,[x,y,'0'],[f'({x})+({lx})',f'({y})+({ly})',f'ColumnHeight+({birth})'],'ColumnRadius',top_radius='ColumnRadius-10',geometry='C',notes='柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。')
-    self.bracket(f'DG_X{i}_Y{j}','CORNER' if corner else 'HEAD' if outer else 'INNER',x,y,f'ColumnHeight+({birth})',-90 if j==0 else 90 if j==count-1 else 180 if i==0 else 0)
+    self.round(f'COL_X{i}_Y{j}','外檐柱' if outer else '分心槽内柱',0,[f'({x})-({lx})',f'({y})-({ly})','0'],[x,y,f'ColumnHeight+({birth})'],'ColumnRadius',top_radius='ColumnRadius-10',geometry='C',notes='以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。')
+    self.bracket(f'DG_X{i}_Y{j}','CORNER' if corner else 'HEAD' if outer else 'INNER',x,y,f'ColumnHeight+({birth})',((-90 if i==3 else 180) if j==0 else (0 if i==3 else 90)) if corner else -90 if j==0 else 90 if j==count-1 else 180 if i==0 else -90 if not outer else 0)
   for j in [0,count-1]:
    for i in range(3):
     a,b=self.x(i),self.x(i+1);y=self.y(j)

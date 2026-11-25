@@ -1,7 +1,7 @@
 {
   "building": "BLD-DL",
   "variant": "DL-RECORD",
-  "revision": "0.1.0",
+  "revision": "0.2.0",
   "layers": [
     "柱与阑额",
     "分类铺作研究",
@@ -23,7 +23,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -73,7 +73,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -93,7 +93,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -102,8 +102,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -187,7 +187,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -221,7 +221,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -271,7 +271,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -291,7 +291,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -300,8 +300,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -385,7 +385,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -419,7 +419,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -469,7 +469,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -489,7 +489,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -498,8 +498,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -583,7 +583,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -617,7 +617,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -667,7 +667,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -687,7 +687,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -696,8 +696,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -781,7 +781,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -815,7 +815,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -865,7 +865,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -885,7 +885,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -894,8 +894,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -979,7 +979,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -1013,7 +1013,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -1063,7 +1063,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -1083,7 +1083,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -1092,8 +1092,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -1177,7 +1177,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -1211,7 +1211,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -1261,7 +1261,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -1281,7 +1281,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -1290,8 +1290,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -1375,7 +1375,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -1409,7 +1409,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -1459,7 +1459,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -1479,7 +1479,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -1488,8 +1488,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -1573,7 +1573,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -1607,7 +1607,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -1657,7 +1657,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -1677,7 +1677,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -1686,8 +1686,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -1771,7 +1771,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -1805,7 +1805,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -1855,7 +1855,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -1875,7 +1875,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -1884,8 +1884,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -1969,7 +1969,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -2003,7 +2003,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -2053,7 +2053,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -2073,7 +2073,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -2082,8 +2082,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -2167,7 +2167,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -2201,7 +2201,7 @@
       "sources": [
         "DL-2023"
       ],
-      "notes": "柱网关系及宏观跨度有据；统一柱径、收分、侧脚和生起为补足；ZG柱高约数/地面缺口另列。",
+      "notes": "以柱头坐标控制梁架；柱脚向外偏移为D级侧脚解释。逐柱生起未取得，默认不统一附加生起；ZG柱高及地面基准缺口另列。",
       "gaps": [
         "DL-G01",
         "DL-G02",
@@ -2251,7 +2251,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -2271,7 +2271,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -2280,8 +2280,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -2365,7 +2365,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -2449,7 +2449,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -2469,7 +2469,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -2478,8 +2478,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -2563,7 +2563,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -2647,7 +2647,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -2667,7 +2667,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -2676,8 +2676,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -2761,7 +2761,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -2845,7 +2845,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -2865,7 +2865,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -2874,8 +2874,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -2959,7 +2959,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -3043,7 +3043,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -3063,7 +3063,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -3072,8 +3072,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -3157,7 +3157,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -3241,7 +3241,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -3261,7 +3261,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -3270,8 +3270,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -3355,7 +3355,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -3439,7 +3439,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -3459,7 +3459,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -3468,8 +3468,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -3553,7 +3553,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -3637,7 +3637,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -3657,7 +3657,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -3666,8 +3666,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -3751,7 +3751,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -3835,7 +3835,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -3855,7 +3855,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -3864,8 +3864,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -3949,7 +3949,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -4033,7 +4033,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -4053,7 +4053,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -4062,8 +4062,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -4147,7 +4147,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -4231,7 +4231,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -4251,7 +4251,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -4260,8 +4260,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -4345,7 +4345,7 @@
           },
           "BracketHeight": {
             "value": 1650,
-            "description": "柱头至铺作承檩层控制高；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "栌斗底至橑檐槫上皮；含替木及檩径；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -4429,7 +4429,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -4449,7 +4449,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -4458,8 +4458,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -4543,7 +4543,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -4563,7 +4563,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -4572,8 +4572,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -4657,7 +4657,7 @@
           },
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -4677,7 +4677,7 @@
           },
           "SideLean": {
             "value": 45,
-            "description": "柱顶统一内倾偏移；侧脚需逐柱图核",
+            "description": "固定柱头坐标，柱脚向外偏移；D级侧脚候选",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -4686,8 +4686,8 @@
             "applicability": "仅验证本建筑默认研究规格及报告扰动点；非通用历史规格；输出缩尺独立"
           },
           "RiseAtCorner": {
-            "value": 90,
-            "description": "统一生起补足；不冒称逐柱实测",
+            "value": 0,
+            "description": "逐柱生起数据未取得；默认0，不擅加统一90毫米",
             "source": "PROJECT",
             "locator": "首版补足规则；模型与网页明确D",
             "grade": "D",
@@ -19823,7 +19823,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -19865,7 +19865,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -19907,7 +19907,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -19949,7 +19949,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -19991,7 +19991,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20033,7 +20033,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20075,7 +20075,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20117,7 +20117,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20159,7 +20159,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20201,7 +20201,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20243,7 +20243,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20285,7 +20285,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20327,7 +20327,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20369,7 +20369,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20411,7 +20411,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20453,7 +20453,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20495,7 +20495,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20537,7 +20537,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20579,7 +20579,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
@@ -20621,7 +20621,7 @@
         "dimensions": {
           "ColumnHeight": {
             "value": 4340,
-            "description": "平柱高；ZG记录为约数且原地面未明；论文转引记录；非本项目实测，非原书全图已取得",
+            "description": "平柱高；论文转引记录；论文转引记录；非本项目实测，非原书全图已取得",
             "source": "DL-2023",
             "locator": "表3/4/8及图8–9",
             "grade": "A",
