@@ -62,8 +62,10 @@ def validate(ident):
  doc.Layout.ExplodeFen=0;back=audit(doc,links,cfg,ROOT);close_all()
  with tempfile.TemporaryDirectory(prefix='yingzao-historic-') as td:
   moved=Path(td)
-  for b in json.loads((folder/'bom.json').read_text()):
-   target=moved/b['source'];target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/b['source'],target)
+  from shared_templates import dependency_closure
+  sources=[ROOT/b['source'] for b in json.loads((folder/'bom.json').read_text())]
+  for source in dependency_closure(sources):
+   target=moved/source.relative_to(ROOT);target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
   dest=moved/'assemblies'/ident/f'{ident}.FCStd';dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(folder/f'{ident}.FCStd',dest)
   doc,links=open_doc(dest,cfg);portable=audit(doc,links,cfg,moved);close_all()
  # Contacts are a required structural-display condition, independent of evidence.

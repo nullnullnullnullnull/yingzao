@@ -49,6 +49,9 @@ def template_card(s):
 def build_templates():
     reports=[]
     for s in json.loads(REGISTRY.read_text()):
+        if s.get('shared_template'):
+            from shared_templates import rebuild_variant
+            reports.append(rebuild_variant(s['id']));continue
         i=s['id'];doc=App.newDocument(i.replace('-','_'));doc.Label=i+' '+s['name'];p=doc.addObject('App::FeaturePython','Params')
         for k,v in s['parameters'].items():
             p.addProperty('App::PropertyInteger' if k=='RollCount' else 'App::PropertyFloat',k,'Dimensions',v['description']);setattr(p,k,v['value'])

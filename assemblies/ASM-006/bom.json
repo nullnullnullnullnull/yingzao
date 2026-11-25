@@ -3,12 +3,13 @@
     "part": "ZG-ROOT",
     "quantity": 1,
     "source": "models/ZG-ROOT/ZG-ROOT.FCStd",
-    "sha256": "3b5ff8bb9ffac6840bfb307869e499c2dc07eacd6cf715985b33c0e7a028c0b6",
+    "sha256": "95358d142f0103adbf61add5dccc80772bd7b596fe8398c7c3422093c9637fdf",
     "instances": [
       "LuDou"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-DOU-CROSS"
   },
   {
     "part": "ZG-HUA1",
@@ -36,7 +37,7 @@
     "part": "ZG-SMALL",
     "quantity": 16,
     "source": "models/ZG-SMALL/ZG-SMALL.FCStd",
-    "sha256": "509bf5920db866b2c0e7eddde007a5fcbd086fc8a02a21be2b9a40a4b09fe4bd",
+    "sha256": "a3cba42d35dc6fc9ecb68fcc6b78a3dd16f718368d7147dc7d21ca288c878297",
     "instances": [
       "D1I",
       "D1O",
@@ -56,7 +57,8 @@
       "DOuter1"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-DOU-CROSS"
   },
   {
     "part": "ZG-HUA2",
@@ -84,12 +86,13 @@
     "part": "ZG-FANG",
     "quantity": 1,
     "source": "models/ZG-FANG/ZG-FANG.FCStd",
-    "sha256": "c38218705d4ebda5d4370a148db85a052d239d43dc99b16f0aa758c2019158b5",
+    "sha256": "0ab2a659d80bcc6b0d7efd9820b7b29098d7025cf21cd218d807426b99a6086e",
     "instances": [
       "RootFang"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-TIMBER"
   },
   {
     "part": "ZG-LING",
@@ -164,12 +167,13 @@
     "part": "ZG-TI",
     "quantity": 2,
     "source": "models/ZG-TI/ZG-TI.FCStd",
-    "sha256": "85705bd523f172c3728dbc5dd76ca82017580f8e741e30e8a8a219ce94bcbb83",
+    "sha256": "7b61d2bcebfe7c4e6e9ef7c5a01aad9b8ce9285935eb866b228c1b97c638f4c5",
     "instances": [
       "BearingI",
       "BearingO"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-TIMBER"
   }
 ]

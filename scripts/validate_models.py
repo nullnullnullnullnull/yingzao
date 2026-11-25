@@ -14,10 +14,8 @@ def main():
     for spec in json.loads((ROOT/"data/components.json").read_text()):
         ident=spec["id"]
         doc=App.openDocument(str(ROOT/"models"/ident/f"{ident}.FCStd"))
-        visible=[o for o in doc.Objects if "Visibility" in o.PropertiesList and o.Visibility and "Shape" in o.PropertiesList]
-        if len(visible)!=1:
-            raise RuntimeError(f"{ident}: expected only the final shape visible")
-        final=visible[0]
+        from build_doukou import final_object
+        final=final_object(doc)
         rows=[]
         expected=2 if ident=="REF-003" else 1
         for scale in (1.,2.):

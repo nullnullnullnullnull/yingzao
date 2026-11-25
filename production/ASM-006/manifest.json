@@ -52,13 +52,13 @@
       "patch": "Contact_J0003",
       "fraction": 0.5,
       "normal": [
-        0.0,
-        1.0,
-        0.0
+        -0.0,
+        -1.0,
+        -0.0
       ],
       "sample": [
         -9.0325,
-        3.825,
+        -3.825,
         12.3763333333
       ]
     },
@@ -71,13 +71,13 @@
       "patch": "Contact_J0004",
       "fraction": 0.5,
       "normal": [
-        -0.0,
-        -1.0,
-        -0.0
+        0.0,
+        1.0,
+        0.0
       ],
       "sample": [
         -9.0325,
-        -3.825,
+        3.825,
         12.3763333333
       ]
     },
@@ -90,12 +90,12 @@
       "patch": "Contact_J0006",
       "fraction": 0.5,
       "normal": [
-        -1.0,
-        0.0,
-        0.0
+        1.0,
+        -0.0,
+        -0.0
       ],
       "sample": [
-        -3.825,
+        3.825,
         -8.765,
         14.1596666667
       ]
@@ -109,12 +109,12 @@
       "patch": "Contact_J0007",
       "fraction": 0.5,
       "normal": [
-        1.0,
-        -0.0,
-        -0.0
+        -1.0,
+        0.0,
+        0.0
       ],
       "sample": [
-        3.825,
+        -3.825,
         -8.765,
         14.1596666667
       ]
@@ -209,7 +209,7 @@
         -0.0
       ],
       "sample": [
-        -15.31,
+        -16.175,
         -3.825,
         25.6086666667
       ]
@@ -242,13 +242,13 @@
       "patch": "Contact_J0020",
       "fraction": 0.5,
       "normal": [
-        0.0,
-        1.0,
-        0.0
+        -0.0,
+        -1.0,
+        -0.0
       ],
       "sample": [
         -25.555,
-        3.825,
+        -3.825,
         25.6086666667
       ]
     },
@@ -261,13 +261,13 @@
       "patch": "Contact_J0021",
       "fraction": 0.5,
       "normal": [
-        -0.0,
-        -1.0,
-        -0.0
+        0.0,
+        1.0,
+        0.0
       ],
       "sample": [
         -25.555,
-        -3.825,
+        3.825,
         25.6086666667
       ]
     },
@@ -285,7 +285,7 @@
         -0.0
       ],
       "sample": [
-        26.42,
+        25.555,
         -3.825,
         25.6086666667
       ]
@@ -304,7 +304,7 @@
         0.0
       ],
       "sample": [
-        26.42,
+        25.555,
         3.825,
         25.6086666667
       ]
@@ -318,13 +318,13 @@
       "patch": "Contact_J0024",
       "fraction": 0.5,
       "normal": [
-        0.0,
-        1.0,
-        0.0
+        -0.0,
+        -1.0,
+        -0.0
       ],
       "sample": [
         16.175,
-        3.825,
+        -3.825,
         25.6086666667
       ]
     },
@@ -337,13 +337,13 @@
       "patch": "Contact_J0025",
       "fraction": 0.5,
       "normal": [
-        -0.0,
-        -1.0,
-        -0.0
+        0.0,
+        1.0,
+        0.0
       ],
       "sample": [
         16.175,
-        -3.825,
+        3.825,
         25.6086666667
       ]
     },
@@ -401,7 +401,7 @@
       "sample": [
         -3.825,
         -16.175,
-        31.8503333333
+        30.9586666667
       ]
     },
     {
@@ -439,7 +439,7 @@
       "sample": [
         3.825,
         -16.175,
-        31.8503333333
+        30.9586666667
       ]
     },
     {
@@ -477,7 +477,7 @@
       "sample": [
         -3.825,
         25.555,
-        31.8503333333
+        30.9586666667
       ]
     },
     {
@@ -495,7 +495,7 @@
       ],
       "sample": [
         -3.825,
-        15.31,
+        16.175,
         30.9586666667
       ]
     },
@@ -515,7 +515,7 @@
       "sample": [
         3.825,
         25.555,
-        31.8503333333
+        30.9586666667
       ]
     },
     {
@@ -533,7 +533,7 @@
       ],
       "sample": [
         3.825,
-        15.31,
+        16.175,
         30.9586666667
       ]
     },
@@ -552,8 +552,8 @@
       ],
       "sample": [
         3.825,
-        -31.4225,
-        47.9003333333
+        -30.5575,
+        47.0086666667
       ]
     },
     {
@@ -584,12 +584,12 @@
       "patch": "Contact_J0043",
       "fraction": 0.5,
       "normal": [
-        -1.0,
-        0.0,
-        0.0
+        1.0,
+        -0.0,
+        -0.0
       ],
       "sample": [
-        -3.825,
+        3.825,
         -40.13375,
         47.0086666667
       ]
@@ -603,13 +603,13 @@
       "patch": "Contact_J0044",
       "fraction": 0.5,
       "normal": [
-        1.0,
-        -0.0,
-        -0.0
+        -1.0,
+        0.0,
+        0.0
       ],
       "sample": [
-        3.825,
-        -40.33,
+        -3.825,
+        -40.13375,
         47.0086666667
       ]
     },
@@ -628,7 +628,7 @@
       ],
       "sample": [
         3.825,
-        40.33,
+        40.13375,
         47.0086666667
       ]
     },
@@ -647,7 +647,7 @@
       ],
       "sample": [
         -3.825,
-        40.33,
+        40.13375,
         47.0086666667
       ]
     },
@@ -658,25 +658,6 @@
       "feature": "Fit_RootFang",
       "tool": "GapTool_J0047",
       "patch": "Contact_J0047",
-      "fraction": 0.5,
-      "normal": [
-        -1.0,
-        0.0,
-        0.0
-      ],
-      "sample": [
-        -3.825,
-        30.5575,
-        47.0086666667
-      ]
-    },
-    {
-      "interface": "J0048",
-      "male": "RootFang",
-      "female": "DSlow1",
-      "feature": "Fit_RootFang",
-      "tool": "GapTool_J0048",
-      "patch": "Contact_J0048",
       "fraction": 0.5,
       "normal": [
         1.0,
@@ -690,6 +671,25 @@
       ]
     },
     {
+      "interface": "J0048",
+      "male": "RootFang",
+      "female": "DSlow1",
+      "feature": "Fit_RootFang",
+      "tool": "GapTool_J0048",
+      "patch": "Contact_J0048",
+      "fraction": 0.5,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "sample": [
+        -3.825,
+        30.5575,
+        47.0086666667
+      ]
+    },
+    {
       "interface": "J0049",
       "male": "Cross2I",
       "female": "D2I",
@@ -698,13 +698,13 @@
       "patch": "Contact_J0049",
       "fraction": 0.5,
       "normal": [
-        -1.0,
-        0.0,
-        0.0
+        1.0,
+        -0.0,
+        -0.0
       ],
       "sample": [
-        -39.9375,
-        -4.55625,
+        -32.2875,
+        -5.2875,
         41.6586666667
       ]
     },
@@ -717,12 +717,12 @@
       "patch": "Contact_J0050",
       "fraction": 0.5,
       "normal": [
-        1.0,
-        -0.0,
-        -0.0
+        -1.0,
+        0.0,
+        0.0
       ],
       "sample": [
-        -32.2875,
+        -39.9375,
         -4.55625,
         41.6586666667
       ]
@@ -774,12 +774,12 @@
       "patch": "Contact_J0053",
       "fraction": 0.5,
       "normal": [
-        -1.0,
-        0.0,
-        0.0
+        1.0,
+        -0.0,
+        -0.0
       ],
       "sample": [
-        32.2875,
+        39.9375,
         -4.55625,
         41.6586666667
       ]
@@ -793,13 +793,13 @@
       "patch": "Contact_J0054",
       "fraction": 0.5,
       "normal": [
-        1.0,
-        -0.0,
-        -0.0
+        -1.0,
+        0.0,
+        0.0
       ],
       "sample": [
-        39.9375,
-        -4.55625,
+        32.2875,
+        -5.2875,
         41.6586666667
       ]
     },
@@ -857,7 +857,7 @@
       "sample": [
         -32.2875,
         -13.36625,
-        58.422
+        57.352
       ]
     },
     {
@@ -876,7 +876,7 @@
       "sample": [
         -39.9375,
         -13.36625,
-        58.422
+        57.352
       ]
     },
     {
@@ -888,13 +888,13 @@
       "patch": "Contact_J0068",
       "fraction": 0.5,
       "normal": [
-        -1.0,
-        0.0,
-        0.0
+        1.0,
+        -0.0,
+        -0.0
       ],
       "sample": [
-        -39.9375,
-        13.36625,
+        -32.2875,
+        12.50125,
         57.352
       ]
     },
@@ -907,13 +907,13 @@
       "patch": "Contact_J0069",
       "fraction": 0.5,
       "normal": [
-        1.0,
-        -0.0,
-        -0.0
+        -1.0,
+        0.0,
+        0.0
       ],
       "sample": [
-        -32.2875,
-        13.36625,
+        -39.9375,
+        12.50125,
         57.352
       ]
     },
@@ -964,13 +964,13 @@
       "patch": "Contact_J0111",
       "fraction": 0.5,
       "normal": [
-        -1.0,
-        0.0,
-        0.0
+        1.0,
+        -0.0,
+        -0.0
       ],
       "sample": [
-        68.4,
-        -4.55625,
+        76.05,
+        -5.2875,
         76.4336666667
       ]
     },
@@ -983,12 +983,12 @@
       "patch": "Contact_J0112",
       "fraction": 0.5,
       "normal": [
-        1.0,
-        -0.0,
-        -0.0
+        -1.0,
+        0.0,
+        0.0
       ],
       "sample": [
-        76.05,
+        68.4,
         -4.55625,
         76.4336666667
       ]
@@ -1047,7 +1047,7 @@
       "sample": [
         76.05,
         -13.36625,
-        93.197
+        92.127
       ]
     },
     {
@@ -1066,7 +1066,7 @@
       "sample": [
         68.4,
         -13.36625,
-        93.197
+        92.127
       ]
     },
     {
@@ -1078,13 +1078,13 @@
       "patch": "Contact_J0121",
       "fraction": 0.5,
       "normal": [
-        -1.0,
-        0.0,
-        0.0
+        1.0,
+        -0.0,
+        -0.0
       ],
       "sample": [
-        68.4,
-        13.36625,
+        76.05,
+        12.50125,
         92.127
       ]
     },
@@ -1097,13 +1097,13 @@
       "patch": "Contact_J0122",
       "fraction": 0.5,
       "normal": [
-        1.0,
-        -0.0,
-        -0.0
+        -1.0,
+        0.0,
+        0.0
       ],
       "sample": [
-        76.05,
-        13.36625,
+        68.4,
+        12.50125,
         92.127
       ]
     }
@@ -1117,23 +1117,25 @@
   "original_instance_count": 33,
   "supported_wall_regions": 58,
   "source_files": {
-    "assemblies/ASM-006/ASM-006.FCStd": "b8ae7d9ca4b3fdd6d2afe0097469a0dfbcd3ca7ba327f26f730080d52cfabc91",
-    "models/ZG-ROOT/ZG-ROOT.FCStd": "3b5ff8bb9ffac6840bfb307869e499c2dc07eacd6cf715985b33c0e7a028c0b6",
-    "models/ZG-HUA1/ZG-HUA1.FCStd": "b91556a0c41ae8fd66ae6e1247a8ce38cbeaec2c076818ffca8af026eb4fa04b",
-    "models/ZG-MUD/ZG-MUD.FCStd": "0ebe14139449ecfdf91c01278b804f66f9b9bfe65b5edd0bf1d127ddcd264ad2",
-    "models/ZG-SMALL/ZG-SMALL.FCStd": "509bf5920db866b2c0e7eddde007a5fcbd086fc8a02a21be2b9a40a4b09fe4bd",
-    "models/ZG-HUA2/ZG-HUA2.FCStd": "3b133cddb24d97b1c61f2d091ae7e34bfcd2b1ff76ba2655fa2ba1d375f884fa",
-    "models/ZG-SLOW/ZG-SLOW.FCStd": "d09e547bf5fa33e674364912050d829f12d0ab43db98877f70eaa47b0259dece",
-    "models/ZG-FANG/ZG-FANG.FCStd": "c38218705d4ebda5d4370a148db85a052d239d43dc99b16f0aa758c2019158b5",
-    "models/ZG-LING/ZG-LING.FCStd": "d50e69bfb28694afbfe06a2d50ac04ea538e9d38285061aab8468286cb3223e2",
-    "models/ZG-HUAHEAD/ZG-HUAHEAD.FCStd": "04bb6ea7345c427628f14bc99a48d77a3c9ee7b45dbd55e71c89ea99d772a223",
+    "assemblies/ASM-006/ASM-006.FCStd": "707749638f20680071f3066e427e92ac70555960139ccbc830fe3680dee38a9f",
     "models/ZG-ANG1/ZG-ANG1.FCStd": "f5c8e20669e0367f989499d24ea03786c7ad0b5cef080b9eae25a8fefb90a78b",
     "models/ZG-ANG2/ZG-ANG2.FCStd": "9c7bb65e2a55f0c08f0f5e60aff49c249eb7d970330800ea6018f4210ad7387f",
-    "models/ZG-SUPPORT/ZG-SUPPORT.FCStd": "0bdc3f21dc803af29c3dc780a78187ad8fb4ebcd02298077625b66fb9fd7b9cf",
+    "models/ZG-FANG/ZG-FANG.FCStd": "0ab2a659d80bcc6b0d7efd9820b7b29098d7025cf21cd218d807426b99a6086e",
+    "models/ZG-HUA1/ZG-HUA1.FCStd": "b91556a0c41ae8fd66ae6e1247a8ce38cbeaec2c076818ffca8af026eb4fa04b",
+    "models/ZG-HUA2/ZG-HUA2.FCStd": "3b133cddb24d97b1c61f2d091ae7e34bfcd2b1ff76ba2655fa2ba1d375f884fa",
+    "models/ZG-HUAHEAD/ZG-HUAHEAD.FCStd": "04bb6ea7345c427628f14bc99a48d77a3c9ee7b45dbd55e71c89ea99d772a223",
+    "models/ZG-LING/ZG-LING.FCStd": "d50e69bfb28694afbfe06a2d50ac04ea538e9d38285061aab8468286cb3223e2",
+    "models/ZG-MUD/ZG-MUD.FCStd": "0ebe14139449ecfdf91c01278b804f66f9b9bfe65b5edd0bf1d127ddcd264ad2",
+    "models/ZG-ROOT/ZG-ROOT.FCStd": "95358d142f0103adbf61add5dccc80772bd7b596fe8398c7c3422093c9637fdf",
     "models/ZG-SHUA/ZG-SHUA.FCStd": "014a46fb27a6525194eefee6b3161b0f5e9fc4680ebf65603ceb58a2fe5a4788",
-    "models/ZG-TI/ZG-TI.FCStd": "85705bd523f172c3728dbc5dd76ca82017580f8e741e30e8a8a219ce94bcbb83"
+    "models/ZG-SLOW/ZG-SLOW.FCStd": "d09e547bf5fa33e674364912050d829f12d0ab43db98877f70eaa47b0259dece",
+    "models/ZG-SMALL/ZG-SMALL.FCStd": "a3cba42d35dc6fc9ecb68fcc6b78a3dd16f718368d7147dc7d21ca288c878297",
+    "models/ZG-SUPPORT/ZG-SUPPORT.FCStd": "0bdc3f21dc803af29c3dc780a78187ad8fb4ebcd02298077625b66fb9fd7b9cf",
+    "models/ZG-TI/ZG-TI.FCStd": "7b61d2bcebfe7c4e6e9ef7c5a01aad9b8ce9285935eb866b228c1b97c638f4c5",
+    "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "10212d9838e1188328c7b4ff2474495f6ae2f1fb30614536866b9723d77def63",
+    "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
   },
-  "registry_sha256": "853e2ae507abf078e20318c08aa111e33dda0178d0dbe109dd685c7832cdb44c",
+  "registry_sha256": "c67588ad64dabea4d6f51c6b4e580bf7749ce370da38beff66d6a18b18401003",
   "calibrated": false,
   "printed": false,
   "blind_interfaces_registered": 0,

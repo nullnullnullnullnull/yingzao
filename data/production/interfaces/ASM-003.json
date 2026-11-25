@@ -2,24 +2,26 @@
   "assembly": "ASM-003",
   "version": 1,
   "source_files": {
-    "assemblies/ASM-003/ASM-003.FCStd": "f9e1a6c01f252ec37c099d3bbdfbcc49a72a74d1fdccfa8da3ae0114dec1637c",
-    "models/DOU-004/DOU-004.FCStd": "4383c14b65541030a9cc6adcd3d70b708a80815230cf64d4efa3ede5e295ddf4",
-    "models/GONG-101/GONG-101.FCStd": "189eba6ccabdc50ae2adeeed071207e9558237d1c29399f442ea857a59c024bc",
-    "models/GONG-002/GONG-002.FCStd": "0cc43af6f00f3e19dac699ff93a43d8518c57985282510d617b3e384596a06c9",
-    "models/GONG-005/GONG-005.FCStd": "0be8e92e9e2839d8f98455e235c0d9487600fb0b3fee6357e4843e9e375a35e4",
-    "models/DOU-002/DOU-002.FCStd": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
-    "models/DOU-001/DOU-001.FCStd": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
-    "models/FANG-101/FANG-101.FCStd": "937221ff4f6814786c66c8929a79a12aa193581fc4e7996463ec23a718871aee",
-    "models/TIE-101/TIE-101.FCStd": "5170d1a1e4db57d768c9c49cbaf3f9c509894b4d6203bd8d7097ea653d1f4ced",
-    "models/TIE-102/TIE-102.FCStd": "865d8ce483aa8528abf2bc5c2e841335cd9f72e77b89d649b6b158bda533b5e6",
-    "models/COM-001/COM-001.FCStd": "734167f15647a59b583cd39b58157d63e9a513fa080276102a0ca18c4b657e8d",
+    "assemblies/ASM-003/ASM-003.FCStd": "96d1d9b3d0b6cd647b242587244278be379e2c27107a24bca0436ec350985299",
+    "models/ACC-101/ACC-101.FCStd": "8ad444bf5b383bcc5e78638d7fc7ebc3bb9fa7b1a6c5aa62e4dad817da702b95",
     "models/ANG-105/ANG-105.FCStd": "b922629568c17e14b98411a0902c36a7d347c2bc74339fc20af232e888b82799",
-    "models/PIN-105/PIN-105.FCStd": "f85274501d0c4aaac4b8f1eaf6f9ff07e480cbe46ff2f31bbae24876017e5ac8",
+    "models/CHEN-101/CHEN-101.FCStd": "544b91622b44c9766735ad7e3a1ee6657b9b5e30fd03fed2d7b95b287ec257bd",
+    "models/COM-001/COM-001.FCStd": "734167f15647a59b583cd39b58157d63e9a513fa080276102a0ca18c4b657e8d",
+    "models/DOU-001/DOU-001.FCStd": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
+    "models/DOU-002/DOU-002.FCStd": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
     "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
+    "models/DOU-004/DOU-004.FCStd": "641095ce10474971333e1beccc0ab678a1919c44883a7e18cc9beac21a3ba0b3",
+    "models/FANG-101/FANG-101.FCStd": "937221ff4f6814786c66c8929a79a12aa193581fc4e7996463ec23a718871aee",
+    "models/GONG-002/GONG-002.FCStd": "0cc43af6f00f3e19dac699ff93a43d8518c57985282510d617b3e384596a06c9",
     "models/GONG-003/GONG-003.FCStd": "d7d81c9f1cf822a663dda1735a68d0c5b16fe97ccc1f4c89ccbda84675222541",
     "models/GONG-004/GONG-004.FCStd": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31",
-    "models/ACC-101/ACC-101.FCStd": "8ad444bf5b383bcc5e78638d7fc7ebc3bb9fa7b1a6c5aa62e4dad817da702b95",
-    "models/CHEN-101/CHEN-101.FCStd": "5be91580bcb29d4bddc5507d3faba32c5b569acd9d1446e790b4bdbbb06d068b"
+    "models/GONG-005/GONG-005.FCStd": "0be8e92e9e2839d8f98455e235c0d9487600fb0b3fee6357e4843e9e375a35e4",
+    "models/GONG-101/GONG-101.FCStd": "189eba6ccabdc50ae2adeeed071207e9558237d1c29399f442ea857a59c024bc",
+    "models/PIN-105/PIN-105.FCStd": "f85274501d0c4aaac4b8f1eaf6f9ff07e480cbe46ff2f31bbae24876017e5ac8",
+    "models/TIE-101/TIE-101.FCStd": "5170d1a1e4db57d768c9c49cbaf3f9c509894b4d6203bd8d7097ea653d1f4ced",
+    "models/TIE-102/TIE-102.FCStd": "865d8ce483aa8528abf2bc5c2e841335cd9f72e77b89d649b6b158bda533b5e6",
+    "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "10212d9838e1188328c7b4ff2474495f6ae2f1fb30614536866b9723d77def63",
+    "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
   },
   "default_source_scale": 2,
   "instances": [
@@ -3110,7 +3112,7 @@
         2.6666666667,
         111.3333333333
       ],
-      "area_mm2": 272.0000000000005,
+      "area_mm2": 272.00000000000045,
       "patch_bounds": [
         49.999999999999986,
         -10.00000000000001,
@@ -3148,10 +3150,10 @@
       "area_mm2": 279.9999999999999,
       "patch_bounds": [
         49.999999999999986,
-        7.9999999999999964,
+        8.0,
         118.0,
         70.00000000000003,
-        8.000000000000002,
+        8.0,
         136.0
       ],
       "insertion_axis": "X",
@@ -3180,7 +3182,7 @@
         2.6666666667,
         111.3333333333
       ],
-      "area_mm2": 240.00000000000026,
+      "area_mm2": 240.0000000000002,
       "patch_bounds": [
         70.0,
         -10.00000000000001,
@@ -3218,7 +3220,7 @@
       "area_mm2": 279.9999999999999,
       "patch_bounds": [
         49.999999999999986,
-        -8.000000000000005,
+        -8.000000000000002,
         118.0,
         70.00000000000003,
         -8.0,
@@ -4379,10 +4381,10 @@
         8.6666666667,
         132.0
       ],
-      "area_mm2": 43.08131845707616,
+      "area_mm2": 43.08131845707617,
       "patch_bounds": [
         50.000000000000014,
-        7.9999999999999964,
+        8.0,
         127.99999999999999,
         70.00000000000003,
         10.000000000000007,
@@ -4412,13 +4414,13 @@
         -8.6666666667,
         132.0
       ],
-      "area_mm2": 43.08131845707634,
+      "area_mm2": 43.08131845707629,
       "patch_bounds": [
         50.000000000000014,
         -10.00000000000001,
         127.99999999999999,
         70.00000000000003,
-        -7.999999999999997,
+        -7.999999999999999,
         136.0
       ],
       "insertion_axis": null,
@@ -4451,7 +4453,7 @@
         10.0,
         127.99999999999999,
         70.00000000000003,
-        10.000000000000004,
+        10.000000000000005,
         132.0
       ],
       "insertion_axis": "X",
@@ -4486,7 +4488,7 @@
         -10.0,
         127.99999999999999,
         70.00000000000003,
-        -9.999999999999996,
+        -9.999999999999995,
         132.0
       ],
       "insertion_axis": "X",
@@ -4581,13 +4583,13 @@
         -0.6666666667,
         200.0
       ],
-      "area_mm2": 79.99999999999999,
+      "area_mm2": 80.00000000000003,
       "patch_bounds": [
         -110.0,
         -8.0,
         200.0,
         -104.0,
-        8.000000000000004,
+        8.0,
         200.0
       ],
       "insertion_axis": null,
@@ -4620,7 +4622,7 @@
         -8.0,
         197.6,
         -104.0,
-        8.000000000000004,
+        8.0,
         200.0
       ],
       "insertion_axis": null,
@@ -4647,13 +4649,13 @@
         0.6666666667,
         203.4666666667
       ],
-      "area_mm2": 120.6276916798128,
+      "area_mm2": 120.62769167981278,
       "patch_bounds": [
         -120.0,
         -8.000000000000002,
         200.0,
         -109.99999999999999,
-        8.000000000000004,
+        8.0,
         204.00000000000003
       ],
       "insertion_axis": null,
@@ -5333,7 +5335,7 @@
         -6.0,
         150.0,
         -108.0,
-        -2.0,
+        -1.9999999999999964,
         180.0
       ],
       "insertion_axis": "Z",
@@ -5963,7 +5965,7 @@
         2.0,
         150.0,
         -108.0,
-        6.0,
+        6.0000000000000036,
         180.0
       ],
       "insertion_axis": "Z",
@@ -7560,9 +7562,9 @@
         -0.0
       ],
       "sample": [
-        104.6666666667,
+        107.3333333333,
         -10.0,
-        155.3333333333
+        152.6666666667
       ],
       "area_mm2": 64.0,
       "patch_bounds": [
@@ -7630,8 +7632,8 @@
         -1.0
       ],
       "sample": [
-        107.3333333333,
-        3.3333333333,
+        104.6666666667,
+        -3.3333333333,
         150.0
       ],
       "area_mm2": 160.0,
@@ -7673,7 +7675,7 @@
         -10.0,
         150.0,
         138.0,
-        10.000000000000004,
+        10.0,
         150.0
       ],
       "insertion_axis": null,
@@ -8005,7 +8007,7 @@
         -2.6666666667,
         180.0
       ],
-      "area_mm2": 400.00000000000034,
+      "area_mm2": 400.0000000000002,
       "patch_bounds": [
         108.0,
         -10.0,
@@ -9676,7 +9678,7 @@
         -10.0,
         150.0,
         -102.0,
-        10.000000000000004,
+        10.0,
         150.0
       ],
       "insertion_axis": null,
@@ -9913,8 +9915,8 @@
       ],
       "area_mm2": 80.0,
       "patch_bounds": [
-        -110.00000000000001,
-        -10.000000000000002,
+        -110.0,
+        -10.0,
         150.0,
         -110.0,
         -5.999999999999997,
@@ -10317,10 +10319,10 @@
         -0.6666666667,
         180.0
       ],
-      "area_mm2": 959.9999999999999,
+      "area_mm2": 960.0000000000001,
       "patch_bounds": [
         -108.0,
-        -10.000000000000007,
+        -10.0,
         180.0,
         -60.0,
         10.0,

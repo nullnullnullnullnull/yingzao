@@ -14,6 +14,7 @@ from build_doukou import loaded,export_step
 from build_complex import valid,aabb_overlap
 import AssemblyApp
 import MeshPart
+from shared_templates import CASE_IDS
 REGISTRY=ROOT/'data/historic-components.json'
 
 def dump(p,x):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
@@ -63,6 +64,9 @@ def templates(only=None):
  results=[]
  for s in json.loads(REGISTRY.read_text()):
   if only and s['id'] not in only:continue
+  if s.get('shared_template'):
+   from shared_templates import rebuild_variant
+   results.append(rebuild_variant(s['id']));continue
   i=s['id'];doc=App.newDocument(i.replace('-','_'));doc.Label=s['name'];p=doc.addObject('App::FeaturePython','Params')
   for k,v in s['parameters'].items():p.addProperty('App::PropertyFloat',k,'Dimensions',v['description']);setattr(p,k,v['value'])
   for k,e in [('MmPerFen','OutputScale'),('ThicknessFen','Thickness' if hasattr(p,'Thickness') else 'Slot')]:
@@ -152,7 +156,7 @@ def assembly(ident):
  pre=ROOT/'previews'/ident;pre.mkdir(parents=True,exist_ok=True);render(Part.makeCompound(shapes),pre/'assembled.png',ident+' | RESEARCH / scale 1:20')
  layout.ExplodeFen=cfg['exploded_step_fen'];doc.recompute();doc.saveAs(str(folder/f'{ident}-exploded.FCStd'))
  render(Part.makeCompound([doc.getObject(i['id']).Shape for i in cfg['instances']]),pre/'exploded.png',ident+' | EXPLODED RESEARCH')
- bom=[dict(part=p,quantity=count,source=f'models/{p}/{p}.FCStd',sha256=hashlib.sha256((ROOT/'models'/p/f'{p}.FCStd').read_bytes()).hexdigest(),instances=[i['id'] for i in cfg['instances'] if i['part']==p],machining_in_assembly=True,**{'class':'special'}) for p,count in Counter(i['part'] for i in cfg['instances']).items()]
+ bom=[dict(part=p,quantity=count,source=f'models/{p}/{p}.FCStd',sha256=hashlib.sha256((ROOT/'models'/p/f'{p}.FCStd').read_bytes()).hexdigest(),instances=[i['id'] for i in cfg['instances'] if i['part']==p],machining_in_assembly=True,**{'class':'standard' if p in CASE_IDS else 'special'}) for p,count in Counter(i['part'] for i in cfg['instances']).items()]
  dump(folder/'bom.json',bom);dump(folder/'machining.json',dict(assembly=ident,operations=ops,historical_joinery_verified=False,parts_stl='parts/*.stl; mm; assembled coordinates; no print clearances'))
  (folder/'README.md').write_text(f'''# {cfg['name']}
 

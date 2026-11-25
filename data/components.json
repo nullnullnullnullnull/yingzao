@@ -358,7 +358,14 @@
     ],
     "axes": "X 对应条文长，Y 对应条文广，Z 向上；底面中心为原点。槽向仅按研究解释，非既定建筑内外向。",
     "slot_axis": "X",
-    "cross_slot": true
+    "cross_slot": true,
+    "shared_template": {
+      "id": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd",
+      "default_spec": "DOU-004",
+      "role": "通用默认规格"
+    },
+    "version": "0.2.0"
   },
   {
     "id": "GONG-001",

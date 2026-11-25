@@ -1066,7 +1066,7 @@
     "english": "CHEN-101",
     "kind": "accessory",
     "geometry": "box",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "asset_class": "标准构件",
     "status": "装配研究构件",
     "tradition": "宋式补间重栱计心 / 营造法式",
@@ -1118,7 +1118,13 @@
       "装配中的交口由明确的构件接触扣除生成，保留FreeCAD原生布尔特征；不是已逐项核定的传统榫卯。"
     ],
     "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
-    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。",
+    "shared_template": {
+      "id": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd",
+      "default_spec": "CHEN-101",
+      "role": "通用默认规格"
+    }
   },
   {
     "id": "CHEN-102",

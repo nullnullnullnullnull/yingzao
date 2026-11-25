@@ -244,6 +244,9 @@ def card(spec):
 
 def build(spec):
     ident = spec["id"]
+    if spec.get("shared_template"):
+        from shared_templates import rebuild_variant
+        return rebuild_variant(ident)
     doc = App.newDocument(ident.replace("-","_"))
     doc.Label = f"{ident} {spec['name']} [研究草模]"
     p = doc.addObject("App::FeaturePython", "Params")

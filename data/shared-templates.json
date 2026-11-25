@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "case_variants": [
+    "ZG-FANG",
+    "ZG-TI",
+    "DL-FANG",
+    "DL-TI",
+    "BG-FANG",
+    "BG-TI",
+    "FG-FANG",
+    "FG-TI",
+    "ZG-ROOT",
+    "ZG-SMALL",
+    "FG-ROOT",
+    "FG-SMALL"
+  ],
+  "variants": {
+    "ZG-FANG": {
+      "family": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "ZG-TI": {
+      "family": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "DL-FANG": {
+      "family": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "DL-TI": {
+      "family": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "BG-FANG": {
+      "family": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "BG-TI": {
+      "family": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "FG-FANG": {
+      "family": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "FG-TI": {
+      "family": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    },
+    "ZG-ROOT": {
+      "family": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
+    "ZG-SMALL": {
+      "family": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
+    "FG-ROOT": {
+      "family": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
+    "FG-SMALL": {
+      "family": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
+    "DOU-004": {
+      "family": "STD-DOU-CROSS",
+      "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
+    "CHEN-101": {
+      "family": "STD-TIMBER",
+      "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
+    }
+  },
+  "canonical_geometry_unit": "mm",
+  "historical_evidence_retained": true
+}

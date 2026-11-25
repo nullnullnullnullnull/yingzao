@@ -1,6 +1,6 @@
 # CHEN-101 足材衬方头·90
 
-FreeCAD参数模板，版本0.1.0。类别：标准构件。未打印验证。
+FreeCAD参数模板，版本0.2.0。类别：标准构件。未打印验证。
 
 [FCStd](CHEN-101.FCStd) · [STEP](../../exports/CHEN-101/CHEN-101.step) · [STL](../../exports/CHEN-101/CHEN-101.stl) · [四视图](../../previews/CHEN-101/views.png)
 
@@ -25,3 +25,9 @@ X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。
 - 装配中的交口由明确的构件接触扣除生成，保留FreeCAD原生布尔特征；不是已逐项核定的传统榫卯。
 
 [研究、数量与加工边界](../../docs/assemblies/complex-dougong.md)；[模板检查](../../reports/complex-templates-validation.json)。
+
+## 共享形制与独立尺寸
+
+几何版本0.2.0。共享模板：STD-TIMBER；模板源文件位于models/templates/STD-TIMBER/STD-TIMBER.FCStd。原生FreeCAD Tracking链接保留独立Params规格，修改一个建筑的尺寸不会修改其他规格。不是按整体缩放管理尺寸。
+
+源文件必须连同共享模板下载；网页提供完整FreeCAD依赖包。历史尺寸、出处与证据分级仍属于本规格；共享几何不代表实物形制已核验。修改几何后须重新核对装配切口与生产补偿。

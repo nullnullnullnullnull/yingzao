@@ -1,0 +1,15 @@
+{
+  "approved_historic_variants": 12,
+  "shared_native_families": 2,
+  "linked_specifications_including_defaults": 14,
+  "nominal_assembly_instances_equivalent": 349,
+  "nominal_spec_scale_cases_equivalent": 28,
+  "unchanged_other_case_templates": 41,
+  "current_locked_files": 648,
+  "production_validation": "passed",
+  "browser_validation": "not_available_after_app_update",
+  "printed": false,
+  "production_parameter_states": 54,
+  "pending_compensation_regions": 34,
+  "pending_pair_paths": 35
+}

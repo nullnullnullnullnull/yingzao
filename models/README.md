@@ -121,9 +121,9 @@
 
 模板先运行 `scripts/build_complex.py --parts`；再按组运行构建与独立验证。详见 [复杂斗拱研究](../docs/assemblies/complex-dougong.md)。
 
-## 四处古建专用参数模板
+## 四处古建模型与建筑尺寸规格
 
-新增53个：ZG为镇国寺、DL为独乐寺山门、BG为保国寺、FG为佛光寺东大殿（FG-001为既有奉国寺单件，勿混淆）。实物毫米、默认1:20，另验1:10；均为专用研究件，非可复用通用标准规格。
+新增53个：ZG为镇国寺、DL为独乐寺山门、BG为保国寺、FG为佛光寺东大殿（FG-001为既有奉国寺单件，勿混淆）。实物毫米、默认1:20，另验1:10。后续已将12件合并为共享标准形制的建筑尺寸规格，保留41个未合并研究模板；编号和原始尺寸证据保留。共享源为[直方材](templates/STD-TIMBER/README.md)与[矩形双向槽斗](templates/STD-DOU-CROSS/README.md)，详见[合并约定](../docs/shared-templates.md)。
 
 - [镇国寺万佛殿](../docs/cases/ZG.md)：[ZG-ROOT](ZG-ROOT/README.md)、[ZG-SMALL](ZG-SMALL/README.md)、[ZG-HUA1](ZG-HUA1/README.md)、[ZG-HUA2](ZG-HUA2/README.md)、[ZG-MUD](ZG-MUD/README.md)、[ZG-SLOW](ZG-SLOW/README.md)、[ZG-LING](ZG-LING/README.md)、[ZG-HUAHEAD](ZG-HUAHEAD/README.md)、[ZG-FANG](ZG-FANG/README.md)、[ZG-TI](ZG-TI/README.md)、[ZG-SHUA](ZG-SHUA/README.md)、[ZG-SUPPORT](ZG-SUPPORT/README.md)、[ZG-ANG1](ZG-ANG1/README.md)、[ZG-ANG2](ZG-ANG2/README.md)。
 - [独乐寺山门](../docs/cases/DL.md)：[DL-ROOT](DL-ROOT/README.md)、[DL-SMALL](DL-SMALL/README.md)、[DL-HUA1](DL-HUA1/README.md)、[DL-HUA2](DL-HUA2/README.md)、[DL-MUD](DL-MUD/README.md)、[DL-SLOW](DL-SLOW/README.md)、[DL-LING](DL-LING/README.md)、[DL-FANG](DL-FANG/README.md)、[DL-TI](DL-TI/README.md)、[DL-SHUA](DL-SHUA/README.md)、[DL-SUPPORT](DL-SUPPORT/README.md)。

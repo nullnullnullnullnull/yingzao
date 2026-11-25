@@ -1,0 +1,335 @@
+{
+  "approved_case_variants": 12,
+  "public_defaults": 2,
+  "canonical_templates": 2,
+  "specifications": [
+    {
+      "id": "ZG-FANG",
+      "family": "STD-TIMBER",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "ZG-TI",
+      "family": "STD-TIMBER",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "DL-FANG",
+      "family": "STD-TIMBER",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "DL-TI",
+      "family": "STD-TIMBER",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "BG-FANG",
+      "family": "STD-TIMBER",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "BG-TI",
+      "family": "STD-TIMBER",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "FG-FANG",
+      "family": "STD-TIMBER",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "FG-TI",
+      "family": "STD-TIMBER",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "ZG-ROOT",
+      "family": "STD-DOU-CROSS",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "ZG-SMALL",
+      "family": "STD-DOU-CROSS",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "FG-ROOT",
+      "family": "STD-DOU-CROSS",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "FG-SMALL",
+      "family": "STD-DOU-CROSS",
+      "equivalent_cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "DOU-004",
+      "family": "STD-DOU-CROSS",
+      "equivalent_cases": [
+        {
+          "scale": 1,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 2,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    },
+    {
+      "id": "CHEN-101",
+      "family": "STD-TIMBER",
+      "equivalent_cases": [
+        {
+          "scale": 1,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 2,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_parameter_edit": true,
+      "relative_dependencies_portable": true,
+      "native_tracking_link": true,
+      "step_volume_matches": true,
+      "stl_closed_manifold": true
+    }
+  ],
+  "assemblies": [
+    {
+      "id": "ASM-001",
+      "instances": 10,
+      "max_symmetric_volume_difference_mm3": 0.0,
+      "all_valid_closed_solids": true
+    },
+    {
+      "id": "ASM-002",
+      "instances": 5,
+      "max_symmetric_volume_difference_mm3": 0.0,
+      "all_valid_closed_solids": true
+    },
+    {
+      "id": "ASM-003",
+      "instances": 54,
+      "max_symmetric_volume_difference_mm3": 0.0,
+      "all_valid_closed_solids": true
+    },
+    {
+      "id": "ASM-004",
+      "instances": 68,
+      "max_symmetric_volume_difference_mm3": 0.0,
+      "all_valid_closed_solids": true
+    },
+    {
+      "id": "ASM-005",
+      "instances": 90,
+      "max_symmetric_volume_difference_mm3": 0.0,
+      "all_valid_closed_solids": true
+    },
+    {
+      "id": "ASM-006",
+      "instances": 33,
+      "max_symmetric_volume_difference_mm3": 0.0,
+      "all_valid_closed_solids": true
+    },
+    {
+      "id": "ASM-007",
+      "instances": 23,
+      "max_symmetric_volume_difference_mm3": 0.0,
+      "all_valid_closed_solids": true
+    },
+    {
+      "id": "ASM-008",
+      "instances": 33,
+      "max_symmetric_volume_difference_mm3": 0.0,
+      "all_valid_closed_solids": true
+    },
+    {
+      "id": "ASM-009",
+      "instances": 33,
+      "max_symmetric_volume_difference_mm3": 0.0,
+      "all_valid_closed_solids": true
+    }
+  ],
+  "instance_count": 349,
+  "unchanged_other_model_sources": 81,
+  "historical_evidence_changed": false,
+  "printed": false,
+  "baseline_commit": "278953ff53a7a9611358b86241071fc7d0771407",
+  "all_53_case_parameter_values_and_evidence_unchanged": true
+}

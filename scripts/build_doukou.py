@@ -21,6 +21,8 @@ def export_step(shape,path):
 
 
 def final_object(doc):
+    if hasattr(doc,"Params") and hasattr(doc.Params,"FinalObject"):
+        return doc.getObject(doc.Params.FinalObject)
     items=[o for o in doc.Objects if "Shape" in o.PropertiesList and "Visibility" in o.PropertiesList and o.Visibility]
     if len(items)!=1:raise RuntimeError(f"{doc.Name}: expected one visible result")
     return items[0]

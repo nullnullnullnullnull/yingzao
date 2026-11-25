@@ -166,13 +166,13 @@
   "supported_wall_regions": 8,
   "source_files": {
     "assemblies/ASM-002/ASM-002.FCStd": "88347ded06d123a94916a4ed21a5a498ef3af0e1b828a36506d0266243c5f9c7",
-    "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
     "models/ACC-004/ACC-004.FCStd": "e74c083dabb558db989fac855becd2ae4f455666781b77680916a14dcf31c8f6",
     "models/ANG-003/ANG-003.FCStd": "d4170c11e4f0646f2f3a08b6bf491619fbe29ec8a93fc30fc8593d3664410588",
     "models/DOU-002/DOU-002.FCStd": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
+    "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
     "models/GONG-004/GONG-004.FCStd": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31"
   },
-  "registry_sha256": "7b29c41a85df95c888bb11c16c9bb7d61aca020c6b1ac9edfb1ab7f2c71602da",
+  "registry_sha256": "2e36a2b834de5f6b1a878481bd2c271e6d8c356ec17d3a88bc4525030a4eb008",
   "calibrated": false,
   "printed": false,
   "blind_interfaces_registered": 0,
