@@ -1,0 +1,487 @@
+{
+  "assembly": "ASM-002",
+  "version": 1,
+  "source_files": {
+    "assemblies/ASM-002/ASM-002.FCStd": "88347ded06d123a94916a4ed21a5a498ef3af0e1b828a36506d0266243c5f9c7",
+    "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
+    "models/ACC-004/ACC-004.FCStd": "e74c083dabb558db989fac855becd2ae4f455666781b77680916a14dcf31c8f6",
+    "models/ANG-003/ANG-003.FCStd": "d4170c11e4f0646f2f3a08b6bf491619fbe29ec8a93fc30fc8593d3664410588",
+    "models/DOU-002/DOU-002.FCStd": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
+    "models/GONG-004/GONG-004.FCStd": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31"
+  },
+  "default_source_scale": 2,
+  "instances": [
+    {
+      "id": "LowerDou",
+      "part": "DOU-003",
+      "name": "第一跳下承交互枓",
+      "layer": 0,
+      "x": "Layout.FirstJumpFen",
+      "y": "0",
+      "z": "0",
+      "rotation_z": 0
+    },
+    {
+      "id": "Shoe",
+      "part": "ACC-004",
+      "name": "三卷瓣靴楔",
+      "layer": 1,
+      "x": "0",
+      "y": "0",
+      "z": "0",
+      "rotation_z": 0
+    },
+    {
+      "id": "UpperAng",
+      "part": "ANG-003",
+      "name": "节点上昂",
+      "layer": 2,
+      "x": "0",
+      "y": "0",
+      "z": "0",
+      "rotation_z": 0
+    },
+    {
+      "id": "UpperDou",
+      "part": "DOU-002",
+      "name": "第二跳上承齐心枓",
+      "layer": 3,
+      "x": "Layout.UpperCentreFen",
+      "y": "0",
+      "z": "Layout.SeatLevelFen",
+      "rotation_z": 90
+    },
+    {
+      "id": "CrossGong",
+      "part": "GONG-004",
+      "name": "上横令栱",
+      "layer": 4,
+      "x": "Layout.UpperCentreFen",
+      "y": "0",
+      "z": "Layout.SeatLevelFen+Layout.UpperDouSeatFen",
+      "rotation_z": 90
+    }
+  ],
+  "contacts": [
+    {
+      "id": "J0001",
+      "a": "LowerDou",
+      "b": "Shoe",
+      "face_a": 14,
+      "face_b": 8,
+      "status": "supported_planar_transverse_wall",
+      "male": "Shoe",
+      "female": "LowerDou",
+      "male_face": 8,
+      "female_face": 14,
+      "normal": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        65.3333333333,
+        -10.0,
+        14.6666666667
+      ],
+      "area_mm2": 64.0,
+      "patch_bounds": [
+        60.0,
+        -10.0,
+        12.0,
+        68.0,
+        -10.0,
+        20.0
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0002",
+      "a": "LowerDou",
+      "b": "Shoe",
+      "face_a": 15,
+      "face_b": 7,
+      "status": "supported_planar_transverse_wall",
+      "male": "Shoe",
+      "female": "LowerDou",
+      "male_face": 7,
+      "female_face": 15,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        65.3333333333,
+        10.0,
+        14.6666666667
+      ],
+      "area_mm2": 64.0,
+      "patch_bounds": [
+        60.0,
+        10.0,
+        12.0,
+        68.0,
+        10.0,
+        20.0
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0003",
+      "a": "LowerDou",
+      "b": "Shoe",
+      "face_a": 17,
+      "face_b": 8,
+      "status": "supported_planar_transverse_wall",
+      "male": "Shoe",
+      "female": "LowerDou",
+      "male_face": 8,
+      "female_face": 17,
+      "normal": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        37.3333333333,
+        -10.0,
+        14.6666666667
+      ],
+      "area_mm2": 31.999999999999876,
+      "patch_bounds": [
+        31.999999999999996,
+        -10.0,
+        12.0,
+        40.0,
+        -10.0,
+        20.0
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0004",
+      "a": "LowerDou",
+      "b": "Shoe",
+      "face_a": 18,
+      "face_b": 7,
+      "status": "supported_planar_transverse_wall",
+      "male": "Shoe",
+      "female": "LowerDou",
+      "male_face": 7,
+      "female_face": 18,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        37.3333333333,
+        10.0,
+        14.6666666667
+      ],
+      "area_mm2": 31.99999999999997,
+      "patch_bounds": [
+        31.999999999999996,
+        10.0,
+        11.999999999999995,
+        40.0,
+        10.0,
+        20.0
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0005",
+      "a": "LowerDou",
+      "b": "Shoe",
+      "face_a": 22,
+      "face_b": 1,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        53.3333333333,
+        -3.3333333333,
+        12.0
+      ],
+      "area_mm2": 720.0,
+      "patch_bounds": [
+        32.0,
+        -10.0,
+        12.0,
+        68.0,
+        10.0,
+        12.000000000000004
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0006",
+      "a": "LowerDou",
+      "b": "UpperAng",
+      "face_a": 17,
+      "face_b": 8,
+      "status": "supported_planar_transverse_wall",
+      "male": "UpperAng",
+      "female": "LowerDou",
+      "male_face": 8,
+      "female_face": 17,
+      "normal": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "sample": [
+        34.6666666667,
+        -10.0,
+        17.3333333333
+      ],
+      "area_mm2": 31.999999999999943,
+      "patch_bounds": [
+        31.999999999999993,
+        -10.0,
+        12.0,
+        40.0,
+        -10.0,
+        20.000000000000007
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0007",
+      "a": "LowerDou",
+      "b": "UpperAng",
+      "face_a": 18,
+      "face_b": 7,
+      "status": "supported_planar_transverse_wall",
+      "male": "UpperAng",
+      "female": "LowerDou",
+      "male_face": 7,
+      "female_face": 18,
+      "normal": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "sample": [
+        34.6666666667,
+        10.0,
+        17.3333333333
+      ],
+      "area_mm2": 31.999999999999964,
+      "patch_bounds": [
+        31.999999999999993,
+        10.0,
+        12.0,
+        40.0,
+        10.0,
+        20.000000000000004
+      ],
+      "insertion_axis": "X",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0008",
+      "a": "Shoe",
+      "b": "UpperAng",
+      "face_a": 6,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.707106781187,
+        -0.0,
+        -0.707106781187
+      ],
+      "sample": [
+        48.6666666667,
+        -3.3333333333,
+        28.6666666667
+      ],
+      "area_mm2": 1414.213562373095,
+      "patch_bounds": [
+        31.999999999999996,
+        -10.0,
+        11.999999999999995,
+        82.0,
+        10.000000000000014,
+        62.00000000000001
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0009",
+      "a": "UpperAng",
+      "b": "UpperDou",
+      "face_a": 5,
+      "face_b": 2,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sample": [
+        98.0,
+        -3.3333333333,
+        92.0
+      ],
+      "area_mm2": 480.00000000000006,
+      "patch_bounds": [
+        82.0,
+        -10.0,
+        92.0,
+        106.0,
+        10.000000000000021,
+        92.0
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0010",
+      "a": "UpperDou",
+      "b": "CrossGong",
+      "face_a": 11,
+      "face_b": 4,
+      "status": "supported_planar_transverse_wall",
+      "male": "CrossGong",
+      "female": "UpperDou",
+      "male_face": 4,
+      "female_face": 11,
+      "normal": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "sample": [
+        104.0,
+        5.3333333333,
+        106.6666666667
+      ],
+      "area_mm2": 256.0,
+      "patch_bounds": [
+        104.0,
+        -16.000000000000004,
+        104.0,
+        104.00000000000001,
+        15.999999999999998,
+        112.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    },
+    {
+      "id": "J0011",
+      "a": "UpperDou",
+      "b": "CrossGong",
+      "face_a": 12,
+      "face_b": 10,
+      "status": "protected_bearing_or_inclined_seat",
+      "male": null,
+      "female": null,
+      "male_face": null,
+      "female_face": null,
+      "normal": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "sample": [
+        97.3333333333,
+        -5.3333333333,
+        104.0
+      ],
+      "area_mm2": 640.0,
+      "patch_bounds": [
+        84.0,
+        -16.000000000000004,
+        104.0,
+        104.00000000000001,
+        16.0,
+        104.0
+      ],
+      "insertion_axis": null,
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial"
+    },
+    {
+      "id": "J0012",
+      "a": "UpperDou",
+      "b": "CrossGong",
+      "face_a": 13,
+      "face_b": 2,
+      "status": "supported_planar_transverse_wall",
+      "male": "CrossGong",
+      "female": "UpperDou",
+      "male_face": 2,
+      "female_face": 13,
+      "normal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "sample": [
+        84.0,
+        5.3333333333,
+        106.6666666667
+      ],
+      "area_mm2": 256.0,
+      "patch_bounds": [
+        84.0,
+        -16.0,
+        104.0,
+        84.00000000000001,
+        16.000000000000004,
+        112.0
+      ],
+      "insertion_axis": "Y",
+      "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
+      "clearance_fraction": 0.5,
+      "gap_definition": "opposed walls: half total per side"
+    }
+  ],
+  "summary": {
+    "supported_planar_transverse_wall": 8,
+    "protected_bearing_or_inclined_seat": 4
+  },
+  "fit_clearance_default_mm": 0,
+  "blind_interfaces": [],
+  "blind_status": "No concealed blind hole identified; depth allowance needs explicit registration",
+  "scope": "Candidate planar wall compensation; not full historic joint certification or global assembly sequence"
+}

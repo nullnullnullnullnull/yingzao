@@ -1,0 +1,2031 @@
+{
+  "parts": [
+    {
+      "id": "ACC-001",
+      "uses": [],
+      "status": "no registered mating context; original only"
+    },
+    {
+      "id": "ACC-002",
+      "uses": [],
+      "status": "no registered mating context; original only"
+    },
+    {
+      "id": "ACC-003",
+      "uses": [],
+      "status": "no registered mating context; original only"
+    },
+    {
+      "id": "ACC-004",
+      "uses": [
+        {
+          "assembly": "ASM-002",
+          "instance": "Shoe"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ACC-101",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "OuterShua"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "InnerShua"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "OuterShua"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "InnerShua"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "OuterShua"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "InnerShua"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ANG-001",
+      "uses": [],
+      "status": "no registered mating context; original only"
+    },
+    {
+      "id": "ANG-002",
+      "uses": [],
+      "status": "no registered mating context; original only"
+    },
+    {
+      "id": "ANG-003",
+      "uses": [
+        {
+          "assembly": "ASM-002",
+          "instance": "UpperAng"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ANG-105",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "Ang1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ANG-106A",
+      "uses": [
+        {
+          "assembly": "ASM-004",
+          "instance": "Ang1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ANG-106B",
+      "uses": [
+        {
+          "assembly": "ASM-004",
+          "instance": "Ang2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ANG-107A",
+      "uses": [
+        {
+          "assembly": "ASM-005",
+          "instance": "Ang1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ANG-107B",
+      "uses": [
+        {
+          "assembly": "ASM-005",
+          "instance": "Ang2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-ANG1",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "Ang1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-ANG2",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "Ang2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-FANG",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "RootFang"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-HUA1",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "Hua1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-HUA2",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "Hua2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-HUAHEAD",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "HuaHead"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-LING",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "Cross2I"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "Cross2O"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "OuterLing"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-MUD",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "Mud"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-ROOT",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "LuDou"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-SHUA",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "Shua"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-SLOW",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "Slow"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-SMALL",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "D1I"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "D1O"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DMudN1"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DSlowN1"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DMud1"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DSlow1"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "D2I"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "D2O"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DCrossN1N1"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DCrossN11"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DCross1N1"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DCross11"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DAng1"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DAng2"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DOuterN1"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "DOuter1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-SUPPORT",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "TailSeat1"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "TailSeat2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "BG-TI",
+      "uses": [
+        {
+          "assembly": "ASM-008",
+          "instance": "BearingI"
+        },
+        {
+          "assembly": "ASM-008",
+          "instance": "BearingO"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "CHEN-101",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "ChenFang"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "ChenFang"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "CHEN-102",
+      "uses": [
+        {
+          "assembly": "ASM-005",
+          "instance": "ChenFang"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "COM-001",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "Composite"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Composite"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "COM-002",
+      "uses": [
+        {
+          "assembly": "ASM-005",
+          "instance": "Composite"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DL-FANG",
+      "uses": [
+        {
+          "assembly": "ASM-007",
+          "instance": "RootFang"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DL-HUA1",
+      "uses": [
+        {
+          "assembly": "ASM-007",
+          "instance": "Hua1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DL-HUA2",
+      "uses": [
+        {
+          "assembly": "ASM-007",
+          "instance": "Hua2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DL-LING",
+      "uses": [
+        {
+          "assembly": "ASM-007",
+          "instance": "Cross2I"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "Cross2O"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DL-MUD",
+      "uses": [
+        {
+          "assembly": "ASM-007",
+          "instance": "Mud"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DL-ROOT",
+      "uses": [
+        {
+          "assembly": "ASM-007",
+          "instance": "LuDou"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DL-SHUA",
+      "uses": [
+        {
+          "assembly": "ASM-007",
+          "instance": "Shua"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DL-SLOW",
+      "uses": [
+        {
+          "assembly": "ASM-007",
+          "instance": "Slow"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DL-SMALL",
+      "uses": [
+        {
+          "assembly": "ASM-007",
+          "instance": "D1I"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "D1O"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "DMudN1"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "DSlowN1"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "DMud1"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "DSlow1"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "D2I"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "D2O"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "DCrossN1N1"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "DCrossN11"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "DCross1N1"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "DCross11"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DL-SUPPORT",
+      "uses": [],
+      "status": "no registered mating context; original only"
+    },
+    {
+      "id": "DL-TI",
+      "uses": [
+        {
+          "assembly": "ASM-007",
+          "instance": "BearingI"
+        },
+        {
+          "assembly": "ASM-007",
+          "instance": "BearingO"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DOU-001",
+      "uses": [
+        {
+          "assembly": "ASM-001",
+          "instance": "SanDouA"
+        },
+        {
+          "assembly": "ASM-001",
+          "instance": "SanDouB"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "WallSanA"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "WallSanB"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "WallSanC"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "WallSanD"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer1LowerSanM1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer1LowerSan1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer1UpperSanM1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer1UpperSan1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "OuterFinalSanM1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "OuterFinalSan1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner1LowerSanM1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner1LowerSan1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner1UpperSanM1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner1UpperSan1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "InnerFinalSanM1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "InnerFinalSan1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "WallSanA"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "WallSanB"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "WallSanC"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "WallSanD"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer1UpperSanM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer1UpperSan1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer2UpperSanM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer2UpperSan1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "OuterFinalSanM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "OuterFinalSan1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner1LowerSanM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner1LowerSan1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner1UpperSanM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner1UpperSan1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner2LowerSanM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner2LowerSan1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner2UpperSanM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner2UpperSan1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "InnerFinalSanM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "InnerFinalSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "WallSanA"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "WallSanB"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "WallSanC"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "WallSanD"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer1LowerSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer1LowerSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer1UpperSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer1UpperSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer2LowerSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer2LowerSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer2UpperSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer2UpperSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer3LowerSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer3LowerSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer3UpperSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer3UpperSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "OuterFinalSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "OuterFinalSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner1LowerSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner1LowerSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner1UpperSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner1UpperSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner2LowerSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner2LowerSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner2UpperSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner2UpperSan1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "InnerFinalSanM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "InnerFinalSan1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DOU-002",
+      "uses": [
+        {
+          "assembly": "ASM-002",
+          "instance": "UpperDou"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "WallQi"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer1Qi"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "OuterTopQi"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner1Qi"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "InnerTopQi"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "WallQi"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "OuterTopQi"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner1Qi"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner2Qi"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "InnerTopQi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "WallQi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "EyeQiM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "EyeQi1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer1Qi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer2Qi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer3Qi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "OuterTopQi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner1Qi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner2Qi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "InnerTopQi"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DOU-003",
+      "uses": [
+        {
+          "assembly": "ASM-001",
+          "instance": "JiaoDou"
+        },
+        {
+          "assembly": "ASM-002",
+          "instance": "LowerDou"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer1Jiao"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer2Jiao"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner1Jiao"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner2Jiao"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer1Jiao"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer3Jiao"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner1Jiao"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner2Jiao"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner3Jiao"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer1Jiao"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer2Jiao"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer3Jiao"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer4Jiao"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner1Jiao"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner2Jiao"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner3Jiao"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "DOU-004",
+      "uses": [
+        {
+          "assembly": "ASM-001",
+          "instance": "LuDou"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "LuDou"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "LuDou"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "LuDou"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FANG-101",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "WallFangL"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "WallFangR"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer1FangM1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer1Fang1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer2FangM1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer2Fang1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner1FangM1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner1Fang1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner2FangM1"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner2Fang1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "WallFangL"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "WallFangR"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer1FangM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer1Fang1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer2FangM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer2Fang1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer3FangM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer3Fang1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner1FangM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner1Fang1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner2FangM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner2Fang1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner3FangM1"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner3Fang1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "WallFangL"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "WallFangR"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer1FangM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer1Fang1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer2FangM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer2Fang1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer3FangM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer3Fang1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer4FangM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer4Fang1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner1FangM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner1Fang1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner2FangM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner2Fang1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner3FangM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner3Fang1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-001",
+      "uses": [],
+      "status": "no registered mating context; original only"
+    },
+    {
+      "id": "FG-ANG1",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "Ang1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-ANG2",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "Ang2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-FANG",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "RootFang"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-HUA1",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "Hua1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-HUA2",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "Hua2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-HUAHEAD",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "HuaHead"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-LING",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "Cross2I"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "Cross2O"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "OuterLing"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-MUD",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "Mud"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-ROOT",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "LuDou"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-SHUA",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "Shua"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-SLOW",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "Slow"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-SMALL",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "D1I"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "D1O"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DMudN1"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DSlowN1"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DMud1"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DSlow1"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "D2I"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "D2O"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DCrossN1N1"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DCrossN11"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DCross1N1"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DCross11"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DAng1"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DAng2"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DOuterN1"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "DOuter1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-SUPPORT",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "TailSeat1"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "TailSeat2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "FG-TI",
+      "uses": [
+        {
+          "assembly": "ASM-009",
+          "instance": "BearingI"
+        },
+        {
+          "assembly": "ASM-009",
+          "instance": "BearingO"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "GONG-001",
+      "uses": [],
+      "status": "no registered mating context; original only"
+    },
+    {
+      "id": "GONG-002",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "Nidao"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Nidao"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Nidao"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "GONG-003",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer1Guazi"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner1Guazi"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer1Guazi"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer2Guazi"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner1Guazi"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner2Guazi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer1Guazi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer2Guazi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer3Guazi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner1Guazi"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner2Guazi"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "GONG-004",
+      "uses": [
+        {
+          "assembly": "ASM-001",
+          "instance": "WallGong"
+        },
+        {
+          "assembly": "ASM-002",
+          "instance": "CrossGong"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "OuterLing"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "InnerLing"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "OuterLing"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "InnerLing"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "OuterLing"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "InnerLing"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "GONG-005",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "WallMan"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Outer1Man"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "Inner1Man"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "WallMan"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer1Man"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Outer2Man"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner1Man"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Inner2Man"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "WallMan"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer1Man"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer2Man"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Outer3Man"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner1Man"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Inner2Man"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "GONG-101",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "RootHua"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "RootHua"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "RootHua"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "GONG-102",
+      "uses": [
+        {
+          "assembly": "ASM-005",
+          "instance": "SecondHua"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "PIN-105",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "PinL"
+        },
+        {
+          "assembly": "ASM-003",
+          "instance": "PinR"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "PIN-106",
+      "uses": [
+        {
+          "assembly": "ASM-004",
+          "instance": "PinL"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "PinR"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "PIN-107",
+      "uses": [
+        {
+          "assembly": "ASM-005",
+          "instance": "PinL"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "PinR"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "REF-001",
+      "uses": [],
+      "status": "no registered mating context; original only"
+    },
+    {
+      "id": "REF-002",
+      "uses": [],
+      "status": "no registered mating context; original only"
+    },
+    {
+      "id": "REF-003",
+      "uses": [],
+      "status": "no registered mating context; original only"
+    },
+    {
+      "id": "SP-001",
+      "uses": [
+        {
+          "assembly": "ASM-001",
+          "instance": "HuaHead"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "SP-002",
+      "uses": [
+        {
+          "assembly": "ASM-001",
+          "instance": "SpacerA"
+        },
+        {
+          "assembly": "ASM-001",
+          "instance": "SpacerB"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "SP-003",
+      "uses": [
+        {
+          "assembly": "ASM-001",
+          "instance": "WallFang"
+        },
+        {
+          "assembly": "ASM-001",
+          "instance": "EaveFang"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "TIE-101",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "Dark46"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Dark46"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Dark46"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "TIE-102",
+      "uses": [
+        {
+          "assembly": "ASM-003",
+          "instance": "Dark76"
+        },
+        {
+          "assembly": "ASM-004",
+          "instance": "Dark76"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "Dark76"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "TIE-103",
+      "uses": [
+        {
+          "assembly": "ASM-005",
+          "instance": "ExtraDarkM1"
+        },
+        {
+          "assembly": "ASM-005",
+          "instance": "ExtraDark1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-ANG1",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "Ang1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-ANG2",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "Ang2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-FANG",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "RootFang"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-HUA1",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "Hua1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-HUA2",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "Hua2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-HUAHEAD",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "HuaHead"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-LING",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "Cross2I"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "Cross2O"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "OuterLing"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-MUD",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "Mud"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-ROOT",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "LuDou"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-SHUA",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "Shua"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-SLOW",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "Slow"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-SMALL",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "D1I"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "D1O"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DMudN1"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DSlowN1"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DMud1"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DSlow1"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "D2I"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "D2O"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DCrossN1N1"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DCrossN11"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DCross1N1"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DCross11"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DAng1"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DAng2"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DOuterN1"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "DOuter1"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-SUPPORT",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "TailSeat1"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "TailSeat2"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    },
+    {
+      "id": "ZG-TI",
+      "uses": [
+        {
+          "assembly": "ASM-006",
+          "instance": "BearingI"
+        },
+        {
+          "assembly": "ASM-006",
+          "instance": "BearingO"
+        }
+      ],
+      "status": "assembly-specific compensation; see interfaces"
+    }
+  ],
+  "assemblies": [
+    {
+      "id": "ASM-001",
+      "summary": {
+        "supported_planar_transverse_wall": 22,
+        "protected_bearing_or_inclined_seat": 13
+      }
+    },
+    {
+      "id": "ASM-002",
+      "summary": {
+        "supported_planar_transverse_wall": 8,
+        "protected_bearing_or_inclined_seat": 4
+      }
+    },
+    {
+      "id": "ASM-003",
+      "summary": {
+        "supported_planar_transverse_wall": 162,
+        "protected_bearing_or_inclined_seat": 111,
+        "protected_axial_stop_or_unclassified": 29
+      }
+    },
+    {
+      "id": "ASM-004",
+      "summary": {
+        "supported_planar_transverse_wall": 221,
+        "protected_bearing_or_inclined_seat": 137,
+        "protected_axial_stop_or_unclassified": 25
+      }
+    },
+    {
+      "id": "ASM-005",
+      "summary": {
+        "supported_planar_transverse_wall": 222,
+        "protected_bearing_or_inclined_seat": 177,
+        "protected_axial_stop_or_unclassified": 51
+      }
+    },
+    {
+      "id": "ASM-006",
+      "summary": {
+        "supported_planar_transverse_wall": 73,
+        "protected_bearing_or_inclined_seat": 47,
+        "protected_axial_stop_or_unclassified": 3
+      }
+    },
+    {
+      "id": "ASM-007",
+      "summary": {
+        "supported_planar_transverse_wall": 52,
+        "protected_bearing_or_inclined_seat": 33
+      }
+    },
+    {
+      "id": "ASM-008",
+      "summary": {
+        "supported_planar_transverse_wall": 77,
+        "protected_bearing_or_inclined_seat": 59,
+        "protected_axial_stop_or_unclassified": 4
+      }
+    },
+    {
+      "id": "ASM-009",
+      "summary": {
+        "supported_planar_transverse_wall": 79,
+        "protected_bearing_or_inclined_seat": 59,
+        "protected_axial_stop_or_unclassified": 4
+      }
+    }
+  ],
+  "research_files_unchanged": 646
+}
