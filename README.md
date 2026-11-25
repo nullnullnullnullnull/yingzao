@@ -6,7 +6,7 @@
 
 ## 网页图录
 
-已提供 [构件与斗拱浏览网页](web/README.md)，支持全部23个独立模型的搜索、分类、3D检视、参数与出处，以及斗口跳的分层展开、构件隐藏和关联浏览。源文件和装配依赖包可从详情下载。
+已提供 [构件与斗拱浏览网页](web/README.md)，支持全部42个独立模型的搜索、分类、3D检视、参数与出处，以及斗口跳的分层展开、构件隐藏和关联浏览。源文件和装配依赖包可从详情下载。
 
 在项目根目录运行 `npm --prefix web run dev`，然后打开 [本地图录](http://localhost:4173)。网页为本地只读展示，模型与装配仍统一在 FreeCAD 中维护。
 
@@ -14,9 +14,13 @@
 
 ![第二批构件总览](previews/advanced-overview.png)
 
-本轮 [ASM-002 上昂—靴楔局部节点](assemblies/ASM-002/README.md) 使用2种新增专用件和3种既有枓栱，共5实例，提供总装、分层与完整FreeCAD依赖包。当前网页共23个独立模型、2个研究装配（含此局部节点）。[选型与图样依据](docs/assemblies/upper-ang-node.md) 明确区分25/22材分的文献尺寸、45°研究斜度及加工解释。
+本轮 [ASM-002 上昂—靴楔局部节点](assemblies/ASM-002/README.md) 使用2种新增专用件和3种既有枓栱，共5实例，提供总装、分层与完整FreeCAD依赖包。该阶段网页收录23个独立模型、2个研究装配（含此局部节点）。[选型与图样依据](docs/assemblies/upper-ang-node.md) 明确区分25/22材分的文献尺寸、45°研究斜度及加工解释。
 
 ![上昂靴楔局部节点](previews/ASM-002/assembled.png)
+
+本轮新增三组补间重栱计心研究装配：[五铺作54实例](assemblies/ASM-003/README.md)、[六铺作68实例](assemblies/ASM-004/README.md)、[七铺作90实例](assemblies/ASM-005/README.md)。当前图录共42个独立模型、5个研究装配，新增19个参数模板；保留完整长昂尾、原生加工树，并提供加工后逐实例STL下载。数量依据与几何解释见 [复杂斗拱研究](docs/assemblies/complex-dougong.md)。
+
+![三组复杂斗拱总览](previews/complex-overview.png)
 
 ## 建模工具与核心资产
 

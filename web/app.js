@@ -11,6 +11,7 @@ const item = () => state.mode === 'assemblies' ? catalog.assemblies.find(a => a.
 function renderCards() {
   const assembly = state.mode === 'assemblies';
   const items = assembly ? catalog.assemblies : filterParts(catalog.parts, state);
+  $('model-grid').classList.toggle('assembly-grid', assembly);
   $('result-count').textContent = assembly ? `${items.length} 个设计` : `${items.length} / ${catalog.parts.length} 个构件`;
   $('model-grid').innerHTML = items.length ? items.map(model => `
     <button class="model-card ${assembly ? 'assembly-card' : ''} ${model.id === state.selected ? 'selected' : ''}" data-model="${esc(model.id)}" aria-pressed="${model.id === state.selected}">
@@ -37,10 +38,10 @@ function renderDetailContent() {
     $('detail-content').innerHTML = `<h3>文献定位</h3><div class="source-title">${esc(model.sourcePages)}</div>${references.map(ref => `<p><a class="inline-link" href="${esc(ref.url)}" target="_blank" rel="noopener">查阅${esc(ref.title)}</a></p>`).join('')}<p class="parameter-note">依据编号：${esc(model.evidence)}。条文核验与形制考证分别记录。</p><h3>推定与待考证内容</h3><ul class="assumption-list">${model.assumptions.map(note => `<li>${esc(note)}</li>`).join('')}</ul><p style="margin-top:18px"><a class="inline-link" href="${esc(model.notes)}" target="_blank" rel="noopener">查看完整构件说明</a></p>`;
   } else if (state.tab === 'downloads') {
     const assembly = state.mode === 'assemblies';
-    const links = assembly ? [['bundle', 'FreeCAD 装配包', 'ZIP · 含全部源件'], ['step', '整体 STEP', `${model.instances.length} 个独立实体`], ['bom', '构件清单', 'JSON']] : [['FCStd', 'FreeCAD 源模型', '.FCStd'], ['step', 'STEP 交换文件', '.step'], ['stl', 'STL 网格文件', '.stl · 毫米']];
-    $('detail-content').innerHTML = `<div class="download-list">${links.map(([key, label, suffix], index) => `<a class="download-link ${index === 0 ? 'primary' : ''}" href="${esc(model.downloads[key])}" download><span>${label}</span><span>${suffix}</span></a>`).join('')}</div><p class="parameter-note">${assembly ? '解压并保留目录结构，在 FreeCAD 中打开 assemblies/' + esc(model.id) + '/' + esc(model.id) + '.FCStd。' : '尺寸参数在 FreeCAD 源模型中修改并重计算。'}当前导出用于研究展示，尚未进行实物打印验证。</p>`;
+    const links = assembly ? [['bundle', 'FreeCAD 装配包', 'ZIP · 含全部源件'], ['step', '整体 STEP', `${model.instances.length} 个独立实体`], ['bom', '构件清单', 'JSON'], ...(model.downloads.stlBundle ? [['stlBundle', '加工后逐件 STL', 'ZIP · 毫米'], ['machining', '加工记录', 'JSON']] : [])] : [['FCStd', 'FreeCAD 源模型', '.FCStd'], ['step', 'STEP 交换文件', '.step'], ['stl', 'STL 网格文件', '.stl · 毫米']];
+    $('detail-content').innerHTML = `<div class="download-list">${links.map(([key, label, suffix], index) => `<a class="download-link ${index === 0 ? 'primary' : ''}" href="${esc(model.downloads[key])}" download><span>${label}</span><span>${suffix}</span></a>`).join('')}</div><p class="parameter-note">${assembly ? '解压并保留目录结构，在 FreeCAD 中打开 assemblies/' + esc(model.id) + '/' + esc(model.id) + '.FCStd。' : (model.template ? '此下载为未加工参数模板；实际装配切口保留在设计文件中，加工后逐件 STL 请到相应斗拱设计下载。' : '尺寸参数在 FreeCAD 源模型中修改并重计算。')}当前导出用于研究展示，尚未进行实物打印验证。</p>`;
   } else if (state.mode === 'assemblies') {
-    $('detail-content').innerHTML = `<div class="bom-summary"><span>${model.bom.length} 种源件</span><span>${model.instances.length} 个实例</span><span>点击名称可定位</span></div>${model.layers.map((name, layer) => {
+    $('detail-content').innerHTML = `<div class="bom-summary"><span>${model.bom.length} 种源件</span><span>${model.instances.length} 个实例</span><span>${model.inventoryMatched ? '清单数量已核对' : '点击名称可定位'}</span></div>${model.layers.map((name, layer) => {
       return `<p class="bom-group">${esc(name)}</p>${model.instances.filter(instance => instance.layer === layer).map(instance => `<div class="bom-row ${state.instance === instance.id ? 'selected' : ''}"><label><input type="checkbox" data-visible="${esc(instance.id)}" aria-label="显示${esc(instance.name)}" ${!viewer || viewer.isVisible(instance.id) ? 'checked' : ''}></label><button data-instance="${esc(instance.id)}">${esc(instance.name)}</button><small>${esc(instance.part)}</small></div>`).join('')}`;
     }).join('')}`;
   } else {

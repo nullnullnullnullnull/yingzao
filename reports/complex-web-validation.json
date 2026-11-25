@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-25",
+  "parts": 42,
+  "assemblies": 5,
+  "new_instances": 212,
+  "node_tests_passed": 9,
+  "http_resources_checked": 592,
+  "http_all_200": true,
+  "print_bundles": [
+    {
+      "id": "ASM-003",
+      "stl_files": 54,
+      "all_match_authoritative_machined_instances": true
+    },
+    {
+      "id": "ASM-004",
+      "stl_files": 68,
+      "all_match_authoritative_machined_instances": true
+    },
+    {
+      "id": "ASM-005",
+      "stl_files": 90,
+      "all_match_authoritative_machined_instances": true
+    }
+  ],
+  "browser_checks": [
+    "Five designs, 42 parts and 23 standard entries shown",
+    "ASM-003/004/005 switch to 54/68/90 instance BOMs and own source references",
+    "Real WebGL rendering and 100 percent explosion of 90 machined instances",
+    "Hide first lower-ang, highlight second lower-ang and navigate to stock template",
+    "Stock download warning distinguishes unmachined templates from machined per-instance STL ZIP",
+    "390x844 viewport: no horizontal overflow; full exploded model visible",
+    "Front view control active; no browser error or warning logs"
+  ],
+  "viewport_reset": true,
+  "native_zip_checks": "Each of the three downloadable source packages extracted and audited independently",
+  "printed": false,
+  "published": false
+}

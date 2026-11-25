@@ -21,3 +21,10 @@ main{max-width:1536px;margin:auto;padding:0 36px}.page-intro{display:flex;align-
 .model-scope { font-size:14px; line-height:1.7; padding:12px; background:#f1f5f1; border-radius:6px; margin:0 0 14px; }
 
 .tradition-select::after { content:""; position:absolute; width:6px; height:6px; border-right:1.5px solid #7e897c; border-bottom:1.5px solid #7e897c; transform:rotate(45deg); right:13px; top:14px; pointer-events:none; }
+
+.assembly-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.assembly-grid .assembly-card { grid-column:auto; }
+.assembly-grid .card-image { height:200px; }
+.assembly-grid .card-copy { padding:16px; }
+.assembly-grid .card-name { font-size:1.2rem; }
+@media(max-width:540px) { .assembly-grid { grid-template-columns:1fr; } }

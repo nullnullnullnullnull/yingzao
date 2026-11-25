@@ -1,0 +1,553 @@
+[
+  {
+    "id": "GONG-101",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          72.0,
+          10.000000000000004,
+          15.000000000000004
+        ],
+        "volume_mm3": 7550.000000000001
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          144.0,
+          20.000000000000007,
+          30.000000000000007
+        ],
+        "volume_mm3": 60400.00000000001
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "GONG-102",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          112.0,
+          10.000000000000005,
+          21.000000000000004
+        ],
+        "volume_mm3": 14150.000000000004
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          224.0,
+          20.00000000000001,
+          42.00000000000001
+        ],
+        "volume_mm3": 113200.00000000003
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "COM-001",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          120.0,
+          10.000000000000004,
+          21.000000000000004
+        ],
+        "volume_mm3": 24550.0
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          240.0,
+          20.000000000000007,
+          42.00000000000001
+        ],
+        "volume_mm3": 196400.0
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "COM-002",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          172.0,
+          10.000000000000004,
+          21.000000000000004
+        ],
+        "volume_mm3": 35470.0
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          344.0,
+          20.000000000000007,
+          42.00000000000001
+        ],
+        "volume_mm3": 283760.0
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "ANG-105",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          143.0,
+          10.000000000000014,
+          63.000000000000014
+        ],
+        "volume_mm3": 20273.000000000004
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          286.0,
+          20.00000000000003,
+          126.00000000000003
+        ],
+        "volume_mm3": 162184.00000000003
+      }
+    ],
+    "perturbed_parameter": "BodyProjectionFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "ANG-106A",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          263.0,
+          10.000000000000025,
+          111.0
+        ],
+        "volume_mm3": 38273.00000000001
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          526.0,
+          20.00000000000005,
+          222.0
+        ],
+        "volume_mm3": 306184.0
+      }
+    ],
+    "perturbed_parameter": "BodyProjectionFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "ANG-106B",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          173.0,
+          10.000000000000014,
+          60.00000000000001
+        ],
+        "volume_mm3": 24791.0
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          346.0,
+          20.00000000000003,
+          120.00000000000001
+        ],
+        "volume_mm3": 198328.00000000006
+      }
+    ],
+    "perturbed_parameter": "BodyProjectionFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "ANG-107A",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          293.0,
+          10.000000000000028,
+          123.00000000000001
+        ],
+        "volume_mm3": 42772.999999999985
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          586.0,
+          20.000000000000057,
+          246.00000000000003
+        ],
+        "volume_mm3": 342183.99999999994
+      }
+    ],
+    "perturbed_parameter": "BodyProjectionFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "ANG-107B",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          193.0,
+          10.000000000000014,
+          66.00000000000001
+        ],
+        "volume_mm3": 27791.000000000007
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          386.0,
+          20.00000000000003,
+          132.00000000000003
+        ],
+        "volume_mm3": 222328.0
+      }
+    ],
+    "perturbed_parameter": "BodyProjectionFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "ACC-101",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          55.0,
+          10.000000000000005,
+          21.000000000000004
+        ],
+        "volume_mm3": 10550.0
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          110.0,
+          20.00000000000001,
+          42.00000000000001
+        ],
+        "volume_mm3": 84400.0
+      }
+    ],
+    "perturbed_parameter": "RearFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "PIN-105",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          4.0,
+          2.0,
+          80.0
+        ],
+        "volume_mm3": 639.9999999999999
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          8.0,
+          4.0,
+          160.0
+        ],
+        "volume_mm3": 5119.999999999999
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "PIN-106",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          4.0,
+          2.0,
+          95.0
+        ],
+        "volume_mm3": 759.9999999999999
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          8.0,
+          4.0,
+          190.0
+        ],
+        "volume_mm3": 6079.999999999999
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "PIN-107",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          4.0,
+          2.0,
+          115.0
+        ],
+        "volume_mm3": 919.9999999999998
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          8.0,
+          4.0,
+          230.0
+        ],
+        "volume_mm3": 7359.999999999998
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "CHEN-101",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          90.0,
+          10.0,
+          21.0
+        ],
+        "volume_mm3": 18900.0
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          180.0,
+          20.0,
+          42.0
+        ],
+        "volume_mm3": 151200.0
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "CHEN-102",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          120.0,
+          10.0,
+          21.0
+        ],
+        "volume_mm3": 25200.0
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          240.0,
+          20.0,
+          42.0
+        ],
+        "volume_mm3": 201600.0
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "TIE-101",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          46.0,
+          4.0,
+          6.0
+        ],
+        "volume_mm3": 1104.0
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          92.0,
+          8.0,
+          12.0
+        ],
+        "volume_mm3": 8832.0
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "TIE-102",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          76.0,
+          4.0,
+          6.0
+        ],
+        "volume_mm3": 1824.0
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          152.0,
+          8.0,
+          12.0
+        ],
+        "volume_mm3": 14592.0
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "TIE-103",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          48.0,
+          4.0,
+          6.0
+        ],
+        "volume_mm3": 1152.0
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          96.0,
+          8.0,
+          12.0
+        ],
+        "volume_mm3": 9216.0
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  },
+  {
+    "id": "FANG-101",
+    "reopened_cases": [
+      {
+        "mm_per_fen": 1,
+        "bbox_mm": [
+          40.0,
+          10.0,
+          15.0
+        ],
+        "volume_mm3": 6000.0
+      },
+      {
+        "mm_per_fen": 2,
+        "bbox_mm": [
+          80.0,
+          20.0,
+          30.0
+        ],
+        "volume_mm3": 48000.0
+      }
+    ],
+    "perturbed_parameter": "LengthFen",
+    "perturbation": 4,
+    "fully_constrained": true,
+    "step_valid": true,
+    "stl_closed": true,
+    "printed": false
+  }
+]

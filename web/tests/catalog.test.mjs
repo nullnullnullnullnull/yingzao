@@ -13,7 +13,8 @@ test('native model inventory and all geometry assets stay in sync', async () => 
   const source = JSON.parse(await readFile(resolve(root, '../data/components.json'), 'utf8'));
   const assembly = JSON.parse(await readFile(resolve(root, '../data/assemblies/ASM-001.json'), 'utf8'));
   const advanced = JSON.parse(await readFile(resolve(root, '../data/advanced-components.json'), 'utf8'));
-  source.push(...advanced);
+  const complex = JSON.parse(await readFile(resolve(root, '../data/complex-components.json'), 'utf8'));
+  source.push(...advanced, ...complex);
   const ids = [...source.map(part => part.id), ...Object.keys(assembly.special_components)].sort();
   assert.deepEqual(catalog.parts.map(part => part.id).sort(), ids);
   for (const model of [...catalog.parts, ...catalog.assemblies.flatMap(a => a.instances)]) {
@@ -54,9 +55,9 @@ test('all downloads, thumbnails, reference scans and notes resolve locally', asy
 
 test('search accepts traditional component spellings and combines filters', () => {
   assert.equal(filterParts(catalog.parts, { query: '散斗' })[0].id, 'DOU-001');
-  assert.equal(filterParts(catalog.parts, { query: '华拱', kind: 'gong' })[0].id, 'GONG-001');
+  assert.equal(filterParts(catalog.parts, { query: 'GONG-001 华拱', kind: 'gong' })[0].id, 'GONG-001');
   assert.equal(filterParts(catalog.parts, { query: 'SP-001', asset: '标准构件' }).length, 0);
-  assert.equal(filterParts(catalog.parts, { asset: '标准构件' }).length, 14);
+  assert.equal(filterParts(catalog.parts, { asset: '标准构件' }).length, 23);
   assert.equal(filterParts(catalog.parts, { kind: 'reference' }).length, 3);
   assert.equal(filterParts(catalog.parts, { query: 'not-a-model' }).length, 0);
 });
@@ -89,8 +90,8 @@ test('advanced models retain their own source, tradition and dimensional units',
   assert.ok(!measured.parameters.some(p => p.key === 'MmPerFen'));
   assert.deepEqual(filterParts(catalog.parts, { tradition: measured.tradition }).map(p => p.id), ['FG-001']);
   assert.equal(filterParts(catalog.parts, { query: '奉国寺', kind: 'accessory' })[0].id, 'FG-001');
-  assert.equal(filterParts(catalog.parts, { kind: 'ang' }).length, 3);
-  assert.equal(filterParts(catalog.parts, { kind: 'accessory' }).length, 5);
+  assert.equal(filterParts(catalog.parts, { kind: 'ang' }).length, 8);
+  assert.equal(filterParts(catalog.parts, { kind: 'accessory' }).length, 15);
   for (const part of catalog.parts) assert.ok(part.sourceReferences.length && part.scaleNote && part.geometryScope);
 });
 
@@ -105,4 +106,20 @@ test('upper-ang local assembly has its own sources, five support layers and spec
   assert.deepEqual(node.instances.filter(i => i.assetClass === '专用模型').map(i => i.part).sort(), ['ACC-004', 'ANG-003']);
   assert.ok(node.validation.interferenceFree && node.validation.portable);
   assert.equal(catalog.assemblies.find(a => a.id === 'ASM-001').instances.length, 10);
+});
+
+test('three complex dougong expose machined geometry and printable instance bundles', () => {
+  for (const [id, count, core] of [['ASM-003',54,44],['ASM-004',68,54],['ASM-005',90,74]]) {
+    const model = catalog.assemblies.find(a => a.id === id);
+    assert.equal(model.instances.length,count);
+    assert.equal(model.coreInstanceCount,core);
+    assert.equal(model.inventoryMatched,true);
+    assert.ok(model.validation.interferenceFree && model.validation.portable);
+    assert.ok(model.downloads.stlBundle.endsWith('-machined-STL.zip'));
+    assert.ok(model.downloads.machining.endsWith('machining.json'));
+    assert.ok(model.instances.every(i => i.machined));
+    assert.ok(model.layers.length > 5);
+  }
+  assert.equal(catalog.parts.find(p => p.id === 'ANG-107A').template,true);
+  assert.equal(catalog.parts.find(p => p.id === 'GONG-001').template,false);
 });

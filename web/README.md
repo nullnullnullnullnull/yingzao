@@ -1,6 +1,6 @@
 # 营造 · 构件与斗拱图录
 
-本地静态网页，浏览项目现有的全部23个独立模型和2个研究装配（含1个局部节点）。无需安装 npm 依赖，Three.js 已以固定版本保存在 `vendor/`，附 MIT 许可证；运行时不请求外部 CDN。
+本地静态网页，浏览项目现有的全部42个独立模型和5个研究装配（含1个局部节点）。无需安装 npm 依赖，Three.js 已以固定版本保存在 `vendor/`，附 MIT 许可证；运行时不请求外部 CDN。
 
 ## 启动
 
@@ -34,7 +34,7 @@ npm --prefix web run dev
 npm --prefix web run check
 ```
 
-导出脚本从 `data/components.json`、`data/advanced-components.json`、`data/advanced-sources.json`、`data/assemblies/*.json`、保存的 `.FCStd` 及构件说明中读取数据，更新：
+导出脚本从 `data/components.json`、`data/advanced-components.json`、`data/advanced-sources.json`、`data/complex-components.json`、`data/assemblies/*.json`、保存的 `.FCStd` 及构件说明中读取数据，更新：
 
 - `generated/catalog.json`：构件、参数、出处、分类与装配清单。
 - `generated/meshes/`：FreeCAD 曲面离散后的浏览器只读网格；装配实例采用 FreeCAD 中的真实位置。
@@ -47,10 +47,12 @@ npm --prefix web run check
 
 ## 验证
 
-`npm --prefix web run check` 执行 JavaScript 语法和8项数据测试：资产清单同步、网格有效性及尺寸、下载路径、源文件校验值、组合搜索、装配关系和直达路由（部分检查合并在同一测试中）。
+`npm --prefix web run check` 执行 JavaScript 语法和9项数据测试：资产清单同步、网格有效性及尺寸、下载路径、源文件校验值、组合搜索、装配关系和直达路由（部分检查合并在同一测试中）。
 
 此外完成了本机浏览器检查：真实WebGL渲染、旋转、搜索与空结果、文献详情、分层滑块、实例隐藏和高亮、关联构件跳转、下载入口、项目资料、390px窄屏及无横向溢出。浏览器测试只验证网页表现，不改变原模型的研究或打印验证状态。
 
 第二批更新另核对了昂类筛选、奉国寺体系筛选、琴面昂和专用轮廓的真实3D显示、原论文出处链接、毫米参数与独立缩尺、390px窄屏及既有斗拱页面切换；无新增浏览器错误。数字模型独立检查见 `reports/advanced-independent-validation.json`，网页检查见 `reports/advanced-web-validation.json`。
 
 上昂节点新增检查：来源和BOM层名从设计配置读取，STEP实体数随实例数显示，专用件颜色由资产类别决定。ASM-002实际网页ZIP已经解压到临时目录，在FreeCAD独立重开并核对5种依赖与接触；命令为 `scripts/validate_upper_node.py --bundle web/generated/files/ASM-002-FreeCAD.zip`。网页详情见 `reports/ASM-002-web-validation.json`。
+
+复杂铺作新增ASM-003/004/005（54/68/90实例），支持逐层、隐藏和关联；设计卡并排比较。单件库的新增模型明确为未加工模板，设计下载中的“加工后逐件STL”才对应实际装配切口。源件包保留全部CAD依赖，装配中保留原生加工树。三组实际ZIP均已在独立目录重开验证。

@@ -1,6 +1,6 @@
 {
   "id": "ASM-004",
-  "name": "6铺作重栱·单抄双下昂",
+  "name": "六铺作重栱·单抄双下昂",
   "version": "0.1.0",
   "display_status": "补间研究装配",
   "mm_per_fen": 2,
@@ -325,7 +325,7 @@
     {
       "id": "Outer1Jiao",
       "part": "DOU-003",
-      "name": "Outer第1跳交互枓",
+      "name": "外第1跳交互枓",
       "x": "30",
       "y": "0",
       "z": "27",
@@ -339,7 +339,7 @@
     {
       "id": "Outer1Guazi",
       "part": "GONG-003",
-      "name": "Outer第1跳瓜子栱",
+      "name": "外第1跳瓜子栱",
       "x": "30",
       "y": "0",
       "z": "33",
@@ -353,7 +353,7 @@
     {
       "id": "Outer1Man",
       "part": "GONG-005",
-      "name": "Outer第1跳慢栱",
+      "name": "外第1跳慢栱",
       "x": "30",
       "y": "0",
       "z": "54",
@@ -367,7 +367,7 @@
     {
       "id": "Outer1UpperSanM1",
       "part": "DOU-001",
-      "name": "Outer第1跳Upper散枓",
+      "name": "外第1跳上层散枓·左侧",
       "x": "30",
       "y": "-41",
       "z": "69",
@@ -381,7 +381,7 @@
     {
       "id": "Outer1UpperSan1",
       "part": "DOU-001",
-      "name": "Outer第1跳Upper散枓",
+      "name": "外第1跳上层散枓·右侧",
       "x": "30",
       "y": "41",
       "z": "69",
@@ -395,7 +395,7 @@
     {
       "id": "Outer1FangM1",
       "part": "FANG-101",
-      "name": "Outer第1跳方样段",
+      "name": "外第1跳方样段",
       "x": "30",
       "y": "-26",
       "z": "75",
@@ -409,7 +409,7 @@
     {
       "id": "Outer1Fang1",
       "part": "FANG-101",
-      "name": "Outer第1跳方样段",
+      "name": "外第1跳方样段",
       "x": "30",
       "y": "26",
       "z": "75",
@@ -423,7 +423,7 @@
     {
       "id": "Outer2Guazi",
       "part": "GONG-003",
-      "name": "Outer第2跳瓜子栱",
+      "name": "外第2跳瓜子栱",
       "x": "60",
       "y": "0",
       "z": "69",
@@ -437,7 +437,7 @@
     {
       "id": "Outer2Man",
       "part": "GONG-005",
-      "name": "Outer第2跳慢栱",
+      "name": "外第2跳慢栱",
       "x": "60",
       "y": "0",
       "z": "90",
@@ -451,7 +451,7 @@
     {
       "id": "Outer2UpperSanM1",
       "part": "DOU-001",
-      "name": "Outer第2跳Upper散枓",
+      "name": "外第2跳上层散枓·左侧",
       "x": "60",
       "y": "-41",
       "z": "105",
@@ -465,7 +465,7 @@
     {
       "id": "Outer2UpperSan1",
       "part": "DOU-001",
-      "name": "Outer第2跳Upper散枓",
+      "name": "外第2跳上层散枓·右侧",
       "x": "60",
       "y": "41",
       "z": "105",
@@ -479,7 +479,7 @@
     {
       "id": "Outer2FangM1",
       "part": "FANG-101",
-      "name": "Outer第2跳方样段",
+      "name": "外第2跳方样段",
       "x": "60",
       "y": "-26",
       "z": "111",
@@ -493,7 +493,7 @@
     {
       "id": "Outer2Fang1",
       "part": "FANG-101",
-      "name": "Outer第2跳方样段",
+      "name": "外第2跳方样段",
       "x": "60",
       "y": "26",
       "z": "111",
@@ -507,7 +507,7 @@
     {
       "id": "Outer3Jiao",
       "part": "DOU-003",
-      "name": "Outer第3跳交互枓",
+      "name": "外第3跳交互枓",
       "x": "90",
       "y": "0",
       "z": "111",
@@ -521,7 +521,7 @@
     {
       "id": "OuterLing",
       "part": "GONG-004",
-      "name": "Outer令栱",
+      "name": "外令栱",
       "x": "90",
       "y": "0",
       "z": "117",
@@ -535,7 +535,7 @@
     {
       "id": "OuterShua",
       "part": "ACC-101",
-      "name": "Outer耍头",
+      "name": "外耍头",
       "x": "90",
       "y": "0",
       "z": "117",
@@ -549,7 +549,7 @@
     {
       "id": "OuterTopQi",
       "part": "DOU-002",
-      "name": "Outer上齐心枓",
+      "name": "外上齐心枓",
       "x": "90",
       "y": "0",
       "z": "132",
@@ -563,7 +563,7 @@
     {
       "id": "OuterFinalSanM1",
       "part": "DOU-001",
-      "name": "Outer令栱散枓",
+      "name": "外令栱散枓·左侧",
       "x": "90",
       "y": "-31",
       "z": "132",
@@ -577,7 +577,7 @@
     {
       "id": "OuterFinalSan1",
       "part": "DOU-001",
-      "name": "Outer令栱散枓",
+      "name": "外令栱散枓·右侧",
       "x": "90",
       "y": "31",
       "z": "132",
@@ -591,7 +591,7 @@
     {
       "id": "Outer3FangM1",
       "part": "FANG-101",
-      "name": "Outer第3跳方样段",
+      "name": "外第3跳方样段",
       "x": "90",
       "y": "-26",
       "z": "138",
@@ -605,7 +605,7 @@
     {
       "id": "Outer3Fang1",
       "part": "FANG-101",
-      "name": "Outer第3跳方样段",
+      "name": "外第3跳方样段",
       "x": "90",
       "y": "26",
       "z": "138",
@@ -619,7 +619,7 @@
     {
       "id": "Inner1Jiao",
       "part": "DOU-003",
-      "name": "Inner第1跳交互枓",
+      "name": "里第1跳交互枓",
       "x": "-30",
       "y": "0",
       "z": "27",
@@ -633,7 +633,7 @@
     {
       "id": "Inner1Guazi",
       "part": "GONG-003",
-      "name": "Inner第1跳瓜子栱",
+      "name": "里第1跳瓜子栱",
       "x": "-30",
       "y": "0",
       "z": "33",
@@ -647,7 +647,7 @@
     {
       "id": "Inner1Man",
       "part": "GONG-005",
-      "name": "Inner第1跳慢栱",
+      "name": "里第1跳慢栱",
       "x": "-30",
       "y": "0",
       "z": "54",
@@ -661,7 +661,7 @@
     {
       "id": "Inner1Qi",
       "part": "DOU-002",
-      "name": "Inner第1跳齐心枓",
+      "name": "里第1跳齐心枓",
       "x": "-30",
       "y": "0",
       "z": "48",
@@ -675,7 +675,7 @@
     {
       "id": "Inner1LowerSanM1",
       "part": "DOU-001",
-      "name": "Inner第1跳Lower散枓",
+      "name": "里第1跳下层散枓·左侧",
       "x": "-30",
       "y": "-26",
       "z": "48",
@@ -689,7 +689,7 @@
     {
       "id": "Inner1LowerSan1",
       "part": "DOU-001",
-      "name": "Inner第1跳Lower散枓",
+      "name": "里第1跳下层散枓·右侧",
       "x": "-30",
       "y": "26",
       "z": "48",
@@ -703,7 +703,7 @@
     {
       "id": "Inner1UpperSanM1",
       "part": "DOU-001",
-      "name": "Inner第1跳Upper散枓",
+      "name": "里第1跳上层散枓·左侧",
       "x": "-30",
       "y": "-41",
       "z": "69",
@@ -717,7 +717,7 @@
     {
       "id": "Inner1UpperSan1",
       "part": "DOU-001",
-      "name": "Inner第1跳Upper散枓",
+      "name": "里第1跳上层散枓·右侧",
       "x": "-30",
       "y": "41",
       "z": "69",
@@ -731,7 +731,7 @@
     {
       "id": "Inner1FangM1",
       "part": "FANG-101",
-      "name": "Inner第1跳方样段",
+      "name": "里第1跳方样段",
       "x": "-30",
       "y": "-26",
       "z": "75",
@@ -745,7 +745,7 @@
     {
       "id": "Inner1Fang1",
       "part": "FANG-101",
-      "name": "Inner第1跳方样段",
+      "name": "里第1跳方样段",
       "x": "-30",
       "y": "26",
       "z": "75",
@@ -759,7 +759,7 @@
     {
       "id": "Inner2Jiao",
       "part": "DOU-003",
-      "name": "Inner第2跳交互枓",
+      "name": "里第2跳交互枓",
       "x": "-60",
       "y": "0",
       "z": "69",
@@ -773,7 +773,7 @@
     {
       "id": "Inner2Guazi",
       "part": "GONG-003",
-      "name": "Inner第2跳瓜子栱",
+      "name": "里第2跳瓜子栱",
       "x": "-60",
       "y": "0",
       "z": "75",
@@ -787,7 +787,7 @@
     {
       "id": "Inner2Man",
       "part": "GONG-005",
-      "name": "Inner第2跳慢栱",
+      "name": "里第2跳慢栱",
       "x": "-60",
       "y": "0",
       "z": "96",
@@ -801,7 +801,7 @@
     {
       "id": "Inner2Qi",
       "part": "DOU-002",
-      "name": "Inner第2跳齐心枓",
+      "name": "里第2跳齐心枓",
       "x": "-60",
       "y": "0",
       "z": "90",
@@ -815,7 +815,7 @@
     {
       "id": "Inner2LowerSanM1",
       "part": "DOU-001",
-      "name": "Inner第2跳Lower散枓",
+      "name": "里第2跳下层散枓·左侧",
       "x": "-60",
       "y": "-26",
       "z": "90",
@@ -829,7 +829,7 @@
     {
       "id": "Inner2LowerSan1",
       "part": "DOU-001",
-      "name": "Inner第2跳Lower散枓",
+      "name": "里第2跳下层散枓·右侧",
       "x": "-60",
       "y": "26",
       "z": "90",
@@ -843,7 +843,7 @@
     {
       "id": "Inner2UpperSanM1",
       "part": "DOU-001",
-      "name": "Inner第2跳Upper散枓",
+      "name": "里第2跳上层散枓·左侧",
       "x": "-60",
       "y": "-41",
       "z": "111",
@@ -857,7 +857,7 @@
     {
       "id": "Inner2UpperSan1",
       "part": "DOU-001",
-      "name": "Inner第2跳Upper散枓",
+      "name": "里第2跳上层散枓·右侧",
       "x": "-60",
       "y": "41",
       "z": "111",
@@ -871,7 +871,7 @@
     {
       "id": "Inner2FangM1",
       "part": "FANG-101",
-      "name": "Inner第2跳方样段",
+      "name": "里第2跳方样段",
       "x": "-60",
       "y": "-26",
       "z": "117",
@@ -885,7 +885,7 @@
     {
       "id": "Inner2Fang1",
       "part": "FANG-101",
-      "name": "Inner第2跳方样段",
+      "name": "里第2跳方样段",
       "x": "-60",
       "y": "26",
       "z": "117",
@@ -899,7 +899,7 @@
     {
       "id": "Inner3Jiao",
       "part": "DOU-003",
-      "name": "Inner第3跳交互枓",
+      "name": "里第3跳交互枓",
       "x": "-90",
       "y": "0",
       "z": "111",
@@ -913,7 +913,7 @@
     {
       "id": "InnerLing",
       "part": "GONG-004",
-      "name": "Inner令栱",
+      "name": "里令栱",
       "x": "-90",
       "y": "0",
       "z": "117",
@@ -927,7 +927,7 @@
     {
       "id": "InnerShua",
       "part": "ACC-101",
-      "name": "Inner耍头",
+      "name": "里耍头",
       "x": "-90",
       "y": "0",
       "z": "117",
@@ -941,7 +941,7 @@
     {
       "id": "InnerTopQi",
       "part": "DOU-002",
-      "name": "Inner上齐心枓",
+      "name": "里上齐心枓",
       "x": "-90",
       "y": "0",
       "z": "132",
@@ -955,7 +955,7 @@
     {
       "id": "InnerFinalSanM1",
       "part": "DOU-001",
-      "name": "Inner令栱散枓",
+      "name": "里令栱散枓·左侧",
       "x": "-90",
       "y": "-31",
       "z": "132",
@@ -969,7 +969,7 @@
     {
       "id": "InnerFinalSan1",
       "part": "DOU-001",
-      "name": "Inner令栱散枓",
+      "name": "里令栱散枓·右侧",
       "x": "-90",
       "y": "31",
       "z": "132",
@@ -983,7 +983,7 @@
     {
       "id": "Inner3FangM1",
       "part": "FANG-101",
-      "name": "Inner第3跳方样段",
+      "name": "里第3跳方样段",
       "x": "-90",
       "y": "-26",
       "z": "138",
@@ -997,7 +997,7 @@
     {
       "id": "Inner3Fang1",
       "part": "FANG-101",
-      "name": "Inner第3跳方样段",
+      "name": "里第3跳方样段",
       "x": "-90",
       "y": "26",
       "z": "138",

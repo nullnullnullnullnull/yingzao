@@ -57,7 +57,7 @@ def thumbnail(shape,path,title):
     # Planar-face projection of the actual FreeCAD geometry, not a replacement model.
     direction=App.Vector(1,-1,.85);direction.normalize()
     u=App.Vector(0,0,1).cross(direction);u.normalize();v=direction.cross(u)
-    bb=shape.BoundBox;centre=bb.Center
+    bb=shape.optimalBoundingBox(False);centre=bb.Center
     def project(p):
         q=p-centre;return q.dot(u),-q.dot(v)
     corners=[App.Vector(x,y,z) for x in (bb.XMin,bb.XMax) for y in (bb.YMin,bb.YMax) for z in (bb.ZMin,bb.ZMax)]
@@ -89,6 +89,9 @@ def main():
     DEST.mkdir(parents=True,exist_ok=True)
     common=json.loads((ROOT/"data/components.json").read_text())
     common+=json.loads((ROOT/"data/advanced-components.json").read_text())
+    complex_parts=json.loads((ROOT/"data/complex-components.json").read_text())
+    common+=complex_parts
+    template_ids={s["id"] for s in complex_parts}
     common_by_id={s["id"]:s for s in common}
     assembly_configs=[json.loads(p.read_text()) for p in sorted((ROOT/"data/assemblies").glob('*.json'))]
     special={k:v for a in assembly_configs for k,v in a['special_components'].items()}
@@ -96,7 +99,7 @@ def main():
     parts=[];documents={}
     for ident in ids:
         path=ROOT/"models"/ident/f"{ident}.FCStd";doc=App.openDocument(str(path));documents[ident]=doc
-        shape=final(doc).Shape;p=doc.Params;bb=shape.BoundBox
+        shape=final(doc).Shape;p=doc.Params;bb=shape.optimalBoundingBox(False)
         if not shape.isValid():raise ValueError(f"{ident}: invalid geometry")
         source=common_by_id.get(ident,special.get(ident));is_special=ident in special
         kind="special" if is_special else source["kind"]
@@ -110,7 +113,7 @@ def main():
                                "description":meta.get("description","专用变体参数，详见构件说明")})
         thumb=Path('thumbs')/f'{ident}.svg';thumbnail(shape,DEST/thumb,source['name'])
         parts.append({"id":ident,"name":source["name"],"kind":kind,
-                      "assetClass":("专用模型" if source.get("asset_class")=="专用模型" or is_special or kind=="reference" else "标准构件"),
+                      "template":ident in template_ids,"assetClass":("专用模型" if source.get("asset_class")=="专用模型" or is_special or kind=="reference" else "标准构件"),
                       "status":source["status"] if "geometry" in source else "比例示意" if kind=="reference" else "研究草模",
                       "tradition":source.get("tradition","宋式条文研究 / 营造法式"),
                       "geometryScope":source.get("geometry_scope","比例示意" if kind=="reference" else "构件研究草模"),
@@ -134,7 +137,7 @@ def main():
         instances=[];shapes=[]
         for item in cfg['instances']:
             link=doc.getObject(item['id']);shape=link.Shape.copy();shapes.append(shape)
-            instances.append({"id":item['id'],"part":item['part'],"name":item['name'],"layer":item['layer'],"assetClass":parts_by_id[item['part']]["assetClass"],
+            instances.append({"id":item['id'],"part":item['part'],"name":item['name'],"layer":item['layer'],"assetClass":parts_by_id[item['part']]["assetClass"],"machined":item.get("machined",False),
                               "mesh":mesh(shape,Path('meshes')/ident/f"{item['id']}.json")})
         # Read actual exploded positions from FreeCAD rather than reconstructing the assembly in JS.
         before={i['id']:doc.getObject(i['id']).Shape.BoundBox.Center for i in cfg['instances']}
@@ -153,11 +156,20 @@ def main():
                 zip_entry(archive,entry['source'],(ROOT/entry['source']).read_bytes())
                 note=ROOT/"models"/entry['part']/"README.md";zip_entry(archive,note.relative_to(ROOT).as_posix(),note.read_bytes())
             zip_entry(archive,'打开说明.txt','解压整个压缩包，保留目录结构。在 FreeCAD 中打开 assemblies/'+ident+'/'+ident+'.FCStd。\n本包为研究模型，未打印验证。\n')
+        extra_downloads={}
+        if (folder/'machining.json').exists():
+            extra_downloads['machining']=copy_asset(folder/'machining.json')
+            printing=DEST/'files'/f'{ident}-machined-STL.zip'
+            with zipfile.ZipFile(printing,'w',zipfile.ZIP_DEFLATED) as archive:
+                for stl in sorted((folder/'parts').glob('*.stl')):zip_entry(archive,f'{ident}/parts/'+stl.name,stl.read_bytes())
+                for name in ['bom.json','machining.json','README.md']:zip_entry(archive,f'{ident}/'+name,(folder/name).read_bytes())
+                zip_entry(archive,f'{ident}/打印说明.txt','STL为加工后各实例，单位毫米、总装坐标；切片时各件移至平台。尚未加入打印公差，未实物配合验证。独立构件库下载的是未加工模板。\n')
+            extra_downloads['stlBundle']='generated/files/'+printing.name
         report=json.loads((ROOT/'reports'/f'{ident}-independent-validation.json').read_text())
         copy_asset(ROOT/'reports'/f'{ident}-independent-validation.json')
         evidence=cfg.get('evidence','EV-009 / EV-010 / EV-011')
         if isinstance(evidence,list):evidence=' / '.join(evidence)
-        assemblies.append({"id":ident,"name":cfg['name'],"version":cfg['version'],"status":"局部研究装配" if ident=="ASM-002" else "研究装配", "scale":cfg['mm_per_fen'],
+        assemblies.append({"id":ident,"name":cfg['name'],"version":cfg['version'],"status":cfg.get("display_status","局部研究装配" if ident=="ASM-002" else "研究装配"), "scale":cfg['mm_per_fen'],
                            "layers":cfg.get("layers",["底部栌枓","交叠栱身","暗栔样段","上层枓","上承方材"]),
                            "sourceReferences":cfg.get("source_references",[{"title":"《营造法式》卷十七","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"}]),
                            "bounds":report['bbox_mm_at_2_mm_per_fen'],"instances":instances,"bom":bom,
@@ -165,17 +177,19 @@ def main():
                            "explodedPreview":copy_asset(ROOT/'previews'/ident/'exploded.png'),
                            "evidence":evidence,"sourcePages":cfg.get("source_pages","卷十七·十八，斗口跳构件清单；卷四·栱与枓"),
                            "assumptions":cfg.get("assumptions",["基于条文建立数字研究装配，非现存建筑测绘复原。","华栱内端、出跳斗心以及暗栔、上承方材样段尺寸包含展示假设。","继承枓的欹凹、隔口包耳和卷杀待考证内容；尚未打印及承载验证。"]),
-                           "downloads":{"bundle":'generated/files/'+bundle.name,"step":copy_asset(folder/f'{ident}.step'),"bom":copy_asset(folder/'bom.json')},
+                           "downloads":{"bundle":'generated/files/'+bundle.name,"step":copy_asset(folder/f'{ident}.step'),"bom":copy_asset(folder/'bom.json'),**extra_downloads},
+                           "inventoryMatched":report.get("source_inventory_matches"),"coreInstanceCount":sum(cfg.get("source_inventory",{}).values()),
                            "validation":{"interferenceFree":all(not c['positive_volume_interferences'] for c in report['reopened_cases']),
                                          "portable":report['relative_links_portable'],"printed":False},
                            "notes":copy_asset(folder/'README.md')})
     docs=[]
-    for filename,title in [('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究'),('assemblies/upper-ang-node.md','上昂—靴楔具体节点')]:
+    for filename,title in [('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究'),('assemblies/upper-ang-node.md','上昂—靴楔具体节点'),('assemblies/complex-dougong.md','五六七铺作清单与加工研究')]:
         docs.append({'title':title,'url':copy_asset(ROOT/'docs'/filename)})
     sources=[{"title":"《营造法式》卷四","url":"https://zh.wikisource.org/wiki/營造法式/第四卷"},
              {"title":"《营造法式》卷十七","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"}]
     sources+=json.loads((ROOT/"data/advanced-sources.json").read_text())
     copy_asset(ROOT/"reports/advanced-independent-validation.json")
+    copy_asset(ROOT/"reports/complex-templates-validation.json")
     scans=[{'name':path.stem,'url':copy_asset(path)} for path in sorted((ROOT/'references/scan-pages').glob('*.png'))]
     dump(DEST/'catalog.json',{'schemaVersion':1,'parts':parts,'assemblies':assemblies,'docs':docs,'sources':sources,'scans':scans,'geometrySource':'FreeCAD '+'.'.join(App.Version()[:3])})
     for name in list(App.listDocuments()):App.closeDocument(name)
