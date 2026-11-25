@@ -5,24 +5,12 @@ from build_models import App,Part,ROOT
 from shared_templates import dependency_closure
 from validate_complex import close_all,bounds_touch
 from register_production import assert_research_unchanged
+from envelope_contacts import groups,compare,AREA_TOL
 import AssemblyApp,Mesh
 
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def sound(s):return s.isValid() and s.isClosed() and len(s.Solids)==1 and s.Volume>1e-5
 
-def groups(shapes):
- neighbors={k:set() for k in shapes}
- for a,b in itertools.combinations(shapes,2):
-  if bounds_touch(shapes[a].BoundBox,shapes[b].BoundBox) and shapes[a].distToShape(shapes[b])[0]<1e-5 and shapes[a].common(shapes[b]).Area>1e-5:neighbors[a].add(b);neighbors[b].add(a)
- pending=set(shapes);result=[]
- while pending:
-  todo=[min(pending)];group=[]
-  while todo:
-   k=todo.pop()
-   if k not in pending:continue
-   pending.remove(k);group.append(k);todo.extend(neighbors[k]&pending)
-  result.append(sorted(group))
- return result
 
 def main():
  parser=argparse.ArgumentParser();parser.add_argument('--packages',action='store_true');args=parser.parse_args()
@@ -41,14 +29,14 @@ def main():
    else:real[k]=new.copy()
   for k,new in shapes.items():
    if k=='Shua':continue
-   old=src.getObject(k).Shape;before=old.common(src.Shua.Shape);after=new.common(cand.Shua.Shape)
-   if before.Area>1e-5 or after.Area>1e-5:contact.append(dict(instance=k,old_common_area_mm2=before.Area,new_common_area_mm2=after.Area,new_overlap_mm3=after.Volume))
+   old=src.getObject(k).Shape;measurement=compare(src.Shua.Shape,cand.Shua.Shape,new)
+   if measurement['old_contact_area_mm2']>AREA_TOL or measurement['new_contact_area_mm2']>AREA_TOL:contact.append(dict(instance=k,**measurement,new_overlap_mm3=new.common(cand.Shua.Shape).Volume))
    assert new.common(cand.Shua.Shape).Volume<1e-5,(k,'candidate added interference')
-  nominal_graph=groups({i['id']:src.getObject(i['id']).Shape.copy() for i in cfg['instances'] if i['id'] not in proxy});graph=groups(real)
+  nominal_graph,nominal_edges=groups({i['id']:src.getObject(i['id']).Shape.copy() for i in cfg['instances'] if i['id'] not in proxy});graph,candidate_edges=groups(real)
   # Connectivity is diagnostic, never an assertion that proxy-supported scenes
   # are structurally or historically complete.
-  rows.append(dict(assembly=r['assembly'],candidate=r['id'],all_single_closed=True,stock_step_matches=True,stock_stl_manifold=True,changed_instances=changed,proxy_instances_excluded_from_connectivity=proxy,baseline_components_without_proxies=nominal_graph,candidate_components_without_proxies=graph,contacts=contact,connectivity_is_not_structural_or_locking_validation=True));close_all()
-  print('NATIVE CANDIDATE',r['assembly'],'verified',flush=True)
+  rows.append(dict(assembly=r['assembly'],candidate=r['id'],all_single_closed=True,stock_step_matches=True,stock_stl_manifold=True,changed_instances=changed,proxy_instances_excluded_from_connectivity=proxy,baseline_components_without_proxies=nominal_graph,candidate_components_without_proxies=graph,contacts=contact,baseline_contact_edges=nominal_edges,candidate_contact_edges=candidate_edges,lost_contact_instances=[p['instance'] for p in contact if p['contact_lost']],bearing_footprints_preserved=all(p['bearing_footprint_preserved'] for p in contact),contact_review_status='needs_review' if any(p['lost_contact_footprint_mm2']>AREA_TOL for p in contact) else 'preserved',connectivity_is_not_structural_or_locking_validation=True));close_all()
+  print('NATIVE CANDIDATE',r['assembly'],r['id'],'contact audit',rows[-1]['contact_review_status'],flush=True)
  zips=[];production_zips=[];research_zips=[]
  if args.packages:
   catalog=json.loads((ROOT/'web/generated/catalog.json').read_text())
@@ -78,6 +66,6 @@ def main():
     for i in a['instances']:assert sound(d.getObject(i['id']).Shape)
     assert all(not x.FileName or Path(x.FileName).resolve().is_relative_to(base.resolve()) for x in App.listDocuments().values());close_all()
    research_zips.append(a['id']);verify_bundle(ROOT/'web'/a['production']['downloads']['bundle']);production_zips.append(a['id'])
- result=dict(research_geometry_files_byte_unchanged=len(files),research_lock_unchanged=lock,roles=dict(envelopes=4,proxies=4,used_proxy_instances=6,unused_proxy='DL-SUPPORT'),assemblies=rows,candidate_zips_reopened=zips,research_assembly_zips_reopened=research_zips,production_assembly_zips_reopened=production_zips,browser_interaction_tested=False,browser_limitation='Only list_pages tool available; static and HTTP tests are separate',printed=False,historical_shapes_verified=False)
+ result=dict(contact_method='opposed coplanar face patches; footprint comparison; edges/points excluded',supersedes='Initial solid-common contact statistics were incorrect; current report recomputed from unchanged CAD',research_geometry_files_byte_unchanged=len(files),research_lock_unchanged=lock,roles=dict(envelopes=4,proxies=4,used_proxy_instances=6,unused_proxy='DL-SUPPORT'),assemblies=rows,candidate_zips_reopened=zips,research_assembly_zips_reopened=research_zips,production_assembly_zips_reopened=production_zips,browser_interaction_tested=False,browser_limitation='Only list_pages tool available; static and HTTP tests are separate',printed=False,historical_shapes_verified=False)
  (ROOT/'reports/envelopes/validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':main()
