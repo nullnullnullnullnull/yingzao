@@ -5,6 +5,7 @@ from build_models import App,Part,ROOT
 from export_web import DEST,copy_asset,mesh,zip_entry,thumbnail
 from validate_complex import close_all
 from register_production import assert_research_unchanged
+from object_roles import assert_current_eligibility
 import AssemblyApp
 
 def package(ident,cfg,manifest):
@@ -39,7 +40,7 @@ def export_printing(assemblies,parts):
  close_all();assert_research_unchanged();coverage=json.loads((ROOT/'data/production/coverage.json').read_text());uses={p['id']:p['uses'] for p in coverage['parts']}
  for p in parts:p['productionUses']=uses[p['id']]
  for a in assemblies:
-  ident=a['id'];folder=ROOT/'production'/ident;manifest=json.loads((folder/'manifest.json').read_text());cfg=json.loads((ROOT/'data/assemblies'/f'{ident}.json').read_text());report=json.loads((ROOT/'reports/production'/f'{ident}.json').read_text())
+  ident=a['id'];folder=ROOT/'production'/ident;manifest=json.loads((folder/'manifest.json').read_text());cfg=json.loads((ROOT/'data/assemblies'/f'{ident}.json').read_text());report=json.loads((ROOT/'reports/production'/f'{ident}.json').read_text());reg=json.loads((folder/'interfaces.json').read_text());assert_current_eligibility(cfg,reg);cfg={**cfg,'instances':reg['instances']}
   profiles=[dict(id='gap020',name='总间隙0.20mm试样',FitClearanceMm=.2,OutputScaleFactor=1,folder=folder/'gap020',cad=folder/f'{ident}-gap020.FCStd',report=report,pending=report['pending_pair_paths'])]
   for p in sorted((folder/'profiles').glob('*/profile.json')):
    info=json.loads(p.read_text());profiles.append(dict(id=info['id'],name=info['id'],FitClearanceMm=info['FitClearanceMm'],OutputScaleFactor=info['OutputScaleFactor'],folder=p.parent,cad=next(p.parent.glob('*.FCStd')),report=info['validation'],pending=None))
@@ -64,7 +65,7 @@ def export_printing(assemblies,parts):
    variants.append(dict(id=profile['id'],name=profile['name'],gapMm=profile['FitClearanceMm'],scaleFactor=profile['OutputScaleFactor'],bounds=[b.XLength,b.YLength,b.ZLength],instances=instances,preview=copy_asset(preview) if preview.exists() else a['preview'],pendingPairPaths=profile['pending'],calibrated=False,printed=False,downloads=dict(stlBundle='generated/files/'+stl.name,step=copy_asset(profile['folder']/f'{ident}.step'))))
    close_all()
   bundle=package(ident,cfg,manifest)
-  a['production']=dict(profiles=variants,downloads=dict(bundle=bundle,interfaces=copy_asset(folder/'interfaces.json'),report=copy_asset(ROOT/'reports/production'/f'{ident}.json'),notes=copy_asset(folder/'README.md')),summary=manifest['interface_summary'],defaultZero=True,definition='最终毫米总间隙；相对双侧各半，单侧全部；先缩尺后补偿。',warning='局部侧壁试样；承压面/止挡保护，未分类接口和装配路径需复核；未实物校准。')
+  a['production']=dict(profiles=variants,downloads=dict(bundle=bundle,interfaces=copy_asset(folder/'interfaces.json'),report=copy_asset(ROOT/'reports/production'/f'{ident}.json'),notes=copy_asset(folder/'README.md')),summary=manifest['interface_summary'],excludedInstances=manifest.get('excluded_instances',[]),defaultZero=True,definition='最终毫米总间隙；相对双侧各半，单侧全部；先缩尺后补偿。',warning='默认生产排除关系块及未确认包络，属构件子集；局部侧壁试样；承压面/止挡保护，未分类接口和装配路径需复核；未实物校准。')
   print('PRINT WEB',ident,len(variants),'profiles',flush=True)
  index=json.loads((ROOT/'production/calibration/index.json').read_text());calzip=DEST/'files/fit-calibration-FreeCAD-STL.zip'
  with zipfile.ZipFile(calzip,'w',zipfile.ZIP_DEFLATED) as z:

@@ -132,7 +132,7 @@ test('four historic cases keep millimetres, explicit gaps and unverified invento
   assert.equal(specs.length, 53);
   for (const spec of specs) {
     const part = catalog.parts.find(p => p.id === spec.id);
-    assert.equal(part.assetClass, spec.shared_template ? '标准构件' : '专用模型');
+    assert.equal(part.assetClass, spec.asset_class==='研究辅助对象' ? '研究辅助对象' : spec.shared_template ? '标准构件' : '专用模型');
     assert.equal(part.template, true);
     assert.ok(!part.parameters.some(p => p.unit.includes('材分')));
     assert.equal(part.parameters.find(p => p.key === 'OutputScale').value, .05);
@@ -168,7 +168,7 @@ test('production profiles are separate CAD exports with complete assets and expl
     for (const profile of p.profiles) {
       assert.equal(profile.calibrated,false);
       assert.equal(profile.printed,false);
-      assert.deepEqual(profile.instances.map(i=>i.id),a.instances.map(i=>i.id));
+      assert.deepEqual(profile.instances.map(i=>i.id),a.instances.filter(i=>i.objectRole==='component_research').map(i=>i.id));
       assert.ok(profile.bounds.every(n=>Number.isFinite(n)&&n>0));
       paths.push(profile.preview,...Object.values(profile.downloads));
       for (const i of profile.instances) {
@@ -182,7 +182,7 @@ test('production profiles are separate CAD exports with complete assets and expl
       }
     }
   }
-  assert.equal(walls,882);assert.equal(pending,34);
+  assert.equal(walls,875);assert.equal(pending,25);
   const custom=catalog.assemblies.find(a=>a.id==='ASM-001').production.profiles.find(p=>p.id==='trial015');
   assert.equal(custom.gapMm,.15);
   for (const path of paths) { const target=resolve(root,path);assert.ok(target.startsWith(root+sep));await access(target); }
@@ -211,5 +211,23 @@ test('forty-five historic specifications share seven native families and ship co
   assert.equal(historic.filter(p=>!p.shared_template).length,8);
   assert.ok(historic.filter(p=>!p.shared_template).every(p=>p.id.endsWith('-SHUA')||p.id.endsWith('-SUPPORT')));
   assert.ok(catalog.parts.find(p=>p.id==='BG-ROOT').sharedTemplate.evidence_scope.includes('单案例'));
-  assert.ok(historic.filter(p=>!p.shared_template).every(p=>catalog.parts.find(x=>x.id===p.id).assetClass==='专用模型'));
+  assert.ok(historic.filter(p=>!p.shared_template).every(p=>catalog.parts.find(x=>x.id===p.id).assetClass===(p.id.endsWith('-SUPPORT')?'研究辅助对象':'专用模型')));
+});
+
+
+test('roles separate auxiliary inventory and preserve independently selectable candidate versions', async () => {
+  assert.equal(filterParts(catalog.parts,{role:'relationship_proxy'}).length,4);
+  assert.equal(filterParts(catalog.parts,{role:'envelope'}).length,4);
+  const candidates=catalog.parts.filter(p=>p.researchVersions);assert.equal(candidates.length,4);
+  for(const p of candidates){
+    assert.equal(p.researchVersions[0].grade,'D');
+    for(const v of p.researchVersions){for(const path of [v.mesh,v.preview,...Object.values(v.downloads)]) await access(resolve(root,path));}
+  }
+  for(const a of catalog.assemblies.filter(a=>a.researchVersions)){
+    assert.equal(a.auxiliaryBom.reduce((s,b)=>s+b.quantity,0),a.id==='ASM-007'?0:2);
+    assert.equal(a.instances.length,a.componentBom.concat(a.auxiliaryBom).reduce((s,b)=>s+b.quantity,0));
+    assert.equal(a.production.excludedInstances.length,a.id==='ASM-007'?1:3);
+    for(const v of a.researchVersions){await access(resolve(root,v.downloads.bundle));assert.deepEqual(v.instances.map(i=>i.id),a.instances.map(i=>i.id));for(const i of v.instances)await access(resolve(root,i.mesh));}
+  }
+  assert.ok(!catalog.assemblies.some(a=>a.instances.some(i=>i.part==='DL-SUPPORT')));
 });

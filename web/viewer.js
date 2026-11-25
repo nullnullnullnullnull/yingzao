@@ -120,13 +120,16 @@ export class ModelViewer {
     const sequence = ++this.sequence;
     this.clear();
     this.assembly = assembly;
+    this.helpersVisible = false;
     const instances = assembly ? item.instances : [{ id: item.id, part: item.id, mesh: item.mesh, explodeOffset: [0, 0, 0] }];
     const geometries = await Promise.all(instances.map(instance => geometryFor(instance.mesh)));
     if (sequence !== this.sequence) { geometries.forEach(geometry => geometry.dispose()); return; }
     instances.forEach((instance, index) => {
-      const baseColor = assembly && instance.assetClass === '专用模型' ? '#8ca99c' : '#bd925c';
-      const material = new THREE.MeshStandardMaterial({ color: baseColor, roughness: .83, metalness: 0, flatShading: true });
+      const helper = instance.objectRole === 'relationship_proxy';
+      const baseColor = helper ? '#6489b6' : assembly && instance.assetClass === '专用模型' ? '#8ca99c' : '#bd925c';
+      const material = new THREE.MeshStandardMaterial({ color: baseColor, roughness: .83, metalness: 0, flatShading: true, transparent: helper, opacity: helper ? .32 : 1, depthWrite: !helper });
       const mesh = new THREE.Mesh(geometries[index], material);
+      mesh.visible = !helper;
       mesh.castShadow = mesh.receiveShadow = true;
       mesh.userData = { ...instance, baseColor };
       const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geometries[index], 20), new THREE.LineBasicMaterial({ color: '#594c36', transparent: true, opacity: .28 }));
@@ -175,6 +178,7 @@ export class ModelViewer {
     const mesh = this.meshes.find(mesh => mesh.userData.id === id);
     if (mesh) mesh.visible = visible;
   }
-  showAll() { for (const mesh of this.meshes) mesh.visible = true; }
+  setHelpersVisible(visible) { this.helpersVisible = visible; for (const mesh of this.meshes) if (mesh.userData.objectRole === 'relationship_proxy') mesh.visible = visible; }
+  showAll() { for (const mesh of this.meshes) mesh.visible = mesh.userData.objectRole !== 'relationship_proxy' || this.helpersVisible; }
   isVisible(id) { return this.meshes.find(mesh => mesh.userData.id === id)?.visible ?? true; }
 }

@@ -100,3 +100,9 @@ npm --prefix web run check
 ## 共享标准形制与建筑规格
 
 45个案例件现为共享研究形制的建筑尺寸规格，连同2个通用默认规格共用七套原生FreeCAD形制。图录保留95个模型/规格入口，标准构件筛选为68项；规格详情显示共享形制、默认规格关联和独立出处。共享规格的FreeCAD下载使用ZIP，必须保留models/templates依赖，不能单独传递规格FCStd。见[共享约定](../docs/shared-templates.md)。
+
+## 包络候选与辅助对象
+
+对象角色筛选可分别浏览构件研究、未确认包络、关系辅助对象。ZG/DL/BG/FG-SHUA 及 ASM-006…009 可切换原包络和独立D级参数候选；候选只做研究对照。装配辅助对象默认隐藏，可在详情中打开蓝色半透明关系块；“显示全部”保留辅助开关状态。分角色清单与默认生产排除明细可下载。
+
+生产版本共339个实例，研究场景349个；完整依赖ZIP内的研究资产不代表都应打印。检查新增候选、原研究资产及八个候选包：FreeCAD Python 运行 `scripts/validate_envelopes.py --packages`；再执行 `npm --prefix web run check` 与 `python3 scripts/validate_printing_web.py --http`。浏览器工具不可操作时，不宣称已经完成交互验收。

@@ -33,8 +33,9 @@
           <div class="library-heading"><h2 id="library-title">构件图录</h2><span id="result-count" role="status"></span></div>
           <div class="search-row" id="search-row">
             <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="search" type="search" placeholder="搜索名称、编号或构件类型" aria-label="搜索构件" autocomplete="off"></label>
-            <label class="asset-select"><span class="sr-only">资产类别</span><select id="asset-filter"><option value="all">全部资产</option><option value="标准构件">标准构件</option><option value="专用模型">专用模型</option></select></label>
+            <label class="asset-select"><span class="sr-only">资产类别</span><select id="asset-filter"><option value="all">全部资产</option><option value="标准构件">标准构件</option><option value="专用模型">专用模型</option><option value="研究辅助对象">研究辅助对象</option></select></label>
           </div>
+          <label class="tradition-select" id="role-row"><span>对象角色</span><select id="role-filter"><option value="all">全部角色</option><option value="component_research">构件研究</option><option value="envelope">未确认包络</option><option value="relationship_proxy">关系辅助对象</option></select></label>
           <label class="tradition-select" id="tradition-row"><span>形制体系</span><select id="tradition-filter" aria-label="形制体系"><option value="all">全部体系</option></select></label>
           <div class="category-tabs" id="categories" role="group" aria-label="构件类型"></div>
         </div>

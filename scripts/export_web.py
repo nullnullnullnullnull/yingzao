@@ -119,7 +119,8 @@ def main():
                                "description":meta.get("description","专用变体参数，详见构件说明")})
         thumb=Path('thumbs')/f'{ident}.svg';thumbnail(shape,DEST/thumb,source['name'])
         parts.append({"id":ident,"name":source["name"],"kind":kind,
-                      "template":ident in template_ids,"assetClass":("专用模型" if source.get("asset_class")=="专用模型" or is_special or kind=="reference" else "标准构件"),
+                      "objectRole":source.get("object_role","component_research"),"geometryFamily":source.get("geometry_family",source.get("geometry","legacy")),"evidenceScope":source.get("evidence_scope","构件研究；详见各件依据"),"manufacturingRole":source.get("manufacturing_role","component_trial"),
+                      "template":ident in template_ids,"assetClass":("研究辅助对象" if source.get("asset_class")=="研究辅助对象" else "专用模型" if source.get("asset_class")=="专用模型" or is_special or kind=="reference" else "标准构件"),
                       "status":source["status"] if "geometry" in source else "比例示意" if kind=="reference" else "研究草模",
                       "tradition":source.get("tradition","宋式条文研究 / 营造法式"),
                       "geometryScope":source.get("geometry_scope","比例示意" if kind=="reference" else "构件研究草模"),
@@ -161,7 +162,7 @@ def main():
         instances=[];shapes=[]
         for item in cfg['instances']:
             link=doc.getObject(item['id']);shape=link.Shape.copy();shapes.append(shape)
-            instances.append({"id":item['id'],"part":item['part'],"name":item['name'],"layer":item['layer'],"assetClass":parts_by_id[item['part']]["assetClass"],"machined":item.get("machined",False),
+            instances.append({"id":item['id'],"part":item['part'],"name":item['name'],"layer":item['layer'],"assetClass":parts_by_id[item['part']]["assetClass"],"machined":item.get("machined",False),"objectRole":parts_by_id[item["part"]]["objectRole"],
                               "mesh":mesh(shape,Path('meshes')/ident/f"{item['id']}.json")})
         # Read actual exploded positions from FreeCAD rather than reconstructing the assembly in JS.
         before={i['id']:doc.getObject(i['id']).Shape.BoundBox.Center for i in cfg['instances']}
@@ -224,7 +225,7 @@ def main():
                                          "portable":report['relative_links_portable'],"printed":False},
                            "notes":copy_asset(folder/'README.md')})
     docs=[]
-    for filename,title in [('shared-templates-round-two.md','第二轮斗栱昂共享形制'),('shared-templates.md','共享形制与建筑尺寸规格'),('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究'),('assemblies/upper-ang-node.md','上昂—靴楔具体节点'),('assemblies/complex-dougong.md','五六七铺作清单与加工研究'),('cases/round-one.md','四处实物古建第一轮'),('cases/review.md','四案例集中核实清单'),('cases/ZG.md','镇国寺尺寸与待核项'),('cases/DL.md','独乐寺尺寸与待核项'),('cases/BG.md','保国寺尺寸与待核项'),('cases/FG.md','佛光寺尺寸与待核项')]:
+    for filename,title in [('envelopes-and-proxies.md','耍头候选与关系辅助对象'),('shared-templates-round-two.md','第二轮斗栱昂共享形制'),('shared-templates.md','共享形制与建筑尺寸规格'),('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究'),('assemblies/upper-ang-node.md','上昂—靴楔具体节点'),('assemblies/complex-dougong.md','五六七铺作清单与加工研究'),('cases/round-one.md','四处实物古建第一轮'),('cases/review.md','四案例集中核实清单'),('cases/ZG.md','镇国寺尺寸与待核项'),('cases/DL.md','独乐寺尺寸与待核项'),('cases/BG.md','保国寺尺寸与待核项'),('cases/FG.md','佛光寺尺寸与待核项')]:
         docs.append({'title':title,'url':copy_asset(ROOT/'docs'/filename)})
     sources=[{"title":"《营造法式》卷四","url":"https://zh.wikisource.org/wiki/營造法式/第四卷"},
              {"title":"《营造法式》卷十七","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"}]
@@ -234,12 +235,16 @@ def main():
     copy_asset(ROOT/"reports/complex-templates-validation.json")
     copy_asset(ROOT/"reports/historic-templates-validation.json")
     scans=[{'name':path.stem,'url':copy_asset(path)} for path in sorted((ROOT/'references/scan-pages').glob('*.png'))]
+    from export_envelopes import export_candidates
+    export_candidates(parts,assemblies)
     from export_printing import export_printing
     printing=export_printing(assemblies,parts)
     from export_buildings import export_buildings
     buildings=[export_buildings()]
     dump(DEST/'catalog.json',{'buildings':buildings,'printing':printing,'schemaVersion':1,'parts':parts,'assemblies':assemblies,'docs':docs,'sources':sources,'scans':scans,'geometrySource':'FreeCAD '+'.'.join(App.Version()[:3])})
     for name in list(App.listDocuments()):App.closeDocument(name)
+    from refresh_web_documentation import synchronize
+    synchronize()
     print(f'Exported {len(parts)} parts, {len(assemblies)} assemblies, {sum(len(a["instances"]) for a in assemblies)} instances.')
 
 

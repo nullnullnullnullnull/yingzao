@@ -1,0 +1,380 @@
+{
+  "assembly": "ASM-006",
+  "scene": [
+    {
+      "part": "ZG-ROOT",
+      "quantity": 1,
+      "source": "models/ZG-ROOT/ZG-ROOT.FCStd",
+      "sha256": "c729900e1145ddbea6cf41a14ee6e23dd65c4bd87c6a58ef1f9ab3ad28a8b182",
+      "instances": [
+        "LuDou"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-DOU-CROSS"
+    },
+    {
+      "part": "ZG-HUA1",
+      "quantity": 1,
+      "source": "models/ZG-HUA1/ZG-HUA1.FCStd",
+      "sha256": "83ea4f3bfa67c8264e64dfb3c0726857e089fc88e4e1caa918a7d0cf5b98dd7a",
+      "instances": [
+        "Hua1"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-GONG-RAISED"
+    },
+    {
+      "part": "ZG-MUD",
+      "quantity": 1,
+      "source": "models/ZG-MUD/ZG-MUD.FCStd",
+      "sha256": "95fd01ee60b8cf4fb9e8ffc8affd9a97b78a2427093248e6a4c018deb621cd37",
+      "instances": [
+        "Mud"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-GONG-FLAT"
+    },
+    {
+      "part": "ZG-SMALL",
+      "quantity": 16,
+      "source": "models/ZG-SMALL/ZG-SMALL.FCStd",
+      "sha256": "4c2f4dfe51e11e9c9c9aa9c8b747a8682a4ba967a92d4d9ebc254bbd8ef8c08c",
+      "instances": [
+        "D1I",
+        "D1O",
+        "DMudN1",
+        "DSlowN1",
+        "DMud1",
+        "DSlow1",
+        "D2I",
+        "D2O",
+        "DCrossN1N1",
+        "DCrossN11",
+        "DCross1N1",
+        "DCross11",
+        "DAng1",
+        "DAng2",
+        "DOuterN1",
+        "DOuter1"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-DOU-CROSS"
+    },
+    {
+      "part": "ZG-HUA2",
+      "quantity": 1,
+      "source": "models/ZG-HUA2/ZG-HUA2.FCStd",
+      "sha256": "a6152b0f02a28275288975cc48a3686c38746ecc2b66a1aeae8745217fb11cc2",
+      "instances": [
+        "Hua2"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-GONG-RAISED"
+    },
+    {
+      "part": "ZG-SLOW",
+      "quantity": 1,
+      "source": "models/ZG-SLOW/ZG-SLOW.FCStd",
+      "sha256": "6daf6d8ce68e33a8c965ef3ab5713a5f9747bac1e793f16ef6edd13b56fd43a4",
+      "instances": [
+        "Slow"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-GONG-FLAT"
+    },
+    {
+      "part": "ZG-FANG",
+      "quantity": 1,
+      "source": "models/ZG-FANG/ZG-FANG.FCStd",
+      "sha256": "0ab2a659d80bcc6b0d7efd9820b7b29098d7025cf21cd218d807426b99a6086e",
+      "instances": [
+        "RootFang"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-TIMBER"
+    },
+    {
+      "part": "ZG-LING",
+      "quantity": 3,
+      "source": "models/ZG-LING/ZG-LING.FCStd",
+      "sha256": "12b7a52f29ff2eee3d72e069bcd5e51fe1d940b37475eade81b130a6ff333d51",
+      "instances": [
+        "Cross2I",
+        "Cross2O",
+        "OuterLing"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-GONG-FLAT"
+    },
+    {
+      "part": "ZG-HUAHEAD",
+      "quantity": 1,
+      "source": "models/ZG-HUAHEAD/ZG-HUAHEAD.FCStd",
+      "sha256": "803a0f94fbe23fbba577438b5b4cf2a196d3da50c3766859574524c58224e532",
+      "instances": [
+        "HuaHead"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-HUAHEAD-FRONT"
+    },
+    {
+      "part": "ZG-ANG1",
+      "quantity": 1,
+      "source": "models/ZG-ANG1/ZG-ANG1.FCStd",
+      "sha256": "4323cedb19fafe19a0b88aa7265612a5e69674c6095125446ddb00e11ba92b63",
+      "instances": [
+        "Ang1"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-ANG-LONG"
+    },
+    {
+      "part": "ZG-ANG2",
+      "quantity": 1,
+      "source": "models/ZG-ANG2/ZG-ANG2.FCStd",
+      "sha256": "0d185240b6e9ef8a098c6190f1d6b1e230057767bab5979f1f47fe44b306b61c",
+      "instances": [
+        "Ang2"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-ANG-LONG"
+    },
+    {
+      "part": "ZG-SUPPORT",
+      "quantity": 2,
+      "source": "models/ZG-SUPPORT/ZG-SUPPORT.FCStd",
+      "sha256": "0bdc3f21dc803af29c3dc780a78187ad8fb4ebcd02298077625b66fb9fd7b9cf",
+      "instances": [
+        "TailSeat1",
+        "TailSeat2"
+      ],
+      "machining_in_assembly": true,
+      "class": "special"
+    },
+    {
+      "part": "ZG-SHUA",
+      "quantity": 1,
+      "source": "models/ZG-SHUA/ZG-SHUA.FCStd",
+      "sha256": "014a46fb27a6525194eefee6b3161b0f5e9fc4680ebf65603ceb58a2fe5a4788",
+      "instances": [
+        "Shua"
+      ],
+      "machining_in_assembly": true,
+      "class": "special"
+    },
+    {
+      "part": "ZG-TI",
+      "quantity": 2,
+      "source": "models/ZG-TI/ZG-TI.FCStd",
+      "sha256": "7b61d2bcebfe7c4e6e9ef7c5a01aad9b8ce9285935eb866b228c1b97c638f4c5",
+      "instances": [
+        "BearingI",
+        "BearingO"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-TIMBER"
+    }
+  ],
+  "components": [
+    {
+      "part": "ZG-ROOT",
+      "quantity": 1,
+      "source": "models/ZG-ROOT/ZG-ROOT.FCStd",
+      "sha256": "c729900e1145ddbea6cf41a14ee6e23dd65c4bd87c6a58ef1f9ab3ad28a8b182",
+      "instances": [
+        "LuDou"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-DOU-CROSS"
+    },
+    {
+      "part": "ZG-HUA1",
+      "quantity": 1,
+      "source": "models/ZG-HUA1/ZG-HUA1.FCStd",
+      "sha256": "83ea4f3bfa67c8264e64dfb3c0726857e089fc88e4e1caa918a7d0cf5b98dd7a",
+      "instances": [
+        "Hua1"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-GONG-RAISED"
+    },
+    {
+      "part": "ZG-MUD",
+      "quantity": 1,
+      "source": "models/ZG-MUD/ZG-MUD.FCStd",
+      "sha256": "95fd01ee60b8cf4fb9e8ffc8affd9a97b78a2427093248e6a4c018deb621cd37",
+      "instances": [
+        "Mud"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-GONG-FLAT"
+    },
+    {
+      "part": "ZG-SMALL",
+      "quantity": 16,
+      "source": "models/ZG-SMALL/ZG-SMALL.FCStd",
+      "sha256": "4c2f4dfe51e11e9c9c9aa9c8b747a8682a4ba967a92d4d9ebc254bbd8ef8c08c",
+      "instances": [
+        "D1I",
+        "D1O",
+        "DMudN1",
+        "DSlowN1",
+        "DMud1",
+        "DSlow1",
+        "D2I",
+        "D2O",
+        "DCrossN1N1",
+        "DCrossN11",
+        "DCross1N1",
+        "DCross11",
+        "DAng1",
+        "DAng2",
+        "DOuterN1",
+        "DOuter1"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-DOU-CROSS"
+    },
+    {
+      "part": "ZG-HUA2",
+      "quantity": 1,
+      "source": "models/ZG-HUA2/ZG-HUA2.FCStd",
+      "sha256": "a6152b0f02a28275288975cc48a3686c38746ecc2b66a1aeae8745217fb11cc2",
+      "instances": [
+        "Hua2"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-GONG-RAISED"
+    },
+    {
+      "part": "ZG-SLOW",
+      "quantity": 1,
+      "source": "models/ZG-SLOW/ZG-SLOW.FCStd",
+      "sha256": "6daf6d8ce68e33a8c965ef3ab5713a5f9747bac1e793f16ef6edd13b56fd43a4",
+      "instances": [
+        "Slow"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-GONG-FLAT"
+    },
+    {
+      "part": "ZG-FANG",
+      "quantity": 1,
+      "source": "models/ZG-FANG/ZG-FANG.FCStd",
+      "sha256": "0ab2a659d80bcc6b0d7efd9820b7b29098d7025cf21cd218d807426b99a6086e",
+      "instances": [
+        "RootFang"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-TIMBER"
+    },
+    {
+      "part": "ZG-LING",
+      "quantity": 3,
+      "source": "models/ZG-LING/ZG-LING.FCStd",
+      "sha256": "12b7a52f29ff2eee3d72e069bcd5e51fe1d940b37475eade81b130a6ff333d51",
+      "instances": [
+        "Cross2I",
+        "Cross2O",
+        "OuterLing"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-GONG-FLAT"
+    },
+    {
+      "part": "ZG-HUAHEAD",
+      "quantity": 1,
+      "source": "models/ZG-HUAHEAD/ZG-HUAHEAD.FCStd",
+      "sha256": "803a0f94fbe23fbba577438b5b4cf2a196d3da50c3766859574524c58224e532",
+      "instances": [
+        "HuaHead"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-HUAHEAD-FRONT"
+    },
+    {
+      "part": "ZG-ANG1",
+      "quantity": 1,
+      "source": "models/ZG-ANG1/ZG-ANG1.FCStd",
+      "sha256": "4323cedb19fafe19a0b88aa7265612a5e69674c6095125446ddb00e11ba92b63",
+      "instances": [
+        "Ang1"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-ANG-LONG"
+    },
+    {
+      "part": "ZG-ANG2",
+      "quantity": 1,
+      "source": "models/ZG-ANG2/ZG-ANG2.FCStd",
+      "sha256": "0d185240b6e9ef8a098c6190f1d6b1e230057767bab5979f1f47fe44b306b61c",
+      "instances": [
+        "Ang2"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-ANG-LONG"
+    },
+    {
+      "part": "ZG-SHUA",
+      "quantity": 1,
+      "source": "models/ZG-SHUA/ZG-SHUA.FCStd",
+      "sha256": "014a46fb27a6525194eefee6b3161b0f5e9fc4680ebf65603ceb58a2fe5a4788",
+      "instances": [
+        "Shua"
+      ],
+      "machining_in_assembly": true,
+      "class": "special"
+    },
+    {
+      "part": "ZG-TI",
+      "quantity": 2,
+      "source": "models/ZG-TI/ZG-TI.FCStd",
+      "sha256": "7b61d2bcebfe7c4e6e9ef7c5a01aad9b8ce9285935eb866b228c1b97c638f4c5",
+      "instances": [
+        "BearingI",
+        "BearingO"
+      ],
+      "machining_in_assembly": true,
+      "class": "standard",
+      "shared_template": "STD-TIMBER"
+    }
+  ],
+  "auxiliaries": [
+    {
+      "part": "ZG-SUPPORT",
+      "quantity": 2,
+      "source": "models/ZG-SUPPORT/ZG-SUPPORT.FCStd",
+      "sha256": "0bdc3f21dc803af29c3dc780a78187ad8fb4ebcd02298077625b66fb9fd7b9cf",
+      "instances": [
+        "TailSeat1",
+        "TailSeat2"
+      ],
+      "machining_in_assembly": true,
+      "class": "special"
+    }
+  ],
+  "warning": "components包括未确认包络，非历史总件数；默认生产资格另见manifest"
+}
