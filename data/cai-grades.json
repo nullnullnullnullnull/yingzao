@@ -1,0 +1,78 @@
+{
+  "grades": [
+    {
+      "grade": 1,
+      "cai_height_cun": 9,
+      "cai_thickness_cun": 6,
+      "source": "SRC-003",
+      "pdf_page": 148,
+      "book_page": 74,
+      "fen_per_cai_height": 15
+    },
+    {
+      "grade": 2,
+      "cai_height_cun": 8.25,
+      "cai_thickness_cun": 5.5,
+      "source": "SRC-003",
+      "pdf_page": 148,
+      "book_page": 74,
+      "fen_per_cai_height": 15
+    },
+    {
+      "grade": 3,
+      "cai_height_cun": 7.5,
+      "cai_thickness_cun": 5,
+      "source": "SRC-003",
+      "pdf_page": 148,
+      "book_page": 74,
+      "fen_per_cai_height": 15
+    },
+    {
+      "grade": 4,
+      "cai_height_cun": 7.2,
+      "cai_thickness_cun": 4.8,
+      "source": "SRC-003",
+      "pdf_page": 148,
+      "book_page": 74,
+      "fen_per_cai_height": 15
+    },
+    {
+      "grade": 5,
+      "cai_height_cun": 6.6,
+      "cai_thickness_cun": 4.4,
+      "source": "SRC-003",
+      "pdf_page": 148,
+      "book_page": 74,
+      "fen_per_cai_height": 15
+    },
+    {
+      "grade": 6,
+      "cai_height_cun": 6,
+      "cai_thickness_cun": 4,
+      "source": "SRC-003",
+      "pdf_page": 149,
+      "book_page": 75,
+      "fen_per_cai_height": 15
+    },
+    {
+      "grade": 7,
+      "cai_height_cun": 5.25,
+      "cai_thickness_cun": 3.5,
+      "source": "SRC-003",
+      "pdf_page": 149,
+      "book_page": 75,
+      "fen_per_cai_height": 15
+    },
+    {
+      "grade": 8,
+      "cai_height_cun": 4.5,
+      "cai_thickness_cun": 3,
+      "source": "SRC-003",
+      "pdf_page": 149,
+      "book_page": 75,
+      "fen_per_cai_height": 15
+    }
+  ],
+  "chi_mm": null,
+  "note": "Text-unit transcription; no universal historical chi in millimetres assumed. This does not finalize detailed shape."
+}
