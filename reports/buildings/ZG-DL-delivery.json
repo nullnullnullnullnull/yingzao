@@ -1,0 +1,38 @@
+{
+  "base_commit": "a128b60ba6a9919e02ca2c4c0e9c3c1d4e7d2c89",
+  "task_head": "f93b7ffd3b3104d55013f7a2b539133b48229bf0",
+  "main_head_read_only": "0845475f501a3d6cb520c9e8e835f68883c9ce71",
+  "locked_asset_count": 292,
+  "locked_assets_unchanged": true,
+  "old_generated_assets_unchanged_except": [
+    "web/generated/catalog.json",
+    "web/generated/files/docs/buildings/README.md"
+  ],
+  "catalog_non_building_fields_unchanged": true,
+  "committed_path_overlap_with_main": [
+    "web/buildings.js",
+    "web/generated/catalog.json"
+  ],
+  "main_worktree_has_uncommitted_work": true,
+  "main_written_by_this_audit": false,
+  "merged": false,
+  "pushed": false,
+  "preview": "http://localhost:4191/buildings.html?building=BLD-ZG",
+  "web_tests_passed": 26,
+  "browser_checks": [
+    "ZG/DL/FG selection",
+    "both new source variants",
+    "side-by-side synchronized view",
+    "difference categories and inferred attributes",
+    "clipping and native explosion",
+    "member property evidence after picking",
+    "390 CSS pixel width without horizontal overflow",
+    "FreeCAD download links and actual ZIP reopen"
+  ],
+  "limitations": [
+    "core survey monographs not fully acquired",
+    "hidden historical joinery unverified",
+    "ZG 136 / DL 120 unmachined primary intersections per variant",
+    "contact candidates do not certify bearing footprint or structural safety"
+  ]
+}

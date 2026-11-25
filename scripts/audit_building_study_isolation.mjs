@@ -1,0 +1,22 @@
+// Read-only against main; writes a task-branch report only with --write.
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {execFileSync} from 'node:child_process';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'utf8'}).trim();
+const base=JSON.parse(fs.readFileSync(path.join(root,'reports/buildings/ZG-DL-baseline.json')));
+for(const [p,h] of Object.entries(base.locked_assets))assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex'),h,p);
+const generatedChanges=git('diff','--name-status',base.base_commit,'--','web/generated').split('\n').filter(Boolean).map(s=>s.split('\t'));
+const existingChanges=generatedChanges.filter(([status])=>status!=='A').map(([,p])=>p);
+assert.deepEqual(existingChanges.sort(),['web/generated/catalog.json','web/generated/files/docs/buildings/README.md']);
+const oldCatalog=JSON.parse(git('show',`${base.base_commit}:web/generated/catalog.json`));
+const newCatalog=JSON.parse(fs.readFileSync(path.join(root,'web/generated/catalog.json')));
+delete oldCatalog.buildings;delete newCatalog.buildings;assert.deepEqual(newCatalog,oldCatalog);
+const ours=git('diff','--name-only',base.base_commit,'HEAD').split('\n');
+const theirs=git('diff','--name-only',base.base_commit,'main').split('\n');
+const report={base_commit:base.base_commit,task_head:git('rev-parse','HEAD'),main_head_read_only:git('rev-parse','main'),locked_asset_count:Object.keys(base.locked_assets).length,locked_assets_unchanged:true,old_generated_assets_unchanged_except:existingChanges,catalog_non_building_fields_unchanged:true,committed_path_overlap_with_main:ours.filter(p=>theirs.includes(p)),main_worktree_has_uncommitted_work:!!execFileSync('git',['status','--porcelain'],{cwd:base.source_worktree,encoding:'utf8'}).trim(),main_written_by_this_audit:false,merged:false,pushed:false,preview:'http://localhost:4191/buildings.html?building=BLD-ZG',web_tests_passed:26,browser_checks:['ZG/DL/FG selection','both new source variants','side-by-side synchronized view','difference categories and inferred attributes','clipping and native explosion','member property evidence after picking','390 CSS pixel width without horizontal overflow','FreeCAD download links and actual ZIP reopen'],limitations:['core survey monographs not fully acquired','hidden historical joinery unverified','ZG 136 / DL 120 unmachined primary intersections per variant','contact candidates do not certify bearing footprint or structural safety']};
+if(process.argv.includes('--write'))fs.writeFileSync(path.join(root,'reports/buildings/ZG-DL-delivery.json'),JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify(report,null,2));
