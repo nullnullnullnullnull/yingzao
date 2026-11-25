@@ -1,0 +1,47 @@
+{
+  "assembly": "ASM-007",
+  "operations": [
+    {
+      "instance": "Hua1",
+      "partner": "Mud",
+      "feature": "Cut_Hua1_0",
+      "removed_volume_mm3": 867.0,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    },
+    {
+      "instance": "Hua2",
+      "partner": "Slow",
+      "feature": "Cut_Hua2_0",
+      "removed_volume_mm3": 867.0,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    },
+    {
+      "instance": "Shua",
+      "partner": "RootFang",
+      "feature": "Cut_Shua_0",
+      "removed_volume_mm3": 433.5,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    },
+    {
+      "instance": "Shua",
+      "partner": "Cross2I",
+      "feature": "Cut_Shua_1",
+      "removed_volume_mm3": 433.5,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    },
+    {
+      "instance": "Shua",
+      "partner": "Cross2O",
+      "feature": "Cut_Shua_2",
+      "removed_volume_mm3": 433.5000000000002,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    }
+  ],
+  "historical_joinery_verified": false,
+  "parts_stl": "parts/*.stl; mm; assembled coordinates; no print clearances"
+}

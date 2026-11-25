@@ -1,0 +1,113 @@
+{
+  "assembly": "ASM-006",
+  "operations": [
+    {
+      "instance": "HuaHead",
+      "partner": "Ang1",
+      "feature": "CheekCut_HuaHead_Ang1",
+      "grade": "D",
+      "interpretation": "opposed half-width research cheek; raw-peer tool; not historic joinery"
+    },
+    {
+      "instance": "Ang1",
+      "partner": "HuaHead",
+      "feature": "CheekCut_Ang1_HuaHead",
+      "grade": "D",
+      "interpretation": "opposed half-width research cheek; raw-peer tool; not historic joinery"
+    },
+    {
+      "instance": "Ang1",
+      "partner": "Shua",
+      "feature": "CheekCut_Ang1_Shua",
+      "grade": "D",
+      "interpretation": "opposed half-width research cheek; raw-peer tool; not historic joinery"
+    },
+    {
+      "instance": "Shua",
+      "partner": "Ang1",
+      "feature": "CheekCut_Shua_Ang1",
+      "grade": "D",
+      "interpretation": "opposed half-width research cheek; raw-peer tool; not historic joinery"
+    },
+    {
+      "instance": "Ang2",
+      "partner": "Shua",
+      "feature": "CheekCut_Ang2_Shua",
+      "grade": "D",
+      "interpretation": "opposed half-width research cheek; raw-peer tool; not historic joinery"
+    },
+    {
+      "instance": "Shua",
+      "partner": "Ang2",
+      "feature": "CheekCut_Shua_Ang2",
+      "grade": "D",
+      "interpretation": "opposed half-width research cheek; raw-peer tool; not historic joinery"
+    },
+    {
+      "instance": "Hua1",
+      "partner": "Mud",
+      "feature": "Cut_Hua1_0",
+      "removed_volume_mm3": 626.1907500000001,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    },
+    {
+      "instance": "Hua2",
+      "partner": "Slow",
+      "feature": "Cut_Hua2_0",
+      "removed_volume_mm3": 626.1907499999998,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    },
+    {
+      "instance": "HuaHead",
+      "partner": "D2O",
+      "feature": "Cut_HuaHead_0",
+      "removed_volume_mm3": 269.81607863869624,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    },
+    {
+      "instance": "Cross2O",
+      "partner": "HuaHead",
+      "feature": "Cut_Cross2O_0",
+      "removed_volume_mm3": 246.01395937500044,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    },
+    {
+      "instance": "Ang1",
+      "partner": "Cross2O",
+      "feature": "Cut_Ang1_0",
+      "removed_volume_mm3": 380.1767906250001,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    },
+    {
+      "instance": "Shua",
+      "partner": "DAng2",
+      "feature": "Cut_Shua_0",
+      "removed_volume_mm3": 185.7021363140898,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    },
+    {
+      "instance": "TailSeat1",
+      "partner": "Ang1",
+      "feature": "Cut_TailSeat1_0",
+      "removed_volume_mm3": 22.38485624999998,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    },
+    {
+      "instance": "TailSeat2",
+      "partner": "Ang2",
+      "feature": "Cut_TailSeat2_0",
+      "removed_volume_mm3": 22.38485624999986,
+      "grade": "D",
+      "interpretation": "research fit, not verified historic joinery"
+    }
+  ],
+  "historical_joinery_verified": false,
+  "parts_stl": "parts/*.stl; mm; assembled coordinates; no print clearances"
+}

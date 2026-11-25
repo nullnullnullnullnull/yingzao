@@ -1,0 +1,123 @@
+{
+  "key": "DL",
+  "id": "ASM-007",
+  "building": "独乐寺山门",
+  "title": "五铺作双抄",
+  "h": 240,
+  "q": 120,
+  "w": 170,
+  "jumps": [
+    435,
+    870
+  ],
+  "inner": 870,
+  "root": [
+    520,
+    500,
+    365,
+    350,
+    310,
+    120
+  ],
+  "small": [
+    280,
+    260,
+    195,
+    180,
+    180,
+    60
+  ],
+  "mud": 1040,
+  "slow": 1740,
+  "ling": 1040,
+  "slope": 0,
+  "tail": 0,
+  "source": "SRC-013",
+  "pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+  "evidence": {
+    "MaterialHeight": {
+      "value": 240,
+      "grade": "A",
+      "source": "SRC-013 表四",
+      "note": "文献汇总的山门单材高",
+      "unit": "mm"
+    },
+    "ModuleHeight": {
+      "value": 360,
+      "grade": "A",
+      "source": "SRC-013 表四",
+      "note": "单材240+栔120",
+      "unit": "mm"
+    },
+    "MaterialWidth": {
+      "value": 170,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "表四未给该值；等待山门逐件图",
+      "unit": "mm"
+    },
+    "OuterReach": {
+      "value": 870,
+      "grade": "A",
+      "source": "SRC-013 表四",
+      "note": "总出跳；435+435分配为本轮假设",
+      "unit": "mm"
+    },
+    "Jump1": {
+      "value": 435,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "以总出跳等分，未取得单跳实测",
+      "unit": "mm"
+    },
+    "MudLength": {
+      "value": 1040,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "按435跳心及端部85估置，非实测栱长",
+      "unit": "mm"
+    },
+    "SlowLength": {
+      "value": 1740,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "扶壁展示长度，不能作实物尺寸",
+      "unit": "mm"
+    },
+    "RootWidth": {
+      "value": 520,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "栌斗包络待详图",
+      "unit": "mm"
+    },
+    "PuzuoHeight": {
+      "value": 1650,
+      "grade": "A",
+      "source": "SRC-013 表四",
+      "note": "原文铺作层高控制尺寸；本轮未含檩，不能直接对比模型总高",
+      "unit": "mm"
+    }
+  },
+  "parts": {
+    "ROOT": "DL-ROOT",
+    "SMALL": "DL-SMALL",
+    "HUA1": "DL-HUA1",
+    "HUA2": "DL-HUA2",
+    "MUD": "DL-MUD",
+    "SLOW": "DL-SLOW",
+    "LING": "DL-LING",
+    "FANG": "DL-FANG",
+    "TI": "DL-TI",
+    "SHUA": "DL-SHUA",
+    "SUPPORT": "DL-SUPPORT"
+  },
+  "modeling_grade": "research",
+  "axis": "出版图示代表类型；具体轴位待核",
+  "evidence_levels": {
+    "A": "实测转引",
+    "B": "文献复原",
+    "C": "图线推导",
+    "D": "展示假设"
+  }
+}

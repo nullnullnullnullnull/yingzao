@@ -1,0 +1,135 @@
+{
+  "key": "ZG",
+  "id": "ASM-006",
+  "building": "镇国寺万佛殿",
+  "title": "七铺作双抄双下昂",
+  "h": 214,
+  "q": 107,
+  "w": 153,
+  "jumps": [
+    417.3,
+    722.25,
+    1123.5,
+    1444.5
+  ],
+  "inner": 722.25,
+  "root": [
+    465.45,
+    449.4,
+    321,
+    304.95,
+    288.9,
+    115.56
+  ],
+  "small": [
+    256.8,
+    240.75,
+    176.55,
+    160.5,
+    160.5,
+    64.2
+  ],
+  "mud": 1011.15,
+  "slow": 1621.05,
+  "ling": 898.8,
+  "slope": 0.4,
+  "tail": 1605,
+  "source": "SRC-012",
+  "pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+  "evidence": {
+    "MaterialHeight": {
+      "value": 214,
+      "grade": "B",
+      "source": "SRC-012 §2.1",
+      "note": "测绘报告研究推定值，非本项目现场测量",
+      "unit": "mm"
+    },
+    "MaterialWidth": {
+      "value": 153,
+      "grade": "B",
+      "source": "SRC-012 §2.1",
+      "note": "研究推定材厚；测量汇总另有155.7mm，不混为同一数值",
+      "unit": "mm"
+    },
+    "ModuleHeight": {
+      "value": 321,
+      "grade": "B",
+      "source": "SRC-012 §2.1",
+      "note": "作者采用的足材模数",
+      "unit": "mm"
+    },
+    "OuterReach": {
+      "value": 1444.5,
+      "grade": "B",
+      "source": "SRC-012 §4.2",
+      "note": "4.5×321；实测转引总出跳1452mm另存",
+      "unit": "mm"
+    },
+    "MeasuredOuterReach": {
+      "value": 1452,
+      "grade": "A",
+      "source": "SRC-012 §4.2",
+      "note": "732.4+719.5；论文转引测绘报告均值",
+      "unit": "mm"
+    },
+    "MeasuredRootWidth": {
+      "value": 475.1,
+      "grade": "A",
+      "source": "SRC-012 表2",
+      "note": "文献实测均值；模型采用作者厘定465.45，不能称475.1",
+      "unit": "mm"
+    },
+    "MudLength": {
+      "value": 1011.15,
+      "grade": "B",
+      "source": "SRC-012 表3",
+      "note": "3.15M；实测转引1007mm",
+      "unit": "mm"
+    },
+    "SlowLength": {
+      "value": 1621.05,
+      "grade": "B",
+      "source": "SRC-012 表3",
+      "note": "5.05M；实测转引1641mm",
+      "unit": "mm"
+    },
+    "AngSlope": {
+      "value": 0.4,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "未取得该昂逐件图；不得作现场斜率",
+      "unit": "比"
+    },
+    "AngTail": {
+      "value": 1605,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "暂取5M后尾水平投影，不是实测昂长",
+      "unit": "mm"
+    }
+  },
+  "parts": {
+    "ROOT": "ZG-ROOT",
+    "SMALL": "ZG-SMALL",
+    "HUA1": "ZG-HUA1",
+    "HUA2": "ZG-HUA2",
+    "MUD": "ZG-MUD",
+    "SLOW": "ZG-SLOW",
+    "LING": "ZG-LING",
+    "HUAHEAD": "ZG-HUAHEAD",
+    "FANG": "ZG-FANG",
+    "TI": "ZG-TI",
+    "SHUA": "ZG-SHUA",
+    "SUPPORT": "ZG-SUPPORT",
+    "ANG1": "ZG-ANG1",
+    "ANG2": "ZG-ANG2"
+  },
+  "modeling_grade": "research",
+  "axis": "出版图示代表类型；具体轴位待核",
+  "evidence_levels": {
+    "A": "实测转引",
+    "B": "文献复原",
+    "C": "图线推导",
+    "D": "展示假设"
+  }
+}

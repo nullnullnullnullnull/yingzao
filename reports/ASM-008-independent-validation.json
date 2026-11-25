@@ -1,0 +1,890 @@
+{
+  "native_assembly": true,
+  "source_inventory_matches": false,
+  "inventory_status": "model BOM only; no historical inventory certification",
+  "reopened_cases": [
+    {
+      "output_scale": 0.05,
+      "instance_count": 33,
+      "positive_volume_interferences": [],
+      "positive_area_contacts": [
+        {
+          "a": "LuDou",
+          "b": "Hua1",
+          "area_mm2": 423.8752567539452
+        },
+        {
+          "a": "LuDou",
+          "b": "Mud",
+          "area_mm2": 61.66545495269915
+        },
+        {
+          "a": "Hua1",
+          "b": "Mud",
+          "area_mm2": 145.36249999999998
+        },
+        {
+          "a": "Hua1",
+          "b": "D1I",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Hua1",
+          "b": "D1O",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Mud",
+          "b": "Hua2",
+          "area_mm2": 52.5625
+        },
+        {
+          "a": "Mud",
+          "b": "DMudN1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Mud",
+          "b": "DMud1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "D1I",
+          "b": "Hua2",
+          "area_mm2": 140.375
+        },
+        {
+          "a": "D1O",
+          "b": "Hua2",
+          "area_mm2": 140.375
+        },
+        {
+          "a": "Hua2",
+          "b": "Slow",
+          "area_mm2": 145.36249999999995
+        },
+        {
+          "a": "Hua2",
+          "b": "D2I",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Hua2",
+          "b": "D2O",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Hua2",
+          "b": "HuaHead",
+          "area_mm2": 7.43124999999999
+        },
+        {
+          "a": "Slow",
+          "b": "DMudN1",
+          "area_mm2": 140.37499999999994
+        },
+        {
+          "a": "Slow",
+          "b": "DSlowN1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Slow",
+          "b": "DMud1",
+          "area_mm2": 140.37499999999994
+        },
+        {
+          "a": "Slow",
+          "b": "DSlow1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "DSlowN1",
+          "b": "RootFang",
+          "area_mm2": 112.275
+        },
+        {
+          "a": "DSlow1",
+          "b": "RootFang",
+          "area_mm2": 112.27499999999998
+        },
+        {
+          "a": "D2I",
+          "b": "Cross2I",
+          "area_mm2": 126.32499999999999
+        },
+        {
+          "a": "D2O",
+          "b": "Cross2O",
+          "area_mm2": 73.76249999999999
+        },
+        {
+          "a": "D2O",
+          "b": "HuaHead",
+          "area_mm2": 144.25588178147376
+        },
+        {
+          "a": "D2O",
+          "b": "Ang1",
+          "area_mm2": 3.82812500000003
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN1N1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN11",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "DCrossN1N1",
+          "b": "BearingI",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "DCrossN11",
+          "b": "BearingI",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross1N1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross11",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Cross2O",
+          "b": "HuaHead",
+          "area_mm2": 131.32557843118494
+        },
+        {
+          "a": "Cross2O",
+          "b": "Ang1",
+          "area_mm2": 148.969375
+        },
+        {
+          "a": "HuaHead",
+          "b": "Ang1",
+          "area_mm2": 292.11830662262736
+        },
+        {
+          "a": "Ang1",
+          "b": "DAng1",
+          "area_mm2": 53.10625000000002
+        },
+        {
+          "a": "Ang1",
+          "b": "TailSeat1",
+          "area_mm2": 27.93240686236935
+        },
+        {
+          "a": "Ang1",
+          "b": "Shua",
+          "area_mm2": 767.5945392877263
+        },
+        {
+          "a": "DAng1",
+          "b": "Ang2",
+          "area_mm2": 72.1996875000001
+        },
+        {
+          "a": "DAng1",
+          "b": "Shua",
+          "area_mm2": 7.746562499999951
+        },
+        {
+          "a": "Ang2",
+          "b": "DAng2",
+          "area_mm2": 26.55312500000001
+        },
+        {
+          "a": "Ang2",
+          "b": "TailSeat2",
+          "area_mm2": 27.93240686236976
+        },
+        {
+          "a": "Ang2",
+          "b": "Shua",
+          "area_mm2": 939.297036582002
+        },
+        {
+          "a": "DAng2",
+          "b": "OuterLing",
+          "area_mm2": 126.32499999999999
+        },
+        {
+          "a": "DAng2",
+          "b": "Shua",
+          "area_mm2": 52.93132084296295
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuterN1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuter1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "DOuterN1",
+          "b": "BearingO",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "DOuter1",
+          "b": "BearingO",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "Shua",
+          "b": "BearingI",
+          "area_mm2": 52.56249999999997
+        }
+      ],
+      "all_connected_to_base": true,
+      "disconnected_instances": [],
+      "bbox_mm": [
+        371.75000009999997,
+        94.0000002,
+        193.1700001
+      ],
+      "volume_mm3": 121967.4671123329,
+      "retained_stock_fractions": {
+        "LuDou": 1.0,
+        "Hua1": 0.8786132867540618,
+        "Mud": 1.0,
+        "D1I": 1.0,
+        "D1O": 1.0,
+        "Hua2": 0.933711995364624,
+        "Slow": 1.0,
+        "DMudN1": 1.0,
+        "DSlowN1": 1.0,
+        "DMud1": 1.0,
+        "DSlow1": 1.0,
+        "RootFang": 1.0,
+        "D2I": 1.0,
+        "D2O": 1.0,
+        "Cross2I": 1.0,
+        "DCrossN1N1": 1.0,
+        "DCrossN11": 1.0,
+        "Cross2O": 0.9507513127395274,
+        "DCross1N1": 1.0,
+        "DCross11": 1.0,
+        "HuaHead": 0.7240083866603659,
+        "Ang1": 0.9288619164985167,
+        "DAng1": 1.0,
+        "Ang2": 0.9417301456479443,
+        "DAng2": 1.0,
+        "OuterLing": 1.0,
+        "DOuterN1": 1.0,
+        "DOuter1": 1.0,
+        "TailSeat1": 0.9250000000000016,
+        "TailSeat2": 0.9250000000000029,
+        "Shua": 0.7566912349338513,
+        "BearingI": 1.0,
+        "BearingO": 1.0
+      }
+    },
+    {
+      "output_scale": 0.1,
+      "instance_count": 33,
+      "positive_volume_interferences": [],
+      "positive_area_contacts": [
+        {
+          "a": "LuDou",
+          "b": "Hua1",
+          "area_mm2": 1695.501027015781
+        },
+        {
+          "a": "LuDou",
+          "b": "Mud",
+          "area_mm2": 246.66181981079677
+        },
+        {
+          "a": "Hua1",
+          "b": "Mud",
+          "area_mm2": 581.4499999999999
+        },
+        {
+          "a": "Hua1",
+          "b": "D1I",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "Hua1",
+          "b": "D1O",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "Mud",
+          "b": "Hua2",
+          "area_mm2": 210.25
+        },
+        {
+          "a": "Mud",
+          "b": "DMudN1",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "Mud",
+          "b": "DMud1",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "D1I",
+          "b": "Hua2",
+          "area_mm2": 561.4999999999999
+        },
+        {
+          "a": "D1O",
+          "b": "Hua2",
+          "area_mm2": 561.4999999999999
+        },
+        {
+          "a": "Hua2",
+          "b": "Slow",
+          "area_mm2": 581.4499999999999
+        },
+        {
+          "a": "Hua2",
+          "b": "D2I",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "Hua2",
+          "b": "D2O",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "Hua2",
+          "b": "HuaHead",
+          "area_mm2": 29.72499999999996
+        },
+        {
+          "a": "Slow",
+          "b": "DMudN1",
+          "area_mm2": 561.4999999999999
+        },
+        {
+          "a": "Slow",
+          "b": "DSlowN1",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "Slow",
+          "b": "DMud1",
+          "area_mm2": 561.4999999999998
+        },
+        {
+          "a": "Slow",
+          "b": "DSlow1",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "DSlowN1",
+          "b": "RootFang",
+          "area_mm2": 449.0999999999999
+        },
+        {
+          "a": "DSlow1",
+          "b": "RootFang",
+          "area_mm2": 449.0999999999999
+        },
+        {
+          "a": "D2I",
+          "b": "Cross2I",
+          "area_mm2": 505.29999999999995
+        },
+        {
+          "a": "D2O",
+          "b": "Cross2O",
+          "area_mm2": 295.04999999999995
+        },
+        {
+          "a": "D2O",
+          "b": "HuaHead",
+          "area_mm2": 577.0235271895741
+        },
+        {
+          "a": "D2O",
+          "b": "Ang1",
+          "area_mm2": 15.3125
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN1N1",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN11",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "DCrossN1N1",
+          "b": "BearingI",
+          "area_mm2": 254.65
+        },
+        {
+          "a": "DCrossN11",
+          "b": "BearingI",
+          "area_mm2": 254.65000000000003
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross1N1",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross11",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "Cross2O",
+          "b": "HuaHead",
+          "area_mm2": 525.3023137247397
+        },
+        {
+          "a": "Cross2O",
+          "b": "Ang1",
+          "area_mm2": 595.8775000000002
+        },
+        {
+          "a": "HuaHead",
+          "b": "Ang1",
+          "area_mm2": 1168.4732264905094
+        },
+        {
+          "a": "Ang1",
+          "b": "DAng1",
+          "area_mm2": 212.42500000000007
+        },
+        {
+          "a": "Ang1",
+          "b": "TailSeat1",
+          "area_mm2": 111.7296274494774
+        },
+        {
+          "a": "Ang1",
+          "b": "Shua",
+          "area_mm2": 3070.3781571509053
+        },
+        {
+          "a": "DAng1",
+          "b": "Ang2",
+          "area_mm2": 288.798750000001
+        },
+        {
+          "a": "DAng1",
+          "b": "Shua",
+          "area_mm2": 30.9862499999997
+        },
+        {
+          "a": "Ang2",
+          "b": "DAng2",
+          "area_mm2": 106.21250000000003
+        },
+        {
+          "a": "Ang2",
+          "b": "TailSeat2",
+          "area_mm2": 111.72962744947901
+        },
+        {
+          "a": "Ang2",
+          "b": "Shua",
+          "area_mm2": 3757.188146328008
+        },
+        {
+          "a": "DAng2",
+          "b": "OuterLing",
+          "area_mm2": 505.30000000000024
+        },
+        {
+          "a": "DAng2",
+          "b": "Shua",
+          "area_mm2": 211.7252777922625
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuterN1",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuter1",
+          "area_mm2": 275.5
+        },
+        {
+          "a": "DOuterN1",
+          "b": "BearingO",
+          "area_mm2": 254.65000000000018
+        },
+        {
+          "a": "DOuter1",
+          "b": "BearingO",
+          "area_mm2": 254.6500000000002
+        },
+        {
+          "a": "Shua",
+          "b": "BearingI",
+          "area_mm2": 210.25000000000014
+        }
+      ],
+      "all_connected_to_base": true,
+      "disconnected_instances": [],
+      "bbox_mm": [
+        743.5000001,
+        188.0000002,
+        386.34000010000005
+      ],
+      "volume_mm3": 975739.7372207606,
+      "retained_stock_fractions": {
+        "LuDou": 1.0,
+        "Hua1": 0.8786132867540618,
+        "Mud": 1.0,
+        "D1I": 0.9999999999999997,
+        "D1O": 0.9999999999999997,
+        "Hua2": 0.933711995364624,
+        "Slow": 0.9999999999999996,
+        "DMudN1": 1.0,
+        "DSlowN1": 0.9999999999999997,
+        "DMud1": 1.0,
+        "DSlow1": 0.9999999999999997,
+        "RootFang": 1.0000000000000002,
+        "D2I": 0.9999999999999997,
+        "D2O": 0.9999999999999997,
+        "Cross2I": 1.0,
+        "DCrossN1N1": 1.0,
+        "DCrossN11": 1.0,
+        "Cross2O": 0.9507513127395273,
+        "DCross1N1": 1.0,
+        "DCross11": 1.0,
+        "HuaHead": 0.7240083865831164,
+        "Ang1": 0.9288619164985167,
+        "DAng1": 0.9999999999999993,
+        "Ang2": 0.9417301456479443,
+        "DAng2": 0.999999999999999,
+        "OuterLing": 1.0,
+        "DOuterN1": 0.9999999999999992,
+        "DOuter1": 0.9999999999999992,
+        "TailSeat1": 0.9250000000000016,
+        "TailSeat2": 0.9250000000000029,
+        "Shua": 0.7566912364750904,
+        "BearingI": 1.0000000000000002,
+        "BearingO": 0.999999999999999
+      }
+    }
+  ],
+  "bbox_mm_at_default_scale": [
+    371.75000009999997,
+    94.0000002,
+    193.1700001
+  ],
+  "step_valid_solids": 33,
+  "step_volume_matches_source": true,
+  "all_instance_stls_closed": true,
+  "relative_links_portable": true,
+  "explosion_preserves_machined_geometry": true,
+  "exploded_file_reopens_and_can_reassemble": true,
+  "moved_copy_case": {
+    "output_scale": 0.05,
+    "instance_count": 33,
+    "positive_volume_interferences": [],
+    "positive_area_contacts": [
+      {
+        "a": "LuDou",
+        "b": "Hua1",
+        "area_mm2": 423.8752567539452
+      },
+      {
+        "a": "LuDou",
+        "b": "Mud",
+        "area_mm2": 61.66545495269915
+      },
+      {
+        "a": "Hua1",
+        "b": "Mud",
+        "area_mm2": 145.36249999999998
+      },
+      {
+        "a": "Hua1",
+        "b": "D1I",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "Hua1",
+        "b": "D1O",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "Mud",
+        "b": "Hua2",
+        "area_mm2": 52.5625
+      },
+      {
+        "a": "Mud",
+        "b": "DMudN1",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "Mud",
+        "b": "DMud1",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "D1I",
+        "b": "Hua2",
+        "area_mm2": 140.375
+      },
+      {
+        "a": "D1O",
+        "b": "Hua2",
+        "area_mm2": 140.375
+      },
+      {
+        "a": "Hua2",
+        "b": "Slow",
+        "area_mm2": 145.36249999999995
+      },
+      {
+        "a": "Hua2",
+        "b": "D2I",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "Hua2",
+        "b": "D2O",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "Hua2",
+        "b": "HuaHead",
+        "area_mm2": 7.43124999999999
+      },
+      {
+        "a": "Slow",
+        "b": "DMudN1",
+        "area_mm2": 140.37499999999994
+      },
+      {
+        "a": "Slow",
+        "b": "DSlowN1",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "Slow",
+        "b": "DMud1",
+        "area_mm2": 140.37499999999994
+      },
+      {
+        "a": "Slow",
+        "b": "DSlow1",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "DSlowN1",
+        "b": "RootFang",
+        "area_mm2": 112.275
+      },
+      {
+        "a": "DSlow1",
+        "b": "RootFang",
+        "area_mm2": 112.27499999999998
+      },
+      {
+        "a": "D2I",
+        "b": "Cross2I",
+        "area_mm2": 126.32499999999999
+      },
+      {
+        "a": "D2O",
+        "b": "Cross2O",
+        "area_mm2": 73.76249999999999
+      },
+      {
+        "a": "D2O",
+        "b": "HuaHead",
+        "area_mm2": 144.2558817814738
+      },
+      {
+        "a": "D2O",
+        "b": "Ang1",
+        "area_mm2": 3.82812500000003
+      },
+      {
+        "a": "Cross2I",
+        "b": "DCrossN1N1",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "Cross2I",
+        "b": "DCrossN11",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "DCrossN1N1",
+        "b": "BearingI",
+        "area_mm2": 63.66250000000001
+      },
+      {
+        "a": "DCrossN11",
+        "b": "BearingI",
+        "area_mm2": 63.66250000000001
+      },
+      {
+        "a": "Cross2O",
+        "b": "DCross1N1",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "Cross2O",
+        "b": "DCross11",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "Cross2O",
+        "b": "HuaHead",
+        "area_mm2": 131.32557843118494
+      },
+      {
+        "a": "Cross2O",
+        "b": "Ang1",
+        "area_mm2": 148.96937500000004
+      },
+      {
+        "a": "HuaHead",
+        "b": "Ang1",
+        "area_mm2": 292.11830662262736
+      },
+      {
+        "a": "Ang1",
+        "b": "DAng1",
+        "area_mm2": 53.10625000000002
+      },
+      {
+        "a": "Ang1",
+        "b": "TailSeat1",
+        "area_mm2": 27.93240686236935
+      },
+      {
+        "a": "Ang1",
+        "b": "Shua",
+        "area_mm2": 767.5945392877263
+      },
+      {
+        "a": "DAng1",
+        "b": "Ang2",
+        "area_mm2": 72.1996875000001
+      },
+      {
+        "a": "DAng1",
+        "b": "Shua",
+        "area_mm2": 7.746562499999951
+      },
+      {
+        "a": "Ang2",
+        "b": "DAng2",
+        "area_mm2": 26.55312500000001
+      },
+      {
+        "a": "Ang2",
+        "b": "TailSeat2",
+        "area_mm2": 27.93240686236976
+      },
+      {
+        "a": "Ang2",
+        "b": "Shua",
+        "area_mm2": 939.297036582002
+      },
+      {
+        "a": "DAng2",
+        "b": "OuterLing",
+        "area_mm2": 126.32499999999999
+      },
+      {
+        "a": "DAng2",
+        "b": "Shua",
+        "area_mm2": 52.93132084296295
+      },
+      {
+        "a": "OuterLing",
+        "b": "DOuterN1",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "OuterLing",
+        "b": "DOuter1",
+        "area_mm2": 68.875
+      },
+      {
+        "a": "DOuterN1",
+        "b": "BearingO",
+        "area_mm2": 63.66250000000001
+      },
+      {
+        "a": "DOuter1",
+        "b": "BearingO",
+        "area_mm2": 63.66250000000001
+      },
+      {
+        "a": "Shua",
+        "b": "BearingI",
+        "area_mm2": 52.56249999999997
+      }
+    ],
+    "all_connected_to_base": true,
+    "disconnected_instances": [],
+    "bbox_mm": [
+      371.75000009999997,
+      94.0000002,
+      193.1700001
+    ],
+    "volume_mm3": 121967.4671123329,
+    "retained_stock_fractions": {
+      "LuDou": 1.0,
+      "Hua1": 0.878613286754062,
+      "Mud": 1.0,
+      "D1I": 1.0,
+      "D1O": 1.0,
+      "Hua2": 0.933711995364624,
+      "Slow": 1.0,
+      "DMudN1": 1.0,
+      "DSlowN1": 1.0,
+      "DMud1": 1.0,
+      "DSlow1": 1.0,
+      "RootFang": 1.0,
+      "D2I": 1.0,
+      "D2O": 1.0,
+      "Cross2I": 1.0,
+      "DCrossN1N1": 1.0,
+      "DCrossN11": 1.0,
+      "Cross2O": 0.9507513127395273,
+      "DCross1N1": 1.0,
+      "DCross11": 1.0,
+      "HuaHead": 0.7240083866603659,
+      "Ang1": 0.9288619164985167,
+      "DAng1": 1.0,
+      "Ang2": 0.9417301456479443,
+      "DAng2": 1.0,
+      "OuterLing": 1.0,
+      "DOuterN1": 1.0,
+      "DOuter1": 1.0,
+      "TailSeat1": 0.9250000000000016,
+      "TailSeat2": 0.9250000000000029,
+      "Shua": 0.7566912349338513,
+      "BearingI": 1.0,
+      "BearingO": 1.0
+    }
+  },
+  "printed": false,
+  "historical_fidelity": "Unverified research reconstruction; mixed A/B/C/D evidence; unknown axis and concealed joinery"
+}

@@ -1,0 +1,128 @@
+{
+  "key": "FG",
+  "id": "ASM-009",
+  "building": "佛光寺东大殿",
+  "title": "七铺作双抄双下昂",
+  "h": 315,
+  "q": 126,
+  "w": 210,
+  "jumps": [
+    546,
+    987,
+    1533,
+    1974
+  ],
+  "inner": 987,
+  "root": [
+    672,
+    672,
+    462,
+    462,
+    420,
+    168
+  ],
+  "small": [
+    336,
+    336,
+    252,
+    252,
+    252,
+    126
+  ],
+  "mud": 1302,
+  "slow": 2184,
+  "ling": 1218,
+  "slope": 0.44680851063829785,
+  "tail": 2205,
+  "source": "SRC-014",
+  "pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+  "evidence": {
+    "MaterialHeight": {
+      "value": 315,
+      "grade": "B",
+      "source": "SRC-014 PDF27",
+      "note": "讲稿15分×21；未冒充每件现状实测",
+      "unit": "mm"
+    },
+    "MaterialWidth": {
+      "value": 210,
+      "grade": "B",
+      "source": "SRC-014 PDF26",
+      "note": "手工样本统计后采用210；去特异均值210.3",
+      "unit": "mm"
+    },
+    "ModuleHeight": {
+      "value": 441,
+      "grade": "B",
+      "source": "SRC-014 PDF27",
+      "note": "讲稿采用21分；实测均值431.3等另列，不混用",
+      "unit": "mm"
+    },
+    "OuterReach": {
+      "value": 1974,
+      "grade": "B",
+      "source": "SRC-014 PDF28、33",
+      "note": "94分×21；实测一二跳992.4、三四跳980.4另存",
+      "unit": "mm"
+    },
+    "Jump1": {
+      "value": 546,
+      "grade": "B",
+      "source": "SRC-014 PDF27",
+      "note": "由25.9分测量近似为26分；不是原文明确厘定的单跳",
+      "unit": "mm"
+    },
+    "MudLength": {
+      "value": 1302,
+      "grade": "B",
+      "source": "SRC-012 附表1；SRC-014 PDF27",
+      "note": "取62×21；附表抽样1300、参考1290并存",
+      "unit": "mm"
+    },
+    "SlowLength": {
+      "value": 2184,
+      "grade": "B",
+      "source": "SRC-012 附表1",
+      "note": "取104×21；附表抽样2175、参考2190，非唯一设计结论",
+      "unit": "mm"
+    },
+    "AngSlope": {
+      "value": 0.44680851063829785,
+      "grade": "B",
+      "source": "SRC-014 PDF28",
+      "note": "研究者采用的昂制斜率",
+      "unit": "比"
+    },
+    "AngTail": {
+      "value": 2205,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "105分展示尾段；未取得原件全长",
+      "unit": "mm"
+    }
+  },
+  "parts": {
+    "ROOT": "FG-ROOT",
+    "SMALL": "FG-SMALL",
+    "HUA1": "FG-HUA1",
+    "HUA2": "FG-HUA2",
+    "MUD": "FG-MUD",
+    "SLOW": "FG-SLOW",
+    "LING": "FG-LING",
+    "HUAHEAD": "FG-HUAHEAD",
+    "FANG": "FG-FANG",
+    "TI": "FG-TI",
+    "SHUA": "FG-SHUA",
+    "SUPPORT": "FG-SUPPORT",
+    "ANG1": "FG-ANG1",
+    "ANG2": "FG-ANG2"
+  },
+  "modeling_grade": "research",
+  "axis": "出版图示代表类型；具体轴位待核",
+  "evidence_levels": {
+    "A": "实测转引",
+    "B": "文献复原",
+    "C": "图线推导",
+    "D": "展示假设"
+  }
+}

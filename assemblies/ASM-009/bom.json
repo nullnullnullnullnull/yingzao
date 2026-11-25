@@ -1,0 +1,175 @@
+[
+  {
+    "part": "FG-ROOT",
+    "quantity": 1,
+    "source": "models/FG-ROOT/FG-ROOT.FCStd",
+    "sha256": "c0fb2f442293461cbc4dc82469bea4d8ce08c8b4230ab0fe23f4c525d00d380c",
+    "instances": [
+      "LuDou"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-HUA1",
+    "quantity": 1,
+    "source": "models/FG-HUA1/FG-HUA1.FCStd",
+    "sha256": "791540686e502f0b8c028ee14481c45faf68838d13e6f94945259b39d479eb33",
+    "instances": [
+      "Hua1"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-MUD",
+    "quantity": 1,
+    "source": "models/FG-MUD/FG-MUD.FCStd",
+    "sha256": "04bae667c620bb55be18c69fba0a5db87f20f2bf11317402a0dfe495730fa43f",
+    "instances": [
+      "Mud"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-SMALL",
+    "quantity": 16,
+    "source": "models/FG-SMALL/FG-SMALL.FCStd",
+    "sha256": "74b682e73221f2a1470b4c9e97364fd858aa042de9eb2f772686b91bb0a829fe",
+    "instances": [
+      "D1I",
+      "D1O",
+      "DMudN1",
+      "DSlowN1",
+      "DMud1",
+      "DSlow1",
+      "D2I",
+      "D2O",
+      "DCrossN1N1",
+      "DCrossN11",
+      "DCross1N1",
+      "DCross11",
+      "DAng1",
+      "DAng2",
+      "DOuterN1",
+      "DOuter1"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-HUA2",
+    "quantity": 1,
+    "source": "models/FG-HUA2/FG-HUA2.FCStd",
+    "sha256": "a2ad30f665457de3da3f15e87e2d888b0f8352a346639e771a036ebe306978b1",
+    "instances": [
+      "Hua2"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-SLOW",
+    "quantity": 1,
+    "source": "models/FG-SLOW/FG-SLOW.FCStd",
+    "sha256": "ebb6ee0c60e6db98e0c2fb0870782646b18544b1eb4a764ff9f2ab21bdfa4020",
+    "instances": [
+      "Slow"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-FANG",
+    "quantity": 1,
+    "source": "models/FG-FANG/FG-FANG.FCStd",
+    "sha256": "e7c0aeaa1b682f20c41a613b605c53c8e6c5763dcc5ad3d87fc740f328447a0a",
+    "instances": [
+      "RootFang"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-LING",
+    "quantity": 3,
+    "source": "models/FG-LING/FG-LING.FCStd",
+    "sha256": "d95090c3f71644a49ede0b8fabe2754c77fae434302f2126b06f75ac9745fe77",
+    "instances": [
+      "Cross2I",
+      "Cross2O",
+      "OuterLing"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-HUAHEAD",
+    "quantity": 1,
+    "source": "models/FG-HUAHEAD/FG-HUAHEAD.FCStd",
+    "sha256": "dfa4af5817f1fc2cf037d7ab2354885f93789fd3b74c4c4316af3b5bf48eb94a",
+    "instances": [
+      "HuaHead"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-ANG1",
+    "quantity": 1,
+    "source": "models/FG-ANG1/FG-ANG1.FCStd",
+    "sha256": "41cc7760a565e7ffaa092856d0caa0935d070acddf0423d1c4a6e080e8263ce6",
+    "instances": [
+      "Ang1"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-ANG2",
+    "quantity": 1,
+    "source": "models/FG-ANG2/FG-ANG2.FCStd",
+    "sha256": "667b10f02d8d838db623142dc3f5c8ab3dcaa80e428448855a36ec57ee12c129",
+    "instances": [
+      "Ang2"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-SUPPORT",
+    "quantity": 2,
+    "source": "models/FG-SUPPORT/FG-SUPPORT.FCStd",
+    "sha256": "1df77aec324c18ce922aa915aaa5c05db74d69d532a1b1b9ec88ebe85bc8f037",
+    "instances": [
+      "TailSeat1",
+      "TailSeat2"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-SHUA",
+    "quantity": 1,
+    "source": "models/FG-SHUA/FG-SHUA.FCStd",
+    "sha256": "0d6766b52d688684f54448a70ce4ba9badf0f2cdf7c3739fb685272a3bf3a0dd",
+    "instances": [
+      "Shua"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  },
+  {
+    "part": "FG-TI",
+    "quantity": 2,
+    "source": "models/FG-TI/FG-TI.FCStd",
+    "sha256": "12713cf857b58063d811f378c0c6b1668ef77a9549b992f0b09fb29a8a28af89",
+    "instances": [
+      "BearingI",
+      "BearingO"
+    ],
+    "machining_in_assembly": true,
+    "class": "special"
+  }
+]

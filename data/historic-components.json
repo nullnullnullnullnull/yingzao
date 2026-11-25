@@ -1,0 +1,3704 @@
+[
+  {
+    "id": "ZG-ROOT",
+    "name": "镇国寺万佛殿·柱头栌斗",
+    "kind": "dou",
+    "geometry": "dou",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 465.45,
+        "label": "长度",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Width": {
+        "value": 449.4,
+        "label": "Width",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomLength": {
+        "value": 321,
+        "label": "BottomLength",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomWidth": {
+        "value": 304.95,
+        "label": "BottomWidth",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Height": {
+        "value": 288.9,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Ear": {
+        "value": 115.56,
+        "label": "Ear",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Shoulder": {
+        "value": 115.56,
+        "label": "Shoulder",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Slot": {
+        "value": 153,
+        "label": "Slot",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+    ]
+  },
+  {
+    "id": "ZG-SMALL",
+    "name": "镇国寺万佛殿·长开小斗",
+    "kind": "dou",
+    "geometry": "dou",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 256.8,
+        "label": "长度",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Width": {
+        "value": 240.75,
+        "label": "Width",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomLength": {
+        "value": 176.55,
+        "label": "BottomLength",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomWidth": {
+        "value": 160.5,
+        "label": "BottomWidth",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Height": {
+        "value": 160.5,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Ear": {
+        "value": 64.2,
+        "label": "Ear",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Shoulder": {
+        "value": 64.2,
+        "label": "Shoulder",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Slot": {
+        "value": 153,
+        "label": "Slot",
+        "unit": "mm",
+        "description": "B · PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "PDF7–9 / 59–61页，表2–4及表达式4；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+    ]
+  },
+  {
+    "id": "ZG-HUA1",
+    "name": "镇国寺万佛殿·第一跳华栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1011.1500000000001,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 研究推定材厚；测量汇总另有155.7mm，不混为同一数值"
+      },
+      "Height": {
+        "value": 321,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 作者采用的足材模数"
+      },
+      "TipHeight": {
+        "value": 214,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 131.44950000000003,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 74.89999999999999,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "ZG-HUA2",
+    "name": "镇国寺万佛殿·第二跳华栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1605,
+        "label": "长度",
+        "unit": "mm",
+        "description": "B · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 研究推定材厚；测量汇总另有155.7mm，不混为同一数值"
+      },
+      "Height": {
+        "value": 321,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 作者采用的足材模数"
+      },
+      "TipHeight": {
+        "value": 214,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "B · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 146.055,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "B · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 74.89999999999999,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "B · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "ZG-MUD",
+    "name": "镇国寺万佛殿·泥道栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1011.15,
+        "label": "长度",
+        "unit": "mm",
+        "description": "B · SRC-012 表3 · 3.15M；实测转引1007mm"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 研究推定材厚；测量汇总另有155.7mm，不混为同一数值"
+      },
+      "Height": {
+        "value": 214,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 测绘报告研究推定值，非本项目现场测量"
+      },
+      "TipHeight": {
+        "value": 214,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "B · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 131.4495,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "B · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 74.89999999999999,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "B · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "ZG-SLOW",
+    "name": "镇国寺万佛殿·正心慢栱展示段",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1621.05,
+        "label": "长度",
+        "unit": "mm",
+        "description": "B · SRC-012 表3 · 5.05M；实测转引1641mm"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 研究推定材厚；测量汇总另有155.7mm，不混为同一数值"
+      },
+      "Height": {
+        "value": 214,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 测绘报告研究推定值，非本项目现场测量"
+      },
+      "TipHeight": {
+        "value": 214,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "B · 镇国寺正心慢栱实际与柱头枋隐刻关系未完整复原，本件仅展示横向占位。"
+      },
+      "Roll": {
+        "value": 146.055,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "B · 镇国寺正心慢栱实际与柱头枋隐刻关系未完整复原，本件仅展示横向占位。"
+      },
+      "Drop": {
+        "value": 74.89999999999999,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "B · 镇国寺正心慢栱实际与柱头枋隐刻关系未完整复原，本件仅展示横向占位。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "镇国寺正心慢栱实际与柱头枋隐刻关系未完整复原，本件仅展示横向占位。"
+    ]
+  },
+  {
+    "id": "ZG-LING",
+    "name": "镇国寺万佛殿·令栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 898.8,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 研究推定材厚；测量汇总另有155.7mm，不混为同一数值"
+      },
+      "Height": {
+        "value": 214,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 测绘报告研究推定值，非本项目现场测量"
+      },
+      "TipHeight": {
+        "value": 214,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 116.844,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 74.89999999999999,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "ZG-HUAHEAD",
+    "name": "镇国寺万佛殿·承昂华头子前段研究件",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 577.8000000000001,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 研究推定材厚；测量汇总另有155.7mm，不混为同一数值"
+      },
+      "Height": {
+        "value": 214,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 测绘报告研究推定值，非本项目现场测量"
+      },
+      "TipHeight": {
+        "value": 214,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 146.055,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 74.89999999999999,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Rear": {
+        "value": -633.975,
+        "label": "后尾投影",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 暂取5M后尾水平投影，不是实测昂长"
+      },
+      "Front": {
+        "value": 1211.775,
+        "label": "前出投影",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "ZG-FANG",
+    "name": "镇国寺万佛殿·柱头枋截段",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1621.05,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 107,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "ZG-TI",
+    "name": "镇国寺万佛殿·替木",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 719.04,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 107,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "ZG-SHUA",
+    "name": "镇国寺万佛殿·耍头—里转横材",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 2319.75,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 214,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "ZG-SUPPORT",
+    "name": "镇国寺万佛殿·昂尾承压展示块",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 153,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 107,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "ZG-ANG1",
+    "name": "镇国寺万佛殿·第1下昂完整研究身",
+    "kind": "ang",
+    "geometry": "ang",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Rear": {
+        "value": 1605,
+        "label": "后尾投影",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 暂取5M后尾水平投影，不是实测昂长"
+      },
+      "Front": {
+        "value": 1211.775,
+        "label": "前出投影",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Seat": {
+        "value": 722.25,
+        "label": "Seat",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 研究推定材厚；测量汇总另有155.7mm，不混为同一数值"
+      },
+      "Height": {
+        "value": 214,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 测绘报告研究推定值，非本项目现场测量"
+      },
+      "Tip": {
+        "value": 38.519999999999996,
+        "label": "Tip",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Slope": {
+        "value": 0.4,
+        "label": "斜率",
+        "unit": "比",
+        "description": "D · 本轮假设 · 未取得该昂逐件图；不得作现场斜率"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+    ]
+  },
+  {
+    "id": "ZG-ANG2",
+    "name": "镇国寺万佛殿·第2下昂完整研究身",
+    "kind": "ang",
+    "geometry": "ang",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "镇国寺万佛殿 / 实物研究",
+    "parameters": {
+      "Rear": {
+        "value": 1605,
+        "label": "后尾投影",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 暂取5M后尾水平投影，不是实测昂长"
+      },
+      "Front": {
+        "value": 1532.775,
+        "label": "前出投影",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Seat": {
+        "value": 1123.5,
+        "label": "Seat",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Thickness": {
+        "value": 153,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 研究推定材厚；测量汇总另有155.7mm，不混为同一数值"
+      },
+      "Height": {
+        "value": 214,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-012 §2.1 · 测绘报告研究推定值，非本项目现场测量"
+      },
+      "Tip": {
+        "value": 38.519999999999996,
+        "label": "Tip",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Slope": {
+        "value": 0.4,
+        "label": "斜率",
+        "unit": "比",
+        "description": "D · 本轮假设 · 未取得该昂逐件图；不得作现场斜率"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-012",
+    "source_pages": "PDF7–9 / 59–61页，表2–4及表达式4",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+    ]
+  },
+  {
+    "id": "DL-ROOT",
+    "name": "独乐寺山门·柱头栌斗",
+    "kind": "dou",
+    "geometry": "dou",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "独乐寺山门 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 520,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Width": {
+        "value": 500,
+        "label": "Width",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomLength": {
+        "value": 365,
+        "label": "BottomLength",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomWidth": {
+        "value": 350,
+        "label": "BottomWidth",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Height": {
+        "value": 310,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Ear": {
+        "value": 120,
+        "label": "Ear",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Shoulder": {
+        "value": 124.0,
+        "label": "Shoulder",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Slot": {
+        "value": 170,
+        "label": "Slot",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-013",
+    "source_pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+    "source_references": [
+      {
+        "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+        "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+    ]
+  },
+  {
+    "id": "DL-SMALL",
+    "name": "独乐寺山门·长开小斗",
+    "kind": "dou",
+    "geometry": "dou",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "独乐寺山门 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 280,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Width": {
+        "value": 260,
+        "label": "Width",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomLength": {
+        "value": 195,
+        "label": "BottomLength",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomWidth": {
+        "value": 180,
+        "label": "BottomWidth",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Height": {
+        "value": 180,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Ear": {
+        "value": 60,
+        "label": "Ear",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Shoulder": {
+        "value": 72.0,
+        "label": "Shoulder",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Slot": {
+        "value": 170,
+        "label": "Slot",
+        "unit": "mm",
+        "description": "D · PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-013",
+    "source_pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+    "source_references": [
+      {
+        "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+        "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+    ]
+  },
+  {
+    "id": "DL-HUA1",
+    "name": "独乐寺山门·第一跳华栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "独乐寺山门 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1065,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 170,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 表四未给该值；等待山门逐件图"
+      },
+      "Height": {
+        "value": 360,
+        "label": "高度",
+        "unit": "mm",
+        "description": "A · SRC-013 表四 · 单材240+栔120"
+      },
+      "TipHeight": {
+        "value": 240,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 138.45000000000002,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 84.0,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-013",
+    "source_pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+    "source_references": [
+      {
+        "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+        "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "DL-HUA2",
+    "name": "独乐寺山门·第二跳华栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "独乐寺山门 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1935,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 170,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 表四未给该值；等待山门逐件图"
+      },
+      "Height": {
+        "value": 360,
+        "label": "高度",
+        "unit": "mm",
+        "description": "A · SRC-013 表四 · 单材240+栔120"
+      },
+      "TipHeight": {
+        "value": 240,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 152.25,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 84.0,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-013",
+    "source_pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+    "source_references": [
+      {
+        "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+        "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "DL-MUD",
+    "name": "独乐寺山门·泥道栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "独乐寺山门 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1040,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 按435跳心及端部85估置，非实测栱长"
+      },
+      "Thickness": {
+        "value": 170,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 表四未给该值；等待山门逐件图"
+      },
+      "Height": {
+        "value": 240,
+        "label": "高度",
+        "unit": "mm",
+        "description": "A · SRC-013 表四 · 文献汇总的山门单材高"
+      },
+      "TipHeight": {
+        "value": 240,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 135.20000000000002,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 84.0,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-013",
+    "source_pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+    "source_references": [
+      {
+        "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+        "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "DL-SLOW",
+    "name": "独乐寺山门·正心慢栱展示段",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "独乐寺山门 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1740,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 扶壁展示长度，不能作实物尺寸"
+      },
+      "Thickness": {
+        "value": 170,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 表四未给该值；等待山门逐件图"
+      },
+      "Height": {
+        "value": 240,
+        "label": "高度",
+        "unit": "mm",
+        "description": "A · SRC-013 表四 · 文献汇总的山门单材高"
+      },
+      "TipHeight": {
+        "value": 240,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 152.25,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 84.0,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-013",
+    "source_pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+    "source_references": [
+      {
+        "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+        "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "DL-LING",
+    "name": "独乐寺山门·令栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "独乐寺山门 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1040,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 170,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 表四未给该值；等待山门逐件图"
+      },
+      "Height": {
+        "value": 240,
+        "label": "高度",
+        "unit": "mm",
+        "description": "A · SRC-013 表四 · 文献汇总的山门单材高"
+      },
+      "TipHeight": {
+        "value": 240,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 135.20000000000002,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 84.0,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-013",
+    "source_pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+    "source_references": [
+      {
+        "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+        "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "DL-FANG",
+    "name": "独乐寺山门·柱头枋截段",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "独乐寺山门 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1740,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 170,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 120,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-013",
+    "source_pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+    "source_references": [
+      {
+        "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+        "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "DL-TI",
+    "name": "独乐寺山门·替木",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "独乐寺山门 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 832.0,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 170,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 120,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-013",
+    "source_pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+    "source_references": [
+      {
+        "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+        "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "DL-SHUA",
+    "name": "独乐寺山门·耍头—里转横材",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "独乐寺山门 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1910,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 170,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 240,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-013",
+    "source_pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+    "source_references": [
+      {
+        "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+        "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "DL-SUPPORT",
+    "name": "独乐寺山门·昂尾承压展示块",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "独乐寺山门 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 170,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 170,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 120,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-013",
+    "source_pages": "PDF7 / 30页表四；PDF12–13 / 35–36页山门分析、图八九",
+    "source_references": [
+      {
+        "title": "王一臻、徐怡涛《辽代建筑营造“大尺”与尺度构成研究》",
+        "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "BG-ROOT",
+    "name": "保国寺大殿·瓜瓣栌斗",
+    "kind": "dou",
+    "geometry": "lobed",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 570,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Width": {
+        "value": 570,
+        "label": "Width",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomLength": {
+        "value": 400,
+        "label": "BottomLength",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomWidth": {
+        "value": 400,
+        "label": "BottomWidth",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Height": {
+        "value": 310,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Ear": {
+        "value": 120,
+        "label": "Ear",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Shoulder": {
+        "value": 124.0,
+        "label": "Shoulder",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Slot": {
+        "value": 145,
+        "label": "Slot",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+    ]
+  },
+  {
+    "id": "BG-SMALL",
+    "name": "保国寺大殿·长开小斗",
+    "kind": "dou",
+    "geometry": "dou",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 270,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Width": {
+        "value": 250,
+        "label": "Width",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomLength": {
+        "value": 190,
+        "label": "BottomLength",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomWidth": {
+        "value": 175,
+        "label": "BottomWidth",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Height": {
+        "value": 155,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Ear": {
+        "value": 68,
+        "label": "Ear",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Shoulder": {
+        "value": 62.0,
+        "label": "Shoulder",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Slot": {
+        "value": 145,
+        "label": "Slot",
+        "unit": "mm",
+        "description": "D · 图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+    ]
+  },
+  {
+    "id": "BG-HUA1",
+    "name": "保国寺大殿·第一跳华栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1190,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟，不以网络概述冒充原始测绘"
+      },
+      "Height": {
+        "value": 302,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "TipHeight": {
+        "value": 215,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 154.70000000000002,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 75.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "BG-HUA2",
+    "name": "保国寺大殿·第二跳华栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 2190,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟，不以网络概述冒充原始测绘"
+      },
+      "Height": {
+        "value": 302,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "TipHeight": {
+        "value": 215,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 175.0,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 75.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "BG-MUD",
+    "name": "保国寺大殿·泥道栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1130,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 待测绘详图"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟，不以网络概述冒充原始测绘"
+      },
+      "Height": {
+        "value": 215,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟；未取得2012专著测绘表，待统一核实"
+      },
+      "TipHeight": {
+        "value": 215,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 146.9,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 75.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "BG-SLOW",
+    "name": "保国寺大殿·正心慢栱展示段",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1800,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 待测绘详图"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟，不以网络概述冒充原始测绘"
+      },
+      "Height": {
+        "value": 215,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟；未取得2012专著测绘表，待统一核实"
+      },
+      "TipHeight": {
+        "value": 215,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 175.0,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 75.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "BG-LING",
+    "name": "保国寺大殿·令栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1130,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟，不以网络概述冒充原始测绘"
+      },
+      "Height": {
+        "value": 215,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟；未取得2012专著测绘表，待统一核实"
+      },
+      "TipHeight": {
+        "value": 215,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 146.9,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 75.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "BG-HUAHEAD",
+    "name": "保国寺大殿·承昂华头子前段研究件",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 690.0,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟，不以网络概述冒充原始测绘"
+      },
+      "Height": {
+        "value": 215,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟；未取得2012专著测绘表，待统一核实"
+      },
+      "TipHeight": {
+        "value": 215,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 175.0,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 75.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Rear": {
+        "value": -905.0,
+        "label": "后尾投影",
+        "unit": "mm",
+        "description": "C · SRC-015 图2 · 前檐柱x247至前内柱约438，按36px/m约5.3m；轴线识别、变形和图像分辨率影响大"
+      },
+      "Front": {
+        "value": 1595.0,
+        "label": "前出投影",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "BG-FANG",
+    "name": "保国寺大殿·柱头枋截段",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1800,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 87,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "BG-TI",
+    "name": "保国寺大殿·替木",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 904.0,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 87,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "BG-SHUA",
+    "name": "保国寺大殿·耍头—里转横材",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 3145,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 215,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "BG-SUPPORT",
+    "name": "保国寺大殿·昂尾承压展示块",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 145,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 87,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "BG-ANG1",
+    "name": "保国寺大殿·第1下昂完整研究身",
+    "kind": "ang",
+    "geometry": "ang",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Rear": {
+        "value": 5300,
+        "label": "后尾投影",
+        "unit": "mm",
+        "description": "C · SRC-015 图2 · 前檐柱x247至前内柱约438，按36px/m约5.3m；轴线识别、变形和图像分辨率影响大"
+      },
+      "Front": {
+        "value": 1595.0,
+        "label": "前出投影",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Seat": {
+        "value": 1000,
+        "label": "Seat",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟，不以网络概述冒充原始测绘"
+      },
+      "Height": {
+        "value": 215,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟；未取得2012专著测绘表，待统一核实"
+      },
+      "Tip": {
+        "value": 38.699999999999996,
+        "label": "Tip",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Slope": {
+        "value": 0.36,
+        "label": "斜率",
+        "unit": "比",
+        "description": "C · SRC-015 图2 · 前檐长昂斜线低分辨率估读；不宣称古法固定斜率"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+    ]
+  },
+  {
+    "id": "BG-ANG2",
+    "name": "保国寺大殿·第2下昂完整研究身",
+    "kind": "ang",
+    "geometry": "ang",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "保国寺大殿 / 实物研究",
+    "parameters": {
+      "Rear": {
+        "value": 5300,
+        "label": "后尾投影",
+        "unit": "mm",
+        "description": "C · SRC-015 图2 · 前檐柱x247至前内柱约438，按36px/m约5.3m；轴线识别、变形和图像分辨率影响大"
+      },
+      "Front": {
+        "value": 2095.0,
+        "label": "前出投影",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Seat": {
+        "value": 1500,
+        "label": "Seat",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Thickness": {
+        "value": 145,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟，不以网络概述冒充原始测绘"
+      },
+      "Height": {
+        "value": 215,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 用材暂拟；未取得2012专著测绘表，待统一核实"
+      },
+      "Tip": {
+        "value": 38.699999999999996,
+        "label": "Tip",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Slope": {
+        "value": 0.36,
+        "label": "斜率",
+        "unit": "比",
+        "description": "C · SRC-015 图2 · 前檐长昂斜线低分辨率估读；不宣称古法固定斜率"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-015",
+    "source_pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+    "source_references": [
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿平面、空间形式及厦两头做法的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12176809"
+      },
+      {
+        "title": "张十庆《保国寺大殿复原研究——关于大殿瓜楞柱样式与构造的探讨》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+    ]
+  },
+  {
+    "id": "FG-ROOT",
+    "name": "佛光寺东大殿·柱头栌斗",
+    "kind": "dou",
+    "geometry": "dou",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 672,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Width": {
+        "value": 672,
+        "label": "Width",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomLength": {
+        "value": 462,
+        "label": "BottomLength",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomWidth": {
+        "value": 462,
+        "label": "BottomWidth",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Height": {
+        "value": 420,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Ear": {
+        "value": 168,
+        "label": "Ear",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Shoulder": {
+        "value": 168.0,
+        "label": "Shoulder",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Slot": {
+        "value": 210,
+        "label": "Slot",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+    ]
+  },
+  {
+    "id": "FG-SMALL",
+    "name": "佛光寺东大殿·长开小斗",
+    "kind": "dou",
+    "geometry": "dou",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 336,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Width": {
+        "value": 336,
+        "label": "Width",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomLength": {
+        "value": 252,
+        "label": "BottomLength",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "BottomWidth": {
+        "value": 252,
+        "label": "BottomWidth",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Height": {
+        "value": 252,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Ear": {
+        "value": 126,
+        "label": "Ear",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Shoulder": {
+        "value": 100.80000000000001,
+        "label": "Shoulder",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "Slot": {
+        "value": 210,
+        "label": "Slot",
+        "unit": "mm",
+        "description": "D · 讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "讲稿PDF17、26–28；SRC-012 PDF14附表1；斗耳槽深、凹曲面和方向为展示解释；斗为双向槽，原开口方向仍待逐件核实"
+    ]
+  },
+  {
+    "id": "FG-HUA1",
+    "name": "佛光寺东大殿·第一跳华栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1344,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF26 · 手工样本统计后采用210；去特异均值210.3"
+      },
+      "Height": {
+        "value": 441,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF27 · 讲稿采用21分；实测均值431.3等另列，不混用"
+      },
+      "TipHeight": {
+        "value": 315,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 174.72,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 110.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "FG-HUA2",
+    "name": "佛光寺东大殿·第二跳华栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 2226,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF26 · 手工样本统计后采用210；去特异均值210.3"
+      },
+      "Height": {
+        "value": 441,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF27 · 讲稿采用21分；实测均值431.3等另列，不混用"
+      },
+      "TipHeight": {
+        "value": 315,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 191.1,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 110.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "FG-MUD",
+    "name": "佛光寺东大殿·泥道栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1302,
+        "label": "长度",
+        "unit": "mm",
+        "description": "B · SRC-012 附表1；SRC-014 PDF27 · 取62×21；附表抽样1300、参考1290并存"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF26 · 手工样本统计后采用210；去特异均值210.3"
+      },
+      "Height": {
+        "value": 315,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF27 · 讲稿15分×21；未冒充每件现状实测"
+      },
+      "TipHeight": {
+        "value": 315,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 169.26000000000002,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 110.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "FG-SLOW",
+    "name": "佛光寺东大殿·正心慢栱展示段",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 2184,
+        "label": "长度",
+        "unit": "mm",
+        "description": "B · SRC-012 附表1 · 取104×21；附表抽样2175、参考2190，非唯一设计结论"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF26 · 手工样本统计后采用210；去特异均值210.3"
+      },
+      "Height": {
+        "value": 315,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF27 · 讲稿15分×21；未冒充每件现状实测"
+      },
+      "TipHeight": {
+        "value": 315,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 191.1,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 110.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "FG-LING",
+    "name": "佛光寺东大殿·令栱",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 1218,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF26 · 手工样本统计后采用210；去特异均值210.3"
+      },
+      "Height": {
+        "value": 315,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF27 · 讲稿15分×21；未冒充每件现状实测"
+      },
+      "TipHeight": {
+        "value": 315,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 158.34,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 110.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "FG-HUAHEAD",
+    "name": "佛光寺东大殿·承昂华头子前段研究件",
+    "kind": "gong",
+    "geometry": "gong",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 798.0,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF26 · 手工样本统计后采用210；去特异均值210.3"
+      },
+      "Height": {
+        "value": 315,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF27 · 讲稿15分×21；未冒充每件现状实测"
+      },
+      "TipHeight": {
+        "value": 315,
+        "label": "TipHeight",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Roll": {
+        "value": 191.1,
+        "label": "Roll",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Drop": {
+        "value": 110.25,
+        "label": "Drop",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "Rear": {
+        "value": -861.0,
+        "label": "后尾投影",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 105分展示尾段；未取得原件全长"
+      },
+      "Front": {
+        "value": 1659.0,
+        "label": "前出投影",
+        "unit": "mm",
+        "description": "D · 两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
+    ]
+  },
+  {
+    "id": "FG-FANG",
+    "name": "佛光寺东大殿·柱头枋截段",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 2184,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 126,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "FG-TI",
+    "name": "佛光寺东大殿·替木",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 974.4000000000001,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 126,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "FG-SHUA",
+    "name": "佛光寺东大殿·耍头—里转横材",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 3171,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 315,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "FG-SUPPORT",
+    "name": "佛光寺东大殿·昂尾承压展示块",
+    "kind": "accessory",
+    "geometry": "box",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Length": {
+        "value": 210,
+        "label": "长度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "Height": {
+        "value": 126,
+        "label": "高度",
+        "unit": "mm",
+        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+    ]
+  },
+  {
+    "id": "FG-ANG1",
+    "name": "佛光寺东大殿·第1下昂完整研究身",
+    "kind": "ang",
+    "geometry": "ang",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Rear": {
+        "value": 2205,
+        "label": "后尾投影",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 105分展示尾段；未取得原件全长"
+      },
+      "Front": {
+        "value": 1659.0,
+        "label": "前出投影",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Seat": {
+        "value": 987,
+        "label": "Seat",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF26 · 手工样本统计后采用210；去特异均值210.3"
+      },
+      "Height": {
+        "value": 315,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF27 · 讲稿15分×21；未冒充每件现状实测"
+      },
+      "Tip": {
+        "value": 56.699999999999996,
+        "label": "Tip",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Slope": {
+        "value": 0.44680851063829785,
+        "label": "斜率",
+        "unit": "比",
+        "description": "B · SRC-014 PDF28 · 研究者采用的昂制斜率"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+    ]
+  },
+  {
+    "id": "FG-ANG2",
+    "name": "佛光寺东大殿·第2下昂完整研究身",
+    "kind": "ang",
+    "geometry": "ang",
+    "asset_class": "专用模型",
+    "status": "实物案例研究件 / 待核实",
+    "tradition": "佛光寺东大殿 / 实物研究",
+    "parameters": {
+      "Rear": {
+        "value": 2205,
+        "label": "后尾投影",
+        "unit": "mm",
+        "description": "D · 本轮假设 · 105分展示尾段；未取得原件全长"
+      },
+      "Front": {
+        "value": 2100.0,
+        "label": "前出投影",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Seat": {
+        "value": 1533,
+        "label": "Seat",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Thickness": {
+        "value": 210,
+        "label": "厚度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF26 · 手工样本统计后采用210；去特异均值210.3"
+      },
+      "Height": {
+        "value": 315,
+        "label": "高度",
+        "unit": "mm",
+        "description": "B · SRC-014 PDF27 · 讲稿15分×21；未冒充每件现状实测"
+      },
+      "Tip": {
+        "value": 56.699999999999996,
+        "label": "Tip",
+        "unit": "mm",
+        "description": "D · 后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+      },
+      "Slope": {
+        "value": 0.44680851063829785,
+        "label": "斜率",
+        "unit": "比",
+        "description": "B · SRC-014 PDF28 · 研究者采用的昂制斜率"
+      },
+      "OutputScale": {
+        "value": 0.05,
+        "label": "输出缩尺",
+        "unit": "倍",
+        "description": "独立输出缩尺1:20；另验证1:10，不改变历史尺寸"
+      }
+    },
+    "evidence": "SRC-014",
+    "source_pages": "讲稿PDF17、26–28；SRC-012 PDF14附表1",
+    "source_references": [
+      {
+        "title": "肖旻《镇国寺大殿尺度规律研究》",
+        "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
+      },
+      {
+        "title": "张荣《中国五台山佛光寺东大殿建筑数字化勘察数据分析与唐代材分°营造法式研究》",
+        "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
+      }
+    ],
+    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
+    "assumptions": [
+      "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
+      "尺寸证据A实测转引、B文献复原、C图线推导、D本轮假设；源件参数卡逐项保留。",
+      "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
+      "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
+      "后尾按已取得图版的支承关系研究；前端水平承座及昂鼻轮廓为暂拟，不声称原件全长与交口已核。"
+    ]
+  }
+]

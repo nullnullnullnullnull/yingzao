@@ -1,0 +1,128 @@
+{
+  "key": "BG",
+  "id": "ASM-008",
+  "building": "保国寺大殿",
+  "title": "七铺作双抄双下昂",
+  "h": 215,
+  "q": 87,
+  "w": 145,
+  "jumps": [
+    500,
+    1000,
+    1500,
+    2000
+  ],
+  "inner": 1000,
+  "root": [
+    570,
+    570,
+    400,
+    400,
+    310,
+    120
+  ],
+  "small": [
+    270,
+    250,
+    190,
+    175,
+    155,
+    68
+  ],
+  "mud": 1130,
+  "slow": 1800,
+  "ling": 1130,
+  "slope": 0.36,
+  "tail": 5300,
+  "source": "SRC-015",
+  "pages": "图2当心间西视现状横剖面；图5–9柱斗分瓣；图12复原横剖面",
+  "evidence": {
+    "MaterialHeight": {
+      "value": 215,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "用材暂拟；未取得2012专著测绘表，待统一核实",
+      "unit": "mm"
+    },
+    "MaterialWidth": {
+      "value": 145,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "用材暂拟，不以网络概述冒充原始测绘",
+      "unit": "mm"
+    },
+    "QiHeight": {
+      "value": 87,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "暂拟栔高，待原测表",
+      "unit": "mm"
+    },
+    "OuterReach": {
+      "value": 2000,
+      "grade": "C",
+      "source": "SRC-015 图2",
+      "note": "原图3m比例尺约108px；檐柱x247至外端约175，约2m；低分辨率估读，非明数",
+      "unit": "mm"
+    },
+    "AngTail": {
+      "value": 5300,
+      "grade": "C",
+      "source": "SRC-015 图2",
+      "note": "前檐柱x247至前内柱约438，按36px/m约5.3m；轴线识别、变形和图像分辨率影响大",
+      "unit": "mm"
+    },
+    "AngSlope": {
+      "value": 0.36,
+      "grade": "C",
+      "source": "SRC-015 图2",
+      "note": "前檐长昂斜线低分辨率估读；不宣称古法固定斜率",
+      "unit": "比"
+    },
+    "RootWidth": {
+      "value": 570,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "瓜瓣栌斗包络；8瓣为展示解释，不推定每一檐柱瓣数一致",
+      "unit": "mm"
+    },
+    "MudLength": {
+      "value": 1130,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "待测绘详图",
+      "unit": "mm"
+    },
+    "SlowLength": {
+      "value": 1800,
+      "grade": "D",
+      "source": "本轮假设",
+      "note": "待测绘详图",
+      "unit": "mm"
+    }
+  },
+  "parts": {
+    "ROOT": "BG-ROOT",
+    "SMALL": "BG-SMALL",
+    "HUA1": "BG-HUA1",
+    "HUA2": "BG-HUA2",
+    "MUD": "BG-MUD",
+    "SLOW": "BG-SLOW",
+    "LING": "BG-LING",
+    "HUAHEAD": "BG-HUAHEAD",
+    "FANG": "BG-FANG",
+    "TI": "BG-TI",
+    "SHUA": "BG-SHUA",
+    "SUPPORT": "BG-SUPPORT",
+    "ANG1": "BG-ANG1",
+    "ANG2": "BG-ANG2"
+  },
+  "modeling_grade": "research",
+  "axis": "出版图示代表类型；具体轴位待核",
+  "evidence_levels": {
+    "A": "实测转引",
+    "B": "文献复原",
+    "C": "图线推导",
+    "D": "展示假设"
+  }
+}
