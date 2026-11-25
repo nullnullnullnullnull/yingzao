@@ -1,0 +1,77 @@
+{
+  "checked_on": "2026-11-26",
+  "cases": [
+    {
+      "part": "ZG-SHUA",
+      "source": "SRC-012",
+      "pages": "PDF7–9 表2–4、PDF14附录",
+      "observed": "栱长与出跳尺度分析，不提供本件完整头部侧样、平面宽度和后尾榫卯。",
+      "head": "完整头部详图未取得",
+      "body": "沿用旧包络；当前长度、厚度、高度均不提升证据等级",
+      "rear": "后尾与真实梁架连接未取得",
+      "joints": "原装配切口仍为D级几何解释",
+      "decision": "保留原版；新增D级参数试探候选，不纳入默认生产",
+      "next_evidence": "本轴位逐件侧样、平面与剖面、内连接及修缮年代记录"
+    },
+    {
+      "part": "DL-SHUA",
+      "source": "SRC-013",
+      "pages": "PDF7 表4、PDF12–13 图8/9",
+      "observed": "山门整体控制尺寸与剖面，不可移用论文中观音阁或开善寺的耍头尺寸。",
+      "head": "完整头部详图未取得",
+      "body": "沿用旧包络；当前长度、厚度、高度均不提升证据等级",
+      "rear": "后尾与真实梁架连接未取得",
+      "joints": "原装配切口仍为D级几何解释",
+      "decision": "保留原版；新增D级参数试探候选，不纳入默认生产",
+      "next_evidence": "本轴位逐件侧样、平面与剖面、内连接及修缮年代记录"
+    },
+    {
+      "part": "BG-SHUA",
+      "source": "SRC-015",
+      "pages": "图2现状剖面、图5–9柱斗节点",
+      "observed": "剖面用于位置关系；柱斗局部照片并非耍头完整详图，不能据此定耍头雕形。",
+      "head": "完整头部详图未取得",
+      "body": "沿用旧包络；当前长度、厚度、高度均不提升证据等级",
+      "rear": "后尾与真实梁架连接未取得",
+      "joints": "原装配切口仍为D级几何解释",
+      "decision": "保留原版；新增D级参数试探候选，不纳入默认生产",
+      "next_evidence": "本轴位逐件侧样、平面与剖面、内连接及修缮年代记录"
+    },
+    {
+      "part": "FG-SHUA",
+      "source": "SRC-014",
+      "pages": "PDF17铺作示意、PDF26–28尺寸/昂斜率",
+      "observed": "PDF17标有翼形耍头；未给本件头部平面翼宽、转折坐标及完整后尾连接尺寸。",
+      "head": "FG仅有翼形称谓及示意；其余完整头形未取得",
+      "body": "沿用旧包络；当前长度、厚度、高度均不提升证据等级",
+      "rear": "后尾与真实梁架连接未取得",
+      "joints": "原装配切口仍为D级几何解释",
+      "decision": "保留原版；新增D级参数试探候选，不纳入默认生产",
+      "next_evidence": "本轴位逐件侧样、平面与剖面、内连接及修缮年代记录"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "tmp/pdfs/zhenguo.pdf",
+      "sha256": "d5782b216a4c4b5ad2c88ab034aa4e271c9c964e31bcbe21e0a9bb13c47bd643"
+    },
+    {
+      "path": "tmp/pdfs/dule.pdf",
+      "sha256": "7daa2f8f78d2d184da3e469e2b3325048c11a230122db99b4307dc87b8aeff3a"
+    },
+    {
+      "path": "tmp/pdfs/foguang-talk.pdf",
+      "sha256": "26dc883207ce05d48c77018dd11825a33eca670ae60f02dbfbf9f6f4776e069b"
+    },
+    {
+      "path": "tmp/pdfs/baoguo-plan.html",
+      "sha256": "ea693778352a1232340d8c108b81f1aa31fcf903c702d58d830fa9047a5bb863"
+    }
+  ],
+  "supplement": {
+    "url": "https://www.icomoschina.org.cn/content/details78_10836.html",
+    "title": "张荣：佛光寺东大殿文物本体及环境监测与预防性保护研究",
+    "use": "勘察与监测背景，不作为耍头精细尺寸来源"
+  },
+  "limitation": "公开补充检索未取得可直接替换四件完整包络的逐件实测图，不等于文献中不存在。"
+}

@@ -811,7 +811,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "D级未确认耍头包络；独立参数候选见研究版本，默认源件保留",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -819,34 +819,38 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
-    ]
+    ],
+    "object_role": "envelope",
+    "geometry_family": "unverified_shuatou_envelope",
+    "evidence_scope": "D；包络未确认；栱长与出跳尺度分析，不提供本件完整头部侧样、平面宽度和后尾榫卯。",
+    "manufacturing_role": "research_sample_only"
   },
   {
     "id": "ZG-SUPPORT",
     "name": "镇国寺万佛殿·昂尾承压展示块",
     "kind": "accessory",
     "geometry": "box",
-    "asset_class": "专用模型",
-    "status": "实物案例研究件 / 待核实",
+    "asset_class": "研究辅助对象",
+    "status": "D级关系辅助对象",
     "tradition": "镇国寺万佛殿 / 实物研究",
     "parameters": {
       "Length": {
         "value": 153,
         "label": "长度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "Thickness": {
         "value": 153,
         "label": "厚度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "Height": {
         "value": 107,
         "label": "高度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "OutputScale": {
         "value": 0.05,
@@ -863,7 +867,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "关系辅助几何；非历史构件，非真实梁架或打印夹具",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -871,7 +875,11 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
-    ]
+    ],
+    "object_role": "relationship_proxy",
+    "geometry_family": "rectangular_relationship_proxy",
+    "evidence_scope": "D；仅昂尾关系展示，真实承压构件、压重和屋架连接未取得依据",
+    "manufacturing_role": "excluded_proxy"
   },
   {
     "id": "ZG-ANG1",
@@ -1762,7 +1770,7 @@
         "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "D级未确认耍头包络；独立参数候选见研究版本，默认源件保留",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1770,34 +1778,38 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
-    ]
+    ],
+    "object_role": "envelope",
+    "geometry_family": "unverified_shuatou_envelope",
+    "evidence_scope": "D；包络未确认；山门整体控制尺寸与剖面，不可移用论文中观音阁或开善寺的耍头尺寸。",
+    "manufacturing_role": "research_sample_only"
   },
   {
     "id": "DL-SUPPORT",
     "name": "独乐寺山门·昂尾承压展示块",
     "kind": "accessory",
     "geometry": "box",
-    "asset_class": "专用模型",
-    "status": "实物案例研究件 / 待核实",
+    "asset_class": "研究辅助对象",
+    "status": "D级关系辅助对象",
     "tradition": "独乐寺山门 / 实物研究",
     "parameters": {
       "Length": {
         "value": 170,
         "label": "长度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "Thickness": {
         "value": 170,
         "label": "厚度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "Height": {
         "value": 120,
         "label": "高度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "OutputScale": {
         "value": 0.05,
@@ -1814,7 +1826,7 @@
         "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "关系辅助几何；非历史构件，非真实梁架或打印夹具",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1822,7 +1834,11 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
-    ]
+    ],
+    "object_role": "relationship_proxy",
+    "geometry_family": "rectangular_relationship_proxy",
+    "evidence_scope": "D；仅昂尾关系展示，真实承压构件、压重和屋架连接未取得依据",
+    "manufacturing_role": "excluded_proxy"
   },
   {
     "id": "BG-ROOT",
@@ -2689,7 +2705,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "D级未确认耍头包络；独立参数候选见研究版本，默认源件保留",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -2697,34 +2713,38 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
-    ]
+    ],
+    "object_role": "envelope",
+    "geometry_family": "unverified_shuatou_envelope",
+    "evidence_scope": "D；包络未确认；剖面用于位置关系；柱斗局部照片并非耍头完整详图，不能据此定耍头雕形。",
+    "manufacturing_role": "research_sample_only"
   },
   {
     "id": "BG-SUPPORT",
     "name": "保国寺大殿·昂尾承压展示块",
     "kind": "accessory",
     "geometry": "box",
-    "asset_class": "专用模型",
-    "status": "实物案例研究件 / 待核实",
+    "asset_class": "研究辅助对象",
+    "status": "D级关系辅助对象",
     "tradition": "保国寺大殿 / 实物研究",
     "parameters": {
       "Length": {
         "value": 145,
         "label": "长度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "Thickness": {
         "value": 145,
         "label": "厚度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "Height": {
         "value": 87,
         "label": "高度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "OutputScale": {
         "value": 0.05,
@@ -2745,7 +2765,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "关系辅助几何；非历史构件，非真实梁架或打印夹具",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -2753,7 +2773,11 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
-    ]
+    ],
+    "object_role": "relationship_proxy",
+    "geometry_family": "rectangular_relationship_proxy",
+    "evidence_scope": "D；仅昂尾关系展示，真实承压构件、压重和屋架连接未取得依据",
+    "manufacturing_role": "excluded_proxy"
   },
   {
     "id": "BG-ANG1",
@@ -3785,7 +3809,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "D级未确认耍头包络；独立参数候选见研究版本，默认源件保留",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -3793,34 +3817,38 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
-    ]
+    ],
+    "object_role": "envelope",
+    "geometry_family": "unverified_shuatou_envelope",
+    "evidence_scope": "D；包络未确认；PDF17标有翼形耍头；未给本件头部平面翼宽、转折坐标及完整后尾连接尺寸。",
+    "manufacturing_role": "research_sample_only"
   },
   {
     "id": "FG-SUPPORT",
     "name": "佛光寺东大殿·昂尾承压展示块",
     "kind": "accessory",
     "geometry": "box",
-    "asset_class": "专用模型",
-    "status": "实物案例研究件 / 待核实",
+    "asset_class": "研究辅助对象",
+    "status": "D级关系辅助对象",
     "tradition": "佛光寺东大殿 / 实物研究",
     "parameters": {
       "Length": {
         "value": 210,
         "label": "长度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "Thickness": {
         "value": 210,
         "label": "厚度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "Height": {
         "value": 126,
         "label": "高度",
         "unit": "mm",
-        "description": "D · 连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
+        "description": "D · 本项目关系展示块参数；不代表实测构件或已还原耍头"
       },
       "OutputScale": {
         "value": 0.05,
@@ -3841,7 +3869,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "关系辅助几何；非历史构件，非真实梁架或打印夹具",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -3849,7 +3877,11 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "连接与端部轮廓待详图；直方仅表示本轮支承包络，不冒充已复原的耍头雕形。"
-    ]
+    ],
+    "object_role": "relationship_proxy",
+    "geometry_family": "rectangular_relationship_proxy",
+    "evidence_scope": "D；仅昂尾关系展示，真实承压构件、压重和屋架连接未取得依据",
+    "manufacturing_role": "excluded_proxy"
   },
   {
     "id": "FG-ANG1",
