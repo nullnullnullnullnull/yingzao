@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-25",
+  "node": "ASM-002",
+  "parts": 23,
+  "assemblies": 2,
+  "node_test_count": 8,
+  "http_resources_checked": 217,
+  "http_all_200": true,
+  "actual_download_zip_reopened_in_freecad": true,
+  "zip_has_five_portable_source_dependencies": true,
+  "browser_checks": [
+    "Real WebGL assembly: two node-specific parts distinguished by asset-class colour",
+    "Five source parts and correct five support layer labels",
+    "100 percent CAD-derived explosion: all five instances visible after normal panel scrolling/reset",
+    "Hide shoe, highlight upper ang, linked part navigation to ANG-003",
+    "Per-node source references to volume30 scan and volume4; local scope and 45-degree interpretation shown",
+    "STEP download label reports 5 independent solids",
+    "390x844 viewport: no horizontal overflow, assembled and fully exploded geometry displayed",
+    "No browser error or warning logs"
+  ],
+  "viewport_reset": true,
+  "published": false,
+  "limitations": [
+    "Local support node, not complete five-puzuo structure",
+    "No physical printing or load validation"
+  ]
+}

@@ -109,7 +109,7 @@ export class ModelViewer {
     const geometries = await Promise.all(instances.map(instance => geometryFor(instance.mesh)));
     if (sequence !== this.sequence) { geometries.forEach(geometry => geometry.dispose()); return; }
     instances.forEach((instance, index) => {
-      const baseColor = assembly && instance.part.startsWith('SP-') ? '#8ca99c' : '#bd925c';
+      const baseColor = assembly && instance.assetClass === '专用模型' ? '#8ca99c' : '#bd925c';
       const material = new THREE.MeshStandardMaterial({ color: baseColor, roughness: .83, metalness: 0, flatShading: true });
       const mesh = new THREE.Mesh(geometries[index], material);
       mesh.castShadow = mesh.receiveShadow = true;

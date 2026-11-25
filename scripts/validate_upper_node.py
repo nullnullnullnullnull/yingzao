@@ -1,4 +1,6 @@
 """Reopen and independently verify ASM-002 contacts, dimensions and portability."""
+import argparse
+import zipfile
 import itertools
 import json
 from pathlib import Path
@@ -96,4 +98,21 @@ def main():
     print('VERIFIED ASM-002: 4 source-parameter/scale cases, 4 area contacts, STEP, explosion, portable links',flush=True)
 
 
-if __name__=='__main__':main()
+def validate_bundle(path):
+    with tempfile.TemporaryDirectory(prefix='yingzao-node-zip-') as directory:
+        root=Path(directory)
+        with zipfile.ZipFile(path) as archive:
+            assert archive.testzip() is None
+            assert all(not Path(n).is_absolute() and '..' not in Path(n).parts for n in archive.namelist())
+            archive.extractall(root)
+        doc,links=open_node(root/'assemblies'/IDENT/f'{IDENT}.FCStd')
+        check(doc,links)
+        assert all(Path(l.LinkedObject.Document.FileName).resolve().is_relative_to(root.resolve()) for l in links.values())
+        close_all()
+    print('VERIFIED ASM-002 downloadable ZIP: five portable source dependencies',flush=True)
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser();parser.add_argument('--bundle');args=parser.parse_args()
+    if args.bundle:validate_bundle(args.bundle)
+    else:main()

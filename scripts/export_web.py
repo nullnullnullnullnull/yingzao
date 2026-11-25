@@ -126,6 +126,7 @@ def main():
                       "downloads":{ext:copy_asset(ROOT/"models"/ident/f"{ident}.FCStd" if ext=="FCStd" else ROOT/"exports"/ident/f"{ident}.{ext}") for ext in ("FCStd","step","stl")},
                       "notes":copy_asset(ROOT/"models"/ident/"README.md"),
                       "sourceSha256":hashlib.sha256(path.read_bytes()).hexdigest()})
+    parts_by_id={p["id"]:p for p in parts}
     assemblies=[]
     for cfg in assembly_configs:
         ident=cfg['id'];folder=ROOT/"assemblies"/ident
@@ -133,7 +134,7 @@ def main():
         instances=[];shapes=[]
         for item in cfg['instances']:
             link=doc.getObject(item['id']);shape=link.Shape.copy();shapes.append(shape)
-            instances.append({"id":item['id'],"part":item['part'],"name":item['name'],"layer":item['layer'],
+            instances.append({"id":item['id'],"part":item['part'],"name":item['name'],"layer":item['layer'],"assetClass":parts_by_id[item['part']]["assetClass"],
                               "mesh":mesh(shape,Path('meshes')/ident/f"{item['id']}.json")})
         # Read actual exploded positions from FreeCAD rather than reconstructing the assembly in JS.
         before={i['id']:doc.getObject(i['id']).Shape.BoundBox.Center for i in cfg['instances']}
@@ -153,18 +154,23 @@ def main():
                 note=ROOT/"models"/entry['part']/"README.md";zip_entry(archive,note.relative_to(ROOT).as_posix(),note.read_bytes())
             zip_entry(archive,'打开说明.txt','解压整个压缩包，保留目录结构。在 FreeCAD 中打开 assemblies/'+ident+'/'+ident+'.FCStd。\n本包为研究模型，未打印验证。\n')
         report=json.loads((ROOT/'reports'/f'{ident}-independent-validation.json').read_text())
-        assemblies.append({"id":ident,"name":cfg['name'],"version":cfg['version'],"status":"研究装配", "scale":cfg['mm_per_fen'],
+        copy_asset(ROOT/'reports'/f'{ident}-independent-validation.json')
+        evidence=cfg.get('evidence','EV-009 / EV-010 / EV-011')
+        if isinstance(evidence,list):evidence=' / '.join(evidence)
+        assemblies.append({"id":ident,"name":cfg['name'],"version":cfg['version'],"status":"局部研究装配" if ident=="ASM-002" else "研究装配", "scale":cfg['mm_per_fen'],
+                           "layers":cfg.get("layers",["底部栌枓","交叠栱身","暗栔样段","上层枓","上承方材"]),
+                           "sourceReferences":cfg.get("source_references",[{"title":"《营造法式》卷十七","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"}]),
                            "bounds":report['bbox_mm_at_2_mm_per_fen'],"instances":instances,"bom":bom,
                            "thumbnail":"generated/"+thumb.as_posix(),"preview":copy_asset(ROOT/'previews'/ident/'assembled.png'),
                            "explodedPreview":copy_asset(ROOT/'previews'/ident/'exploded.png'),
-                           "evidence":"EV-009 / EV-010 / EV-011","sourcePages":"卷十七·十八，斗口跳构件清单；卷四·栱与枓",
-                           "assumptions":["基于条文建立数字研究装配，非现存建筑测绘复原。","华栱内端、出跳斗心以及暗栔、上承方材样段尺寸包含展示假设。","继承枓的欹凹、隔口包耳和卷杀待考证内容；尚未打印及承载验证。"],
+                           "evidence":evidence,"sourcePages":cfg.get("source_pages","卷十七·十八，斗口跳构件清单；卷四·栱与枓"),
+                           "assumptions":cfg.get("assumptions",["基于条文建立数字研究装配，非现存建筑测绘复原。","华栱内端、出跳斗心以及暗栔、上承方材样段尺寸包含展示假设。","继承枓的欹凹、隔口包耳和卷杀待考证内容；尚未打印及承载验证。"]),
                            "downloads":{"bundle":'generated/files/'+bundle.name,"step":copy_asset(folder/f'{ident}.step'),"bom":copy_asset(folder/'bom.json')},
                            "validation":{"interferenceFree":all(not c['positive_volume_interferences'] for c in report['reopened_cases']),
                                          "portable":report['relative_links_portable'],"printed":False},
                            "notes":copy_asset(folder/'README.md')})
     docs=[]
-    for filename,title in [('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究')]:
+    for filename,title in [('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究'),('assemblies/upper-ang-node.md','上昂—靴楔具体节点')]:
         docs.append({'title':title,'url':copy_asset(ROOT/'docs'/filename)})
     sources=[{"title":"《营造法式》卷四","url":"https://zh.wikisource.org/wiki/營造法式/第四卷"},
              {"title":"《营造法式》卷十七","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"}]

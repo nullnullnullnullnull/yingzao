@@ -89,7 +89,20 @@ test('advanced models retain their own source, tradition and dimensional units',
   assert.ok(!measured.parameters.some(p => p.key === 'MmPerFen'));
   assert.deepEqual(filterParts(catalog.parts, { tradition: measured.tradition }).map(p => p.id), ['FG-001']);
   assert.equal(filterParts(catalog.parts, { query: '奉国寺', kind: 'accessory' })[0].id, 'FG-001');
-  assert.equal(filterParts(catalog.parts, { kind: 'ang' }).length, 2);
-  assert.equal(filterParts(catalog.parts, { kind: 'accessory' }).length, 4);
+  assert.equal(filterParts(catalog.parts, { kind: 'ang' }).length, 3);
+  assert.equal(filterParts(catalog.parts, { kind: 'accessory' }).length, 5);
   for (const part of catalog.parts) assert.ok(part.sourceReferences.length && part.scaleNote && part.geometryScope);
+});
+
+test('upper-ang local assembly has its own sources, five support layers and special parts', () => {
+  const node = catalog.assemblies.find(a => a.id === 'ASM-002');
+  assert.equal(node.instances.length, 5);
+  assert.equal(node.bom.length, 5);
+  assert.deepEqual(node.layers, ['下承交互枓', '三瓣靴楔', '节点上昂', '上承齐心枓', '横令栱']);
+  assert.ok(node.sourceReferences[0].title.includes('卷三十'));
+  assert.equal(node.evidence, 'EV-016 / EV-017');
+  assert.ok(node.assumptions.some(text => text.includes('不是完整五铺作')));
+  assert.deepEqual(node.instances.filter(i => i.assetClass === '专用模型').map(i => i.part).sort(), ['ACC-004', 'ANG-003']);
+  assert.ok(node.validation.interferenceFree && node.validation.portable);
+  assert.equal(catalog.assemblies.find(a => a.id === 'ASM-001').instances.length, 10);
 });

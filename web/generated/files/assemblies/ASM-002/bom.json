@@ -1,0 +1,52 @@
+[
+  {
+    "part": "DOU-003",
+    "quantity": 1,
+    "class": "standard",
+    "source": "models/DOU-003/DOU-003.FCStd",
+    "sha256": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
+    "instances": [
+      "LowerDou"
+    ]
+  },
+  {
+    "part": "ACC-004",
+    "quantity": 1,
+    "class": "special",
+    "source": "models/ACC-004/ACC-004.FCStd",
+    "sha256": "e74c083dabb558db989fac855becd2ae4f455666781b77680916a14dcf31c8f6",
+    "instances": [
+      "Shoe"
+    ]
+  },
+  {
+    "part": "ANG-003",
+    "quantity": 1,
+    "class": "special",
+    "source": "models/ANG-003/ANG-003.FCStd",
+    "sha256": "d4170c11e4f0646f2f3a08b6bf491619fbe29ec8a93fc30fc8593d3664410588",
+    "instances": [
+      "UpperAng"
+    ]
+  },
+  {
+    "part": "DOU-002",
+    "quantity": 1,
+    "class": "standard",
+    "source": "models/DOU-002/DOU-002.FCStd",
+    "sha256": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
+    "instances": [
+      "UpperDou"
+    ]
+  },
+  {
+    "part": "GONG-004",
+    "quantity": 1,
+    "class": "standard",
+    "source": "models/GONG-004/GONG-004.FCStd",
+    "sha256": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31",
+    "instances": [
+      "CrossGong"
+    ]
+  }
+]

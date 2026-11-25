@@ -85,7 +85,7 @@
 
 ![第二批研究总览](../previews/advanced-overview.png)
 
-复现：用 FreeCAD 内置 Python 运行 `scripts/build_advanced.py`，再运行 `scripts/validate_advanced.py`。验证只在内存修改参数，不覆盖保存的默认规格。可用参数检查点见各构件卡与 [独立报告](../reports/advanced-independent-validation.json)。昂栓提供宽4与5材分两规格；其余头段形制参数变化属于研究检查，不认定为新的历史规格。上昂与靴楔的整件待建原因见 [研究记录](../docs/advanced-components.md)。
+复现：用 FreeCAD 内置 Python 运行 `scripts/build_advanced.py`，再运行 `scripts/validate_advanced.py`。验证只在内存修改参数，不覆盖保存的默认规格。可用参数检查点见各构件卡与 [独立报告](../reports/advanced-independent-validation.json)。昂栓提供宽4与5材分两规格；其余头段形制参数变化属于研究检查，不认定为新的历史规格。该批交付时上昂与靴楔待建的原因见 [研究记录](../docs/advanced-components.md)。
 
 ## 上昂—靴楔节点补齐
 
