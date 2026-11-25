@@ -1,0 +1,1423 @@
+[
+  {
+    "id": "GONG-101",
+    "name": "补间单材华栱",
+    "english": "GONG-101",
+    "kind": "gong",
+    "geometry": "hua",
+    "version": "0.1.0",
+    "asset_class": "标准构件",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 72,
+        "label": "原型长",
+        "description": "卷四普通两卷头长度",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 15,
+        "label": "高",
+        "description": "补间单材",
+        "unit": "材分"
+      },
+      "RollCount": {
+        "value": 4,
+        "label": "卷瓣数",
+        "description": "固定拓扑",
+        "unit": "瓣"
+      },
+      "RollStepFen": {
+        "value": 4,
+        "label": "瓣长",
+        "description": "条文",
+        "unit": "材分"
+      },
+      "RollDropFen": {
+        "value": 9,
+        "label": "下杀",
+        "description": "条文",
+        "unit": "材分"
+      },
+      "EndSeatFen": {
+        "value": 10,
+        "label": "端坐处",
+        "description": "研究解释",
+        "unit": "材分"
+      },
+      "CentreSeatFen": {
+        "value": 10,
+        "label": "心坐处",
+        "description": "研究解释",
+        "unit": "材分"
+      },
+      "EyeDepthFen": {
+        "value": 3,
+        "label": "眼深",
+        "description": "单材",
+        "unit": "材分"
+      },
+      "NotchWidthFen": {
+        "value": 20,
+        "label": "底口宽",
+        "description": "卷四",
+        "unit": "材分"
+      },
+      "NotchDepthFen": {
+        "value": 5,
+        "label": "底口深",
+        "description": "卷四",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "尺寸与用途限本轮研究；细部与坐枓处沿用研究草模解释。",
+      "装配中的交口由明确的构件接触扣除生成，保留FreeCAD原生布尔特征；不是已逐项核定的传统榫卯。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "GONG-102",
+    "name": "第二抄长身华栱",
+    "english": "GONG-102",
+    "kind": "gong",
+    "geometry": "hua",
+    "version": "0.1.0",
+    "asset_class": "标准构件",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 112,
+        "label": "长",
+        "description": "第二抄四跳，七铺作第二跳减长的本轮解释",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 21,
+        "label": "高",
+        "description": "足材研究选型",
+        "unit": "材分"
+      },
+      "RollCount": {
+        "value": 4,
+        "label": "卷瓣数",
+        "description": "固定拓扑",
+        "unit": "瓣"
+      },
+      "RollStepFen": {
+        "value": 4,
+        "label": "瓣长",
+        "description": "条文",
+        "unit": "材分"
+      },
+      "RollDropFen": {
+        "value": 9,
+        "label": "下杀",
+        "description": "条文",
+        "unit": "材分"
+      },
+      "EndSeatFen": {
+        "value": 10,
+        "label": "端坐处",
+        "description": "研究解释",
+        "unit": "材分"
+      },
+      "CentreSeatFen": {
+        "value": 10,
+        "label": "心坐处",
+        "description": "研究解释",
+        "unit": "材分"
+      },
+      "EyeDepthFen": {
+        "value": 9,
+        "label": "眼深",
+        "description": "足材解释",
+        "unit": "材分"
+      },
+      "NotchWidthFen": {
+        "value": 20,
+        "label": "底口宽",
+        "description": "卷四",
+        "unit": "材分"
+      },
+      "NotchDepthFen": {
+        "value": 5,
+        "label": "底口深",
+        "description": "卷四",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "尺寸与用途限本轮研究；细部与坐枓处沿用研究草模解释。",
+      "装配中的交口由明确的构件接触扣除生成，保留FreeCAD原生布尔特征；不是已逐项核定的传统榫卯。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "COM-001",
+    "name": "外华头子内华栱·120",
+    "english": "COM-001",
+    "kind": "gong",
+    "geometry": "composite",
+    "version": "0.1.0",
+    "asset_class": "专用模型",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 120,
+        "label": "总长",
+        "description": "卷十七四跳/六跳结合当前跳距的投影解释",
+        "unit": "材分"
+      },
+      "FrontFen": {
+        "value": 48,
+        "label": "外端坐标",
+        "description": "外华头子含枓侧及9材分出头的研究解释",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 21,
+        "label": "高",
+        "description": "足材研究选型",
+        "unit": "材分"
+      },
+      "RollDropFen": {
+        "value": 9,
+        "label": "卷杀落差",
+        "description": "研究轮廓",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "尺寸与用途限本轮研究；细部与坐枓处沿用研究草模解释。",
+      "装配中的交口由明确的构件接触扣除生成，保留FreeCAD原生布尔特征；不是已逐项核定的传统榫卯。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "COM-002",
+    "name": "外华头子内华栱·172",
+    "english": "COM-002",
+    "kind": "gong",
+    "geometry": "composite",
+    "version": "0.1.0",
+    "asset_class": "专用模型",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 172,
+        "label": "总长",
+        "description": "卷十七四跳/六跳结合当前跳距的投影解释",
+        "unit": "材分"
+      },
+      "FrontFen": {
+        "value": 74,
+        "label": "外端坐标",
+        "description": "外华头子含枓侧及9材分出头的研究解释",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 21,
+        "label": "高",
+        "description": "足材研究选型",
+        "unit": "材分"
+      },
+      "RollDropFen": {
+        "value": 9,
+        "label": "卷杀落差",
+        "description": "研究轮廓",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "尺寸与用途限本轮研究；细部与坐枓处沿用研究草模解释。",
+      "装配中的交口由明确的构件接触扣除生成，保留FreeCAD原生布尔特征；不是已逐项核定的传统榫卯。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "ANG-105",
+    "name": "长身下昂·120",
+    "english": "ANG-105",
+    "kind": "ang",
+    "geometry": "ang",
+    "version": "0.1.0",
+    "asset_class": "专用模型",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "BodyProjectionFen": {
+        "value": 120,
+        "label": "昂身投影",
+        "description": "卷十七身长明数在本版取X投影，斜长含义仍待细核",
+        "unit": "材分"
+      },
+      "HeadFen": {
+        "value": 23,
+        "label": "头段投影",
+        "description": "卷四局部23",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 15,
+        "label": "身竖高",
+        "description": "材截面竖向解释",
+        "unit": "材分"
+      },
+      "SlopeRatio": {
+        "value": 0.4,
+        "label": "身斜率",
+        "description": "0.4/0.3为本轮节点参数，非条文明数",
+        "unit": "比"
+      },
+      "TipFen": {
+        "value": 2,
+        "label": "尖厚",
+        "description": "卷四",
+        "unit": "材分"
+      },
+      "SeatHalfFen": {
+        "value": 6,
+        "label": "坐枓半长",
+        "description": "研究平承面",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "包含完整选定昂身投影及23材分昂头，未将旧头段拉伸冒充整件。",
+      "卷十七身长的斜长/投影含义未定，本版明确取投影；相应斜率、端坐面为研究解释。",
+      "源件保留长尾，装配交口在装配内加工；未复原屋架压尾、结构受力与完整木作锁定。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "ANG-106A",
+    "name": "长身下昂·240",
+    "english": "ANG-106A",
+    "kind": "ang",
+    "geometry": "ang",
+    "version": "0.1.0",
+    "asset_class": "专用模型",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "BodyProjectionFen": {
+        "value": 240,
+        "label": "昂身投影",
+        "description": "卷十七身长明数在本版取X投影，斜长含义仍待细核",
+        "unit": "材分"
+      },
+      "HeadFen": {
+        "value": 23,
+        "label": "头段投影",
+        "description": "卷四局部23",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 15,
+        "label": "身竖高",
+        "description": "材截面竖向解释",
+        "unit": "材分"
+      },
+      "SlopeRatio": {
+        "value": 0.4,
+        "label": "身斜率",
+        "description": "0.4/0.3为本轮节点参数，非条文明数",
+        "unit": "比"
+      },
+      "TipFen": {
+        "value": 2,
+        "label": "尖厚",
+        "description": "卷四",
+        "unit": "材分"
+      },
+      "SeatHalfFen": {
+        "value": 6,
+        "label": "坐枓半长",
+        "description": "研究平承面",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "包含完整选定昂身投影及23材分昂头，未将旧头段拉伸冒充整件。",
+      "卷十七身长的斜长/投影含义未定，本版明确取投影；相应斜率、端坐面为研究解释。",
+      "源件保留长尾，装配交口在装配内加工；未复原屋架压尾、结构受力与完整木作锁定。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "ANG-106B",
+    "name": "长身下昂·150",
+    "english": "ANG-106B",
+    "kind": "ang",
+    "geometry": "ang",
+    "version": "0.1.0",
+    "asset_class": "专用模型",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "BodyProjectionFen": {
+        "value": 150,
+        "label": "昂身投影",
+        "description": "卷十七身长明数在本版取X投影，斜长含义仍待细核",
+        "unit": "材分"
+      },
+      "HeadFen": {
+        "value": 23,
+        "label": "头段投影",
+        "description": "卷四局部23",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 15,
+        "label": "身竖高",
+        "description": "材截面竖向解释",
+        "unit": "材分"
+      },
+      "SlopeRatio": {
+        "value": 0.3,
+        "label": "身斜率",
+        "description": "0.4/0.3为本轮节点参数，非条文明数",
+        "unit": "比"
+      },
+      "TipFen": {
+        "value": 2,
+        "label": "尖厚",
+        "description": "卷四",
+        "unit": "材分"
+      },
+      "SeatHalfFen": {
+        "value": 6,
+        "label": "坐枓半长",
+        "description": "研究平承面",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "包含完整选定昂身投影及23材分昂头，未将旧头段拉伸冒充整件。",
+      "卷十七身长的斜长/投影含义未定，本版明确取投影；相应斜率、端坐面为研究解释。",
+      "源件保留长尾，装配交口在装配内加工；未复原屋架压尾、结构受力与完整木作锁定。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "ANG-107A",
+    "name": "长身下昂·270",
+    "english": "ANG-107A",
+    "kind": "ang",
+    "geometry": "ang",
+    "version": "0.1.0",
+    "asset_class": "专用模型",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "BodyProjectionFen": {
+        "value": 270,
+        "label": "昂身投影",
+        "description": "卷十七身长明数在本版取X投影，斜长含义仍待细核",
+        "unit": "材分"
+      },
+      "HeadFen": {
+        "value": 23,
+        "label": "头段投影",
+        "description": "卷四局部23",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 15,
+        "label": "身竖高",
+        "description": "材截面竖向解释",
+        "unit": "材分"
+      },
+      "SlopeRatio": {
+        "value": 0.4,
+        "label": "身斜率",
+        "description": "0.4/0.3为本轮节点参数，非条文明数",
+        "unit": "比"
+      },
+      "TipFen": {
+        "value": 2,
+        "label": "尖厚",
+        "description": "卷四",
+        "unit": "材分"
+      },
+      "SeatHalfFen": {
+        "value": 6,
+        "label": "坐枓半长",
+        "description": "研究平承面",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "包含完整选定昂身投影及23材分昂头，未将旧头段拉伸冒充整件。",
+      "卷十七身长的斜长/投影含义未定，本版明确取投影；相应斜率、端坐面为研究解释。",
+      "源件保留长尾，装配交口在装配内加工；未复原屋架压尾、结构受力与完整木作锁定。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "ANG-107B",
+    "name": "长身下昂·170",
+    "english": "ANG-107B",
+    "kind": "ang",
+    "geometry": "ang",
+    "version": "0.1.0",
+    "asset_class": "专用模型",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "BodyProjectionFen": {
+        "value": 170,
+        "label": "昂身投影",
+        "description": "卷十七身长明数在本版取X投影，斜长含义仍待细核",
+        "unit": "材分"
+      },
+      "HeadFen": {
+        "value": 23,
+        "label": "头段投影",
+        "description": "卷四局部23",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 15,
+        "label": "身竖高",
+        "description": "材截面竖向解释",
+        "unit": "材分"
+      },
+      "SlopeRatio": {
+        "value": 0.3,
+        "label": "身斜率",
+        "description": "0.4/0.3为本轮节点参数，非条文明数",
+        "unit": "比"
+      },
+      "TipFen": {
+        "value": 2,
+        "label": "尖厚",
+        "description": "卷四",
+        "unit": "材分"
+      },
+      "SeatHalfFen": {
+        "value": 6,
+        "label": "坐枓半长",
+        "description": "研究平承面",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "包含完整选定昂身投影及23材分昂头，未将旧头段拉伸冒充整件。",
+      "卷十七身长的斜长/投影含义未定，本版明确取投影；相应斜率、端坐面为研究解释。",
+      "源件保留长尾，装配交口在装配内加工；未复原屋架压尾、结构受力与完整木作锁定。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "ACC-101",
+    "name": "带内接尾的耍头",
+    "english": "ACC-101",
+    "kind": "accessory",
+    "geometry": "shuatou",
+    "version": "0.1.0",
+    "asset_class": "专用模型",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "FrontFen": {
+        "value": 25,
+        "label": "出头",
+        "description": "卷四枓心外25",
+        "unit": "材分"
+      },
+      "RearFen": {
+        "value": 30,
+        "label": "内接尾",
+        "description": "本轮向前跳延伸30，非条文统一定长",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 21,
+        "label": "根高",
+        "description": "足材",
+        "unit": "材分"
+      },
+      "TopDropFen": {
+        "value": 6,
+        "label": "上杀",
+        "description": "卷四",
+        "unit": "材分"
+      },
+      "PlatformFen": {
+        "value": 5,
+        "label": "鹊台长",
+        "description": "卷四",
+        "unit": "材分"
+      },
+      "PlatformDropFen": {
+        "value": 2,
+        "label": "鹊台落差",
+        "description": "卷四",
+        "unit": "材分"
+      },
+      "BottomLiftFen": {
+        "value": 2,
+        "label": "下尖上杀",
+        "description": "卷四",
+        "unit": "材分"
+      },
+      "BevelFen": {
+        "value": 5,
+        "label": "下杀长",
+        "description": "卷四",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "含25材分出头及30材分内接尾，原两出耍头按昂势分成内外两件；尾部截取为节点解释。",
+      "与昂身相遇处采用原生布尔让位；龙牙口和精细雕刻未建。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "PIN-105",
+    "name": "昂栓·80",
+    "english": "PIN-105",
+    "kind": "accessory",
+    "geometry": "pin",
+    "version": "0.1.0",
+    "asset_class": "标准构件",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 80,
+        "label": "栓长",
+        "description": "卷十七对应铺作明数",
+        "unit": "材分"
+      },
+      "WidthFen": {
+        "value": 4,
+        "label": "宽",
+        "description": "卷四4–5，默认4",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 2,
+        "label": "厚",
+        "description": "卷四",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "同一参数族的80/95/115命名规格，FreeCAD中仍可参数重计算，不是不可变尺寸复制。",
+      "本版两栓定位在里第二跳附近，偏移4材分及标高为穿联研究解释；不声称安装定位已考定。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "PIN-106",
+    "name": "昂栓·95",
+    "english": "PIN-106",
+    "kind": "accessory",
+    "geometry": "pin",
+    "version": "0.1.0",
+    "asset_class": "标准构件",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 95,
+        "label": "栓长",
+        "description": "卷十七对应铺作明数",
+        "unit": "材分"
+      },
+      "WidthFen": {
+        "value": 4,
+        "label": "宽",
+        "description": "卷四4–5，默认4",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 2,
+        "label": "厚",
+        "description": "卷四",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "同一参数族的80/95/115命名规格，FreeCAD中仍可参数重计算，不是不可变尺寸复制。",
+      "本版两栓定位在里第二跳附近，偏移4材分及标高为穿联研究解释；不声称安装定位已考定。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "PIN-107",
+    "name": "昂栓·115",
+    "english": "PIN-107",
+    "kind": "accessory",
+    "geometry": "pin",
+    "version": "0.1.0",
+    "asset_class": "标准构件",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 115,
+        "label": "栓长",
+        "description": "卷十七对应铺作明数",
+        "unit": "材分"
+      },
+      "WidthFen": {
+        "value": 4,
+        "label": "宽",
+        "description": "卷四4–5，默认4",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 2,
+        "label": "厚",
+        "description": "卷四",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "同一参数族的80/95/115命名规格，FreeCAD中仍可参数重计算，不是不可变尺寸复制。",
+      "本版两栓定位在里第二跳附近，偏移4材分及标高为穿联研究解释；不声称安装定位已考定。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "CHEN-101",
+    "name": "足材衬方头·90",
+    "english": "CHEN-101",
+    "kind": "accessory",
+    "geometry": "box",
+    "version": "0.1.0",
+    "asset_class": "标准构件",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 90,
+        "label": "长",
+        "description": "卷十七五/六铺作",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 21,
+        "label": "高",
+        "description": "条文足材",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "尺寸与用途限本轮研究；细部与坐枓处沿用研究草模解释。",
+      "装配中的交口由明确的构件接触扣除生成，保留FreeCAD原生布尔特征；不是已逐项核定的传统榫卯。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "CHEN-102",
+    "name": "足材衬方头·120",
+    "english": "CHEN-102",
+    "kind": "accessory",
+    "geometry": "box",
+    "version": "0.1.0",
+    "asset_class": "标准构件",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 120,
+        "label": "长",
+        "description": "卷十七七铺作",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "材厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 21,
+        "label": "高",
+        "description": "条文足材",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "尺寸与用途限本轮研究；细部与坐枓处沿用研究草模解释。",
+      "装配中的交口由明确的构件接触扣除生成，保留FreeCAD原生布尔特征；不是已逐项核定的传统榫卯。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "TIE-101",
+    "name": "暗栔·46",
+    "english": "TIE-101",
+    "kind": "accessory",
+    "geometry": "box",
+    "version": "0.1.0",
+    "asset_class": "标准构件",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 46,
+        "label": "长",
+        "description": "46/76为卷十七；48为七铺作补间宽未定的展示截段",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 4,
+        "label": "厚",
+        "description": "栔厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 6,
+        "label": "高",
+        "description": "栔高",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "尺寸与用途限本轮研究；细部与坐枓处沿用研究草模解释。",
+      "装配中的交口由明确的构件接触扣除生成，保留FreeCAD原生布尔特征；不是已逐项核定的传统榫卯。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "TIE-102",
+    "name": "暗栔·76",
+    "english": "TIE-102",
+    "kind": "accessory",
+    "geometry": "box",
+    "version": "0.1.0",
+    "asset_class": "标准构件",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 76,
+        "label": "长",
+        "description": "46/76为卷十七；48为七铺作补间宽未定的展示截段",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 4,
+        "label": "厚",
+        "description": "栔厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 6,
+        "label": "高",
+        "description": "栔高",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "尺寸与用途限本轮研究；细部与坐枓处沿用研究草模解释。",
+      "装配中的交口由明确的构件接触扣除生成，保留FreeCAD原生布尔特征；不是已逐项核定的传统榫卯。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "TIE-103",
+    "name": "暗栔·48",
+    "english": "TIE-103",
+    "kind": "accessory",
+    "geometry": "box",
+    "version": "0.1.0",
+    "asset_class": "专用模型",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 48,
+        "label": "长",
+        "description": "46/76为卷十七；48为七铺作补间宽未定的展示截段",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 4,
+        "label": "厚",
+        "description": "栔厚",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 6,
+        "label": "高",
+        "description": "栔高",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "尺寸与用途限本轮研究；细部与坐枓处沿用研究草模解释。",
+      "装配中的交口由明确的构件接触扣除生成，保留FreeCAD原生布尔特征；不是已逐项核定的传统榫卯。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  },
+  {
+    "id": "FANG-101",
+    "name": "上承方材展示段",
+    "english": "FANG-101",
+    "kind": "accessory",
+    "geometry": "box",
+    "version": "0.1.0",
+    "asset_class": "专用模型",
+    "status": "装配研究构件",
+    "tradition": "宋式补间重栱计心 / 营造法式",
+    "geometry_scope": "ASM-003至005；源件为未加工模板，装配内保留原生切口",
+    "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+    "source_references": [
+      {
+        "title": "卷三十下昂侧样·PDF45–46",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷十七外檐补间重栱计心清单",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"
+      },
+      {
+        "title": "卷四栱、飞昂、耍头与枓",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "evidence": "EV-018 / EV-019",
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "输出缩尺，验证1和2，不是历史材等",
+        "unit": "mm/材分"
+      },
+      "LengthFen": {
+        "value": 40,
+        "label": "样段长",
+        "description": "本轮截段长，非整间历史枋长",
+        "unit": "材分"
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "厚",
+        "description": "单材",
+        "unit": "材分"
+      },
+      "HeightFen": {
+        "value": 15,
+        "label": "高",
+        "description": "单材",
+        "unit": "材分"
+      }
+    },
+    "assumptions": [
+      "上承方以左右两段显示，避开未考定的连续枋中央交口；不把展示截段当作完整连续枋。",
+      "本件不计入卷十七每朵栱枓清单，单独列作上下文展示件。"
+    ],
+    "scale_note": "1、2 mm/材分为展示缩尺；默认2。模板不含装配现场切口。",
+    "axes": "X为主长向，Y居中厚度，Z向上；昂以头上坐枓中心为X=0。"
+  }
+]
