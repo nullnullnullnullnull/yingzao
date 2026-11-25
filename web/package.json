@@ -1,0 +1,10 @@
+{
+  "name": "yingzao-catalogue",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "check": "node --check app.js && node --check viewer.js && node --test tests/*.test.mjs"
+  }
+}

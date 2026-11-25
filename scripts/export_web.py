@@ -1,0 +1,172 @@
+"""Export saved FreeCAD assets for the read-only local web catalogue.
+
+All geometry and assembly transforms come from FCStd files. This does not
+rebuild or modify any CAD model. The generated directory is self-contained.
+"""
+
+import hashlib
+from html import escape
+import json
+from pathlib import Path
+import re
+import shutil
+import zipfile
+
+from build_models import App, Part, ROOT
+import AssemblyApp
+
+DEST=ROOT/"web/generated"
+LABELS={"LengthFen":"长度","WidthFen":"宽度","ThicknessFen":"厚度","HeightFen":"高度",
+        "MmPerFen":"展示尺度","SlotWidthFen":"槽口宽","SlotDepthFen":"槽口深",
+        "SlopeHeightFen":"欹段高度","InsetFen":"底面收杀","RollCount":"卷杀瓣数",
+        "RollStepFen":"每瓣长","RollDropFen":"卷杀落差","EyeDepthFen":"栱眼深",
+        "NotchWidthFen":"交口宽","NotchDepthFen":"交口深","EndSeatFen":"端部坐枓处",
+        "CentreSeatFen":"中心坐枓处","InnerReachFen":"内端留长","SideReliefWidthFen":"子荫宽",
+        "SideReliefDepthFen":"子荫深","QiWidthFen":"栔厚","QiHeightFen":"栔高"}
+
+
+def dump(path,data):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    path.write_text(json.dumps(data,ensure_ascii=False,separators=(",",":"))+"\n")
+
+
+def copy_asset(path):
+    rel=path.relative_to(ROOT);target=DEST/"files"/rel
+    target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(path,target)
+    if path.suffix.lower()=='.step':
+        target.write_text('\n'.join(line.rstrip() for line in target.read_text().splitlines())+'\n')
+    return "generated/files/"+rel.as_posix()
+
+
+def zip_entry(archive,name,data):
+    # Stable metadata avoids changing the bundle merely because a checkout has new mtimes.
+    info=zipfile.ZipInfo(name,date_time=(1980,1,1,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED
+    info.external_attr=0o644<<16
+    archive.writestr(info,data)
+
+
+def mesh(shape,path):
+    vertices,triangles=shape.tessellate(.12)
+    data={"positions":[round(c,6) for p in vertices for c in (p.x,p.y,p.z)],
+          "indices":[i for t in triangles for i in t]}
+    dump(DEST/path,data)
+    return "generated/"+path.as_posix()
+
+
+def thumbnail(shape,path,title):
+    # Planar-face projection of the actual FreeCAD geometry, not a replacement model.
+    direction=App.Vector(1,-1,.85);direction.normalize()
+    u=App.Vector(0,0,1).cross(direction);u.normalize();v=direction.cross(u)
+    bb=shape.BoundBox;centre=bb.Center
+    def project(p):
+        q=p-centre;return q.dot(u),-q.dot(v)
+    corners=[App.Vector(x,y,z) for x in (bb.XMin,bb.XMax) for y in (bb.YMin,bb.YMax) for z in (bb.ZMin,bb.ZMax)]
+    xy=[project(p) for p in corners];xs,ys=zip(*xy)
+    scale=min(270/max(max(xs)-min(xs),1),175/max(max(ys)-min(ys),1))
+    cx=(max(xs)+min(xs))/2;cy=(max(ys)+min(ys))/2
+    def points(vertices):return " ".join(f"{160+(x-cx)*scale:.3f},{108+(y-cy)*scale:.3f}" for x,y in map(project,vertices))
+    faces=[]
+    for face in shape.Faces:
+        a,b,c,d=face.ParameterRange;n=face.normalAt((a+b)/2,(c+d)/2)
+        if n.dot(direction)>1e-8:faces.append((face.CenterOfMass.dot(direction),face,n))
+    fragments=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img"><title>{escape(title)}</title>']
+    for _,face,n in sorted(faces,key=lambda t:t[0]):
+        shade=.72+.25*max(0,n.dot(App.Vector(-.3,-.4,.85)))
+        rgb=[round(c*shade) for c in (190,145,96)];color="#%02x%02x%02x"%tuple(rgb)
+        verts,tris=face.tessellate(.12)
+        for tri in tris:fragments.append(f'<polygon points="{points([verts[i] for i in tri])}" fill="{color}" stroke="{color}" stroke-width=".3"/>')
+        for edge in face.Edges:fragments.append(f'<polyline points="{points(edge.discretize(Deflection=.15))}" fill="none" stroke="#684a30" stroke-width=".65" stroke-linejoin="round"/>')
+    fragments.append('</svg>');path.parent.mkdir(parents=True,exist_ok=True);path.write_text("".join(fragments))
+
+
+def final(doc):
+    items=[o for o in doc.Objects if "Shape" in o.PropertiesList and "Visibility" in o.PropertiesList and o.Visibility]
+    if len(items)!=1:raise ValueError(f"{doc.Name}: expected one final result")
+    return items[0]
+
+
+def main():
+    DEST.mkdir(parents=True,exist_ok=True)
+    common=json.loads((ROOT/"data/components.json").read_text())
+    common_by_id={s["id"]:s for s in common}
+    assembly_configs=[json.loads(p.read_text()) for p in sorted((ROOT/"data/assemblies").glob('*.json'))]
+    special={k:v for a in assembly_configs for k,v in a['special_components'].items()}
+    ids=sorted(set(common_by_id)|set(special))
+    parts=[];documents={}
+    for ident in ids:
+        path=ROOT/"models"/ident/f"{ident}.FCStd";doc=App.openDocument(str(path));documents[ident]=doc
+        shape=final(doc).Shape;p=doc.Params;bb=shape.BoundBox
+        if not shape.isValid():raise ValueError(f"{ident}: invalid geometry")
+        source=common_by_id.get(ident,special.get(ident));is_special=ident in special
+        kind="special" if is_special else source["kind"]
+        params=[]
+        for key in p.PropertiesList:
+            if key=="MmPerFen" or key.endswith("Fen") or key=="RollCount":
+                meta=source.get("parameters",{}).get(key,{})
+                if not isinstance(meta,dict):meta={}
+                params.append({"key":key,"label":LABELS.get(key,key),"value":getattr(p,key),
+                               "unit":meta.get("unit","mm/材分" if key=="MmPerFen" else "瓣" if key=="RollCount" else "材分"),
+                               "description":meta.get("description","专用变体参数，详见构件说明")})
+        thumb=Path('thumbs')/f'{ident}.svg';thumbnail(shape,DEST/thumb,source['name'])
+        parts.append({"id":ident,"name":source["name"],"kind":kind,
+                      "assetClass":"专用模型" if is_special or kind=="reference" else "标准构件",
+                      "status":"比例示意" if kind=="reference" else "研究草模",
+                      "version":getattr(p,"ModelVersion","0.1.0"),"scale":p.MmPerFen,
+                      "bounds":[round(bb.XLength,4),round(bb.YLength,4),round(bb.ZLength,4)],
+                      "parameters":params,"assumptions":source["assumptions"],
+                      "evidence":source.get("evidence","EV-009 / EV-011"),
+                      "sourcePages":source.get("source_pages","卷十七·斗口跳；卷四·栱、材"),
+                      "mesh":mesh(shape,Path('meshes')/f'{ident}.json'),"thumbnail":"generated/"+thumb.as_posix(),
+                      "preview":copy_asset(ROOT/"previews"/ident/"views.png"),
+                      "downloads":{ext:copy_asset(ROOT/"models"/ident/f"{ident}.FCStd" if ext=="FCStd" else ROOT/"exports"/ident/f"{ident}.{ext}") for ext in ("FCStd","step","stl")},
+                      "notes":copy_asset(ROOT/"models"/ident/"README.md"),
+                      "sourceSha256":hashlib.sha256(path.read_bytes()).hexdigest()})
+    assemblies=[]
+    for cfg in assembly_configs:
+        ident=cfg['id'];folder=ROOT/"assemblies"/ident
+        doc=App.openDocument(str(folder/f"{ident}.FCStd"));doc.recompute()
+        instances=[];shapes=[]
+        for item in cfg['instances']:
+            link=doc.getObject(item['id']);shape=link.Shape.copy();shapes.append(shape)
+            instances.append({"id":item['id'],"part":item['part'],"name":item['name'],"layer":item['layer'],
+                              "mesh":mesh(shape,Path('meshes')/ident/f"{item['id']}.json")})
+        # Read actual exploded positions from FreeCAD rather than reconstructing the assembly in JS.
+        before={i['id']:doc.getObject(i['id']).Shape.BoundBox.Center for i in cfg['instances']}
+        doc.Layout.ExplodeFen=cfg['exploded_step_fen'];doc.recompute()
+        for inst in instances:
+            delta=doc.getObject(inst['id']).Shape.BoundBox.Center-before[inst['id']]
+            inst['explodeOffset']=[round(delta.x,6),round(delta.y,6),round(delta.z,6)]
+        doc.Layout.ExplodeFen=0;doc.recompute()
+        thumb=Path('thumbs')/f'{ident}.svg';thumbnail(Part.makeCompound(shapes),DEST/thumb,cfg['name'])
+        bundle=DEST/'files'/f'{ident}-FreeCAD.zip';bundle.parent.mkdir(parents=True,exist_ok=True)
+        bom=json.loads((folder/'bom.json').read_text())
+        with zipfile.ZipFile(bundle,'w',zipfile.ZIP_DEFLATED) as archive:
+            for filename in [f'{ident}.FCStd',f'{ident}-exploded.FCStd','README.md','bom.json']:
+                zip_entry(archive,(Path('assemblies')/ident/filename).as_posix(),(folder/filename).read_bytes())
+            for entry in bom:
+                zip_entry(archive,entry['source'],(ROOT/entry['source']).read_bytes())
+                note=ROOT/"models"/entry['part']/"README.md";zip_entry(archive,note.relative_to(ROOT).as_posix(),note.read_bytes())
+            zip_entry(archive,'打开说明.txt','解压整个压缩包，保留目录结构。在 FreeCAD 中打开 assemblies/'+ident+'/'+ident+'.FCStd。\n本包为研究模型，未打印验证。\n')
+        report=json.loads((ROOT/'reports'/f'{ident}-independent-validation.json').read_text())
+        assemblies.append({"id":ident,"name":cfg['name'],"version":cfg['version'],"status":"研究装配", "scale":cfg['mm_per_fen'],
+                           "bounds":report['bbox_mm_at_2_mm_per_fen'],"instances":instances,"bom":bom,
+                           "thumbnail":"generated/"+thumb.as_posix(),"preview":copy_asset(ROOT/'previews'/ident/'assembled.png'),
+                           "explodedPreview":copy_asset(ROOT/'previews'/ident/'exploded.png'),
+                           "evidence":"EV-009 / EV-010 / EV-011","sourcePages":"卷十七·十八，斗口跳构件清单；卷四·栱与枓",
+                           "assumptions":["基于条文建立数字研究装配，非现存建筑测绘复原。","华栱内端、出跳斗心以及暗栔、上承方材样段尺寸包含展示假设。","继承枓的欹凹、隔口包耳和卷杀待考证内容；尚未打印及承载验证。"],
+                           "downloads":{"bundle":'generated/files/'+bundle.name,"step":copy_asset(folder/f'{ident}.step'),"bom":copy_asset(folder/'bom.json')},
+                           "validation":{"interferenceFree":all(not c['positive_volume_interferences'] for c in report['reopened_cases']),
+                                         "portable":report['relative_links_portable'],"printed":False},
+                           "notes":copy_asset(folder/'README.md')})
+    docs=[]
+    for filename,title in [('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据')]:
+        docs.append({'title':title,'url':copy_asset(ROOT/'docs'/filename)})
+    sources=[{"title":"《营造法式》卷四","url":"https://zh.wikisource.org/wiki/營造法式/第四卷"},
+             {"title":"《营造法式》卷十七","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"}]
+    scans=[{'name':path.stem,'url':copy_asset(path)} for path in sorted((ROOT/'references/scan-pages').glob('*.png'))]
+    dump(DEST/'catalog.json',{'schemaVersion':1,'parts':parts,'assemblies':assemblies,'docs':docs,'sources':sources,'scans':scans,'geometrySource':'FreeCAD '+'.'.join(App.Version()[:3])})
+    for name in list(App.listDocuments()):App.closeDocument(name)
+    print(f'Exported {len(parts)} parts, {len(assemblies)} assemblies, {sum(len(a["instances"]) for a in assemblies)} instances.')
+
+
+if __name__=='__main__':main()

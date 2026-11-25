@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9f6">
+  <meta name="description" content="以《营造法式》为依据的中国古建筑构件与斗拱设计图录。浏览 FreeCAD 模型、尺寸参数、文献依据和装配关系。">
+  <title>营造 · 构件与斗拱图录</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至模型图录</a>
+  <header class="site-header">
+    <a class="brand" href="#/parts" aria-label="营造首页"><span class="seal" aria-hidden="true">营</span><span class="brand-name">营造<span>YINGZAO</span></span></a>
+    <nav aria-label="主导航">
+      <a href="#/parts" data-nav="parts">构件库</a>
+      <a href="#/assemblies" data-nav="assemblies">斗拱设计</a>
+      <a href="#/about" data-nav="about">关于项目</a>
+    </nav>
+    <span class="header-note">《营造法式》数字构件研究</span>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-intro" id="intro">
+      <div><p class="eyebrow">THE ARCHITECTURE OF JOINERY</p><h1 id="page-title">一材一构，见营造。</h1><p id="page-description">从基础构件到整组斗拱，读懂木构之间的关系。</p></div>
+      <div class="collection-stats" aria-label="图录统计" id="stats"></div>
+    </section>
+    <section class="workspace" id="workspace" aria-label="模型浏览器">
+      <div class="library">
+        <div class="catalog-tools">
+          <div class="library-heading"><h2 id="library-title">构件图录</h2><span id="result-count" role="status"></span></div>
+          <div class="search-row" id="search-row">
+            <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="search" type="search" placeholder="搜索名称、编号或构件类型" aria-label="搜索构件" autocomplete="off"></label>
+            <label class="asset-select"><span class="sr-only">资产类别</span><select id="asset-filter"><option value="all">全部资产</option><option value="标准构件">标准构件</option><option value="专用模型">专用模型</option></select></label>
+          </div>
+          <div class="category-tabs" id="categories" role="group" aria-label="构件类型"></div>
+        </div>
+        <div class="model-grid" id="model-grid" aria-label="模型列表"><p class="loading-message">正在读取项目图录…</p></div>
+      </div>
+      <aside class="inspector" id="inspector" aria-label="模型详情" aria-busy="true">
+        <div class="inspector-heading"><div><p class="model-code" id="detail-code"></p><h2 id="detail-name">正在加载</h2></div><span class="status-tag" id="detail-status">研究模型</span></div>
+        <div class="viewer-shell" id="viewer-shell">
+          <div id="viewer" aria-label="三维模型，拖动旋转，滚轮缩放" tabindex="0"></div>
+          <img id="preview-image" alt="模型的等轴图与三视图" hidden>
+          <div class="viewer-topbar"><span class="viewer-label" id="viewer-label">3D 模型</span><button id="toggle-preview" class="small-button" type="button">查看三视图</button></div>
+          <div class="viewer-bottom"><span id="viewer-instructions">拖动旋转 · 滚轮缩放</span><span class="axis-key"><i>X</i><i>Y</i><i>Z</i></span></div>
+          <p class="viewer-notice" id="viewer-notice" role="status" hidden></p>
+        </div>
+        <div class="view-toolbar" aria-label="模型视角"><div class="view-buttons"><button data-view="iso" aria-pressed="true">透视</button><button data-view="front" aria-pressed="false">正面</button><button data-view="side" aria-pressed="false">侧面</button><button data-view="top" aria-pressed="false">俯视</button></div><button id="reset-view" class="reset-button" type="button" title="复位模型视角">复位</button></div>
+        <div class="dimension-strip" id="dimensions"></div>
+        <div class="assembly-tools" id="assembly-tools" hidden>
+          <div class="explode-heading"><label for="explode">分层展开</label><output for="explode" id="explode-value">0%</output></div>
+          <input id="explode" aria-label="装配分层展开程度" type="range" min="0" max="100" step="1" value="0">
+          <div class="assembly-legend"><span><i class="wood-dot"></i>通用构件</span><span><i class="special-dot"></i>专用构件</span><button id="show-all" type="button">显示全部</button></div>
+          <div class="selected-instance" id="selected-instance" hidden></div>
+        </div>
+        <div class="detail-tabs" id="detail-tabs" role="tablist" aria-label="模型资料"></div>
+        <div class="detail-content" id="detail-content" role="tabpanel"></div>
+        <footer class="inspector-footer">FreeCAD 源模型 · 只读浏览</footer>
+      </aside>
+    </section>
+    <section class="about-page" id="about-page" hidden></section>
+    <p class="project-note" id="project-note">图录中的模型用于研究与理解构造。形制依据、推定内容与打印状态分别记录。</p>
+  </main>
+  <footer class="site-footer"><span>营造 · 中国古建筑数字构件图录</span><span>材分为度，构件为始。</span></footer>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <noscript><p class="fatal-error">请启用 JavaScript 以浏览模型。原始文件仍可在项目的 models 与 assemblies 目录中查看。</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

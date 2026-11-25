@@ -1,0 +1,198 @@
+import { ModelViewer } from './viewer.js';
+import { kinds, kindNames, filterParts, escapeHtml as esc, formatNumber as number, parseRoute } from './catalog.js';
+
+const $ = id => document.getElementById(id);
+const state = { mode: 'parts', kind: 'all', asset: 'all', query: '', tab: 'primary', selected: null, instance: null, preview: false };
+let catalog, viewer, revision = 0;
+let noticeTimer;
+function toast(message) { $('toast').textContent = message; $('toast').hidden = false; clearTimeout(noticeTimer); noticeTimer = setTimeout(() => { $('toast').hidden = true; }, 3500); }
+const item = () => state.mode === 'assemblies' ? catalog.assemblies.find(a => a.id === state.selected) : catalog.parts.find(p => p.id === state.selected);
+
+function renderCards() {
+  const assembly = state.mode === 'assemblies';
+  const items = assembly ? catalog.assemblies : filterParts(catalog.parts, state);
+  $('result-count').textContent = assembly ? `${items.length} 个设计` : `${items.length} / ${catalog.parts.length} 个构件`;
+  $('model-grid').innerHTML = items.length ? items.map(model => `
+    <button class="model-card ${assembly ? 'assembly-card' : ''} ${model.id === state.selected ? 'selected' : ''}" data-model="${esc(model.id)}" aria-pressed="${model.id === state.selected}">
+      <span class="card-image"><img src="${esc(model.thumbnail)}" alt="" loading="lazy"></span>
+      <span class="card-copy"><span class="card-code">${esc(model.id)}</span><strong class="card-name">${esc(model.name)}</strong>
+      <span class="card-meta"><span class="type-label">${assembly ? model.instances.length + ' 个构件实例' : esc(model.assetClass)}</span><span>${assembly ? '数字研究装配' : esc(model.status)}</span></span></span>
+    </button>`).join('') : '<div class="empty-state"><strong>没有找到匹配的构件</strong>试试其他名称、编号或筛选条件。<br><button data-clear>清除筛选</button></div>';
+  $('categories').innerHTML = kinds.map(([key, label]) => `<button type="button" data-kind="${key}" aria-pressed="${state.kind === key}" class="${state.kind === key ? 'active' : ''}">${label}<span>${filterParts(catalog.parts, { kind: key }).length}</span></button>`).join('');
+}
+
+function renderTabs() {
+  const tabs = [[ 'primary', state.mode === 'assemblies' ? '构件清单' : '尺寸参数' ], ['sources', '文献依据'], ['downloads', '模型下载']];
+  $('detail-tabs').innerHTML = tabs.map(([key, label]) => `<button role="tab" id="tab-${key}" aria-controls="detail-content" aria-selected="${state.tab === key}" tabindex="${state.tab === key ? 0 : -1}" data-tab="${key}">${label}</button>`).join('');
+  $('detail-content').setAttribute('aria-labelledby', `tab-${state.tab}`);
+}
+
+function renderDetailContent() {
+  const model = item();
+  if (!model) return;
+  renderTabs();
+  if (state.tab === 'sources') {
+    const sourceIndex = model.id.startsWith('ASM') || model.id.startsWith('SP') ? 1 : 0;
+    $('detail-content').innerHTML = `<h3>文献定位</h3><div class="source-title">${esc(model.sourcePages)}</div><p><a class="inline-link" href="${esc(catalog.sources[sourceIndex].url)}" target="_blank" rel="noopener">查阅${esc(catalog.sources[sourceIndex].title)}</a></p><p class="parameter-note">依据编号：${esc(model.evidence)}。条文核验与形制考证分别记录。</p><h3>推定与待考证内容</h3><ul class="assumption-list">${model.assumptions.map(note => `<li>${esc(note)}</li>`).join('')}</ul><p style="margin-top:18px"><a class="inline-link" href="${esc(model.notes)}" target="_blank" rel="noopener">查看完整构件说明</a></p>`;
+  } else if (state.tab === 'downloads') {
+    const assembly = state.mode === 'assemblies';
+    const links = assembly ? [['bundle', 'FreeCAD 装配包', 'ZIP · 含全部源件'], ['step', '整体 STEP', '10 个独立实体'], ['bom', '构件清单', 'JSON']] : [['FCStd', 'FreeCAD 源模型', '.FCStd'], ['step', 'STEP 交换文件', '.step'], ['stl', 'STL 网格文件', '.stl · 毫米']];
+    $('detail-content').innerHTML = `<div class="download-list">${links.map(([key, label, suffix], index) => `<a class="download-link ${index === 0 ? 'primary' : ''}" href="${esc(model.downloads[key])}" download><span>${label}</span><span>${suffix}</span></a>`).join('')}</div><p class="parameter-note">${assembly ? '解压并保留目录结构，在 FreeCAD 中打开 assemblies/' + esc(model.id) + '/' + esc(model.id) + '.FCStd。' : '尺寸参数在 FreeCAD 源模型中修改并重计算。'}当前导出用于研究展示，尚未进行实物打印验证。</p>`;
+  } else if (state.mode === 'assemblies') {
+    $('detail-content').innerHTML = `<div class="bom-summary"><span>${model.bom.length} 种源件</span><span>${model.instances.length} 个实例</span><span>点击名称可定位</span></div>${[0, 1, 2, 3, 4].map(layer => {
+      const names = ['底部栌枓', '交叠栱身', '暗栔样段', '上层枓', '上承方材'];
+      return `<p class="bom-group">${names[layer]}</p>${model.instances.filter(instance => instance.layer === layer).map(instance => `<div class="bom-row ${state.instance === instance.id ? 'selected' : ''}"><label><input type="checkbox" data-visible="${esc(instance.id)}" aria-label="显示${esc(instance.name)}" ${!viewer || viewer.isVisible(instance.id) ? 'checked' : ''}></label><button data-instance="${esc(instance.id)}">${esc(instance.name)}</button><small>${esc(instance.part)}</small></div>`).join('')}`;
+    }).join('')}`;
+  } else {
+    $('detail-content').innerHTML = `<table class="param-table"><thead><tr><th scope="col">参数</th><th scope="col">当前值</th><th scope="col">单位</th></tr></thead><tbody>${model.parameters.map(parameter => `<tr><td title="${esc(parameter.key + '：' + parameter.description)}">${esc(parameter.label)}</td><td>${number(parameter.value)}</td><td>${esc(parameter.unit)}</td></tr>`).join('')}</tbody></table><p class="parameter-note">当前为只读参数。${model.id === 'SP-001' ? '长度参数 72 为双头原型长度，截取后的实际长度为 52 材分。' : ''}1、2 mm/材分为已验证展示尺度，不表示历史材等；实际模型外包尺寸见上方。</p>`;
+  }
+}
+
+function selectInstance(id) {
+  const instance = item()?.instances?.find(instance => instance.id === id);
+  if (!instance) return;
+  state.instance = id;
+  viewer?.setVisible(id, true);
+  viewer?.select(id);
+  $('selected-instance').hidden = false;
+  $('selected-instance').innerHTML = `<span>${esc(instance.name)} · ${esc(instance.part)}</span><button data-open-part="${esc(instance.part)}">查看构件</button>`;
+  if (state.tab === 'primary') renderDetailContent();
+}
+
+async function renderSelection() {
+  const current = ++revision;
+  const model = item();
+  if (!model) return;
+  $('inspector').scrollTop = 0;
+  $('detail-content').scrollTop = 0;
+  state.instance = null;
+  state.preview = false;
+  $('viewer').hidden = false;
+  $('preview-image').hidden = true;
+  $('toggle-preview').textContent = '查看三视图';
+  $('preview-image').src = model.preview;
+  $('preview-image').alt = `${model.name}的等轴图与三视图`;
+  $('viewer-label').textContent = '3D 模型';
+  $('viewer-notice').hidden = true;
+  $('detail-code').textContent = `${model.id} / v${model.version}`;
+  $('detail-name').textContent = model.name;
+  $('detail-status').textContent = model.status;
+  $('dimensions').innerHTML = `<span>外包尺寸 · mm</span><strong>${model.bounds.map(number).join(' × ')}</strong>`;
+  const assembly = state.mode === 'assemblies';
+  $('assembly-tools').hidden = !assembly;
+  $('selected-instance').hidden = true;
+  $('explode').value = 0;
+  $('explode-value').textContent = '0%';
+  $('inspector').setAttribute('aria-busy', 'true');
+  renderDetailContent();
+  document.title = `${model.name} · 营造`;
+  document.querySelectorAll('[data-view]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.view === 'iso')));
+  try {
+    if (!viewer) viewer = new ModelViewer($('viewer'), selectInstance);
+    await viewer.load(model, assembly);
+  } catch (error) {
+    if (current !== revision) return;
+    $('preview-image').hidden = false;
+    $('viewer').hidden = true;
+    state.preview = true;
+    $('viewer-label').textContent = '模型视图';
+    $('toggle-preview').textContent = '重试 3D';
+    $('viewer-notice').textContent = '3D 预览暂不可用，已显示模型视图。';
+    $('viewer-notice').hidden = false;
+    console.error(error);
+  } finally {
+    if (current === revision) $('inspector').setAttribute('aria-busy', 'false');
+  }
+}
+
+function renderAbout() {
+  $('about-page').innerHTML = `<div class="about-grid"><article class="about-card"><h2>以材为祖</h2><p>以《营造法式》为依据，逐步整理中国古建筑的基础构件与斗拱设计，通过数字模型理解尺度、形制与构件之间的关系。</p><p>目前收录 ${catalog.parts.length} 个独立模型与 ${catalog.assemblies.length} 个研究装配。比例示意物、标准构件与专用模型分别标识。</p></article><article class="about-card"><h2>从源模型到图录</h2><p>所有模型与装配均使用 FreeCAD 创建。此处展示从已保存源文件导出的几何与参数，网页用于只读浏览。</p><p>所有成果仍有各自的研究边界；数字检查通过，不代表历史形制与实物打印已经完成验证。</p></article><article class="about-card wide"><h2>文献与核验记录</h2><p>条文、扫描页、几何解释及实物验证分别记录。具体采用的尺寸和假设，请查看各模型的“文献依据”。</p><div>${catalog.sources.map(source => `<a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.title)}</a>`).join('')}</div><div>${catalog.docs.map(doc => `<a href="${esc(doc.url)}" target="_blank" rel="noopener">${esc(doc.title)}</a>`).join('')}</div><div class="scan-grid">${catalog.scans.map(scan => `<a href="${esc(scan.url)}" target="_blank" rel="noopener"><img src="${esc(scan.url)}" loading="lazy" alt="${esc(scan.name)} 扫描原页">${esc(scan.name)}</a>`).join('')}</div></article></div>`;
+}
+
+async function route() {
+  const previous = state.mode;
+  const parsed = parseRoute(location.hash);
+  state.mode = parsed.section;
+  document.querySelectorAll('[data-nav]').forEach(link => {
+    const active = link.dataset.nav === state.mode;
+    link.classList.toggle('active', active);
+    if (active) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
+  });
+  const about = state.mode === 'about';
+  $('workspace').hidden = about;
+  $('about-page').hidden = !about;
+  $('page-title').textContent = about ? '循文溯源，观构知法。' : state.mode === 'assemblies' ? '由构成组，见其法式。' : '一材一构，见营造。';
+  $('page-description').textContent = about ? '关于模型、文献依据，以及这个项目的研究边界。' : state.mode === 'assemblies' ? '从单个构件走向组合，观察每一层的承接关系。' : '从基础构件到整组斗拱，读懂木构之间的关系。';
+  if (about) { renderAbout(); document.title = '关于项目 · 营造'; return; }
+  const models = state.mode === 'assemblies' ? catalog.assemblies : catalog.parts;
+  const defaultId = state.mode === 'assemblies' ? models[0]?.id : 'DOU-004';
+  const targetId = parsed.id || defaultId;
+  if (!models.some(model => model.id === targetId)) { toast('没有找到该模型，已显示默认模型。'); }
+  const id = models.find(model => model.id === targetId)?.id || defaultId;
+  const changed = state.selected !== id || previous !== state.mode;
+  state.selected = id;
+  if (changed) state.tab = 'primary';
+  $('search-row').hidden = state.mode === 'assemblies';
+  $('categories').hidden = state.mode === 'assemblies';
+  $('library-title').textContent = state.mode === 'assemblies' ? '斗拱设计' : '构件图录';
+  renderCards();
+  if (changed) await renderSelection();
+  else viewer?.resize();
+}
+
+document.addEventListener('click', event => {
+  const button = event.target.closest('button');
+  if (!button || !catalog) return;
+  if (button.dataset.model) {
+    location.hash = `/${state.mode}/${button.dataset.model}`;
+    if (matchMedia('(max-width:850px)').matches) $('inspector').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
+  } else if (button.dataset.kind) { state.kind = button.dataset.kind; renderCards(); }
+  else if (button.hasAttribute('data-clear')) { state.kind = state.asset = 'all'; state.query = ''; $('search').value = ''; $('asset-filter').value = 'all'; renderCards(); }
+  else if (button.dataset.tab) { state.tab = button.dataset.tab; renderDetailContent(); $('detail-tabs').querySelector('[aria-selected=true]').focus({ preventScroll: true }); }
+  else if (button.dataset.view) {
+    viewer?.setView(button.dataset.view);
+    document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+  } else if (button.dataset.instance) selectInstance(button.dataset.instance);
+  else if (button.dataset.openPart) {
+    state.kind = state.asset = 'all'; state.query = ''; $('search').value = ''; $('asset-filter').value = 'all';
+    location.hash = `/parts/${button.dataset.openPart}`;
+  }
+});
+$('search').addEventListener('input', event => { state.query = event.target.value; renderCards(); });
+document.querySelector('.skip-link').addEventListener('click', event => {
+  event.preventDefault(); $('main').focus(); $('main').scrollIntoView({ block: 'start' });
+});
+$('asset-filter').addEventListener('change', event => { state.asset = event.target.value; renderCards(); });
+$('reset-view').addEventListener('click', () => { viewer?.setView('iso'); document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === 'iso'))); });
+$('explode').addEventListener('input', event => { const value = Number(event.target.value); $('explode-value').textContent = `${value}%`; viewer?.explode(value / 100); });
+$('show-all').addEventListener('click', () => { viewer?.showAll(); if (state.tab === 'primary') renderDetailContent(); });
+$('detail-content').addEventListener('change', event => { if (event.target.dataset.visible) viewer?.setVisible(event.target.dataset.visible, event.target.checked); });
+$('detail-tabs').addEventListener('keydown', event => {
+  if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+  event.preventDefault();
+  const tabs = [...$('detail-tabs').querySelectorAll('button')];
+  let index = tabs.indexOf(event.target);
+  index = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+  state.tab = tabs[index].dataset.tab; renderDetailContent(); $('detail-tabs').querySelector('[aria-selected=true]').focus();
+});
+$('toggle-preview').addEventListener('click', async () => {
+  if ($('viewer-notice').hidden === false && state.preview) { await renderSelection(); return; }
+  state.preview = !state.preview;
+  $('preview-image').hidden = !state.preview;
+  $('viewer').hidden = state.preview;
+  $('toggle-preview').textContent = state.preview ? '返回 3D' : '查看三视图';
+  $('viewer-label').textContent = state.preview ? '三视图 / 等轴图' : '3D 模型';
+  if (!state.preview) viewer?.resize();
+});
+window.addEventListener('hashchange', () => route().catch(error => { console.error(error); toast('页面载入失败，请刷新重试。'); }));
+try {
+  const response = await fetch('./generated/catalog.json');
+  if (!response.ok) throw new Error('请先运行项目的网页数据导出脚本。');
+  catalog = await response.json();
+  $('stats').innerHTML = [[catalog.parts.length, '独立构件'], [catalog.parts.filter(p => p.assetClass === '标准构件').length, '标准构件'], [catalog.assemblies.length, '斗拱设计']].map(([value, label]) => `<div class="stat"><strong>${value}</strong><span>${label}</span></div>`).join('');
+  await route();
+} catch (error) {
+  $('model-grid').innerHTML = `<p class="fatal-error">图录载入失败。${esc(error.message)} 请检查本地服务与生成数据后重试。</p>`;
+  $('inspector').hidden = true;
+  console.error(error);
+}
