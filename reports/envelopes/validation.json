@@ -1,6 +1,7 @@
 {
   "contact_method": "opposed coplanar face patches; footprint comparison; edges/points excluded",
   "supersedes": "Initial solid-common contact statistics were incorrect; current report recomputed from unchanged CAD",
+  "old_candidate_files_byte_unchanged": 32,
   "research_geometry_files_byte_unchanged": 659,
   "research_lock_unchanged": 653,
   "roles": {
@@ -13,6 +14,9 @@
     {
       "assembly": "ASM-006",
       "candidate": "profile-d1",
+      "protected_candidate": false,
+      "scale_checks": [],
+      "unprotected_profile_counterexample": null,
       "all_single_closed": true,
       "stock_step_matches": true,
       "stock_stl_manifold": true,
@@ -563,6 +567,9 @@
     {
       "assembly": "ASM-007",
       "candidate": "profile-d1",
+      "protected_candidate": false,
+      "scale_checks": [],
+      "unprotected_profile_counterexample": null,
       "all_single_closed": true,
       "stock_step_matches": true,
       "stock_stl_manifold": true,
@@ -1028,6 +1035,9 @@
     {
       "assembly": "ASM-008",
       "candidate": "profile-d1",
+      "protected_candidate": false,
+      "scale_checks": [],
+      "unprotected_profile_counterexample": null,
       "all_single_closed": true,
       "stock_step_matches": true,
       "stock_stl_manifold": true,
@@ -1639,6 +1649,9 @@
     {
       "assembly": "ASM-009",
       "candidate": "profile-d1",
+      "protected_candidate": false,
+      "scale_checks": [],
+      "unprotected_profile_counterexample": null,
       "all_single_closed": true,
       "stock_step_matches": true,
       "stock_stl_manifold": true,
@@ -2246,17 +2259,1527 @@
       "bearing_footprints_preserved": false,
       "contact_review_status": "needs_review",
       "connectivity_is_not_structural_or_locking_validation": true
+    },
+    {
+      "assembly": "ASM-008",
+      "candidate": "profile-d2",
+      "protected_candidate": true,
+      "scale_checks": [
+        {
+          "output_scale": 0.05,
+          "all_original_contact_footprints_preserved": true,
+          "all_other_instances_unchanged": true,
+          "no_new_interference": true,
+          "contacts": [
+            {
+              "instance": "Ang1",
+              "old_contact_area_mm2": 767.5945392877267,
+              "new_contact_area_mm2": 767.5945392877265,
+              "old_bearing_area_mm2": 446.5875948432815,
+              "new_bearing_area_mm2": 446.5875948432814,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "DAng1",
+              "old_contact_area_mm2": 7.746562499999936,
+              "new_contact_area_mm2": 7.746562499999935,
+              "old_bearing_area_mm2": 0,
+              "new_bearing_area_mm2": 0,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "Ang2",
+              "old_contact_area_mm2": 939.2970365820022,
+              "new_contact_area_mm2": 939.2970365820026,
+              "old_bearing_area_mm2": 461.5326067448373,
+              "new_bearing_area_mm2": 461.5326067448378,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "DAng2",
+              "old_contact_area_mm2": 52.93131787170408,
+              "new_contact_area_mm2": 52.93131787170408,
+              "old_bearing_area_mm2": 52.93131787170408,
+              "new_bearing_area_mm2": 52.93131787170408,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "BearingI",
+              "old_contact_area_mm2": 52.56249999999997,
+              "new_contact_area_mm2": 52.56249999999997,
+              "old_bearing_area_mm2": 52.56249999999997,
+              "new_bearing_area_mm2": 52.56249999999997,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            }
+          ]
+        },
+        {
+          "output_scale": 0.1,
+          "all_original_contact_footprints_preserved": true,
+          "all_other_instances_unchanged": true,
+          "no_new_interference": true,
+          "contacts": [
+            {
+              "instance": "Ang1",
+              "old_contact_area_mm2": 3070.3781571509066,
+              "new_contact_area_mm2": 3070.378157150906,
+              "old_bearing_area_mm2": 1786.350379373126,
+              "new_bearing_area_mm2": 1786.3503793731256,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "DAng1",
+              "old_contact_area_mm2": 30.986249999999742,
+              "new_contact_area_mm2": 30.98624999999974,
+              "old_bearing_area_mm2": 0,
+              "new_bearing_area_mm2": 0,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "Ang2",
+              "old_contact_area_mm2": 3757.1881463280088,
+              "new_contact_area_mm2": 3757.1881463280106,
+              "old_bearing_area_mm2": 1846.1304269793493,
+              "new_bearing_area_mm2": 1846.1304269793511,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "DAng2",
+              "old_contact_area_mm2": 211.7252766257779,
+              "new_contact_area_mm2": 211.7252766257779,
+              "old_bearing_area_mm2": 211.7252766257779,
+              "new_bearing_area_mm2": 211.7252766257779,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "BearingI",
+              "old_contact_area_mm2": 210.25000000000014,
+              "new_contact_area_mm2": 210.2499999999999,
+              "old_bearing_area_mm2": 210.25000000000014,
+              "new_bearing_area_mm2": 210.2499999999999,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            }
+          ]
+        }
+      ],
+      "unprotected_profile_counterexample": {
+        "old_contact_area_mm2": 52.56249999999997,
+        "new_contact_area_mm2": 0,
+        "old_bearing_area_mm2": 52.56249999999997,
+        "new_bearing_area_mm2": 0,
+        "lost_contact_footprint_mm2": 52.56249999999997,
+        "lost_bearing_footprint_mm2": 52.56249999999997,
+        "contact_lost": true,
+        "bearing_footprint_preserved": false
+      },
+      "all_single_closed": true,
+      "stock_step_matches": true,
+      "stock_stl_manifold": true,
+      "changed_instances": [
+        "Shua"
+      ],
+      "proxy_instances_excluded_from_connectivity": [
+        "TailSeat1",
+        "TailSeat2"
+      ],
+      "baseline_components_without_proxies": [
+        [
+          "Ang1",
+          "Ang2",
+          "BearingI",
+          "BearingO",
+          "Cross2I",
+          "Cross2O",
+          "D1I",
+          "D1O",
+          "D2I",
+          "D2O",
+          "DAng1",
+          "DAng2",
+          "DCross11",
+          "DCross1N1",
+          "DCrossN11",
+          "DCrossN1N1",
+          "DMud1",
+          "DMudN1",
+          "DOuter1",
+          "DOuterN1",
+          "DSlow1",
+          "DSlowN1",
+          "Hua1",
+          "Hua2",
+          "HuaHead",
+          "LuDou",
+          "Mud",
+          "OuterLing",
+          "RootFang",
+          "Shua",
+          "Slow"
+        ]
+      ],
+      "candidate_components_without_proxies": [
+        [
+          "Ang1",
+          "Ang2",
+          "BearingI",
+          "BearingO",
+          "Cross2I",
+          "Cross2O",
+          "D1I",
+          "D1O",
+          "D2I",
+          "D2O",
+          "DAng1",
+          "DAng2",
+          "DCross11",
+          "DCross1N1",
+          "DCrossN11",
+          "DCrossN1N1",
+          "DMud1",
+          "DMudN1",
+          "DOuter1",
+          "DOuterN1",
+          "DSlow1",
+          "DSlowN1",
+          "Hua1",
+          "Hua2",
+          "HuaHead",
+          "LuDou",
+          "Mud",
+          "OuterLing",
+          "RootFang",
+          "Shua",
+          "Slow"
+        ]
+      ],
+      "contacts": [
+        {
+          "instance": "Ang1",
+          "old_contact_area_mm2": 767.5945392877267,
+          "new_contact_area_mm2": 767.5945392877265,
+          "old_bearing_area_mm2": 446.5875948432815,
+          "new_bearing_area_mm2": 446.5875948432814,
+          "lost_contact_footprint_mm2": 0.0,
+          "lost_bearing_footprint_mm2": 0.0,
+          "contact_lost": false,
+          "bearing_footprint_preserved": true,
+          "new_overlap_mm3": 0.0
+        },
+        {
+          "instance": "DAng1",
+          "old_contact_area_mm2": 7.746562499999936,
+          "new_contact_area_mm2": 7.746562499999935,
+          "old_bearing_area_mm2": 0,
+          "new_bearing_area_mm2": 0,
+          "lost_contact_footprint_mm2": 0.0,
+          "lost_bearing_footprint_mm2": 0,
+          "contact_lost": false,
+          "bearing_footprint_preserved": true,
+          "new_overlap_mm3": 0.0
+        },
+        {
+          "instance": "Ang2",
+          "old_contact_area_mm2": 939.2970365820022,
+          "new_contact_area_mm2": 939.2970365820026,
+          "old_bearing_area_mm2": 461.5326067448373,
+          "new_bearing_area_mm2": 461.5326067448378,
+          "lost_contact_footprint_mm2": 0.0,
+          "lost_bearing_footprint_mm2": 0.0,
+          "contact_lost": false,
+          "bearing_footprint_preserved": true,
+          "new_overlap_mm3": 0.0
+        },
+        {
+          "instance": "DAng2",
+          "old_contact_area_mm2": 52.93131787170408,
+          "new_contact_area_mm2": 52.93131787170408,
+          "old_bearing_area_mm2": 52.93131787170408,
+          "new_bearing_area_mm2": 52.93131787170408,
+          "lost_contact_footprint_mm2": 0.0,
+          "lost_bearing_footprint_mm2": 0.0,
+          "contact_lost": false,
+          "bearing_footprint_preserved": true,
+          "new_overlap_mm3": 0.0
+        },
+        {
+          "instance": "BearingI",
+          "old_contact_area_mm2": 52.56249999999997,
+          "new_contact_area_mm2": 52.56249999999997,
+          "old_bearing_area_mm2": 52.56249999999997,
+          "new_bearing_area_mm2": 52.56249999999997,
+          "lost_contact_footprint_mm2": 0.0,
+          "lost_bearing_footprint_mm2": 0.0,
+          "contact_lost": false,
+          "bearing_footprint_preserved": true,
+          "new_overlap_mm3": 0.0
+        }
+      ],
+      "baseline_contact_edges": [
+        {
+          "a": "LuDou",
+          "b": "Hua1",
+          "area_mm2": 423.87525675406926
+        },
+        {
+          "a": "LuDou",
+          "b": "Mud",
+          "area_mm2": 61.665454952742294
+        },
+        {
+          "a": "Hua1",
+          "b": "Mud",
+          "area_mm2": 145.3625
+        },
+        {
+          "a": "Hua1",
+          "b": "D1I",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Hua1",
+          "b": "D1O",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Mud",
+          "b": "Hua2",
+          "area_mm2": 52.5625
+        },
+        {
+          "a": "Mud",
+          "b": "DMudN1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Mud",
+          "b": "DMud1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "D1I",
+          "b": "Hua2",
+          "area_mm2": 140.375
+        },
+        {
+          "a": "D1O",
+          "b": "Hua2",
+          "area_mm2": 140.375
+        },
+        {
+          "a": "Hua2",
+          "b": "Slow",
+          "area_mm2": 145.36249999999995
+        },
+        {
+          "a": "Hua2",
+          "b": "D2I",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Hua2",
+          "b": "D2O",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Hua2",
+          "b": "HuaHead",
+          "area_mm2": 7.43124999999999
+        },
+        {
+          "a": "Slow",
+          "b": "DMudN1",
+          "area_mm2": 140.375
+        },
+        {
+          "a": "Slow",
+          "b": "DSlowN1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Slow",
+          "b": "DMud1",
+          "area_mm2": 140.37499999999994
+        },
+        {
+          "a": "Slow",
+          "b": "DSlow1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "DSlowN1",
+          "b": "RootFang",
+          "area_mm2": 112.275
+        },
+        {
+          "a": "DSlow1",
+          "b": "RootFang",
+          "area_mm2": 112.27499999999998
+        },
+        {
+          "a": "D2I",
+          "b": "Cross2I",
+          "area_mm2": 126.32499999999999
+        },
+        {
+          "a": "D2O",
+          "b": "Cross2O",
+          "area_mm2": 73.76249999999999
+        },
+        {
+          "a": "D2O",
+          "b": "HuaHead",
+          "area_mm2": 144.2558817814737
+        },
+        {
+          "a": "D2O",
+          "b": "Ang1",
+          "area_mm2": 3.8281250000000937
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN1N1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN11",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "DCrossN1N1",
+          "b": "BearingI",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "DCrossN11",
+          "b": "BearingI",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross1N1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross11",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Cross2O",
+          "b": "HuaHead",
+          "area_mm2": 131.32557843118516
+        },
+        {
+          "a": "Cross2O",
+          "b": "Ang1",
+          "area_mm2": 148.96937500000013
+        },
+        {
+          "a": "HuaHead",
+          "b": "Ang1",
+          "area_mm2": 292.11830662263037
+        },
+        {
+          "a": "Ang1",
+          "b": "DAng1",
+          "area_mm2": 53.10625000000002
+        },
+        {
+          "a": "Ang1",
+          "b": "Shua",
+          "area_mm2": 767.5945392877256
+        },
+        {
+          "a": "DAng1",
+          "b": "Ang2",
+          "area_mm2": 72.19968750000024
+        },
+        {
+          "a": "DAng1",
+          "b": "Shua",
+          "area_mm2": 7.7465624999999365
+        },
+        {
+          "a": "Ang2",
+          "b": "DAng2",
+          "area_mm2": 26.55312500000001
+        },
+        {
+          "a": "Ang2",
+          "b": "Shua",
+          "area_mm2": 939.297036582003
+        },
+        {
+          "a": "DAng2",
+          "b": "OuterLing",
+          "area_mm2": 126.32499999999999
+        },
+        {
+          "a": "DAng2",
+          "b": "Shua",
+          "area_mm2": 52.93132084296295
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuterN1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuter1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "DOuterN1",
+          "b": "BearingO",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "DOuter1",
+          "b": "BearingO",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "Shua",
+          "b": "BearingI",
+          "area_mm2": 52.56249999999997
+        }
+      ],
+      "candidate_contact_edges": [
+        {
+          "a": "LuDou",
+          "b": "Hua1",
+          "area_mm2": 423.87525675406926
+        },
+        {
+          "a": "LuDou",
+          "b": "Mud",
+          "area_mm2": 61.665454952742294
+        },
+        {
+          "a": "Hua1",
+          "b": "Mud",
+          "area_mm2": 145.3625
+        },
+        {
+          "a": "Hua1",
+          "b": "D1I",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Hua1",
+          "b": "D1O",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Mud",
+          "b": "Hua2",
+          "area_mm2": 52.5625
+        },
+        {
+          "a": "Mud",
+          "b": "DMudN1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Mud",
+          "b": "DMud1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "D1I",
+          "b": "Hua2",
+          "area_mm2": 140.375
+        },
+        {
+          "a": "D1O",
+          "b": "Hua2",
+          "area_mm2": 140.375
+        },
+        {
+          "a": "Hua2",
+          "b": "Slow",
+          "area_mm2": 145.36249999999995
+        },
+        {
+          "a": "Hua2",
+          "b": "D2I",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Hua2",
+          "b": "D2O",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Hua2",
+          "b": "HuaHead",
+          "area_mm2": 7.43124999999999
+        },
+        {
+          "a": "Slow",
+          "b": "DMudN1",
+          "area_mm2": 140.375
+        },
+        {
+          "a": "Slow",
+          "b": "DSlowN1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Slow",
+          "b": "DMud1",
+          "area_mm2": 140.37499999999994
+        },
+        {
+          "a": "Slow",
+          "b": "DSlow1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "DSlowN1",
+          "b": "RootFang",
+          "area_mm2": 112.275
+        },
+        {
+          "a": "DSlow1",
+          "b": "RootFang",
+          "area_mm2": 112.27499999999998
+        },
+        {
+          "a": "D2I",
+          "b": "Cross2I",
+          "area_mm2": 126.32499999999999
+        },
+        {
+          "a": "D2O",
+          "b": "Cross2O",
+          "area_mm2": 73.76249999999999
+        },
+        {
+          "a": "D2O",
+          "b": "HuaHead",
+          "area_mm2": 144.2558817814737
+        },
+        {
+          "a": "D2O",
+          "b": "Ang1",
+          "area_mm2": 3.8281250000000937
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN1N1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN11",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "DCrossN1N1",
+          "b": "BearingI",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "DCrossN11",
+          "b": "BearingI",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross1N1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross11",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "Cross2O",
+          "b": "HuaHead",
+          "area_mm2": 131.32557843118516
+        },
+        {
+          "a": "Cross2O",
+          "b": "Ang1",
+          "area_mm2": 148.96937500000013
+        },
+        {
+          "a": "HuaHead",
+          "b": "Ang1",
+          "area_mm2": 292.11830662263037
+        },
+        {
+          "a": "Ang1",
+          "b": "DAng1",
+          "area_mm2": 53.10625000000002
+        },
+        {
+          "a": "Ang1",
+          "b": "Shua",
+          "area_mm2": 767.5945392877256
+        },
+        {
+          "a": "DAng1",
+          "b": "Ang2",
+          "area_mm2": 72.19968750000024
+        },
+        {
+          "a": "DAng1",
+          "b": "Shua",
+          "area_mm2": 7.7465624999999365
+        },
+        {
+          "a": "Ang2",
+          "b": "DAng2",
+          "area_mm2": 26.55312500000001
+        },
+        {
+          "a": "Ang2",
+          "b": "Shua",
+          "area_mm2": 939.297036582003
+        },
+        {
+          "a": "DAng2",
+          "b": "OuterLing",
+          "area_mm2": 126.32499999999999
+        },
+        {
+          "a": "DAng2",
+          "b": "Shua",
+          "area_mm2": 52.93131925486688
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuterN1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuter1",
+          "area_mm2": 68.875
+        },
+        {
+          "a": "DOuterN1",
+          "b": "BearingO",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "DOuter1",
+          "b": "BearingO",
+          "area_mm2": 63.66250000000001
+        },
+        {
+          "a": "Shua",
+          "b": "BearingI",
+          "area_mm2": 52.56249999999997
+        }
+      ],
+      "lost_contact_instances": [],
+      "bearing_footprints_preserved": true,
+      "contact_review_status": "preserved",
+      "connectivity_is_not_structural_or_locking_validation": true
+    },
+    {
+      "assembly": "ASM-009",
+      "candidate": "profile-d2",
+      "protected_candidate": true,
+      "scale_checks": [
+        {
+          "output_scale": 0.05,
+          "all_original_contact_footprints_preserved": true,
+          "all_other_instances_unchanged": true,
+          "no_new_interference": true,
+          "contacts": [
+            {
+              "instance": "Ang1",
+              "old_contact_area_mm2": 1330.702936801361,
+              "new_contact_area_mm2": 1330.702936801361,
+              "old_bearing_area_mm2": 775.5154368013636,
+              "new_bearing_area_mm2": 775.5154368013636,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "DAng1",
+              "old_contact_area_mm2": 20.252154255319155,
+              "new_contact_area_mm2": 20.252154255319166,
+              "old_bearing_area_mm2": 0,
+              "new_bearing_area_mm2": 0,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "Ang2",
+              "old_contact_area_mm2": 1471.2638520812616,
+              "new_contact_area_mm2": 1471.2638520812613,
+              "old_bearing_area_mm2": 737.8493520812663,
+              "new_bearing_area_mm2": 737.8493520812663,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "DAng2",
+              "old_contact_area_mm2": 107.49374987278605,
+              "new_contact_area_mm2": 107.49374987278605,
+              "old_bearing_area_mm2": 107.49374987278605,
+              "new_bearing_area_mm2": 107.49374987278605,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "BearingI",
+              "old_contact_area_mm2": 110.25000000000004,
+              "new_contact_area_mm2": 110.25000000000004,
+              "old_bearing_area_mm2": 110.25000000000004,
+              "new_bearing_area_mm2": 110.25000000000004,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            }
+          ]
+        },
+        {
+          "output_scale": 0.1,
+          "all_original_contact_footprints_preserved": true,
+          "all_other_instances_unchanged": true,
+          "no_new_interference": true,
+          "contacts": [
+            {
+              "instance": "Ang1",
+              "old_contact_area_mm2": 5322.811747205444,
+              "new_contact_area_mm2": 5322.811747205444,
+              "old_bearing_area_mm2": 3102.0617472054546,
+              "new_bearing_area_mm2": 3102.0617472054546,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "DAng1",
+              "old_contact_area_mm2": 81.0086170212768,
+              "new_contact_area_mm2": 81.00861702127685,
+              "old_bearing_area_mm2": 0,
+              "new_bearing_area_mm2": 0,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "Ang2",
+              "old_contact_area_mm2": 5885.055408325046,
+              "new_contact_area_mm2": 5885.055408325045,
+              "old_bearing_area_mm2": 2951.397408325065,
+              "new_bearing_area_mm2": 2951.397408325065,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "DAng2",
+              "old_contact_area_mm2": 429.9749996628719,
+              "new_contact_area_mm2": 429.9749996628719,
+              "old_bearing_area_mm2": 429.9749996628719,
+              "new_bearing_area_mm2": 429.9749996628719,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            },
+            {
+              "instance": "BearingI",
+              "old_contact_area_mm2": 441.00000000000017,
+              "new_contact_area_mm2": 441.00000000000006,
+              "old_bearing_area_mm2": 441.00000000000017,
+              "new_bearing_area_mm2": 441.00000000000006,
+              "lost_contact_footprint_mm2": 0.0,
+              "lost_bearing_footprint_mm2": 0.0,
+              "contact_lost": false,
+              "bearing_footprint_preserved": true
+            }
+          ]
+        }
+      ],
+      "unprotected_profile_counterexample": {
+        "old_contact_area_mm2": 110.25000000000004,
+        "new_contact_area_mm2": 0,
+        "old_bearing_area_mm2": 110.25000000000004,
+        "new_bearing_area_mm2": 0,
+        "lost_contact_footprint_mm2": 110.25000000000004,
+        "lost_bearing_footprint_mm2": 110.25000000000004,
+        "contact_lost": true,
+        "bearing_footprint_preserved": false
+      },
+      "all_single_closed": true,
+      "stock_step_matches": true,
+      "stock_stl_manifold": true,
+      "changed_instances": [
+        "Shua"
+      ],
+      "proxy_instances_excluded_from_connectivity": [
+        "TailSeat1",
+        "TailSeat2"
+      ],
+      "baseline_components_without_proxies": [
+        [
+          "Ang1",
+          "Ang2",
+          "BearingI",
+          "BearingO",
+          "Cross2I",
+          "Cross2O",
+          "D1I",
+          "D1O",
+          "D2I",
+          "D2O",
+          "DAng1",
+          "DAng2",
+          "DCross11",
+          "DCross1N1",
+          "DCrossN11",
+          "DCrossN1N1",
+          "DMud1",
+          "DMudN1",
+          "DOuter1",
+          "DOuterN1",
+          "DSlow1",
+          "DSlowN1",
+          "Hua1",
+          "Hua2",
+          "HuaHead",
+          "LuDou",
+          "Mud",
+          "OuterLing",
+          "RootFang",
+          "Shua",
+          "Slow"
+        ]
+      ],
+      "candidate_components_without_proxies": [
+        [
+          "Ang1",
+          "Ang2",
+          "BearingI",
+          "BearingO",
+          "Cross2I",
+          "Cross2O",
+          "D1I",
+          "D1O",
+          "D2I",
+          "D2O",
+          "DAng1",
+          "DAng2",
+          "DCross11",
+          "DCross1N1",
+          "DCrossN11",
+          "DCrossN1N1",
+          "DMud1",
+          "DMudN1",
+          "DOuter1",
+          "DOuterN1",
+          "DSlow1",
+          "DSlowN1",
+          "Hua1",
+          "Hua2",
+          "HuaHead",
+          "LuDou",
+          "Mud",
+          "OuterLing",
+          "RootFang",
+          "Shua",
+          "Slow"
+        ]
+      ],
+      "contacts": [
+        {
+          "instance": "Ang1",
+          "old_contact_area_mm2": 1330.702936801361,
+          "new_contact_area_mm2": 1330.702936801361,
+          "old_bearing_area_mm2": 775.5154368013636,
+          "new_bearing_area_mm2": 775.5154368013636,
+          "lost_contact_footprint_mm2": 0.0,
+          "lost_bearing_footprint_mm2": 0.0,
+          "contact_lost": false,
+          "bearing_footprint_preserved": true,
+          "new_overlap_mm3": 0.0
+        },
+        {
+          "instance": "DAng1",
+          "old_contact_area_mm2": 20.252154255319155,
+          "new_contact_area_mm2": 20.252154255319166,
+          "old_bearing_area_mm2": 0,
+          "new_bearing_area_mm2": 0,
+          "lost_contact_footprint_mm2": 0.0,
+          "lost_bearing_footprint_mm2": 0,
+          "contact_lost": false,
+          "bearing_footprint_preserved": true,
+          "new_overlap_mm3": 0.0
+        },
+        {
+          "instance": "Ang2",
+          "old_contact_area_mm2": 1471.2638520812616,
+          "new_contact_area_mm2": 1471.2638520812613,
+          "old_bearing_area_mm2": 737.8493520812663,
+          "new_bearing_area_mm2": 737.8493520812663,
+          "lost_contact_footprint_mm2": 0.0,
+          "lost_bearing_footprint_mm2": 0.0,
+          "contact_lost": false,
+          "bearing_footprint_preserved": true,
+          "new_overlap_mm3": 0.0
+        },
+        {
+          "instance": "DAng2",
+          "old_contact_area_mm2": 107.49374987278605,
+          "new_contact_area_mm2": 107.49374987278605,
+          "old_bearing_area_mm2": 107.49374987278605,
+          "new_bearing_area_mm2": 107.49374987278605,
+          "lost_contact_footprint_mm2": 0.0,
+          "lost_bearing_footprint_mm2": 0.0,
+          "contact_lost": false,
+          "bearing_footprint_preserved": true,
+          "new_overlap_mm3": 0.0
+        },
+        {
+          "instance": "BearingI",
+          "old_contact_area_mm2": 110.25000000000004,
+          "new_contact_area_mm2": 110.25000000000004,
+          "old_bearing_area_mm2": 110.25000000000004,
+          "new_bearing_area_mm2": 110.25000000000004,
+          "lost_contact_footprint_mm2": 0.0,
+          "lost_bearing_footprint_mm2": 0.0,
+          "contact_lost": false,
+          "bearing_footprint_preserved": true,
+          "new_overlap_mm3": 0.0
+        }
+      ],
+      "baseline_contact_edges": [
+        {
+          "a": "LuDou",
+          "b": "Hua1",
+          "area_mm2": 740.8799999999999
+        },
+        {
+          "a": "LuDou",
+          "b": "Mud",
+          "area_mm2": 97.01999999999988
+        },
+        {
+          "a": "Hua1",
+          "b": "Mud",
+          "area_mm2": 308.7
+        },
+        {
+          "a": "Hua1",
+          "b": "D1I",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "Hua1",
+          "b": "D1O",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "Mud",
+          "b": "Hua2",
+          "area_mm2": 110.24999999999999
+        },
+        {
+          "a": "Mud",
+          "b": "DMudN1",
+          "area_mm2": 132.3000000000001
+        },
+        {
+          "a": "Mud",
+          "b": "DMud1",
+          "area_mm2": 132.30000000000004
+        },
+        {
+          "a": "D1I",
+          "b": "Hua2",
+          "area_mm2": 255.78000000000006
+        },
+        {
+          "a": "D1O",
+          "b": "Hua2",
+          "area_mm2": 255.78000000000006
+        },
+        {
+          "a": "Hua2",
+          "b": "Slow",
+          "area_mm2": 308.69999999999993
+        },
+        {
+          "a": "Hua2",
+          "b": "D2I",
+          "area_mm2": 132.3000000000001
+        },
+        {
+          "a": "Hua2",
+          "b": "D2O",
+          "area_mm2": 132.3000000000001
+        },
+        {
+          "a": "Hua2",
+          "b": "HuaHead",
+          "area_mm2": 16.53749999999996
+        },
+        {
+          "a": "Slow",
+          "b": "DMudN1",
+          "area_mm2": 255.77999999999994
+        },
+        {
+          "a": "Slow",
+          "b": "DSlowN1",
+          "area_mm2": 132.3000000000001
+        },
+        {
+          "a": "Slow",
+          "b": "DMud1",
+          "area_mm2": 255.7799999999999
+        },
+        {
+          "a": "Slow",
+          "b": "DSlow1",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "DSlowN1",
+          "b": "RootFang",
+          "area_mm2": 207.26999999999998
+        },
+        {
+          "a": "DSlow1",
+          "b": "RootFang",
+          "area_mm2": 207.26999999999995
+        },
+        {
+          "a": "D2I",
+          "b": "Cross2I",
+          "area_mm2": 255.78000000000003
+        },
+        {
+          "a": "D2O",
+          "b": "Cross2O",
+          "area_mm2": 145.53000000000003
+        },
+        {
+          "a": "D2O",
+          "b": "HuaHead",
+          "area_mm2": 267.3093350641129
+        },
+        {
+          "a": "D2O",
+          "b": "Ang1",
+          "area_mm2": 10.77199468085126
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN1N1",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN11",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "DCrossN1N1",
+          "b": "BearingI",
+          "area_mm2": 130.09500000000006
+        },
+        {
+          "a": "DCrossN11",
+          "b": "BearingI",
+          "area_mm2": 130.09500000000003
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross1N1",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross11",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "Cross2O",
+          "b": "HuaHead",
+          "area_mm2": 278.251149549037
+        },
+        {
+          "a": "Cross2O",
+          "b": "Ang1",
+          "area_mm2": 312.9223404255322
+        },
+        {
+          "a": "HuaHead",
+          "b": "Ang1",
+          "area_mm2": 462.81658282635806
+        },
+        {
+          "a": "Ang1",
+          "b": "DAng1",
+          "area_mm2": 99.22500000000002
+        },
+        {
+          "a": "Ang1",
+          "b": "Shua",
+          "area_mm2": 1330.7029368013666
+        },
+        {
+          "a": "DAng1",
+          "b": "Ang2",
+          "area_mm2": 128.930505319149
+        },
+        {
+          "a": "DAng1",
+          "b": "Shua",
+          "area_mm2": 20.25215425531914
+        },
+        {
+          "a": "Ang2",
+          "b": "DAng2",
+          "area_mm2": 49.61250000000001
+        },
+        {
+          "a": "Ang2",
+          "b": "Shua",
+          "area_mm2": 1471.2638520812645
+        },
+        {
+          "a": "DAng2",
+          "b": "OuterLing",
+          "area_mm2": 255.78000000000003
+        },
+        {
+          "a": "DAng2",
+          "b": "Shua",
+          "area_mm2": 107.49374999739109
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuterN1",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuter1",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "DOuterN1",
+          "b": "BearingO",
+          "area_mm2": 130.09500000000006
+        },
+        {
+          "a": "DOuter1",
+          "b": "BearingO",
+          "area_mm2": 130.09500000000003
+        },
+        {
+          "a": "Shua",
+          "b": "BearingI",
+          "area_mm2": 110.25000000000004
+        }
+      ],
+      "candidate_contact_edges": [
+        {
+          "a": "LuDou",
+          "b": "Hua1",
+          "area_mm2": 740.8799999999999
+        },
+        {
+          "a": "LuDou",
+          "b": "Mud",
+          "area_mm2": 97.01999999999988
+        },
+        {
+          "a": "Hua1",
+          "b": "Mud",
+          "area_mm2": 308.7
+        },
+        {
+          "a": "Hua1",
+          "b": "D1I",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "Hua1",
+          "b": "D1O",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "Mud",
+          "b": "Hua2",
+          "area_mm2": 110.24999999999999
+        },
+        {
+          "a": "Mud",
+          "b": "DMudN1",
+          "area_mm2": 132.3000000000001
+        },
+        {
+          "a": "Mud",
+          "b": "DMud1",
+          "area_mm2": 132.30000000000004
+        },
+        {
+          "a": "D1I",
+          "b": "Hua2",
+          "area_mm2": 255.78000000000006
+        },
+        {
+          "a": "D1O",
+          "b": "Hua2",
+          "area_mm2": 255.78000000000006
+        },
+        {
+          "a": "Hua2",
+          "b": "Slow",
+          "area_mm2": 308.69999999999993
+        },
+        {
+          "a": "Hua2",
+          "b": "D2I",
+          "area_mm2": 132.3000000000001
+        },
+        {
+          "a": "Hua2",
+          "b": "D2O",
+          "area_mm2": 132.3000000000001
+        },
+        {
+          "a": "Hua2",
+          "b": "HuaHead",
+          "area_mm2": 16.53749999999996
+        },
+        {
+          "a": "Slow",
+          "b": "DMudN1",
+          "area_mm2": 255.77999999999994
+        },
+        {
+          "a": "Slow",
+          "b": "DSlowN1",
+          "area_mm2": 132.3000000000001
+        },
+        {
+          "a": "Slow",
+          "b": "DMud1",
+          "area_mm2": 255.7799999999999
+        },
+        {
+          "a": "Slow",
+          "b": "DSlow1",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "DSlowN1",
+          "b": "RootFang",
+          "area_mm2": 207.26999999999998
+        },
+        {
+          "a": "DSlow1",
+          "b": "RootFang",
+          "area_mm2": 207.26999999999995
+        },
+        {
+          "a": "D2I",
+          "b": "Cross2I",
+          "area_mm2": 255.78000000000003
+        },
+        {
+          "a": "D2O",
+          "b": "Cross2O",
+          "area_mm2": 145.53000000000003
+        },
+        {
+          "a": "D2O",
+          "b": "HuaHead",
+          "area_mm2": 267.3093350641129
+        },
+        {
+          "a": "D2O",
+          "b": "Ang1",
+          "area_mm2": 10.77199468085126
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN1N1",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "Cross2I",
+          "b": "DCrossN11",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "DCrossN1N1",
+          "b": "BearingI",
+          "area_mm2": 130.09500000000006
+        },
+        {
+          "a": "DCrossN11",
+          "b": "BearingI",
+          "area_mm2": 130.09500000000003
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross1N1",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "Cross2O",
+          "b": "DCross11",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "Cross2O",
+          "b": "HuaHead",
+          "area_mm2": 278.251149549037
+        },
+        {
+          "a": "Cross2O",
+          "b": "Ang1",
+          "area_mm2": 312.9223404255322
+        },
+        {
+          "a": "HuaHead",
+          "b": "Ang1",
+          "area_mm2": 462.81658282635806
+        },
+        {
+          "a": "Ang1",
+          "b": "DAng1",
+          "area_mm2": 99.22500000000002
+        },
+        {
+          "a": "Ang1",
+          "b": "Shua",
+          "area_mm2": 1330.7029368013666
+        },
+        {
+          "a": "DAng1",
+          "b": "Ang2",
+          "area_mm2": 128.930505319149
+        },
+        {
+          "a": "DAng1",
+          "b": "Shua",
+          "area_mm2": 20.25215425531914
+        },
+        {
+          "a": "Ang2",
+          "b": "DAng2",
+          "area_mm2": 49.61250000000001
+        },
+        {
+          "a": "Ang2",
+          "b": "Shua",
+          "area_mm2": 1471.2638520812645
+        },
+        {
+          "a": "DAng2",
+          "b": "OuterLing",
+          "area_mm2": 255.78000000000003
+        },
+        {
+          "a": "DAng2",
+          "b": "Shua",
+          "area_mm2": 107.4937500157923
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuterN1",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "OuterLing",
+          "b": "DOuter1",
+          "area_mm2": 132.3
+        },
+        {
+          "a": "DOuterN1",
+          "b": "BearingO",
+          "area_mm2": 130.09500000000006
+        },
+        {
+          "a": "DOuter1",
+          "b": "BearingO",
+          "area_mm2": 130.09500000000003
+        },
+        {
+          "a": "Shua",
+          "b": "BearingI",
+          "area_mm2": 110.25000000000004
+        }
+      ],
+      "lost_contact_instances": [],
+      "bearing_footprints_preserved": true,
+      "contact_review_status": "preserved",
+      "connectivity_is_not_structural_or_locking_validation": true
     }
   ],
   "candidate_zips_reopened": [
     "BG-SHUA-candidate-FreeCAD.zip",
+    "BG-SHUA-profile-d2-candidate-FreeCAD.zip",
     "DL-SHUA-candidate-FreeCAD.zip",
     "FG-SHUA-candidate-FreeCAD.zip",
+    "FG-SHUA-profile-d2-candidate-FreeCAD.zip",
     "ZG-SHUA-candidate-FreeCAD.zip",
     "ASM-006-candidate-FreeCAD.zip",
     "ASM-007-candidate-FreeCAD.zip",
     "ASM-008-candidate-FreeCAD.zip",
-    "ASM-009-candidate-FreeCAD.zip"
+    "ASM-008-profile-d2-candidate-FreeCAD.zip",
+    "ASM-009-candidate-FreeCAD.zip",
+    "ASM-009-profile-d2-candidate-FreeCAD.zip"
   ],
   "research_assembly_zips_reopened": [
     "ASM-006",

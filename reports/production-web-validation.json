@@ -1,8 +1,8 @@
 {
   "research_models": 95,
   "assemblies": 9,
-  "local_assets": 1754,
-  "http_assets_checked": 1754,
+  "local_assets": 1842,
+  "http_assets_checked": 1842,
   "production_instance_stls_payload_matched": 349,
   "packaged_cad_payloads_matched": 176,
   "calibration_native_files": 16,

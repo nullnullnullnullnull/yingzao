@@ -1,0 +1,336 @@
+{
+  "values": {
+    "Length": 3171,
+    "Thickness": 210,
+    "Height": 315,
+    "OutputScale": 0.05,
+    "HeadLength": 252.0,
+    "HeadDrop": 94.5,
+    "RearLength": 792.75,
+    "RearLift": 25.2,
+    "SeatMargin": 10.5
+  },
+  "units": "physical mm except OutputScale",
+  "rules": [
+    "Length>0; Thickness>0; Height>0; OutputScale>0",
+    "0<HeadLength<Length/4",
+    "0<RearLength<Length-HeadLength",
+    "0<HeadDrop<Height/2; 0<RearLift<Height/2",
+    "SeatMargin>=0; fixed registered seat coordinates require revalidation after dimension edits"
+  ],
+  "evidence": "D; every added shape value is a hypothesis, not traced measurement",
+  "descriptions": {
+    "HeadLength": "前端收杀长；D级假设，0<值<Length/4；当前节点头部被接触保护区覆盖；默认邻域内修改只改变隐藏轮廓，不改变最终实体。",
+    "HeadDrop": "前端底部抬升；D级假设，0<值<Height/2；当前节点头部被接触保护区覆盖；默认邻域内修改只改变隐藏轮廓，不改变最终实体。",
+    "RearLength": "后尾逻辑区段长；D级假设，HeadLength<Length-RearLength",
+    "RearLift": "后端底部收杀；D级假设，0<值<Height/2",
+    "SeatMargin": "原接触保护区向外保留量；实物毫米，非打印间隙，非历史尺寸"
+  },
+  "protected_zones": [
+    {
+      "id": "Seat01",
+      "peer": "Ang1",
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "original_contact_area_mm2": 185.06249999999997,
+      "physical_xy_mm": {
+        "XMin": -1339.5000000000005,
+        "XMax": -634.5000000000002,
+        "YMin": -8.8e-15,
+        "YMax": 105.0
+      }
+    },
+    {
+      "id": "Seat02",
+      "peer": "Ang1",
+      "normal": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "original_contact_area_mm2": 185.06249999999991,
+      "physical_xy_mm": {
+        "XMin": -634.5000000000002,
+        "XMax": 70.49999999999977,
+        "YMin": -2.4000000000000074e-15,
+        "YMax": 105.0
+      }
+    },
+    {
+      "id": "Seat03",
+      "peer": "Ang1",
+      "normal": [
+        0.40794006219005113,
+        1.9999999999999997e-16,
+        0.9130087106158283
+      ],
+      "original_contact_area_mm2": 202.6952184006819,
+      "physical_xy_mm": {
+        "XMin": -1339.5000000000011,
+        "XMax": -634.4999999999985,
+        "YMin": -105.0,
+        "YMax": 1.7959999999999999e-13
+      }
+    },
+    {
+      "id": "Seat04",
+      "peer": "Ang1",
+      "normal": [
+        -0.40794006219005097,
+        -2e-16,
+        -0.9130087106158283
+      ],
+      "original_contact_area_mm2": 202.69521840068182,
+      "physical_xy_mm": {
+        "XMin": -634.5000000000007,
+        "XMax": 70.5,
+        "YMin": -105.0,
+        "YMax": 1.1119999999999998e-13
+      }
+    },
+    {
+      "id": "Seat05",
+      "peer": "Ang1",
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "original_contact_area_mm2": 555.1874999999973,
+      "physical_xy_mm": {
+        "XMin": -1339.499999999999,
+        "XMax": 70.5,
+        "YMin": -1.1599999999999999e-14,
+        "YMax": 210.0
+      }
+    },
+    {
+      "id": "Seat06",
+      "peer": "DAng1",
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "original_contact_area_mm2": 9.922500000000003,
+      "physical_xy_mm": {
+        "XMin": 1144.4999999999998,
+        "XMax": 1207.5000000000005,
+        "YMin": -105.0,
+        "YMax": 105.0
+      }
+    },
+    {
+      "id": "Seat07",
+      "peer": "DAng1",
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "original_contact_area_mm2": 9.9225,
+      "physical_xy_mm": {
+        "XMin": 871.5,
+        "XMax": 934.5,
+        "YMin": -105.0,
+        "YMax": 105.0
+      }
+    },
+    {
+      "id": "Seat08",
+      "peer": "DAng1",
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "original_contact_area_mm2": 0.4071542553191535,
+      "physical_xy_mm": {
+        "XMin": 871.5,
+        "XMax": 898.5000000000018,
+        "YMin": -105.0,
+        "YMax": 105.0
+      }
+    },
+    {
+      "id": "Seat09",
+      "peer": "Ang2",
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "original_contact_area_mm2": 185.0624999999991,
+      "physical_xy_mm": {
+        "XMin": 193.5000000000033,
+        "XMax": 898.4999999999998,
+        "YMin": -7.799999999999977e-15,
+        "YMax": 105.0
+      }
+    },
+    {
+      "id": "Seat10",
+      "peer": "Ang2",
+      "normal": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "original_contact_area_mm2": 180.33749999999893,
+      "physical_xy_mm": {
+        "XMin": 898.5000000000016,
+        "XMax": 1585.5,
+        "YMin": 0.0,
+        "YMax": 105.00000000000001
+      }
+    },
+    {
+      "id": "Seat11",
+      "peer": "Ang2",
+      "normal": [
+        -0.40794006219005097,
+        -2e-16,
+        -0.9130087106158283
+      ],
+      "original_contact_area_mm2": 40.539043680136366,
+      "physical_xy_mm": {
+        "XMin": 898.4999999999993,
+        "XMax": 1039.5,
+        "YMin": -105.0,
+        "YMax": 3.2799999999999997e-14
+      }
+    },
+    {
+      "id": "Seat12",
+      "peer": "Ang2",
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "original_contact_area_mm2": 712.4669999999953,
+      "physical_xy_mm": {
+        "XMin": 193.50000000000387,
+        "XMax": 1585.5,
+        "YMin": -1.1599999999999999e-14,
+        "YMax": 210.0
+      }
+    },
+    {
+      "id": "Seat13",
+      "peer": "Ang2",
+      "normal": [
+        0.4079400621900509,
+        1.9999999999999997e-16,
+        0.9130087106158284
+      ],
+      "original_contact_area_mm2": 202.69521840068174,
+      "physical_xy_mm": {
+        "XMin": 193.5000000000016,
+        "XMax": 898.5000000000043,
+        "YMin": -105.0,
+        "YMax": 9.22000000000001e-14
+      }
+    },
+    {
+      "id": "Seat14",
+      "peer": "Ang2",
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "original_contact_area_mm2": 20.947500000000048,
+      "physical_xy_mm": {
+        "XMin": 1375.5,
+        "XMax": 1585.5,
+        "YMin": -1.3400000000000005e-14,
+        "YMax": 105.0
+      }
+    },
+    {
+      "id": "Seat15",
+      "peer": "Ang2",
+      "normal": [
+        -0.0,
+        -2.2e-16,
+        -1.0
+      ],
+      "original_contact_area_mm2": 82.68749999999994,
+      "physical_xy_mm": {
+        "XMin": 1039.5,
+        "XMax": 1354.5000000000007,
+        "YMin": -105.0,
+        "YMax": 0.0
+      }
+    },
+    {
+      "id": "Seat16",
+      "peer": "Ang2",
+      "normal": [
+        -0.9715203387831298,
+        -5e-17,
+        -0.23695618019100667
+      ],
+      "original_contact_area_mm2": 46.52759000045012,
+      "physical_xy_mm": {
+        "XMin": 1543.5,
+        "XMax": 1585.5,
+        "YMin": -105.00000000000001,
+        "YMax": 2.6599999999999998e-14
+      }
+    },
+    {
+      "id": "Seat17",
+      "peer": "DAng2",
+      "normal": [
+        0.9230769230769231,
+        0.0,
+        0.3846153846153845
+      ],
+      "original_contact_area_mm2": 35.831249872786394,
+      "physical_xy_mm": {
+        "XMin": 1328.2499979999998,
+        "XMax": 1354.500002,
+        "YMin": -105.000002,
+        "YMax": 105.000002
+      }
+    },
+    {
+      "id": "Seat18",
+      "peer": "DAng2",
+      "normal": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "original_contact_area_mm2": 71.66249999999965,
+      "physical_xy_mm": {
+        "XMin": 1354.5,
+        "XMax": 1585.500000000001,
+        "YMin": -105.0,
+        "YMax": 105.0
+      }
+    },
+    {
+      "id": "Seat19",
+      "peer": "BearingI",
+      "normal": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "original_contact_area_mm2": 110.25000000000004,
+      "physical_xy_mm": {
+        "XMin": -1585.5,
+        "XMax": -1375.5,
+        "YMin": -105.0,
+        "YMax": 105.0
+      }
+    }
+  ],
+  "scope": "固定研究装配保护区；尺寸修改须复核"
+}

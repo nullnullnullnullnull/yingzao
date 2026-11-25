@@ -194,7 +194,7 @@ def main():
                 note=ROOT/'docs'/cfg['research_doc'];zip_entry(archive,note.relative_to(ROOT).as_posix(),note.read_bytes())
                 zip_entry(archive,'data/cases/sources.json',(ROOT/'data/cases/sources.json').read_bytes())
                 case=next(c for c in json.loads((ROOT/'data/cases/index.json').read_text()) if c['id']==ident)
-                for relative in ['data/cases/'+case['key']+'.json','docs/cases/round-one.md','docs/cases/review.md']:
+                for relative in ['data/cases/'+case['key']+'.json','docs/cases/round-one.md','docs/cases/review.md','docs/envelopes-and-proxies.md','docs/open-issues.md']:
                     zip_entry(archive,relative,(ROOT/relative).read_bytes())
             zip_entry(archive,'打开说明.txt','解压整个压缩包，保留目录结构。在 FreeCAD 中打开 assemblies/'+ident+'/'+ident+'.FCStd。\n本包为研究模型，未打印验证。\n')
         extra_downloads={}
@@ -237,6 +237,8 @@ def main():
     scans=[{'name':path.stem,'url':copy_asset(path)} for path in sorted((ROOT/'references/scan-pages').glob('*.png'))]
     from export_envelopes import export_candidates
     export_candidates(parts,assemblies)
+    from export_envelopes import sync_documents
+    sync_documents({'docs':docs,'assemblies':assemblies})
     from export_printing import export_printing
     printing=export_printing(assemblies,parts)
     from export_buildings import export_buildings

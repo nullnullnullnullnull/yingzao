@@ -231,3 +231,21 @@ test('roles separate auxiliary inventory and preserve independently selectable c
   }
   assert.ok(!catalog.assemblies.some(a=>a.instances.some(i=>i.part==='DL-SUPPORT')));
 });
+
+test('seat repairs remain separate versions with source-backed downloads and review warnings', async () => {
+  const repairs=JSON.parse(await readFile(resolve(root,'../reports/envelopes/candidates.json'),'utf8'));
+  for(const id of ['BG-SHUA','FG-SHUA','ASM-008','ASM-009']){
+    const model=[...catalog.parts,...catalog.assemblies].find(p=>p.id===id);
+    assert.deepEqual(model.researchVersions.map(v=>v.id),['profile-d1','profile-d2']);
+    const [old,repaired]=model.researchVersions;
+    assert.equal(old.contactReviewStatus,'needs_review');assert.equal(repaired.contactReviewStatus,'preserved');
+    assert.ok(old.contactWarning.includes('待核')||old.contactWarning.includes('复核'));
+    assert.notEqual(old.downloads.bundle,repaired.downloads.bundle);
+    assert.notEqual(old.preview,repaired.preview);
+    if(model.instances)assert.deepEqual(old.instances.map(i=>i.id),repaired.instances.map(i=>i.id));
+    else{
+      assert.notEqual(old.mesh,repaired.mesh);
+      for(const v of model.researchVersions){const r=repairs.find(r=>r.part===id&&r.id===v.id);assert.deepEqual(await readFile(resolve(root,v.downloads.FCStd)),await readFile(resolve(root,'..',r.cad)));}
+    }
+  }
+});
