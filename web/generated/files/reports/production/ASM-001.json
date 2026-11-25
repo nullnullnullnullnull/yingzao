@@ -68,6 +68,8 @@
       "instance_count": 10
     }
   ],
+  "default_saved_gap_mm": 0,
+  "exported_trial_gap_mm": 0.2,
   "positive_volume_interferences": [],
   "all_instance_stls_manifold": true,
   "step_solids": 10,
@@ -176,20 +178,19 @@
     "EaveFang": 20.0
   },
   "wall_assessment": "Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.",
-  "original_files_unchanged": 646,
+  "original_files_unchanged": 648,
   "source_files": {
-    "assemblies/ASM-001/ASM-001.FCStd": "1dfb08883a17c2fee3f941bd5cd283aede3162775d1318e5304cf2f5c599511e",
-    "models/DOU-004/DOU-004.FCStd": "4383c14b65541030a9cc6adcd3d70b708a80815230cf64d4efa3ede5e295ddf4",
+    "assemblies/ASM-001/ASM-001.FCStd": "d356f39896e983fa5444c9f5dafd62ca04a7a8f0fa85d03734101ffec9c03849",
+    "models/DOU-001/DOU-001.FCStd": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
+    "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
+    "models/DOU-004/DOU-004.FCStd": "641095ce10474971333e1beccc0ab678a1919c44883a7e18cc9beac21a3ba0b3",
     "models/GONG-004/GONG-004.FCStd": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31",
     "models/SP-001/SP-001.FCStd": "3b099fec51736e2cbed8b1425a117b0318fa6a0d2fc04b3285cf6bf5b61e6296",
     "models/SP-002/SP-002.FCStd": "c1d929ab8feeb1a2b58f6905370c0b598301111f78fa1b3dbae9bd819c262ea6",
-    "models/DOU-001/DOU-001.FCStd": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
-    "models/DOU-003/DOU-003.FCStd": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
-    "models/SP-003/SP-003.FCStd": "ff8f3b6445dd357b392a788443a309e9f14ce058c5aff9e635297f3e5cb36150"
+    "models/SP-003/SP-003.FCStd": "ff8f3b6445dd357b392a788443a309e9f14ce058c5aff9e635297f3e5cb36150",
+    "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "10212d9838e1188328c7b4ff2474495f6ae2f1fb30614536866b9723d77def63"
   },
   "native_production_file": true,
   "printed": false,
-  "calibrated": false,
-  "default_saved_gap_mm": 0,
-  "exported_trial_gap_mm": 0.2
+  "calibrated": false
 }

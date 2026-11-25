@@ -80,12 +80,13 @@
     "part": "DL-FANG",
     "quantity": 1,
     "source": "models/DL-FANG/DL-FANG.FCStd",
-    "sha256": "37927d2f5917781d2cda9d5d4e2b036e2c33f0c595ab2edff438710795d48414",
+    "sha256": "59de387751ba7fd217a851cdd762f455e814f276200519f874610ce0e3dbcbb1",
     "instances": [
       "RootFang"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-TIMBER"
   },
   {
     "part": "DL-LING",
@@ -114,12 +115,13 @@
     "part": "DL-TI",
     "quantity": 2,
     "source": "models/DL-TI/DL-TI.FCStd",
-    "sha256": "acf83d9e3e180b7ce11687e0e356a7e7cc4fb58842389fe980bc50946db5b65a",
+    "sha256": "d92a9ce6e079624109622828a344f8b693386265abc7c80a55393b74a8006abf",
     "instances": [
       "BearingI",
       "BearingO"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-TIMBER"
   }
 ]

@@ -13,6 +13,7 @@ import shutil
 import zipfile
 
 from build_models import App, Part, ROOT
+from shared_templates import dependency_closure, VARIANTS
 import AssemblyApp
 
 DEST=ROOT/"web/generated"
@@ -80,6 +81,8 @@ def thumbnail(shape,path,title):
 
 
 def final(doc):
+    if hasattr(doc,"Params") and hasattr(doc.Params,"FinalObject"):
+        return doc.getObject(doc.Params.FinalObject)
     items=[o for o in doc.Objects if "Shape" in o.PropertiesList and "Visibility" in o.PropertiesList and o.Visibility]
     if len(items)!=1:raise ValueError(f"{doc.Name}: expected one final result")
     return items[0]
@@ -132,6 +135,22 @@ def main():
                       "downloads":{ext:copy_asset(ROOT/"models"/ident/f"{ident}.FCStd" if ext=="FCStd" else ROOT/"exports"/ident/f"{ident}.{ext}") for ext in ("FCStd","step","stl")},
                       "notes":copy_asset(ROOT/"models"/ident/"README.md"),
                       "sourceSha256":hashlib.sha256(path.read_bytes()).hexdigest()})
+    for part in parts:
+        spec=common_by_id.get(part['id'],{})
+        shared=spec.get('shared_template')
+        if not shared:continue
+        part['sharedTemplate']=shared
+        source=ROOT/'models'/part['id']/(part['id']+'.FCStd')
+        bundle=DEST/'files'/(part['id']+'-FreeCAD-spec.zip')
+        with zipfile.ZipFile(bundle,'w',zipfile.ZIP_DEFLATED) as z:
+            for dep in dependency_closure([source]):
+                zip_entry(z,dep.relative_to(ROOT).as_posix(),dep.read_bytes())
+                note=dep.parent/'README.md'
+                if note.exists():zip_entry(z,note.relative_to(ROOT).as_posix(),note.read_bytes())
+            for dep in [ROOT/'data/shared-templates.json',ROOT/'docs/shared-templates.md']:
+                zip_entry(z,dep.relative_to(ROOT).as_posix(),dep.read_bytes())
+            zip_entry(z,'打开说明.txt','保留目录，打开models/'+part['id']+'/'+part['id']+'.FCStd。共享形制源位于models/templates。Params为独立规格，修改后重算并重新导出。无生产补偿，未实物验证。\n')
+        part['downloads']['bundle']='generated/files/'+bundle.name
     parts_by_id={p["id"]:p for p in parts}
     assemblies=[]
     for cfg in assembly_configs:
@@ -158,6 +177,14 @@ def main():
             for entry in bom:
                 zip_entry(archive,entry['source'],(ROOT/entry['source']).read_bytes())
                 note=ROOT/"models"/entry['part']/"README.md";zip_entry(archive,note.relative_to(ROOT).as_posix(),note.read_bytes())
+            direct={ROOT/entry['source'] for entry in bom}
+            for dep in dependency_closure(direct):
+                if dep in direct:continue
+                zip_entry(archive,dep.relative_to(ROOT).as_posix(),dep.read_bytes())
+                note=dep.parent/'README.md'
+                if note.exists():zip_entry(archive,note.relative_to(ROOT).as_posix(),note.read_bytes())
+            if any(entry['part'] in VARIANTS for entry in bom):
+                for dep in [ROOT/'data/shared-templates.json',ROOT/'docs/shared-templates.md']:zip_entry(archive,dep.relative_to(ROOT).as_posix(),dep.read_bytes())
             if cfg.get('coordinate_unit')=='mm' and cfg.get('research_doc'):
                 note=ROOT/'docs'/cfg['research_doc'];zip_entry(archive,note.relative_to(ROOT).as_posix(),note.read_bytes())
                 zip_entry(archive,'data/cases/sources.json',(ROOT/'data/cases/sources.json').read_bytes())
@@ -193,7 +220,7 @@ def main():
                                          "portable":report['relative_links_portable'],"printed":False},
                            "notes":copy_asset(folder/'README.md')})
     docs=[]
-    for filename,title in [('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究'),('assemblies/upper-ang-node.md','上昂—靴楔具体节点'),('assemblies/complex-dougong.md','五六七铺作清单与加工研究'),('cases/round-one.md','四处实物古建第一轮'),('cases/review.md','四案例集中核实清单'),('cases/ZG.md','镇国寺尺寸与待核项'),('cases/DL.md','独乐寺尺寸与待核项'),('cases/BG.md','保国寺尺寸与待核项'),('cases/FG.md','佛光寺尺寸与待核项')]:
+    for filename,title in [('shared-templates.md','共享形制与建筑尺寸规格'),('references.md','资料出处表'),('scan-review.md','卷四扫描核验'),('assemblies/doukou-tiao-research.md','斗口跳选型与依据'),('advanced-components.md','昂、耍头与附属构件研究'),('assemblies/upper-ang-node.md','上昂—靴楔具体节点'),('assemblies/complex-dougong.md','五六七铺作清单与加工研究'),('cases/round-one.md','四处实物古建第一轮'),('cases/review.md','四案例集中核实清单'),('cases/ZG.md','镇国寺尺寸与待核项'),('cases/DL.md','独乐寺尺寸与待核项'),('cases/BG.md','保国寺尺寸与待核项'),('cases/FG.md','佛光寺尺寸与待核项')]:
         docs.append({'title':title,'url':copy_asset(ROOT/'docs'/filename)})
     sources=[{"title":"《营造法式》卷四","url":"https://zh.wikisource.org/wiki/營造法式/第四卷"},
              {"title":"《营造法式》卷十七","url":"https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷17"}]

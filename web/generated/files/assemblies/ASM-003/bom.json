@@ -3,7 +3,7 @@
     "part": "DOU-004",
     "quantity": 1,
     "source": "models/DOU-004/DOU-004.FCStd",
-    "sha256": "4383c14b65541030a9cc6adcd3d70b708a80815230cf64d4efa3ede5e295ddf4",
+    "sha256": "641095ce10474971333e1beccc0ab678a1919c44883a7e18cc9beac21a3ba0b3",
     "instances": [
       "LuDou"
     ],
@@ -216,7 +216,7 @@
     "part": "CHEN-101",
     "quantity": 1,
     "source": "models/CHEN-101/CHEN-101.FCStd",
-    "sha256": "5be91580bcb29d4bddc5507d3faba32c5b569acd9d1446e790b4bdbbb06d068b",
+    "sha256": "544b91622b44c9766735ad7e3a1ee6657b9b5e30fd03fed2d7b95b287ec257bd",
     "instances": [
       "ChenFang"
     ],

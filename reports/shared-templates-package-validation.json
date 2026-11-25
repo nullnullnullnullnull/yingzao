@@ -1,0 +1,44 @@
+{
+  "shared_specification_zips": [
+    "BG-FANG",
+    "BG-TI",
+    "CHEN-101",
+    "DL-FANG",
+    "DL-TI",
+    "DOU-004",
+    "FG-FANG",
+    "FG-ROOT",
+    "FG-SMALL",
+    "FG-TI",
+    "ZG-FANG",
+    "ZG-ROOT",
+    "ZG-SMALL",
+    "ZG-TI"
+  ],
+  "research_assembly_zips": [
+    "ASM-001",
+    "ASM-002",
+    "ASM-003",
+    "ASM-004",
+    "ASM-005",
+    "ASM-006",
+    "ASM-007",
+    "ASM-008",
+    "ASM-009"
+  ],
+  "production_assembly_zips": [
+    "ASM-001",
+    "ASM-002",
+    "ASM-003",
+    "ASM-004",
+    "ASM-005",
+    "ASM-006",
+    "ASM-007",
+    "ASM-008",
+    "ASM-009"
+  ],
+  "calibration_zip_native_files": 16,
+  "all_dependencies_within_extracted_package": true,
+  "source_payloads_match": true,
+  "printed": false
+}

@@ -4,7 +4,7 @@
     "quantity": 1,
     "class": "standard",
     "source": "models/DOU-004/DOU-004.FCStd",
-    "sha256": "4383c14b65541030a9cc6adcd3d70b708a80815230cf64d4efa3ede5e295ddf4",
+    "sha256": "641095ce10474971333e1beccc0ab678a1919c44883a7e18cc9beac21a3ba0b3",
     "instances": [
       "LuDou"
     ]

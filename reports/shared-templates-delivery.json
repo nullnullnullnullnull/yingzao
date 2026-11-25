@@ -7,9 +7,16 @@
   "unchanged_other_case_templates": 41,
   "current_locked_files": 648,
   "production_validation": "passed",
-  "browser_validation": "not_available_after_app_update",
+  "browser_validation": "not_executed_tool_unavailable_after_app_update",
   "printed": false,
   "production_parameter_states": 54,
   "pending_compensation_regions": 34,
-  "pending_pair_paths": 35
+  "pending_pair_paths": 35,
+  "web_data_tests": 16,
+  "http_resources_checked": 1563,
+  "shared_specification_zips_reopened": 14,
+  "research_assembly_zips_reopened": 9,
+  "production_assembly_zips_reopened": 9,
+  "calibration_zip_native_files": 16,
+  "source_and_dependency_packages_reopened": true
 }

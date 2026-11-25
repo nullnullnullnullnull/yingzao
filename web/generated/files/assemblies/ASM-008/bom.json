@@ -84,12 +84,13 @@
     "part": "BG-FANG",
     "quantity": 1,
     "source": "models/BG-FANG/BG-FANG.FCStd",
-    "sha256": "a68bd82d39e020444216118e8234cbaaf78c1b7e4c862250ba4cddc545e4a29b",
+    "sha256": "752a00ca665866be91e40f0260be58d06018e9a0c4c8aa0f5304d54407c2e286",
     "instances": [
       "RootFang"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-TIMBER"
   },
   {
     "part": "BG-LING",
@@ -164,12 +165,13 @@
     "part": "BG-TI",
     "quantity": 2,
     "source": "models/BG-TI/BG-TI.FCStd",
-    "sha256": "f881455775e5ef6cd9ab9dff05e2cd10c393bb7db9f483e235e72805160730d9",
+    "sha256": "06bacec286e21e1b4ce3d2132685ed64ab96b989c38ddd074057b923c56f9bb8",
     "instances": [
       "BearingI",
       "BearingO"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-TIMBER"
   }
 ]

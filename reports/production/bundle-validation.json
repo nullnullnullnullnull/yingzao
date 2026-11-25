@@ -14,7 +14,9 @@
   "custom_trial015_reopened": true,
   "all_dependencies_within_extracted_package": true,
   "calibration_bundle_native_files": 16,
-  "original_files_unchanged": 646,
+  "original_files_unchanged": 648,
   "printed": false,
-  "calibrated": false
+  "calibrated": false,
+  "shared_template_dependencies_included": true,
+  "verification_report": "reports/shared-templates-package-validation.json"
 }

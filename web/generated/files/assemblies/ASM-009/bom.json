@@ -3,12 +3,13 @@
     "part": "FG-ROOT",
     "quantity": 1,
     "source": "models/FG-ROOT/FG-ROOT.FCStd",
-    "sha256": "c0fb2f442293461cbc4dc82469bea4d8ce08c8b4230ab0fe23f4c525d00d380c",
+    "sha256": "f1c919308bc9f507e4d637884cceac2af3e17aaac26c99c883df3e7d52d54fd0",
     "instances": [
       "LuDou"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-DOU-CROSS"
   },
   {
     "part": "FG-HUA1",
@@ -36,7 +37,7 @@
     "part": "FG-SMALL",
     "quantity": 16,
     "source": "models/FG-SMALL/FG-SMALL.FCStd",
-    "sha256": "74b682e73221f2a1470b4c9e97364fd858aa042de9eb2f772686b91bb0a829fe",
+    "sha256": "dbc9a60bd68b3e94b1fb00ecb4d61ed130aa7feddbe4a35036f81d29ffe44bf8",
     "instances": [
       "D1I",
       "D1O",
@@ -56,7 +57,8 @@
       "DOuter1"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-DOU-CROSS"
   },
   {
     "part": "FG-HUA2",
@@ -84,12 +86,13 @@
     "part": "FG-FANG",
     "quantity": 1,
     "source": "models/FG-FANG/FG-FANG.FCStd",
-    "sha256": "e7c0aeaa1b682f20c41a613b605c53c8e6c5763dcc5ad3d87fc740f328447a0a",
+    "sha256": "f4b20435056132c30adb294f98329ef0b6b1e72cef135b828d44dd0268641304",
     "instances": [
       "RootFang"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-TIMBER"
   },
   {
     "part": "FG-LING",
@@ -164,12 +167,13 @@
     "part": "FG-TI",
     "quantity": 2,
     "source": "models/FG-TI/FG-TI.FCStd",
-    "sha256": "12713cf857b58063d811f378c0c6b1668ef77a9549b992f0b09fb29a8a28af89",
+    "sha256": "8d29aed90b8861cf6e67c2ee7317a8c4735dc283542adfbb7c01216817c9cf1c",
     "instances": [
       "BearingI",
       "BearingO"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-TIMBER"
   }
 ]

@@ -1,13 +1,13 @@
 {
   "research_models": 95,
   "assemblies": 9,
-  "local_assets": 1547,
-  "http_assets_checked": 1547,
+  "local_assets": 1563,
+  "http_assets_checked": 1563,
   "production_instance_stls_payload_matched": 359,
-  "packaged_cad_payloads_matched": 147,
+  "packaged_cad_payloads_matched": 159,
   "calibration_native_files": 16,
-  "research_files_sha256_unchanged": 646,
-  "native_zip_reopening": "See reports/production/bundle-validation.json",
+  "research_files_sha256_unchanged": 648,
+  "native_zip_reopening": "See reports/shared-templates-package-validation.json",
   "printed": false,
   "calibrated": false
 }

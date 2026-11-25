@@ -58,7 +58,7 @@ test('search accepts traditional component spellings and combines filters', () =
   assert.equal(filterParts(catalog.parts, { query: '散斗' })[0].id, 'DOU-001');
   assert.equal(filterParts(catalog.parts, { query: 'GONG-001 华拱', kind: 'gong' })[0].id, 'GONG-001');
   assert.equal(filterParts(catalog.parts, { query: 'SP-001', asset: '标准构件' }).length, 0);
-  assert.equal(filterParts(catalog.parts, { asset: '标准构件' }).length, 23);
+  assert.equal(filterParts(catalog.parts, { asset: '标准构件' }).length, 35);
   assert.equal(filterParts(catalog.parts, { kind: 'reference' }).length, 3);
   assert.equal(filterParts(catalog.parts, { query: 'not-a-model' }).length, 0);
 });
@@ -132,7 +132,7 @@ test('four historic cases keep millimetres, explicit gaps and unverified invento
   assert.equal(specs.length, 53);
   for (const spec of specs) {
     const part = catalog.parts.find(p => p.id === spec.id);
-    assert.equal(part.assetClass, '专用模型');
+    assert.equal(part.assetClass, spec.shared_template ? '标准构件' : '专用模型');
     assert.equal(part.template, true);
     assert.ok(!part.parameters.some(p => p.unit.includes('材分')));
     assert.equal(part.parameters.find(p => p.key === 'OutputScale').value, .05);
@@ -153,7 +153,7 @@ test('four historic cases keep millimetres, explicit gaps and unverified invento
 test('production profiles are separate CAD exports with complete assets and explicit limits', async () => {
   assert.equal(catalog.parts.length,95);
   assert.equal(catalog.assemblies.length,9);
-  assert.equal(catalog.printing.researchFilesUnchanged,646);
+  assert.equal(catalog.printing.researchFilesUnchanged,648);
   assert.equal(catalog.printing.calibrationCount,16);
   assert.equal(catalog.printing.calibrated,false);
   let walls=0, pending=0;
@@ -187,4 +187,27 @@ test('production profiles are separate CAD exports with complete assets and expl
   assert.equal(custom.gapMm,.15);
   for (const path of paths) { const target=resolve(root,path);assert.ok(target.startsWith(root+sep));await access(target); }
   for (const part of catalog.parts) assert.ok(Array.isArray(part.productionUses));
+});
+
+test('twelve historic specifications share two native families and ship complete dependency bundles', async () => {
+  const registry=JSON.parse(await readFile(resolve(root,'../data/shared-templates.json'),'utf8'));
+  assert.equal(registry.case_variants.length,12);
+  const shared=catalog.parts.filter(p=>p.sharedTemplate);
+  assert.equal(shared.length,14);
+  assert.deepEqual([...new Set(shared.map(p=>p.sharedTemplate.id))].sort(),['STD-DOU-CROSS','STD-TIMBER']);
+  for (const part of shared) {
+    assert.equal(part.assetClass,'标准构件');
+    assert.equal(part.version,'0.2.0');
+    assert.ok(part.downloads.bundle.endsWith('-FreeCAD-spec.zip'));
+    await access(resolve(root,part.downloads.bundle));
+    assert.ok(catalog.parts.some(p=>p.id===part.sharedTemplate.default_spec));
+    if (registry.case_variants.includes(part.id)) {
+      assert.equal(part.sharedTemplate.role,'建筑尺寸规格');
+      assert.equal(part.parameters.find(p=>p.key==='OutputScale').value,.05);
+      assert.ok(part.evidence && part.sourceReferences.length);
+    }
+  }
+  const historic=JSON.parse(await readFile(resolve(root,'../data/historic-components.json'),'utf8'));
+  assert.equal(historic.filter(p=>!p.shared_template).length,41);
+  assert.ok(historic.filter(p=>!p.shared_template).every(p=>catalog.parts.find(x=>x.id===p.id).assetClass==='专用模型'));
 });
