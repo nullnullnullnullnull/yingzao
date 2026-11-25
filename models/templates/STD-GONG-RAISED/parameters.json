@@ -1,0 +1,44 @@
+{
+  "fields": {
+    "LengthMm": {
+      "default": 1011.1500000000001,
+      "unit": "mm"
+    },
+    "ThicknessMm": {
+      "default": 153.0,
+      "unit": "mm"
+    },
+    "HeightMm": {
+      "default": 321.0,
+      "unit": "mm"
+    },
+    "TipHeightMm": {
+      "default": 214.0,
+      "unit": "mm"
+    },
+    "RollMm": {
+      "default": 131.44950000000003,
+      "unit": "mm"
+    },
+    "DropMm": {
+      "default": 74.89999999999999,
+      "unit": "mm"
+    }
+  },
+  "output_scale": {
+    "default": 1,
+    "unit": "ratio"
+  },
+  "supported_specs": [
+    "ZG-HUA1",
+    "ZG-HUA2",
+    "DL-HUA1",
+    "DL-HUA2",
+    "BG-HUA1",
+    "BG-HUA2",
+    "FG-HUA1",
+    "FG-HUA2"
+  ],
+  "validated_scale_cases": "historic .05/.1; DOU-004 1/2mm per fen",
+  "arbitrary_combinations_verified": false
+}

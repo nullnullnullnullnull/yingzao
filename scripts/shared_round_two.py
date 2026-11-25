@@ -90,7 +90,7 @@ def migrate(stage):
    family=CASE_IDS.get(ident,'STD-DOU-CROSS');spec['shared_template']=dict(id=family,source=template_path(family).relative_to(ROOT).as_posix(),default_spec=FAMILIES[family]['prototype'],role='通用默认规格' if ident=='DOU-004' else '建筑尺寸规格');spec['version']='0.3.0'
    if ident!='DOU-004':spec['asset_class']='标准构件';spec['geometry_scope']='共享研究形制的建筑尺寸规格；原证据等级保留，未加工'
    if ident=='BG-ROOT':spec['shared_template']['evidence_scope']='单案例D级轮廓近似；8瓣/64采样为当前拓扑版本'
-   card=ROOT/'models'/ident/'README.md';text=card.read_text();text+='\n## 第二轮共享参数形制\n\n版本0.3.0，标准构件的独立建筑规格（DOU-004为通用默认规格）。共享源：'+family+'。使用FreeCAD原生Tracking链接；Params编辑尺寸，OutputScale独立控制输出。原参数值、来源和研究假设不变；此分类不代表历史形制已核验。源件必须连同models/templates依赖交付。\n'
+   card=ROOT/'models'/ident/'README.md';text=card.read_text().replace('专用参数研究模板，未加工、未实物验证。','共享研究形制的建筑尺寸规格，未加工、未实物验证。').replace('版本0.1.0','版本0.3.0').replace('模型版本：0.2.0','模型版本：0.3.0');text+='\n## 第二轮共享参数形制\n\n版本0.3.0，标准构件的独立建筑规格（DOU-004为通用默认规格）。共享源：'+family+'。使用FreeCAD原生Tracking链接；Params编辑尺寸，OutputScale独立控制输出。原参数值、来源和研究假设不变；此分类不代表历史形制已核验。源件必须连同models/templates依赖交付。\n'
    if stage=='dou':text+='\n新版矩形斗支持独立底面长宽；旧等收分建筑规格默认值不变，DOU-004的InsetFen仍适配为两方向相同收分。瓜瓣轮廓8瓣/64采样仅是当前D级研究拓扑，LobeInsetRatio默认0.07；改变瓣数须建立新形制并重新检查。\n'
    if stage=='gong':text+='\n中央加高、平顶、非对称前段是独立形制。平顶的TipHeight随Height，非对称前段Length由Rear+Front驱动；Rear保留原有有符号坐标含义。\n'
    card.write_text(text)
@@ -126,7 +126,13 @@ def verify_assemblies(stage,save=True):
   rows.append(dict(id=ident,instances=len(cfg['instances']),max_symmetric_volume_difference_mm3=maxdelta));print('ASSEMBLY EQUIVALENT',stage,ident,flush=True)
  dump(ROOT/'reports'/('shared-round-two-'+stage+'-assemblies.json'),dict(stage=stage,instances=349,assemblies=rows,printed=False))
 
+def refresh_lock():
+ path=ROOT/'data/production/research-lock.json';lock=json.loads(path.read_text())
+ for name in list(lock):lock[name]=sha(ROOT/name)
+ for file in (ROOT/'models/templates').glob('*/*.FCStd'):lock[file.relative_to(ROOT).as_posix()]=sha(file)
+ dump(path,lock)
+
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--snapshot',action='store_true');p.add_argument('--stage',choices=list(STAGES));a=p.parse_args()
  if a.snapshot:snapshot()
- if a.stage:migrate(a.stage);verify_assemblies(a.stage)
+ if a.stage:migrate(a.stage);verify_assemblies(a.stage);refresh_lock()

@@ -15,23 +15,25 @@
     "part": "BG-HUA1",
     "quantity": 1,
     "source": "models/BG-HUA1/BG-HUA1.FCStd",
-    "sha256": "f70bcf091a19098757e48a81c1e8f1f553888428cf32047316c7877d1e4b0c7a",
+    "sha256": "7bfec29e1d78b499bf7b5a5f2df1092ca6a0c7d148fdeae9a2131993733681ba",
     "instances": [
       "Hua1"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-RAISED"
   },
   {
     "part": "BG-MUD",
     "quantity": 1,
     "source": "models/BG-MUD/BG-MUD.FCStd",
-    "sha256": "3420caaaabcf19975c5a3c515c4c451b8c31efcc5f0a1669096ac5d19ecfcd74",
+    "sha256": "70b5757749bcef773745b884b6e62caed31db508759a198537aa18ecb2efdb16",
     "instances": [
       "Mud"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "BG-SMALL",
@@ -64,23 +66,25 @@
     "part": "BG-HUA2",
     "quantity": 1,
     "source": "models/BG-HUA2/BG-HUA2.FCStd",
-    "sha256": "465ebc7c5ca9b9703b891cdf7da32bca70c8791b515ca4762a3d45e1eded9ff5",
+    "sha256": "1987f9f41907fc8e46783bc07fa93946322df9e9d4666e7643e5463c5106459e",
     "instances": [
       "Hua2"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-RAISED"
   },
   {
     "part": "BG-SLOW",
     "quantity": 1,
     "source": "models/BG-SLOW/BG-SLOW.FCStd",
-    "sha256": "9af933e7d20f60897a7342209403fb930ae24ed00e9e70b9bd07435f3340a564",
+    "sha256": "39083b856e9ab807912a5fe2748f11f0e5c91f7e3b1d18cc7990f295706f54ba",
     "instances": [
       "Slow"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "BG-FANG",
@@ -98,25 +102,27 @@
     "part": "BG-LING",
     "quantity": 3,
     "source": "models/BG-LING/BG-LING.FCStd",
-    "sha256": "bb76a94523e280b059eb38e9b2bed82d69483c0d6e3118d718df743a6fa83dd9",
+    "sha256": "369b5849c01545c7ca303d8015676095e0f49fb2e90bd01be11bb198d0a3068c",
     "instances": [
       "Cross2I",
       "Cross2O",
       "OuterLing"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-GONG-FLAT"
   },
   {
     "part": "BG-HUAHEAD",
     "quantity": 1,
     "source": "models/BG-HUAHEAD/BG-HUAHEAD.FCStd",
-    "sha256": "9e1c132182f583a0eb79f8475228ef3ed6d4418147645de5b7b2e32eaf9509fb",
+    "sha256": "55b36da82edbde4a632186b424d11f8954eece7210f47db6423bfdf33db7d3fc",
     "instances": [
       "HuaHead"
     ],
     "machining_in_assembly": true,
-    "class": "special"
+    "class": "standard",
+    "shared_template": "STD-HUAHEAD-FRONT"
   },
   {
     "part": "BG-ANG1",

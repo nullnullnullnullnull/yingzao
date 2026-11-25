@@ -3,18 +3,41 @@
   "case_variants": [
     "ZG-ROOT",
     "ZG-SMALL",
+    "ZG-HUA1",
+    "ZG-HUA2",
+    "ZG-MUD",
+    "ZG-SLOW",
+    "ZG-LING",
+    "ZG-HUAHEAD",
     "ZG-FANG",
     "ZG-TI",
     "DL-ROOT",
     "DL-SMALL",
+    "DL-HUA1",
+    "DL-HUA2",
+    "DL-MUD",
+    "DL-SLOW",
+    "DL-LING",
     "DL-FANG",
     "DL-TI",
     "BG-ROOT",
     "BG-SMALL",
+    "BG-HUA1",
+    "BG-HUA2",
+    "BG-MUD",
+    "BG-SLOW",
+    "BG-LING",
+    "BG-HUAHEAD",
     "BG-FANG",
     "BG-TI",
     "FG-ROOT",
     "FG-SMALL",
+    "FG-HUA1",
+    "FG-HUA2",
+    "FG-MUD",
+    "FG-SLOW",
+    "FG-LING",
+    "FG-HUAHEAD",
     "FG-FANG",
     "FG-TI"
   ],
@@ -26,6 +49,30 @@
     "ZG-SMALL": {
       "family": "STD-DOU-CROSS",
       "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
+    "ZG-HUA1": {
+      "family": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd"
+    },
+    "ZG-HUA2": {
+      "family": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd"
+    },
+    "ZG-MUD": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
+    "ZG-SLOW": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
+    "ZG-LING": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
+    "ZG-HUAHEAD": {
+      "family": "STD-HUAHEAD-FRONT",
+      "source": "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd"
     },
     "ZG-FANG": {
       "family": "STD-TIMBER",
@@ -43,6 +90,26 @@
       "family": "STD-DOU-CROSS",
       "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
     },
+    "DL-HUA1": {
+      "family": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd"
+    },
+    "DL-HUA2": {
+      "family": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd"
+    },
+    "DL-MUD": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
+    "DL-SLOW": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
+    "DL-LING": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
     "DL-FANG": {
       "family": "STD-TIMBER",
       "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
@@ -59,6 +126,30 @@
       "family": "STD-DOU-CROSS",
       "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
     },
+    "BG-HUA1": {
+      "family": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd"
+    },
+    "BG-HUA2": {
+      "family": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd"
+    },
+    "BG-MUD": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
+    "BG-SLOW": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
+    "BG-LING": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
+    "BG-HUAHEAD": {
+      "family": "STD-HUAHEAD-FRONT",
+      "source": "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd"
+    },
     "BG-FANG": {
       "family": "STD-TIMBER",
       "source": "models/templates/STD-TIMBER/STD-TIMBER.FCStd"
@@ -74,6 +165,30 @@
     "FG-SMALL": {
       "family": "STD-DOU-CROSS",
       "source": "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd"
+    },
+    "FG-HUA1": {
+      "family": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd"
+    },
+    "FG-HUA2": {
+      "family": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd"
+    },
+    "FG-MUD": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
+    "FG-SLOW": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
+    "FG-LING": {
+      "family": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd"
+    },
+    "FG-HUAHEAD": {
+      "family": "STD-HUAHEAD-FRONT",
+      "source": "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd"
     },
     "FG-FANG": {
       "family": "STD-TIMBER",

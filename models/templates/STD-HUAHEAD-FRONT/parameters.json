@@ -1,0 +1,39 @@
+{
+  "fields": {
+    "RearMm": {
+      "default": -633.975,
+      "unit": "mm"
+    },
+    "FrontMm": {
+      "default": 1211.775,
+      "unit": "mm"
+    },
+    "ThicknessMm": {
+      "default": 153.0,
+      "unit": "mm"
+    },
+    "HeightMm": {
+      "default": 214.0,
+      "unit": "mm"
+    },
+    "RollMm": {
+      "default": 146.055,
+      "unit": "mm"
+    },
+    "DropMm": {
+      "default": 74.89999999999999,
+      "unit": "mm"
+    }
+  },
+  "output_scale": {
+    "default": 1,
+    "unit": "ratio"
+  },
+  "supported_specs": [
+    "ZG-HUAHEAD",
+    "BG-HUAHEAD",
+    "FG-HUAHEAD"
+  ],
+  "validated_scale_cases": "historic .05/.1; DOU-004 1/2mm per fen",
+  "arbitrary_combinations_verified": false
+}

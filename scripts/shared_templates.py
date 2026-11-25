@@ -108,6 +108,7 @@ def build_families(only=None):
   for key,val in defaults.items():p.addProperty('App::PropertyFloat',key,'Implementation');setattr(p,key,val)
   if cfg.get('kind'):
    p.addProperty('App::PropertyFloat','MmPerFen','Compatibility');p.setExpression('MmPerFen','OutputScale')
+   p.addProperty('App::PropertyFloat','ThicknessFen','Compatibility');p.setExpression('ThicknessFen','Thickness' if 'Thickness' in defaults else 'SlotX')
   doc.recompute()
   if family=='STD-TIMBER':final=box(doc,'Stock','P.LengthFen','P.ThicknessFen','P.HeightFen','-P.LengthFen/2','-P.ThicknessFen/2','0')
   elif cfg['kind'] in ['dou','lobed']:
@@ -135,7 +136,7 @@ def build_families(only=None):
   for o in doc.Objects:
    if 'Visibility' in o.PropertiesList:o.Visibility=False
   final.Visibility=True
-  path=template_path(family);path.parent.mkdir(parents=True,exist_ok=True);doc.recompute();doc.saveAs(str(path));App.closeDocument(doc.Name)
+  path=template_path(family);path.parent.mkdir(parents=True,exist_ok=True);doc.recompute();assert not [(o.Name,o.State) for o in doc.Objects if 'Invalid' in o.State or 'Error' in o.State];assert final.Shape.isValid() and len(final.Shape.Solids)==1;doc.saveAs(str(path));App.closeDocument(doc.Name)
 
 def rebuild_variant(ident):
  """Regenerate one linked specification from authoritative JSON, no snapshots."""

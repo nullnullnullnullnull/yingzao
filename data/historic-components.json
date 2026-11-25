@@ -182,7 +182,7 @@
     "name": "镇国寺万佛殿·第一跳华栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "镇国寺万佛殿 / 实物研究",
     "parameters": {
@@ -237,7 +237,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -245,14 +245,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd",
+      "default_spec": "ZG-HUA1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "ZG-HUA2",
     "name": "镇国寺万佛殿·第二跳华栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "镇国寺万佛殿 / 实物研究",
     "parameters": {
@@ -307,7 +314,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -315,14 +322,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd",
+      "default_spec": "ZG-HUA1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "ZG-MUD",
     "name": "镇国寺万佛殿·泥道栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "镇国寺万佛殿 / 实物研究",
     "parameters": {
@@ -377,7 +391,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -385,14 +399,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "ZG-SLOW",
     "name": "镇国寺万佛殿·正心慢栱展示段",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "镇国寺万佛殿 / 实物研究",
     "parameters": {
@@ -447,7 +468,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -455,14 +476,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "镇国寺正心慢栱实际与柱头枋隐刻关系未完整复原，本件仅展示横向占位。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "ZG-LING",
     "name": "镇国寺万佛殿·令栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "镇国寺万佛殿 / 实物研究",
     "parameters": {
@@ -517,7 +545,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -525,14 +553,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "ZG-HUAHEAD",
     "name": "镇国寺万佛殿·承昂华头子前段研究件",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "镇国寺万佛殿 / 实物研究",
     "parameters": {
@@ -599,7 +634,7 @@
         "url": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.02006.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -607,7 +642,14 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-HUAHEAD-FRONT",
+      "source": "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd",
+      "default_spec": "ZG-HUAHEAD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "ZG-FANG",
@@ -1166,7 +1208,7 @@
     "name": "独乐寺山门·第一跳华栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "独乐寺山门 / 实物研究",
     "parameters": {
@@ -1221,7 +1263,7 @@
         "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1229,14 +1271,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd",
+      "default_spec": "ZG-HUA1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "DL-HUA2",
     "name": "独乐寺山门·第二跳华栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "独乐寺山门 / 实物研究",
     "parameters": {
@@ -1291,7 +1340,7 @@
         "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1299,14 +1348,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd",
+      "default_spec": "ZG-HUA1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "DL-MUD",
     "name": "独乐寺山门·泥道栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "独乐寺山门 / 实物研究",
     "parameters": {
@@ -1361,7 +1417,7 @@
         "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1369,14 +1425,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "DL-SLOW",
     "name": "独乐寺山门·正心慢栱展示段",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "独乐寺山门 / 实物研究",
     "parameters": {
@@ -1431,7 +1494,7 @@
         "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1439,14 +1502,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "DL-LING",
     "name": "独乐寺山门·令栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "独乐寺山门 / 实物研究",
     "parameters": {
@@ -1501,7 +1571,7 @@
         "url": "https://img.dpm.org.cn/Uploads/File/2023/12/19/u658143342065c.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1509,7 +1579,14 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "DL-FANG",
@@ -1925,7 +2002,7 @@
     "name": "保国寺大殿·第一跳华栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "保国寺大殿 / 实物研究",
     "parameters": {
@@ -1984,7 +2061,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -1992,14 +2069,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd",
+      "default_spec": "ZG-HUA1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "BG-HUA2",
     "name": "保国寺大殿·第二跳华栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "保国寺大殿 / 实物研究",
     "parameters": {
@@ -2058,7 +2142,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -2066,14 +2150,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd",
+      "default_spec": "ZG-HUA1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "BG-MUD",
     "name": "保国寺大殿·泥道栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "保国寺大殿 / 实物研究",
     "parameters": {
@@ -2132,7 +2223,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -2140,14 +2231,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "BG-SLOW",
     "name": "保国寺大殿·正心慢栱展示段",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "保国寺大殿 / 实物研究",
     "parameters": {
@@ -2206,7 +2304,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -2214,14 +2312,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "BG-LING",
     "name": "保国寺大殿·令栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "保国寺大殿 / 实物研究",
     "parameters": {
@@ -2280,7 +2385,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -2288,14 +2393,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "BG-HUAHEAD",
     "name": "保国寺大殿·承昂华头子前段研究件",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "保国寺大殿 / 实物研究",
     "parameters": {
@@ -2366,7 +2478,7 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_12289941"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -2374,7 +2486,14 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-HUAHEAD-FRONT",
+      "source": "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd",
+      "default_spec": "ZG-HUAHEAD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "BG-FANG",
@@ -2965,7 +3084,7 @@
     "name": "佛光寺东大殿·第一跳华栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "佛光寺东大殿 / 实物研究",
     "parameters": {
@@ -3024,7 +3143,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -3032,14 +3151,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd",
+      "default_spec": "ZG-HUA1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "FG-HUA2",
     "name": "佛光寺东大殿·第二跳华栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "佛光寺东大殿 / 实物研究",
     "parameters": {
@@ -3098,7 +3224,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -3106,14 +3232,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-RAISED",
+      "source": "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd",
+      "default_spec": "ZG-HUA1",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "FG-MUD",
     "name": "佛光寺东大殿·泥道栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "佛光寺东大殿 / 实物研究",
     "parameters": {
@@ -3172,7 +3305,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -3180,14 +3313,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "FG-SLOW",
     "name": "佛光寺东大殿·正心慢栱展示段",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "佛光寺东大殿 / 实物研究",
     "parameters": {
@@ -3246,7 +3386,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -3254,14 +3394,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "FG-LING",
     "name": "佛光寺东大殿·令栱",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "佛光寺东大殿 / 实物研究",
     "parameters": {
@@ -3320,7 +3467,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -3328,14 +3475,21 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-GONG-FLAT",
+      "source": "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd",
+      "default_spec": "ZG-MUD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "FG-HUAHEAD",
     "name": "佛光寺东大殿·承昂华头子前段研究件",
     "kind": "gong",
     "geometry": "gong",
-    "asset_class": "专用模型",
+    "asset_class": "标准构件",
     "status": "实物案例研究件 / 待核实",
     "tradition": "佛光寺东大殿 / 实物研究",
     "parameters": {
@@ -3406,7 +3560,7 @@
         "url": "https://www.kaah.or.kr/download/mailing/kaah_seminar_presentation1_1.pdf"
       }
     ],
-    "geometry_scope": "该案例专用未加工模板；内部接头含暂拟",
+    "geometry_scope": "共享研究形制的建筑尺寸规格；原证据等级保留，未加工",
     "scale_note": "历史尺寸单位毫米；默认1:20，另验1:10。",
     "assumptions": [
       "依据公开研究资料建立的类型研究复原；具体轴位尚未落实，不能称该建筑某轴位实物的逐件精确复制。",
@@ -3414,7 +3568,14 @@
       "卷杀折线、欹凹、端部坐斗和隐蔽交口为研究简化；原生布尔适配不代表传统榫卯定稿。",
       "未包括完整屋架、连续枋交口、柱身及制造公差；未经打印、木工锁定或承载验证。",
       "两端下皮卷杀用折线研究近似；本轮未取得完整榫卯详图。"
-    ]
+    ],
+    "shared_template": {
+      "id": "STD-HUAHEAD-FRONT",
+      "source": "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd",
+      "default_spec": "ZG-HUAHEAD",
+      "role": "建筑尺寸规格"
+    },
+    "version": "0.3.0"
   },
   {
     "id": "FG-FANG",

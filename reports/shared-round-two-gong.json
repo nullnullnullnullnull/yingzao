@@ -1,0 +1,464 @@
+{
+  "stage": "gong",
+  "new_case_specs": [
+    "ZG-HUA1",
+    "ZG-HUA2",
+    "ZG-MUD",
+    "ZG-SLOW",
+    "ZG-LING",
+    "DL-HUA1",
+    "DL-HUA2",
+    "DL-MUD",
+    "DL-SLOW",
+    "DL-LING",
+    "BG-HUA1",
+    "BG-HUA2",
+    "BG-MUD",
+    "BG-SLOW",
+    "BG-LING",
+    "FG-HUA1",
+    "FG-HUA2",
+    "FG-MUD",
+    "FG-SLOW",
+    "FG-LING",
+    "ZG-HUAHEAD",
+    "BG-HUAHEAD",
+    "FG-HUAHEAD"
+  ],
+  "old_specs_regressed": [],
+  "checks": [
+    {
+      "id": "ZG-HUA1",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "raised_tip_height"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "ZG-HUA2",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "raised_tip_height"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "ZG-MUD",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "ZG-SLOW",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "ZG-LING",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "DL-HUA1",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "raised_tip_height"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "DL-HUA2",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "raised_tip_height"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "DL-MUD",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "DL-SLOW",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "DL-LING",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "BG-HUA1",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "raised_tip_height"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "BG-HUA2",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "raised_tip_height"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "BG-MUD",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "BG-SLOW",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "BG-LING",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "FG-HUA1",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "raised_tip_height"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "FG-HUA2",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [
+        "raised_tip_height"
+      ],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "FG-MUD",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "FG-SLOW",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "FG-LING",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "ZG-HUAHEAD",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "BG-HUAHEAD",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    },
+    {
+      "id": "FG-HUAHEAD",
+      "cases": [
+        {
+          "scale": 0.05,
+          "symmetric_volume_difference_mm3": 0.0
+        },
+        {
+          "scale": 0.1,
+          "symmetric_volume_difference_mm3": 0.0
+        }
+      ],
+      "independent_edit": true,
+      "targeted_checks": [],
+      "step_matches": true,
+      "stl_manifold": true,
+      "portable": true
+    }
+  ],
+  "specifications_isolated": true,
+  "historical_values_and_evidence_unchanged": true,
+  "printed": false
+}
