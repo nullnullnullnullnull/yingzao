@@ -565,5 +565,408 @@
     ],
     "scale_note": "毫米测绘尺寸 × OutputScale；默认1:20，另验证1:10。",
     "axes": "X由尖向截断面，Y厚度居中，Z向上。"
+  },
+  {
+    "id": "ANG-003",
+    "name": "五铺作节点上昂",
+    "english": "Five-puzuo upper ang",
+    "version": "0.1.0",
+    "kind": "ang",
+    "geometry": "upper_ang",
+    "asset_class": "专用模型",
+    "status": "节点研究件",
+    "tradition": "宋式条文研究 / 营造法式",
+    "geometry_scope": "ASM-002五铺作局部节点；加工细部为解释",
+    "evidence": "EV-016 / EV-017",
+    "source_pages": "SRC-011 PDF47 / 四十四上图；卷四上昂条",
+    "source_references": [
+      {
+        "title": "卷三十上昂侧样·PDF 47 / 四十四上图",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷四·上昂、靴楔条文",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "非历史材等",
+        "unit": "mm/材分",
+        "validated_values": [
+          1,
+          2
+        ]
+      },
+      "FirstJumpFen": {
+        "value": 25,
+        "label": "第一跳",
+        "description": "卷四/卷三十图样明数",
+        "unit": "材分",
+        "validated_values": [
+          25
+        ]
+      },
+      "SecondJumpFen": {
+        "value": 22,
+        "label": "第二跳增量",
+        "description": "卷四/卷三十图样明数",
+        "unit": "材分",
+        "validated_values": [
+          22
+        ]
+      },
+      "LowerHalfFen": {
+        "value": 9,
+        "label": "下承枓半长",
+        "description": "DOU-003长18的一半",
+        "unit": "材分",
+        "validated_values": [
+          9
+        ]
+      },
+      "UpperHalfFen": {
+        "value": 6,
+        "label": "上枓底半长",
+        "description": "DOU-002底长12的一半",
+        "unit": "材分",
+        "validated_values": [
+          6
+        ]
+      },
+      "HeadBeyondFen": {
+        "value": 6,
+        "label": "昂头外留",
+        "description": "条文留6，取上枓底外缘为参考面是节点解释",
+        "unit": "材分",
+        "validated_values": [
+          6
+        ]
+      },
+      "BackReachFen": {
+        "value": 6,
+        "label": "过柱心留长",
+        "description": "本局部研究截取，不是历史定长",
+        "unit": "材分",
+        "validated_values": [
+          6
+        ]
+      },
+      "BeamDepthFen": {
+        "value": 15,
+        "label": "昂身竖高",
+        "description": "材截面解释；不等同于斜材法向深度",
+        "unit": "材分",
+        "validated_values": [
+          15
+        ]
+      },
+      "SeatFloorFen": {
+        "value": 6,
+        "label": "下枓口底标高",
+        "description": "10高减4槽深",
+        "unit": "材分",
+        "validated_values": [
+          6
+        ]
+      },
+      "RiseFen": {
+        "value": 25,
+        "label": "斜线升高",
+        "description": "研究斜度；图版无此角度明数",
+        "unit": "材分",
+        "validated_values": [
+          25,
+          30
+        ]
+      },
+      "RunFen": {
+        "value": 25,
+        "label": "斜线进深",
+        "description": "研究斜度分母",
+        "unit": "材分",
+        "validated_values": [
+          25
+        ]
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "构件厚",
+        "description": "材厚；必须与枓口相容",
+        "unit": "材分",
+        "validated_values": [
+          10
+        ]
+      },
+      "LowerBackFen": {
+        "value": 16,
+        "label": "下承枓后缘",
+        "description": "联立计算",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.FirstJumpFen-P.LowerHalfFen"
+      },
+      "UpperCentreFen": {
+        "value": 47,
+        "label": "上承枓中心",
+        "description": "联立计算",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.FirstJumpFen+P.SecondJumpFen"
+      },
+      "SeatStartFen": {
+        "value": 41,
+        "label": "平承面起点",
+        "description": "上承枓底内缘",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.UpperCentreFen-P.UpperHalfFen"
+      },
+      "SeatLevelFen": {
+        "value": 46,
+        "label": "上承面标高",
+        "description": "研究节点联立结果",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.SeatFloorFen+(P.SeatStartFen-P.LowerBackFen)*P.RiseFen/P.RunFen+P.BeamDepthFen"
+      },
+      "TipEndFen": {
+        "value": 59,
+        "label": "昂头末端",
+        "description": "上枓底外缘再留6",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.UpperCentreFen+P.UpperHalfFen+P.HeadBeyondFen"
+      },
+      "LengthFen": {
+        "value": 65,
+        "label": "包络长",
+        "description": "联立计算，不是独立历史定长",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.TipEndFen+P.BackReachFen"
+      },
+      "HeightFen": {
+        "value": 56,
+        "label": "包络高",
+        "description": "联立计算，不是完整斗拱高度",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.SeatLevelFen-(P.SeatFloorFen-P.LowerBackFen*P.RiseFen/P.RunFen)"
+      }
+    },
+    "assumptions": [
+      "专用于卷三十五铺作上昂侧样的本次局部研究，不是现存建筑测绘复原。",
+      "出跳25/22及头留6取条文；45°斜度、承面加工与过柱心留长6为研究参数。",
+      "上昂后端真实榫卯和枓的欹凹、隔口包耳未复原。",
+      "两件独立原件的共享出跳和斜度参数需同步修改，使用装配检查确认接触。"
+    ],
+    "scale_note": "默认M=2 mm/材分，另验S=1；完整五铺作99材分高度不等于此局部包络。",
+    "axes": "X=0为柱心基准，X向里跳；Y居中；Z=0为下承枓底。详见ASM-002节点研究。",
+    "research_doc": "assemblies/upper-ang-node.md"
+  },
+  {
+    "id": "ACC-004",
+    "name": "五铺作节点靴楔",
+    "english": "Five-puzuo shoe wedge",
+    "version": "0.1.0",
+    "kind": "accessory",
+    "geometry": "shoe_wedge",
+    "asset_class": "专用模型",
+    "status": "节点研究件",
+    "tradition": "宋式条文研究 / 营造法式",
+    "geometry_scope": "ASM-002五铺作局部节点；加工细部为解释",
+    "evidence": "EV-016 / EV-017",
+    "source_pages": "SRC-011 PDF47 / 四十四上图；卷四上昂条",
+    "source_references": [
+      {
+        "title": "卷三十上昂侧样·PDF 47 / 四十四上图",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+      },
+      {
+        "title": "卷四·上昂、靴楔条文",
+        "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+      }
+    ],
+    "parameters": {
+      "MmPerFen": {
+        "value": 2,
+        "label": "展示尺度",
+        "description": "非历史材等",
+        "unit": "mm/材分",
+        "validated_values": [
+          1,
+          2
+        ]
+      },
+      "FirstJumpFen": {
+        "value": 25,
+        "label": "第一跳",
+        "description": "卷四/卷三十图样明数",
+        "unit": "材分",
+        "validated_values": [
+          25
+        ]
+      },
+      "SecondJumpFen": {
+        "value": 22,
+        "label": "第二跳增量",
+        "description": "卷四/卷三十图样明数",
+        "unit": "材分",
+        "validated_values": [
+          22
+        ]
+      },
+      "LowerHalfFen": {
+        "value": 9,
+        "label": "下承枓半长",
+        "description": "DOU-003长18的一半",
+        "unit": "材分",
+        "validated_values": [
+          9
+        ]
+      },
+      "UpperHalfFen": {
+        "value": 6,
+        "label": "上枓底半长",
+        "description": "DOU-002底长12的一半",
+        "unit": "材分",
+        "validated_values": [
+          6
+        ]
+      },
+      "HeadBeyondFen": {
+        "value": 6,
+        "label": "昂头外留",
+        "description": "条文留6，取上枓底外缘为参考面是节点解释",
+        "unit": "材分",
+        "validated_values": [
+          6
+        ]
+      },
+      "BackReachFen": {
+        "value": 6,
+        "label": "过柱心留长",
+        "description": "本局部研究截取，不是历史定长",
+        "unit": "材分",
+        "validated_values": [
+          6
+        ]
+      },
+      "BeamDepthFen": {
+        "value": 15,
+        "label": "昂身竖高",
+        "description": "材截面解释；不等同于斜材法向深度",
+        "unit": "材分",
+        "validated_values": [
+          15
+        ]
+      },
+      "SeatFloorFen": {
+        "value": 6,
+        "label": "下枓口底标高",
+        "description": "10高减4槽深",
+        "unit": "材分",
+        "validated_values": [
+          6
+        ]
+      },
+      "RiseFen": {
+        "value": 25,
+        "label": "斜线升高",
+        "description": "研究斜度；图版无此角度明数",
+        "unit": "材分",
+        "validated_values": [
+          25,
+          30
+        ]
+      },
+      "RunFen": {
+        "value": 25,
+        "label": "斜线进深",
+        "description": "研究斜度分母",
+        "unit": "材分",
+        "validated_values": [
+          25
+        ]
+      },
+      "ThicknessFen": {
+        "value": 10,
+        "label": "构件厚",
+        "description": "材厚；必须与枓口相容",
+        "unit": "材分",
+        "validated_values": [
+          10
+        ]
+      },
+      "LowerBackFen": {
+        "value": 16,
+        "label": "下承枓后缘",
+        "description": "联立计算",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.FirstJumpFen-P.LowerHalfFen"
+      },
+      "UpperCentreFen": {
+        "value": 47,
+        "label": "上承枓中心",
+        "description": "联立计算",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.FirstJumpFen+P.SecondJumpFen"
+      },
+      "SeatStartFen": {
+        "value": 41,
+        "label": "平承面起点",
+        "description": "上承枓底内缘",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.UpperCentreFen-P.UpperHalfFen"
+      },
+      "SeatLevelFen": {
+        "value": 46,
+        "label": "上承面标高",
+        "description": "研究节点联立结果",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.SeatFloorFen+(P.SeatStartFen-P.LowerBackFen)*P.RiseFen/P.RunFen+P.BeamDepthFen"
+      },
+      "RollDropFen": {
+        "value": 9,
+        "label": "三瓣累计上收",
+        "description": "三瓣折线加工解释",
+        "unit": "材分",
+        "validated_values": [
+          9
+        ]
+      },
+      "LengthFen": {
+        "value": 25,
+        "label": "包络长",
+        "description": "联立计算，不是独立历史定长",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "P.SeatStartFen-P.LowerBackFen"
+      },
+      "HeightFen": {
+        "value": 25,
+        "label": "包络高",
+        "description": "联立计算，不是完整斗拱高度",
+        "unit": "材分",
+        "validated_values": [],
+        "expression": "(P.SeatStartFen-P.LowerBackFen)*P.RiseFen/P.RunFen"
+      }
+    },
+    "assumptions": [
+      "专用于卷三十五铺作上昂侧样的本次局部研究，不是现存建筑测绘复原。",
+      "出跳25/22及头留6取条文；45°斜度、承面加工与过柱心留长6为研究参数。",
+      "三卷瓣采用三段折线，落差9和点位为加工解释，尚非古法曲线复原。",
+      "两件独立原件的共享出跳和斜度参数需同步修改，使用装配检查确认接触。"
+    ],
+    "scale_note": "默认M=2 mm/材分，另验S=1；完整五铺作99材分高度不等于此局部包络。",
+    "axes": "X=0为柱心基准，X向里跳；Y居中；Z=0为下承枓底。详见ASM-002节点研究。",
+    "research_doc": "assemblies/upper-ang-node.md"
   }
 ]

@@ -1,0 +1,197 @@
+{
+  "native_assembly": true,
+  "reopened_cases": [
+    {
+      "mm_per_fen": 1.0,
+      "rise_fen": 25.0,
+      "instance_count": 5,
+      "pair_tests": 10,
+      "positive_volume_interferences": [],
+      "support_faces": [
+        {
+          "a": "LowerDou",
+          "b": "Shoe",
+          "contact_area_mm2": 227.99999999999997
+        },
+        {
+          "a": "Shoe",
+          "b": "UpperAng",
+          "contact_area_mm2": 353.5533905932738
+        },
+        {
+          "a": "UpperAng",
+          "b": "UpperDou",
+          "contact_area_mm2": 120.00000000000001
+        },
+        {
+          "a": "UpperDou",
+          "b": "CrossGong",
+          "contact_area_mm2": 288.0
+        }
+      ],
+      "bbox_mm": [
+        65.0,
+        72.0,
+        77.0
+      ],
+      "volume_mm3": 23074.000000000007,
+      "all_connected_to_base": true
+    },
+    {
+      "mm_per_fen": 2.0,
+      "rise_fen": 25.0,
+      "instance_count": 5,
+      "pair_tests": 10,
+      "positive_volume_interferences": [],
+      "support_faces": [
+        {
+          "a": "LowerDou",
+          "b": "Shoe",
+          "contact_area_mm2": 911.9999999999999
+        },
+        {
+          "a": "Shoe",
+          "b": "UpperAng",
+          "contact_area_mm2": 1414.213562373095
+        },
+        {
+          "a": "UpperAng",
+          "b": "UpperDou",
+          "contact_area_mm2": 480.00000000000006
+        },
+        {
+          "a": "UpperDou",
+          "b": "CrossGong",
+          "contact_area_mm2": 1152.0
+        }
+      ],
+      "bbox_mm": [
+        130.0,
+        144.0,
+        154.0
+      ],
+      "volume_mm3": 184592.00000000003,
+      "all_connected_to_base": true
+    },
+    {
+      "mm_per_fen": 1.0,
+      "rise_fen": 30.0,
+      "instance_count": 5,
+      "pair_tests": 10,
+      "positive_volume_interferences": [],
+      "support_faces": [
+        {
+          "a": "LowerDou",
+          "b": "Shoe",
+          "contact_area_mm2": 230.66666666666669
+        },
+        {
+          "a": "Shoe",
+          "b": "UpperAng",
+          "contact_area_mm2": 390.5124837953327
+        },
+        {
+          "a": "UpperAng",
+          "b": "UpperDou",
+          "contact_area_mm2": 120.00000000000001
+        },
+        {
+          "a": "UpperDou",
+          "b": "CrossGong",
+          "contact_area_mm2": 288.0
+        }
+      ],
+      "bbox_mm": [
+        65.0,
+        72.0,
+        85.2
+      ],
+      "volume_mm3": 23699.00000000001,
+      "all_connected_to_base": true
+    },
+    {
+      "mm_per_fen": 2.0,
+      "rise_fen": 30.0,
+      "instance_count": 5,
+      "pair_tests": 10,
+      "positive_volume_interferences": [],
+      "support_faces": [
+        {
+          "a": "LowerDou",
+          "b": "Shoe",
+          "contact_area_mm2": 922.6666666666667
+        },
+        {
+          "a": "Shoe",
+          "b": "UpperAng",
+          "contact_area_mm2": 1562.049935181331
+        },
+        {
+          "a": "UpperAng",
+          "b": "UpperDou",
+          "contact_area_mm2": 480.00000000000006
+        },
+        {
+          "a": "UpperDou",
+          "b": "CrossGong",
+          "contact_area_mm2": 1152.0
+        }
+      ],
+      "bbox_mm": [
+        130.0,
+        144.0,
+        170.4
+      ],
+      "volume_mm3": 189592.00000000012,
+      "all_connected_to_base": true
+    }
+  ],
+  "bbox_mm_at_2_mm_per_fen": [
+    130.0,
+    144.0,
+    154.0
+  ],
+  "step_valid_solids": 5,
+  "step_volume_matches_source": true,
+  "exploded_file_reopens_and_can_reassemble": true,
+  "relative_links_portable": true,
+  "mismatched_parameters_rejected": true,
+  "moved_copy_case": {
+    "mm_per_fen": 2.0,
+    "rise_fen": 25.0,
+    "instance_count": 5,
+    "pair_tests": 10,
+    "positive_volume_interferences": [],
+    "support_faces": [
+      {
+        "a": "LowerDou",
+        "b": "Shoe",
+        "contact_area_mm2": 911.9999999999999
+      },
+      {
+        "a": "Shoe",
+        "b": "UpperAng",
+        "contact_area_mm2": 1414.213562373095
+      },
+      {
+        "a": "UpperAng",
+        "b": "UpperDou",
+        "contact_area_mm2": 480.00000000000006
+      },
+      {
+        "a": "UpperDou",
+        "b": "CrossGong",
+        "contact_area_mm2": 1152.0
+      }
+    ],
+    "bbox_mm": [
+      130.0,
+      144.0,
+      154.0
+    ],
+    "volume_mm3": 184592.00000000003,
+    "all_connected_to_base": true
+  },
+  "printed": false,
+  "historical_fidelity": "Named five-puzuo local node; 45 degree slope and machining are interpretations"
+}

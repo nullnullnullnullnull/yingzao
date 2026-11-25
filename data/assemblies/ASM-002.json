@@ -1,0 +1,86 @@
+{
+  "id": "ASM-002",
+  "name": "五铺作上昂—靴楔局部节点",
+  "version": "0.1.0",
+  "mm_per_fen": 2,
+  "exploded_step_fen": 18,
+  "special_components": {},
+  "evidence": "EV-016 / EV-017",
+  "source_pages": "卷三十上昂侧样，PDF47 / 四十四上图；卷四上昂条",
+  "source_references": [
+    {
+      "title": "卷三十上昂侧样·PDF 47 / 四十四上图",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-10513839_%E8%90%AC%E6%9C%89%E6%96%87%E5%BA%AB%E7%AC%AC%E4%B8%80%E9%9B%86%E4%B8%80%E5%8D%83%E7%A8%AE%E7%87%9F%E9%80%A0%E6%B3%95%E5%BC%8F_6.pdf"
+    },
+    {
+      "title": "卷四·上昂、靴楔条文",
+      "url": "https://zh.wikisource.org/wiki/營造法式_(四庫全書本)/卷04"
+    }
+  ],
+  "assumptions": [
+    "仅下承枓至上横栱的5实例支承链，不是完整五铺作。",
+    "25/22和头留6有条文；45°斜度与承面、三瓣折线为研究解释。",
+    "99材分是完整系统高度，不是此局部包络；未复原下方华栱、柱心交接与外跳。",
+    "未打印、榫卯配合及承载验证；继承复用枓栱的待考证项。"
+  ],
+  "layers": [
+    "下承交互枓",
+    "三瓣靴楔",
+    "节点上昂",
+    "上承齐心枓",
+    "横令栱"
+  ],
+  "research_doc": "assemblies/upper-ang-node.md",
+  "instances": [
+    {
+      "id": "LowerDou",
+      "part": "DOU-003",
+      "name": "第一跳下承交互枓",
+      "layer": 0,
+      "x": "Layout.FirstJumpFen",
+      "y": "0",
+      "z": "0",
+      "rotation_z": 0
+    },
+    {
+      "id": "Shoe",
+      "part": "ACC-004",
+      "name": "三卷瓣靴楔",
+      "layer": 1,
+      "x": "0",
+      "y": "0",
+      "z": "0",
+      "rotation_z": 0
+    },
+    {
+      "id": "UpperAng",
+      "part": "ANG-003",
+      "name": "节点上昂",
+      "layer": 2,
+      "x": "0",
+      "y": "0",
+      "z": "0",
+      "rotation_z": 0
+    },
+    {
+      "id": "UpperDou",
+      "part": "DOU-002",
+      "name": "第二跳上承齐心枓",
+      "layer": 3,
+      "x": "Layout.UpperCentreFen",
+      "y": "0",
+      "z": "Layout.SeatLevelFen",
+      "rotation_z": 90
+    },
+    {
+      "id": "CrossGong",
+      "part": "GONG-004",
+      "name": "上横令栱",
+      "layer": 4,
+      "x": "Layout.UpperCentreFen",
+      "y": "0",
+      "z": "Layout.SeatLevelFen+Layout.UpperDouSeatFen",
+      "rotation_z": 90
+    }
+  ]
+}

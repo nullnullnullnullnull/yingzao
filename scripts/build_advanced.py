@@ -3,6 +3,7 @@
 Run with FreeCAD bundled Python. Source facts and interpolations are separately
 labelled in data/advanced-components.json and docs/advanced-components.md.
 """
+import argparse
 import json
 from build_models import App, Part, Sketcher, ROOT, render
 
@@ -48,7 +49,20 @@ def extrusion(doc, section, name, length):
 
 def geometry(doc,spec):
     typ=spec['geometry']
-    if typ=='flat_ang':
+    if typ in ('upper_ang','shoe_wedge'):
+        bottom=lambda x:f'P.SeatFloorFen+(({x})-P.LowerBackFen)*P.RiseFen/P.RunFen'
+        if typ=='upper_ang':
+            pts=[('-P.BackReachFen',f'({bottom("-P.BackReachFen")})+P.BeamDepthFen'),('0',bottom('0')),('P.SeatStartFen',bottom('P.SeatStartFen')),('P.TipEndFen',bottom('P.SeatStartFen')),('P.TipEndFen','P.SeatLevelFen'),('P.SeatStartFen','P.SeatLevelFen')]
+        else:
+            front='P.FirstJumpFen+P.LowerHalfFen'
+            pts=[('P.LowerBackFen','P.SeatFloorFen'),(front,'P.SeatFloorFen')]
+            for i in range(1,4):
+                t=i/3
+                pts.append((f'({front})+(P.SeatStartFen-({front}))*{t}',f'P.SeatFloorFen+P.RollDropFen*{t*t}'))
+            pts.append(('P.SeatStartFen',bottom('P.SeatStartFen')))
+        section=sketch(doc,'NodeAngSide' if typ=='upper_ang' else 'ThreePetalShoeSide',pts)
+        return extrusion(doc,section,'NodeUpperAng' if typ=='upper_ang' else 'NodeShoe','P.ThicknessFen*P.MmPerFen')
+    elif typ=='flat_ang':
         section=sketch(doc,'HeadSide',[('0','0'),('P.LengthFen','0'),('P.LengthFen','P.HeightFen'),('0','P.TipFen')])
     elif typ=='ridged_ang':
         sections=[]
@@ -97,18 +111,28 @@ def card(s):
     lines += [f"- [{ref['title']}]({ref['url']})" for ref in s['source_references']]
     lines += ['','## 参数和已验证规格','','打开 Params 修改后重计算；没有脚本依赖的自定义几何。下列已验证值为离散检查点，尚未认证任意连续区间或新的历史规格。','',s['scale_note'],'','| 参数 | 默认值 | 单位 | 已验证值 | 含义与依据 |','| --- | --- | --- | --- | --- |']
     for k,v in s['parameters'].items():lines.append(f"| `{k}` / {v['label']} | {v['value']} | {v['unit']} | {', '.join(map(str,v['validated_values']))} | {v['description']} |")
-    lines+=['','同一形制的尺寸规格与输出缩尺分别管理。昂栓宽4与5是文献范围内的两种宽度规格；其他厚度、棱高等变化仅验证参数驱动，不自动认定为历史规格。','',s['axes'],'','## 推定与省略','']
+    lines+=['',('本节点验证S/M缩尺及RiseFen=25/30的斜度变化。派生包络尺寸由表达式计算；两件共享参数需同步，不将这些检查点认定为历史形制规格。' if s.get('research_doc') else '同一形制的尺寸规格与输出缩尺分别管理。昂栓宽4与5是文献范围内的两种宽度规格；其他厚度、棱高等变化仅验证参数驱动，不自动认定为历史规格。'),'',s['axes'],'','## 推定与省略','']
     lines += ['- '+note for note in s['assumptions']]
     lines += ['','## 检查','','保存后重开，在两种输出尺度和关键形制参数检查点重计算；BRep、封闭实体、草图约束、STEP重读及STL闭合见 [独立报告](../../reports/advanced-independent-validation.json)。','研究草模的几何有效性不代表历史形制、木工配合或承载已经验证。建模依据及下一步见 [第二批研究](../../docs/advanced-components.md)。','']
+    if s.get('research_doc'):
+        lines += ['', '[具体节点研究](../../docs/'+s['research_doc']+')；共享出跳与斜度变化需同时调整两件。表达式派生参数在属性编辑器中只读。', '']
     return '\n'.join(lines)
 
 
 def main():
+    parser=argparse.ArgumentParser();parser.add_argument('--only',nargs='*');args=parser.parse_args()
     specs=json.loads((ROOT/'data/advanced-components.json').read_text())
+    if args.only:
+        assert set(args.only)<={s['id'] for s in specs}, 'Unknown IDs'
+        specs=[s for s in specs if s['id'] in args.only]
     for s in specs:
         ident=s['id'];doc=App.newDocument(ident.replace('-','_'));doc.Label=f"{ident} {s['name']} [{s['status']}]"
         p=doc.addObject('App::FeaturePython','Params')
         for k,v in s['parameters'].items():p.addProperty('App::PropertyFloat',k,'Dimensions',v['description']);setattr(p,k,v['value'])
+        for k,v in s['parameters'].items():
+            if v.get('expression'):
+                expression(p,k,v['expression']);p.setEditorMode(k,1)
+        doc.recompute()
         for k,v in [('ComponentID',ident),('ModelVersion',s['version']),('AssetClass',s['asset_class']),('Status',s['status']),('Tradition',s['tradition']),('GeometryScope',s['geometry_scope']),('Evidence',s['evidence']),('Assumptions','\n'.join(s['assumptions']))]:p.addProperty('App::PropertyString',k,'Evidence');setattr(p,k,v)
         result=geometry(doc,s);result.Label=f"{ident} {s['name']}"
         verify(doc,result)

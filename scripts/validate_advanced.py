@@ -42,13 +42,19 @@ def main():
                     ratio=value/scale_default
                     for a,b in zip(row['bounds_mm'],native['bounds_mm']):close(a,b*ratio)
                     close(row['volume_mm3'],native['volume_mm3']*ratio**3,1e-4)
+                elif key=='RiseFen':
+                    for a,b in zip(row['bounds_mm'],[p.LengthFen*p.MmPerFen,p.ThicknessFen*p.MmPerFen,p.HeightFen*p.MmPerFen]):close(a,b)
+                    if value!=meta['value']:
+                        assert abs(row['bounds_mm'][2]-native['bounds_mm'][2])>1
+                        if s['geometry']=='shoe_wedge':assert abs(row['volume_mm3']-native['volume_mm3'])>1
                 elif key=='ThicknessFen':
                     close(row['bounds_mm'][1],value*scale_default)
                 elif key=='WidthFen':close(row['bounds_mm'][0],value*scale_default)
                 elif key=='RidgeFen' and value!=meta['value']:assert abs(row['volume_mm3']-native['volume_mm3'])>1
                 elif key=='TenonHeightMm' and value!=meta['value']:assert abs(row['volume_mm3']-native['volume_mm3'])>1
                 cases.append(dict(parameter=key,value=value,**row))
-            setattr(p,key,meta['value']);doc.recompute()
+            if not meta.get('expression'):setattr(p,key,meta['value'])
+            doc.recompute()
         # STEP and STL checked against the authoritative saved default, in mm.
         step=Part.read(str(ROOT/'exports'/ident/f'{ident}.step'))
         assert step.isValid() and len(step.Solids)==1

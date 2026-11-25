@@ -86,3 +86,9 @@
 ![第二批研究总览](../previews/advanced-overview.png)
 
 复现：用 FreeCAD 内置 Python 运行 `scripts/build_advanced.py`，再运行 `scripts/validate_advanced.py`。验证只在内存修改参数，不覆盖保存的默认规格。可用参数检查点见各构件卡与 [独立报告](../reports/advanced-independent-validation.json)。昂栓提供宽4与5材分两规格；其余头段形制参数变化属于研究检查，不认定为新的历史规格。上昂与靴楔的整件待建原因见 [研究记录](../docs/advanced-components.md)。
+
+## 上昂—靴楔节点补齐
+
+- [ANG-003 五铺作节点上昂](ANG-003/README.md) 与 [ACC-004 五铺作节点靴楔](ACC-004/README.md)：专用于ASM-002，参数化的加工研究模型，均有FCStd/STEP/STL及四视图。
+- [ASM-002 五铺作上昂—靴楔局部节点](../assemblies/ASM-002/README.md)：复用3种枓栱，5实例支承链；原生FreeCAD总装、分层、BOM及依赖验证。
+- [节点选型与解释](../docs/assemblies/upper-ang-node.md)：已对照卷三十图样；本件不是完整五铺作复原。

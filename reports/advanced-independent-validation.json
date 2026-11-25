@@ -796,5 +796,399 @@
     "step_valid": true,
     "stl_closed": true,
     "print_verified": false
+  },
+  {
+    "id": "ANG-003",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "saved_default": {
+      "bounds_mm": [
+        130.0,
+        20.000000000000025,
+        112.0
+      ],
+      "volume_mm3": 74399.99999999997,
+      "closed_solids": 1,
+      "fully_constrained_sketches": 1
+    },
+    "reopened_cases": [
+      {
+        "parameter": "MmPerFen",
+        "value": 1,
+        "bounds_mm": [
+          65.0,
+          10.000000000000012,
+          56.0
+        ],
+        "volume_mm3": 9300.0,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "MmPerFen",
+        "value": 2,
+        "bounds_mm": [
+          130.0,
+          20.00000000000003,
+          112.0
+        ],
+        "volume_mm3": 74400.0,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "FirstJumpFen",
+        "value": 25,
+        "bounds_mm": [
+          130.0,
+          20.000000000000025,
+          112.0
+        ],
+        "volume_mm3": 74400.0,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "SecondJumpFen",
+        "value": 22,
+        "bounds_mm": [
+          130.0,
+          20.000000000000025,
+          112.0
+        ],
+        "volume_mm3": 74400.0,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "LowerHalfFen",
+        "value": 9,
+        "bounds_mm": [
+          130.0,
+          20.00000000000003,
+          112.0
+        ],
+        "volume_mm3": 74399.99999999999,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "UpperHalfFen",
+        "value": 6,
+        "bounds_mm": [
+          130.0,
+          20.00000000000003,
+          112.0
+        ],
+        "volume_mm3": 74399.99999999999,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "HeadBeyondFen",
+        "value": 6,
+        "bounds_mm": [
+          130.0,
+          20.00000000000003,
+          112.0
+        ],
+        "volume_mm3": 74399.99999999999,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "BackReachFen",
+        "value": 6,
+        "bounds_mm": [
+          130.0,
+          20.00000000000003,
+          112.0
+        ],
+        "volume_mm3": 74399.99999999999,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "BeamDepthFen",
+        "value": 15,
+        "bounds_mm": [
+          130.0,
+          20.00000000000003,
+          112.0
+        ],
+        "volume_mm3": 74399.99999999999,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "SeatFloorFen",
+        "value": 6,
+        "bounds_mm": [
+          130.0,
+          20.00000000000003,
+          112.0
+        ],
+        "volume_mm3": 74399.99999999999,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "RiseFen",
+        "value": 25,
+        "bounds_mm": [
+          130.0,
+          20.00000000000003,
+          112.0
+        ],
+        "volume_mm3": 74399.99999999999,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "RiseFen",
+        "value": 30,
+        "bounds_mm": [
+          130.0,
+          20.00000000000003,
+          128.4
+        ],
+        "volume_mm3": 74400.0,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "RunFen",
+        "value": 25,
+        "bounds_mm": [
+          130.0,
+          20.00000000000003,
+          112.0
+        ],
+        "volume_mm3": 74399.99999999999,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "ThicknessFen",
+        "value": 10,
+        "bounds_mm": [
+          130.0,
+          20.00000000000003,
+          112.0
+        ],
+        "volume_mm3": 74399.99999999999,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      }
+    ],
+    "step_valid": true,
+    "stl_closed": true,
+    "print_verified": false
+  },
+  {
+    "id": "ACC-004",
+    "freecad_version": [
+      "1",
+      "1",
+      "4"
+    ],
+    "saved_default": {
+      "bounds_mm": [
+        50.0,
+        20.000000000000014,
+        50.000000000000014
+      ],
+      "volume_mm3": 23226.666666666664,
+      "closed_solids": 1,
+      "fully_constrained_sketches": 1
+    },
+    "reopened_cases": [
+      {
+        "parameter": "MmPerFen",
+        "value": 1,
+        "bounds_mm": [
+          25.0,
+          10.000000000000005,
+          25.000000000000007
+        ],
+        "volume_mm3": 2903.333333333333,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "MmPerFen",
+        "value": 2,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "FirstJumpFen",
+        "value": 25,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "SecondJumpFen",
+        "value": 22,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "LowerHalfFen",
+        "value": 9,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "UpperHalfFen",
+        "value": 6,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "HeadBeyondFen",
+        "value": 6,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "BackReachFen",
+        "value": 6,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "BeamDepthFen",
+        "value": 15,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "SeatFloorFen",
+        "value": 6,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "RiseFen",
+        "value": 25,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "RiseFen",
+        "value": 30,
+        "bounds_mm": [
+          50.0,
+          20.000000000000014,
+          60.0
+        ],
+        "volume_mm3": 28226.66666666667,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "RunFen",
+        "value": 25,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "ThicknessFen",
+        "value": 10,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      },
+      {
+        "parameter": "RollDropFen",
+        "value": 9,
+        "bounds_mm": [
+          50.0,
+          20.00000000000001,
+          50.000000000000014
+        ],
+        "volume_mm3": 23226.666666666664,
+        "closed_solids": 1,
+        "fully_constrained_sketches": 1
+      }
+    ],
+    "step_valid": true,
+    "stl_closed": true,
+    "print_verified": false
   }
 ]
