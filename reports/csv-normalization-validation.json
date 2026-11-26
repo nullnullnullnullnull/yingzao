@@ -1,0 +1,17 @@
+{
+  "affected_packages": [
+    "fit-calibration-FreeCAD-STL.zip",
+    "ASM-006-production-FreeCAD.zip",
+    "ASM-001-production-FreeCAD.zip",
+    "ASM-008-production-FreeCAD.zip",
+    "ASM-002-production-FreeCAD.zip",
+    "ASM-005-production-FreeCAD.zip",
+    "ASM-004-production-FreeCAD.zip",
+    "ASM-003-production-FreeCAD.zip",
+    "ASM-009-production-FreeCAD.zip",
+    "ASM-007-production-FreeCAD.zip"
+  ],
+  "all_other_payload_bytes_unchanged": true,
+  "source_and_web_csv_match": true,
+  "measured_values_added": false
+}

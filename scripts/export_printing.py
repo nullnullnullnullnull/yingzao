@@ -9,6 +9,19 @@ from object_roles import assert_current_eligibility
 from production_context import validate_all,validate_profile,context
 import AssemblyApp
 
+def process_assets():
+ from validate_calibration_inputs import validate
+ validate()
+ return dict(process=json.loads((ROOT/'data/production/process.json').read_text()),processData=copy_asset(ROOT/'data/production/process.json'),measurements=copy_asset(ROOT/'data/production/measurements.csv'),calibrationGuide=copy_asset(ROOT/'docs/production/fdm-calibration.md'),featureGuide=copy_asset(ROOT/'docs/production/feature-screening.md'),featureReport=copy_asset(ROOT/'reports/issues/08.json'),pathReport=copy_asset(ROOT/'reports/issues/07.json'))
+
+def calibration_package():
+ index=json.loads((ROOT/'production/calibration/index.json').read_text());calzip=DEST/'files/fit-calibration-FreeCAD-STL.zip'
+ with zipfile.ZipFile(calzip,'w',zipfile.ZIP_DEFLATED) as z:
+  for p in sorted((ROOT/'production/calibration').rglob('*')):
+   if p.is_file() and not p.name.startswith('.') and p.suffix in ['.FCStd','.step','.stl','.json','.md','.png']:zip_entry(z,p.relative_to(ROOT).as_posix(),p.read_bytes())
+  for p in [ROOT/'data/production/process.json',ROOT/'data/production/measurements.csv',ROOT/'docs/production/fdm-calibration.md']:zip_entry(z,p.relative_to(ROOT).as_posix(),p.read_bytes())
+ return index,calzip
+
 def package(ident,cfg,manifest):
  validate_all(ident,ROOT)
  path=DEST/'files'/f'{ident}-production-FreeCAD.zip'
@@ -27,6 +40,7 @@ def package(ident,cfg,manifest):
   if (dep.parent/'parameters.json').exists():files.add(dep.parent/'parameters.json')
  files.add(ROOT/'data/shared-templates.json')
  for p in (ROOT/'docs').rglob('*.md'):files.add(p)
+ files.add(ROOT/'data/production/process.json');files.add(ROOT/'data/production/measurements.csv')
  for name in ['profiles.json','policy.json','coverage.json','research-lock.json','research-lock.before-shared-templates.json',f'interfaces/{ident}.json']:files.add(ROOT/'data/production'/name)
  files.add(ROOT/'reports/production'/f'{ident}.json')
  files.add(ROOT/'reports/shared-templates-validation.json')
@@ -69,11 +83,8 @@ def export_printing(assemblies,parts):
    variants.append(dict(id=profile['id'],name=profile['name'],gapMm=profile['FitClearanceMm'],scaleFactor=profile['OutputScaleFactor'],bounds=[b.XLength,b.YLength,b.ZLength],instances=instances,preview=copy_asset(preview) if preview.exists() else a['preview'],pendingPairPaths=profile['pending'],calibrated=False,printed=False,downloads=dict(stlBundle='generated/files/'+stl.name,step=copy_asset(profile['folder']/f'{ident}.step'))))
    close_all()
   bundle=package(ident,cfg,manifest)
-  a['production']=dict(profiles=variants,downloads=dict(bundle=bundle,interfaces=copy_asset(folder/'interfaces.json'),report=copy_asset(ROOT/'reports/production'/f'{ident}.json'),notes=copy_asset(folder/'README.md')),summary=manifest['interface_summary'],excludedInstances=manifest.get('excluded_instances',[]),defaultZero=True,definition='最终毫米总间隙；相对双侧各半，单侧全部；先缩尺后补偿。',warning='默认生产排除关系块及未确认包络，属构件子集；局部侧壁试样；承压面/止挡保护，未分类接口和装配路径需复核；未实物校准。')
+  a['production']=dict(regionalStrategies=[dict(interface=r['id'],part=r['male'],counterpart=r['female'],method=r['compensation_method'],gapFraction=r['clearance_fraction'],originalPart=r.get('automatic_assignment',{}).get('male'),reason=r.get('machining_reason')) for r in reg['contacts'] if r['male'] and r.get('compensation_method')],profiles=variants,downloads=dict(bundle=bundle,interfaces=copy_asset(folder/'interfaces.json'),report=copy_asset(ROOT/'reports/production'/f'{ident}.json'),notes=copy_asset(folder/'README.md')),summary=manifest['interface_summary'],excludedInstances=manifest.get('excluded_instances',[]),defaultZero=True,definition='最终毫米总间隙；相对双侧各半，单侧全部；先缩尺后补偿。',warning='默认生产排除关系块及未确认包络，属构件子集；局部侧壁试样；承压面/止挡保护，未分类接口和装配路径需复核；未实物校准。')
   print('PRINT WEB',ident,len(variants),'profiles',flush=True)
- index=json.loads((ROOT/'production/calibration/index.json').read_text());calzip=DEST/'files/fit-calibration-FreeCAD-STL.zip'
- with zipfile.ZipFile(calzip,'w',zipfile.ZIP_DEFLATED) as z:
-  for p in sorted((ROOT/'production/calibration').rglob('*')):
-   if p.is_file() and not p.name.startswith('.') and p.suffix in ['.FCStd','.step','.stl','.json','.md','.png']:zip_entry(z,p.relative_to(ROOT).as_posix(),p.read_bytes())
- result=dict(calibrationBundle='generated/files/'+calzip.name,calibrationCount=len(index['fixtures']),calibrationReport=copy_asset(ROOT/'reports/production/calibration.json'),notes=copy_asset(ROOT/'docs/production/README.md'),coverage=copy_asset(ROOT/'data/production/coverage.json'),profiles=copy_asset(ROOT/'data/production/profiles.json'),researchFilesUnchanged=assert_research_unchanged(),calibrated=False)
+ index,calzip=calibration_package()
+ result=dict(**process_assets(),calibrationBundle='generated/files/'+calzip.name,calibrationCount=len(index['fixtures']),calibrationReport=copy_asset(ROOT/'reports/production/calibration.json'),notes=copy_asset(ROOT/'docs/production/README.md'),coverage=copy_asset(ROOT/'data/production/coverage.json'),profiles=copy_asset(ROOT/'data/production/profiles.json'),researchFilesUnchanged=assert_research_unchanged(),calibrated=False)
  return result

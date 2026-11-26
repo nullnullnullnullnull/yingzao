@@ -1,0 +1,775 @@
+{
+  "parts": [
+    {
+      "part": "ACC-001",
+      "solids": 1,
+      "source_sha256": "2b957353cecdbf44c241134bb375396eebfd2ca094583bd5b32b108d0c6f6def",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ACC-002",
+      "solids": 1,
+      "source_sha256": "17e8034cb5fa6351b11dda4119973c57ac378dc5cff2341599275b0ef4bf83d7",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ACC-003",
+      "solids": 1,
+      "source_sha256": "9082d8f569318c0caf0d5d6fa9b2df674330a92a4dbe6bef26fd9e60fbe8d608",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ACC-004",
+      "solids": 1,
+      "source_sha256": "e74c083dabb558db989fac855becd2ae4f455666781b77680916a14dcf31c8f6",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ACC-101",
+      "solids": 1,
+      "source_sha256": "8ad444bf5b383bcc5e78638d7fc7ebc3bb9fa7b1a6c5aa62e4dad817da702b95",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ANG-001",
+      "solids": 1,
+      "source_sha256": "ee1045f0565cee2338a7b5e3cefcbc1c4407e112b2ea859521175d9663b7feec",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ANG-002",
+      "solids": 1,
+      "source_sha256": "eeacaa36088e1723ca282ee3d6e2ce338ee68aa132e77d870bedd91957c629c2",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ANG-003",
+      "solids": 1,
+      "source_sha256": "d4170c11e4f0646f2f3a08b6bf491619fbe29ec8a93fc30fc8593d3664410588",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ANG-105",
+      "solids": 1,
+      "source_sha256": "b922629568c17e14b98411a0902c36a7d347c2bc74339fc20af232e888b82799",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ANG-106A",
+      "solids": 1,
+      "source_sha256": "c345e3370c8b73cdd148245747f0e0fefbfaea7156d96fb65a96f8a10d510a2a",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ANG-106B",
+      "solids": 1,
+      "source_sha256": "a81219c529ce501cf512a0d6405b558c505d65d516882c216245f1c44a002e69",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ANG-107A",
+      "solids": 1,
+      "source_sha256": "34fc46c1653e15080b383d49a6cd452aedda5701c41c35d715e30cfee3e9162c",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ANG-107B",
+      "solids": 1,
+      "source_sha256": "db230903ecdd071a95736387f1d69d3fe7defdeb2488dd38ac273cc1f546ab1d",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-ANG1",
+      "solids": 1,
+      "source_sha256": "60926d627fd3c68d33dceecd48c72050f2dd4347eec25e0836120b30d99a3563",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-ANG2",
+      "solids": 1,
+      "source_sha256": "75d32a1944efbb4863cd59e9f60d7d00c1149e9d296ab72c34fe0fdb53b47fc5",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-FANG",
+      "solids": 1,
+      "source_sha256": "752a00ca665866be91e40f0260be58d06018e9a0c4c8aa0f5304d54407c2e286",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-HUA1",
+      "solids": 1,
+      "source_sha256": "7bfec29e1d78b499bf7b5a5f2df1092ca6a0c7d148fdeae9a2131993733681ba",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-HUA2",
+      "solids": 1,
+      "source_sha256": "1987f9f41907fc8e46783bc07fa93946322df9e9d4666e7643e5463c5106459e",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-HUAHEAD",
+      "solids": 1,
+      "source_sha256": "55b36da82edbde4a632186b424d11f8954eece7210f47db6423bfdf33db7d3fc",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-LING",
+      "solids": 1,
+      "source_sha256": "369b5849c01545c7ca303d8015676095e0f49fb2e90bd01be11bb198d0a3068c",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-MUD",
+      "solids": 1,
+      "source_sha256": "70b5757749bcef773745b884b6e62caed31db508759a198537aa18ecb2efdb16",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-ROOT",
+      "solids": 1,
+      "source_sha256": "ce0c2be4b7edbe837dcb4726d473607b56be6b6461835bf2d484b5ad4f3c6631",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-SHUA",
+      "solids": 1,
+      "source_sha256": "f0a00c3b96f95fd3b55acf1352fe53ff1724a1f3350139ee1914f824f4d46898",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-SLOW",
+      "solids": 1,
+      "source_sha256": "39083b856e9ab807912a5fe2748f11f0e5c91f7e3b1d18cc7990f295706f54ba",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-SMALL",
+      "solids": 1,
+      "source_sha256": "f9cbb4b79e4820b86dd5fcc8d6891434b1a0df566730f8db95fdba9cba897874",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-SUPPORT",
+      "solids": 1,
+      "source_sha256": "44164adfcab04f80bac48d5040d57b5e2b773ac1bf276d2d22a63ad3a82766c8",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "BG-TI",
+      "solids": 1,
+      "source_sha256": "06bacec286e21e1b4ce3d2132685ed64ab96b989c38ddd074057b923c56f9bb8",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "CHEN-101",
+      "solids": 1,
+      "source_sha256": "544b91622b44c9766735ad7e3a1ee6657b9b5e30fd03fed2d7b95b287ec257bd",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "CHEN-102",
+      "solids": 1,
+      "source_sha256": "99873b6efc82944b0a39390f91f3b963f5f72bf59dfbec924eba47d2957b5aa3",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "COM-001",
+      "solids": 1,
+      "source_sha256": "734167f15647a59b583cd39b58157d63e9a513fa080276102a0ca18c4b657e8d",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "COM-002",
+      "solids": 1,
+      "source_sha256": "1705aade4f252f54e5a6afd6597a0a60b2a01149f9e4992014c657a324c0b408",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DL-FANG",
+      "solids": 1,
+      "source_sha256": "59de387751ba7fd217a851cdd762f455e814f276200519f874610ce0e3dbcbb1",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DL-HUA1",
+      "solids": 1,
+      "source_sha256": "c7f731c380f8b95e076578ae4768432b00200ee2dfa5ae0774501084c75c4f5c",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DL-HUA2",
+      "solids": 1,
+      "source_sha256": "0bf973f1c96dd1e95e4a73d0343646edfc3e485a1b627e13b949a33473c5f993",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DL-LING",
+      "solids": 1,
+      "source_sha256": "4fa53ce5cf725ebf8b3b4eeddffaaba218c41c7f1db10ac6cc894a9de28e210f",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DL-MUD",
+      "solids": 1,
+      "source_sha256": "9793fdc9a3f1d705743b5632dcc4c55fae3434cd3a288d2c43cf72a0fb548c37",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DL-ROOT",
+      "solids": 1,
+      "source_sha256": "e9e4eceb242ab51d033e5caaef580a6930ea5b84b8c1bf137867e746821049eb",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DL-SHUA",
+      "solids": 1,
+      "source_sha256": "73f8ec4f3731b00e9ed81bc5c8768c05c2d48c1da395bc97638909b2384bd891",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DL-SLOW",
+      "solids": 1,
+      "source_sha256": "26072db459192a299471fc14ac89e9bce9aa89602ec702f4197a615e772038e8",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DL-SMALL",
+      "solids": 1,
+      "source_sha256": "c5a3f20dc1cc2012c6c49bc3273c67d5ddf72bdf3bb370139a0e4be1a263ad1c",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DL-SUPPORT",
+      "solids": 1,
+      "source_sha256": "4febf146bceeb51213a0003b165e43092c743ab89cbd80456a8f9f2163189333",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DL-TI",
+      "solids": 1,
+      "source_sha256": "d92a9ce6e079624109622828a344f8b693386265abc7c80a55393b74a8006abf",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DOU-001",
+      "solids": 1,
+      "source_sha256": "f34c6b3e50f5daa0e10249e279ad5335f7b21b52b5c673997fb5eb1ab2691cb9",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DOU-002",
+      "solids": 1,
+      "source_sha256": "9b8b959480385c1ba93e6b8ffcc5a64ea229eb8e039aad07eb6fce29e71c176b",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DOU-003",
+      "solids": 1,
+      "source_sha256": "c13678a3814aec4535b8d7a613131346997374a40a4bbb42a52d6fd6aec1093f",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "DOU-004",
+      "solids": 1,
+      "source_sha256": "13faf102bb4e2a2f13cad9848e5142cf09801b9d7b374afc129be1b47ce43656",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FANG-101",
+      "solids": 1,
+      "source_sha256": "937221ff4f6814786c66c8929a79a12aa193581fc4e7996463ec23a718871aee",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-001",
+      "solids": 1,
+      "source_sha256": "b86207f655f970060fe25cccfad6b2f2b36bb5410668e801e4e726896f29035f",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-ANG1",
+      "solids": 1,
+      "source_sha256": "c90aa3969f456c1b0b99c3d841b42ab97711ec2a395cfb2bebe4d5af0b5f2956",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-ANG2",
+      "solids": 1,
+      "source_sha256": "6788767da217eb7e7a78e9312dd86869fc7b6cff8a8fae4b98c20d1f67c8c053",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-FANG",
+      "solids": 1,
+      "source_sha256": "f4b20435056132c30adb294f98329ef0b6b1e72cef135b828d44dd0268641304",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-HUA1",
+      "solids": 1,
+      "source_sha256": "41a319bc9fb2eb593ecfcf2faa7195b9c961b150c0c001bcb92c2960d8f95c71",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-HUA2",
+      "solids": 1,
+      "source_sha256": "e8ea99894c104b2d7cc41a4a0a3f8c68cab8949e4d957ae15a71d7a307d5997a",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-HUAHEAD",
+      "solids": 1,
+      "source_sha256": "ef78d9a7d63ff103ed31cce68b06d466746c13cc175f652e68123e173fb2cafd",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-LING",
+      "solids": 1,
+      "source_sha256": "3df83720dcf7cb8649bc067a53360b0e739cf592e9e9d59b7213a0114cbde878",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-MUD",
+      "solids": 1,
+      "source_sha256": "9504fe22fda0bd0e453132e169857e87ddfc4729420ae652de45760e5ebf2485",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-ROOT",
+      "solids": 1,
+      "source_sha256": "b0a47b292997a725821abee950414c908e6f2b0bc6a610ef84d7dc90ed8cc154",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-SHUA",
+      "solids": 1,
+      "source_sha256": "0d6766b52d688684f54448a70ce4ba9badf0f2cdf7c3739fb685272a3bf3a0dd",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-SLOW",
+      "solids": 1,
+      "source_sha256": "d61671ac747ad02bc50f4c72572526c863817f9a9548e8bfaaa9bfdd57bbc37d",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-SMALL",
+      "solids": 1,
+      "source_sha256": "2f25889997695cf155b271e42ba0a1d9e560e74c14fca2d7855c9d5b828112ac",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-SUPPORT",
+      "solids": 1,
+      "source_sha256": "1df77aec324c18ce922aa915aaa5c05db74d69d532a1b1b9ec88ebe85bc8f037",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "FG-TI",
+      "solids": 1,
+      "source_sha256": "8d29aed90b8861cf6e67c2ee7317a8c4735dc283542adfbb7c01216817c9cf1c",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "GONG-001",
+      "solids": 1,
+      "source_sha256": "9927cfe60f6c9672c932fa54202d38a6d2a594e9ad2a9bc6da359c0256794ded",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "GONG-002",
+      "solids": 1,
+      "source_sha256": "0cc43af6f00f3e19dac699ff93a43d8518c57985282510d617b3e384596a06c9",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "GONG-003",
+      "solids": 1,
+      "source_sha256": "d7d81c9f1cf822a663dda1735a68d0c5b16fe97ccc1f4c89ccbda84675222541",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "GONG-004",
+      "solids": 1,
+      "source_sha256": "c208b58eaf1c067fd879a21c5ac0f2358ca9b4a0698c29695942b1b062d31f31",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "GONG-005",
+      "solids": 1,
+      "source_sha256": "0be8e92e9e2839d8f98455e235c0d9487600fb0b3fee6357e4843e9e375a35e4",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "GONG-101",
+      "solids": 1,
+      "source_sha256": "189eba6ccabdc50ae2adeeed071207e9558237d1c29399f442ea857a59c024bc",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "GONG-102",
+      "solids": 1,
+      "source_sha256": "812a64f961e420161ebe3f3be6c5206dd14480f884483d9628035505d6a763f5",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "PIN-105",
+      "solids": 1,
+      "source_sha256": "f85274501d0c4aaac4b8f1eaf6f9ff07e480cbe46ff2f31bbae24876017e5ac8",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "PIN-106",
+      "solids": 1,
+      "source_sha256": "8a7aa9136f4cded8a91705b8b74a127303d34ed2a6a679a10791b58d290e1199",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "PIN-107",
+      "solids": 1,
+      "source_sha256": "cea66257dffc3a4a1827afcb811afbb0045b65c9bad58151f82818aac19e67ce",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "REF-001",
+      "solids": 1,
+      "source_sha256": "7553a83db45ec5483e6dd48abfe3c5dbc55b4bd18498b708a5eb3297d7803647",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "REF-002",
+      "solids": 1,
+      "source_sha256": "2de843bb13ff7d6ec98047739d17fb157e348ac2a0621cc34046fe14d788fb5c",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "REF-003",
+      "solids": 2,
+      "source_sha256": "56ddbf251abd9561fb95f008e51af820fa75292afeef1e813eeac8d6ffec5390",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "SP-001",
+      "solids": 1,
+      "source_sha256": "3b099fec51736e2cbed8b1425a117b0318fa6a0d2fc04b3285cf6bf5b61e6296",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "SP-002",
+      "solids": 1,
+      "source_sha256": "c1d929ab8feeb1a2b58f6905370c0b598301111f78fa1b3dbae9bd819c262ea6",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "SP-003",
+      "solids": 1,
+      "source_sha256": "ff8f3b6445dd357b392a788443a309e9f14ce058c5aff9e635297f3e5cb36150",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "TIE-101",
+      "solids": 1,
+      "source_sha256": "5170d1a1e4db57d768c9c49cbaf3f9c509894b4d6203bd8d7097ea653d1f4ced",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "TIE-102",
+      "solids": 1,
+      "source_sha256": "865d8ce483aa8528abf2bc5c2e841335cd9f72e77b89d649b6b158bda533b5e6",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "TIE-103",
+      "solids": 1,
+      "source_sha256": "df0d9a81a7049d91163b612451eaa93dd66fa93a457ddc526e28c25de5fe807b",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-ANG1",
+      "solids": 1,
+      "source_sha256": "4323cedb19fafe19a0b88aa7265612a5e69674c6095125446ddb00e11ba92b63",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-ANG2",
+      "solids": 1,
+      "source_sha256": "0d185240b6e9ef8a098c6190f1d6b1e230057767bab5979f1f47fe44b306b61c",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-FANG",
+      "solids": 1,
+      "source_sha256": "0ab2a659d80bcc6b0d7efd9820b7b29098d7025cf21cd218d807426b99a6086e",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-HUA1",
+      "solids": 1,
+      "source_sha256": "83ea4f3bfa67c8264e64dfb3c0726857e089fc88e4e1caa918a7d0cf5b98dd7a",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-HUA2",
+      "solids": 1,
+      "source_sha256": "a6152b0f02a28275288975cc48a3686c38746ecc2b66a1aeae8745217fb11cc2",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-HUAHEAD",
+      "solids": 1,
+      "source_sha256": "803a0f94fbe23fbba577438b5b4cf2a196d3da50c3766859574524c58224e532",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-LING",
+      "solids": 1,
+      "source_sha256": "12b7a52f29ff2eee3d72e069bcd5e51fe1d940b37475eade81b130a6ff333d51",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-MUD",
+      "solids": 1,
+      "source_sha256": "95fd01ee60b8cf4fb9e8ffc8affd9a97b78a2427093248e6a4c018deb621cd37",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-ROOT",
+      "solids": 1,
+      "source_sha256": "c729900e1145ddbea6cf41a14ee6e23dd65c4bd87c6a58ef1f9ab3ad28a8b182",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-SHUA",
+      "solids": 1,
+      "source_sha256": "014a46fb27a6525194eefee6b3161b0f5e9fc4680ebf65603ceb58a2fe5a4788",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-SLOW",
+      "solids": 1,
+      "source_sha256": "6daf6d8ce68e33a8c965ef3ab5713a5f9747bac1e793f16ef6edd13b56fd43a4",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-SMALL",
+      "solids": 1,
+      "source_sha256": "4c2f4dfe51e11e9c9c9aa9c8b747a8682a4ba967a92d4d9ebc254bbd8ef8c08c",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-SUPPORT",
+      "solids": 1,
+      "source_sha256": "0bdc3f21dc803af29c3dc780a78187ad8fb4ebcd02298077625b66fb9fd7b9cf",
+      "native_dependencies": 1,
+      "step_matches": true,
+      "stl_closed": true
+    },
+    {
+      "part": "ZG-TI",
+      "solids": 1,
+      "source_sha256": "7b61d2bcebfe7c4e6e9ef7c5a01aad9b8ce9285935eb866b228c1b97c638f4c5",
+      "native_dependencies": 2,
+      "step_matches": true,
+      "stl_closed": true
+    }
+  ],
+  "canonical_families": [
+    "STD-ANG-LONG",
+    "STD-DOU-CROSS",
+    "STD-DOU-LOBED",
+    "STD-GONG-FLAT",
+    "STD-GONG-RAISED",
+    "STD-HUAHEAD-FRONT",
+    "STD-TIMBER"
+  ],
+  "research_lock_files": 653,
+  "physical_printing_verified": false
+}

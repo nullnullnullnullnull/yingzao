@@ -1,0 +1,80 @@
+{
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "scripts/test_workflow_metadata.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.27
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "scripts/test_production_context.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.37
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "scripts/test_parameter_rules.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.04
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "scripts/test_calibration_inputs.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.05
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "scripts/test_cai_grades.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.02
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "scripts/validate_calibration_inputs.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.03
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-m",
+        "compileall",
+        "-q",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.06
+    },
+    {
+      "command": [
+        "npm",
+        "--prefix",
+        "web",
+        "run",
+        "check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.61
+    }
+  ],
+  "all_passed": true,
+  "unit_test_cases": 31,
+  "web_test_cases": 18,
+  "cai_grade_checks": 8,
+  "blank_measurement_rows": 48,
+  "physical_printing_verified": false
+}

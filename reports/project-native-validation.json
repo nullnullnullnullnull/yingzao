@@ -1,0 +1,78 @@
+{
+  "checks": [
+    {
+      "script": "audit_all_assets.py",
+      "exit_code": 0,
+      "elapsed_seconds": 2.44,
+      "log": "tmp/full-project/audit_all_assets.py.log"
+    },
+    {
+      "script": "test_envelope_contacts.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.23,
+      "log": "tmp/full-project/test_envelope_contacts.py.log"
+    },
+    {
+      "script": "validate_models.py",
+      "exit_code": 0,
+      "elapsed_seconds": 2.39,
+      "log": "tmp/full-project/validate_models.py.log"
+    },
+    {
+      "script": "validate_advanced.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.68,
+      "log": "tmp/full-project/validate_advanced.py.log"
+    },
+    {
+      "script": "validate_doukou.py",
+      "exit_code": 0,
+      "elapsed_seconds": 2.68,
+      "log": "tmp/full-project/validate_doukou.py.log"
+    },
+    {
+      "script": "validate_upper_node.py",
+      "exit_code": 0,
+      "elapsed_seconds": 2.35,
+      "log": "tmp/full-project/validate_upper_node.py.log"
+    },
+    {
+      "script": "validate_complex.py",
+      "exit_code": 0,
+      "elapsed_seconds": 110.02,
+      "log": "tmp/full-project/validate_complex.py.log"
+    },
+    {
+      "script": "validate_historic.py",
+      "exit_code": 0,
+      "elapsed_seconds": 23.93,
+      "log": "tmp/full-project/validate_historic.py.log"
+    },
+    {
+      "script": "validate_production.py",
+      "exit_code": 0,
+      "elapsed_seconds": 752.76,
+      "log": "tmp/full-project/validate_production.py.log"
+    },
+    {
+      "script": "validate_fit_coupons.py",
+      "exit_code": 0,
+      "elapsed_seconds": 4.79,
+      "log": "tmp/full-project/validate_fit_coupons.py.log"
+    },
+    {
+      "script": "validate_buildings.py",
+      "exit_code": 0,
+      "elapsed_seconds": 27.24,
+      "log": "tmp/full-project/validate_buildings.py.log"
+    },
+    {
+      "script": "validate_rebuild_workflow.py",
+      "exit_code": 0,
+      "elapsed_seconds": 15.31,
+      "log": "tmp/full-project/validate_rebuild_workflow.py.log"
+    }
+  ],
+  "all_passed": true,
+  "complete": true
+}

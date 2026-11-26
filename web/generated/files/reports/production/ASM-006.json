@@ -233,6 +233,19 @@
       "global_assembly_order_proven": false
     },
     {
+      "male": "HuaHead",
+      "female": "D2O",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
       "male": "BearingI",
       "female": "DCrossN1N1",
       "status": "sampled_pair_path_clear",
@@ -259,8 +272,39 @@
       "global_assembly_order_proven": false
     },
     {
+      "male": "HuaHead",
+      "female": "Cross2O",
+      "status": "pending_no_straight_pair_path_found",
+      "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
       "male": "Cross2O",
       "female": "Ang1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "HuaHead",
+      "female": "Ang1",
+      "status": "pending_no_straight_pair_path_found",
+      "withdrawal_direction": null,
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Ang1",
+      "female": "HuaHead",
       "status": "sampled_pair_path_clear",
       "withdrawal_direction": [
         0.0,
@@ -324,7 +368,7 @@
       "global_assembly_order_proven": false
     }
   ],
-  "pending_pair_paths": 0,
+  "pending_pair_paths": 2,
   "parallel_planar_material_span_mm": {
     "LuDou": 7.409999999999999,
     "Hua1": 5.349999999999998,
@@ -346,7 +390,7 @@
     "Cross2O": 5.3500000000000085,
     "DCross1N1": 2.1937499999999965,
     "DCross11": 2.1937499999999965,
-    "HuaHead": 3.210000000000022,
+    "HuaHead": 0.4350000000000023,
     "Ang1": 2.675000000000002,
     "DAng1": 2.1937500000000005,
     "Ang2": 2.674999999999983,
@@ -357,7 +401,9 @@
     "BearingI": 5.350000000000001,
     "BearingO": 5.349999999999994
   },
-  "wall_assessment": "Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.",
+  "wall_assessment": "Legacy opposed-planar material samples, not global minimum. Supplementary inward-normal FDM screening is in reports/issues/08.json; slicing and curved/pointed features still need review.",
+  "continuous_path_report": "reports/issues/07.json",
+  "feature_screening_report": "reports/issues/08.json",
   "original_files_unchanged": 653,
   "source_files": {
     "assemblies/ASM-006/ASM-006.FCStd": "853fe5a6a243efe235dbfb092da96867f2ecbba81993f65d2784c5159625a81e",

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "mainBeforeMerge": "873ff46911f9938faf9edb97240a81b0f7110e12",
+  "topicBeforeMerge": "c098bee13f3827c52250ccb27f7c074028db4593",
+  "purpose": "合并时保留main已提交的生产整改；不修改独立专题的历史隔离基线",
+  "approvedMainOverrides": {
+    "data/production/coverage.json": {
+      "previousSha256": "28ac9fc7ae1a45039dba24ce4d1cd1c455498d3252fabab41ca88eb5031eb755",
+      "mainSha256": "f4deedae795d122d2eccb0993dc66e13656970d8dc7af0b44844e0f0705b4a5b"
+    },
+    "data/production/interfaces/ASM-006.json": {
+      "previousSha256": "463441f9dc9719e7610f93397bcdaa1df84ace7365218ddf42e87bc8fe28d56c",
+      "mainSha256": "cf1bb3a76309cbb642d003fc9b1407778040148104199c3d1dafb26ca3c4b153"
+    },
+    "data/production/interfaces/ASM-008.json": {
+      "previousSha256": "aa4455607b7d03a647984fb54458e281be52a750f2ccd226e2dbb5ee3dafc4df",
+      "mainSha256": "1356ca2ac54f3caff0cfd7db6ed741a4afbd4ecdf52d0fd7d27b428f49097ffc"
+    },
+    "data/production/interfaces/ASM-009.json": {
+      "previousSha256": "076a694ad2e88e5e3c1bddea13b8d94022617811c09fb3e7e1fbdc75e2057db6",
+      "mainSha256": "3bb8bc10e59a29c68a73460822d9df444bceda3b8a71ea6de103cf1ff67e82e5"
+    },
+    "data/production/policy.json": {
+      "previousSha256": "3f6e726c44adaa8597ed6cdd2a5a0b2ba3058a2a0c8de742f6742e8786744231",
+      "mainSha256": "f4c5bc035c06cf1da86aa8c3fc28a32122895f38b43abb13ead8bda8462e38c0"
+    },
+    "data/production/profiles.json": {
+      "previousSha256": "7c0a49b74c2795ab05e3f59d86f625bee8d1a96db7e653a4d16f4ce5ed03c3c2",
+      "mainSha256": "b681c0d6809317f6d33b499852de78b84216f1e8ab604e0f4ccfb60448720f08"
+    },
+    "production/ASM-006/ASM-006-gap020.FCStd": {
+      "previousSha256": "92ed684f2e7a637fc05c2b05968ab38db03f31af2fff36886b4352540bee21da",
+      "mainSha256": "69a548fb8665b341af153160b4275f35fa1ae85b6c5b4752f90cc92e35a1ca04"
+    },
+    "production/ASM-006/ASM-006-production.FCStd": {
+      "previousSha256": "ab5885c688b7702934e4d2f7f1ce6114af5634d9140f6c905654fbda0e1f3d41",
+      "mainSha256": "801013332679abc53d17535a3e917d0b41bdddc34610812c2a6dbe88ac32a6a2"
+    },
+    "production/ASM-008/ASM-008-gap020.FCStd": {
+      "previousSha256": "6a64075b727c66b11f3552b28549fe70bc40e8d1bd7bb4bda0bad7da0ff4f517",
+      "mainSha256": "10e8bfd328018335a6cac4000782058822512bd86db42b52bb8f7bdcede32040"
+    },
+    "production/ASM-008/ASM-008-production.FCStd": {
+      "previousSha256": "affdb0aa2b96e78d6b44b2c83290175c98cc09c4c37774a0fe5381559abda4dc",
+      "mainSha256": "96cda853743c1aebc0e3eb7e78315cf295d5dd7d12afbd82ee39a10725eee094"
+    },
+    "production/ASM-009/ASM-009-gap020.FCStd": {
+      "previousSha256": "4e4e5d9773c9982f1d35f8ffc6c42cf66c862fde704c05242e484a4426e70a9f",
+      "mainSha256": "58a1929fc12e67f1fc7abd64c6023f8e915f25da94baa5026dcc994b4465ecdc"
+    },
+    "production/ASM-009/ASM-009-production.FCStd": {
+      "previousSha256": "9a308bdbfd3599935caadf134efebd2c2ced4fe6e805f1b40d0f5866e48fae90",
+      "mainSha256": "9a0a27fbb3d21fca9a97edc5173793b7f14bd4350dcf3b100ff8773d8a7d41b9"
+    }
+  },
+  "catalogNonBuildingSource": "873ff46911f9938faf9edb97240a81b0f7110e12",
+  "retainedTopicVariants": [
+    "ZG-RECORD",
+    "ZG-ZUCAI",
+    "DL-RECORD",
+    "DL-DACHI"
+  ],
+  "oldVersionsRetained": true,
+  "v03GeometryStarted": false,
+  "catalogNonBuildingSha256": "5a2b0ca3dadf1ed12dd887fad897f2ef080fe3c68719ccc805ca4881faa701ab"
+}

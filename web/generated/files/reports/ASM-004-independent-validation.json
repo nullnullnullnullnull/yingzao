@@ -1529,7 +1529,7 @@
       {
         "a": "Ang1",
         "b": "Inner3Jiao",
-        "area_mm2": 409.1455025147203
+        "area_mm2": 409.1455025147202
       },
       {
         "a": "Ang1",
@@ -1829,7 +1829,7 @@
       {
         "a": "Inner2Qi",
         "b": "ChenFang",
-        "area_mm2": 416.0000000000001
+        "area_mm2": 416.0
       },
       {
         "a": "Inner2UpperSanM1",
@@ -1854,7 +1854,7 @@
       {
         "a": "Inner3Jiao",
         "b": "ChenFang",
-        "area_mm2": 577.7399354098125
+        "area_mm2": 577.7399354098126
       },
       {
         "a": "InnerLing",
@@ -1884,7 +1884,7 @@
       {
         "a": "InnerShua",
         "b": "ChenFang",
-        "area_mm2": 167.9999999999999
+        "area_mm2": 167.99999999999997
       },
       {
         "a": "InnerTopQi",
@@ -1913,7 +1913,7 @@
       192.0000002,
       330.0000001
     ],
-    "volume_mm3": 2871696.1748443847,
+    "volume_mm3": 2871696.1748443837,
     "retained_stock_fractions": {
       "LuDou": 1.0,
       "RootHua": 0.9735099337748343,
@@ -1976,7 +1976,7 @@
       "Inner2Fang1": 1.0,
       "Inner3Jiao": 1.0,
       "InnerLing": 1.0,
-      "InnerShua": 0.5249771864066808,
+      "InnerShua": 0.5249771864066805,
       "InnerTopQi": 1.0000000000000002,
       "InnerFinalSanM1": 1.0,
       "InnerFinalSan1": 1.0,

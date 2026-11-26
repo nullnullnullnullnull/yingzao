@@ -1,0 +1,77 @@
+{
+  "issue": "14",
+  "status": "partial",
+  "source_sha256": {
+    "models/ANG-105/ANG-105.FCStd": "b922629568c17e14b98411a0902c36a7d347c2bc74339fc20af232e888b82799",
+    "models/ANG-106A/ANG-106A.FCStd": "c345e3370c8b73cdd148245747f0e0fefbfaea7156d96fb65a96f8a10d510a2a",
+    "models/ANG-106B/ANG-106B.FCStd": "a81219c529ce501cf512a0d6405b558c505d65d516882c216245f1c44a002e69",
+    "models/ANG-107A/ANG-107A.FCStd": "34fc46c1653e15080b383d49a6cd452aedda5701c41c35d715e30cfee3e9162c",
+    "models/ANG-107B/ANG-107B.FCStd": "db230903ecdd071a95736387f1d69d3fe7defdeb2488dd38ac273cc1f546ab1d"
+  },
+  "length_comparisons": [
+    {
+      "part": "ANG-105",
+      "current_x_projection_fen": 120,
+      "slope": 0.4,
+      "current_straight_body_slant_fen": 129.2439553712281,
+      "alternative_projection_if_text_length_is_slant_fen": 111.4172029062311,
+      "alternative_adopted": false,
+      "head_projection_separate_fen": 23,
+      "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+      "interpretation_verified": false
+    },
+    {
+      "part": "ANG-106A",
+      "current_x_projection_fen": 240,
+      "slope": 0.4,
+      "current_straight_body_slant_fen": 258.4879107424562,
+      "alternative_projection_if_text_length_is_slant_fen": 222.8344058124622,
+      "alternative_adopted": false,
+      "head_projection_separate_fen": 23,
+      "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+      "interpretation_verified": false
+    },
+    {
+      "part": "ANG-106B",
+      "current_x_projection_fen": 150,
+      "slope": 0.3,
+      "current_straight_body_slant_fen": 156.60459763365827,
+      "alternative_projection_if_text_length_is_slant_fen": 143.6739427831727,
+      "alternative_adopted": false,
+      "head_projection_separate_fen": 23,
+      "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+      "interpretation_verified": false
+    },
+    {
+      "part": "ANG-107A",
+      "current_x_projection_fen": 270,
+      "slope": 0.4,
+      "current_straight_body_slant_fen": 290.79889958526326,
+      "alternative_projection_if_text_length_is_slant_fen": 250.68870653902,
+      "alternative_adopted": false,
+      "head_projection_separate_fen": 23,
+      "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+      "interpretation_verified": false
+    },
+    {
+      "part": "ANG-107B",
+      "current_x_projection_fen": 170,
+      "slope": 0.3,
+      "current_straight_body_slant_fen": 177.48521065147935,
+      "alternative_projection_if_text_length_is_slant_fen": 162.83046848759574,
+      "alternative_adopted": false,
+      "head_projection_separate_fen": 23,
+      "source_pages": "SRC-011 PDF45–46 / 四十二、四十三；卷四、卷十七",
+      "interpretation_verified": false
+    }
+  ],
+  "upper_ang_scope": "ASM-002 only five-instance local chain; system height 99fen is not local bounding height",
+  "upper_slope_historical": false,
+  "hidden_joints_historical": false,
+  "geometry_changed": false,
+  "remaining": [
+    "卷十七身长的斜长/投影口径",
+    "上昂后尾柱心连接和完整五铺作",
+    "连续枋中央交口、穿栓位置与真实锁定"
+  ]
+}

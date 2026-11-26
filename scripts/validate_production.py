@@ -34,6 +34,8 @@ def open_saved(path,reg):
  return d,{i['id']:d.getObject(i['id']) for i in reg['instances']}
 
 def inspect_case(d,objects,reg,gap,factor):
+ from parameter_rules import production_parameters
+ production_parameters(gap,factor)
  p=d.PrintProfile;p.OutputScaleFactor=factor;p.FitClearanceMm=gap;p.ExplodeStepMm=0;d.recompute()
  errors=[(o.Name,o.State) for o in d.Objects if 'Error' in o.State or 'Invalid' in o.State];assert not errors,errors
  shapes={k:o.Shape for k,o in objects.items()};nominal={k:d.getObject('Nominal_'+k).Shape for k in shapes};measured=[];extra=[]
@@ -96,7 +98,7 @@ def validate(ident):
   m=Mesh.Mesh(str(folder/'gap020/parts'/f'{k}.stl'));assert m.isSolid() and not m.hasNonManifolds(),k
   for ax in 'XYZ':assert abs(getattr(m.BoundBox,ax+'Length')-getattr(o.Shape.optimalBoundingBox(False),ax+'Length'))<.002,(k,ax)
  close_all()
- manifest=json.loads((folder/'manifest.json').read_text());report=dict(assembly=ident,cases=cases,default_saved_gap_mm=0,exported_trial_gap_mm=.2,positive_volume_interferences=collisions,all_instance_stls_manifold=True,step_solids=len(objects),step_volume_matches=True,explosion_preserves_compensation=True,pairwise_insertion_checks=paths,pending_pair_paths=sum(p['status'].startswith('pending') for p in paths),parallel_planar_material_span_mm=walls,wall_assessment='Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.',original_files_unchanged=assert_research_unchanged(),source_files=manifest['source_files'],native_production_file=True,printed=False,calibrated=False)
+ manifest=json.loads((folder/'manifest.json').read_text());report=dict(assembly=ident,cases=cases,default_saved_gap_mm=0,exported_trial_gap_mm=.2,positive_volume_interferences=collisions,all_instance_stls_manifold=True,step_solids=len(objects),step_volume_matches=True,explosion_preserves_compensation=True,pairwise_insertion_checks=paths,pending_pair_paths=sum(p['status'].startswith('pending') for p in paths),parallel_planar_material_span_mm=walls,wall_assessment='Legacy opposed-planar material samples, not global minimum. Supplementary inward-normal FDM screening is in reports/issues/08.json; slicing and curved/pointed features still need review.',continuous_path_report='reports/issues/07.json',feature_screening_report='reports/issues/08.json',original_files_unchanged=assert_research_unchanged(),source_files=manifest['source_files'],native_production_file=True,printed=False,calibrated=False)
  dump(ROOT/'reports/production'/f'{ident}.json',report);print('VERIFIED',ident,'pending pair paths',report['pending_pair_paths'],flush=True)
 
 def verify_bundle(path):

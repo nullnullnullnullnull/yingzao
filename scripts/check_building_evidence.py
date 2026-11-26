@@ -30,9 +30,14 @@ def main():
             errors.append(f"missing requirements: {node['id']}")
     if ledger['v03GeometryStarted']:
         errors.append('geometry started before original-plate stage accepted')
-    changed = []
+    changed, unavailable_backups = [], []
     for rel, digest in baseline['files'].items():
         path = root / rel
+        if not path.is_file() and path.suffix == '.FCBak':
+            # Ignored local recovery files do not travel with a Git checkout.
+            # The tracked FCStd source and its original hash remain mandatory.
+            unavailable_backups.append(rel)
+            continue
         if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != digest:
             changed.append(rel)
     errors.extend(f'v0.2 baseline changed/missing: {p}' for p in changed)
@@ -50,7 +55,8 @@ def main():
     report = dict(schemaVersion=1, checkedOn=ledger['checkedOn'], passed=not errors,
                   stage='acquisition_only_v03_not_started', sourceCount=len(sources),
                   nodeCount=len(ledger['nodes']), eligibleNodeCount=0,
-                  baselineFilesChecked=len(baseline['files']), baselineChanges=changed,
+                  baselineFilesChecked=len(baseline['files']) - len(unavailable_backups), baselineChanges=changed,
+                  localRecoveryBackupsUnavailable=unavailable_backups,
                   localPaperHashesChecked=local_checked, localPapersUnavailable=unavailable,
                   limitations='核验证据登记与文件哈希；不验证历史构造正确性、图版充分性或结构安全',
                   errors=errors)

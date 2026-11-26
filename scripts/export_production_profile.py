@@ -16,7 +16,9 @@ def main():
  p=argparse.ArgumentParser();p.add_argument('--assembly',required=True);p.add_argument('--profile',default='gap020');p.add_argument('--gap',type=float);p.add_argument('--scale',type=float);p.add_argument('--name');a=p.parse_args()
  assert re.fullmatch(r'ASM-00[1-9]',a.assembly),'unknown assembly'
  profiles=json.loads((ROOT/'data/production/profiles.json').read_text())['profiles'];preset=next((p for p in profiles if p['id']==a.profile),None);assert preset,'Unknown profile; add it to data/production/profiles.json first'
- gap=a.gap if a.gap is not None else preset['FitClearanceMm'];factor=a.scale if a.scale is not None else preset['OutputScaleFactor'];assert 0<=gap<=1 and .1<=factor<=10,'gap must be 0..1mm and scale .1..10; only documented points have passed numerical checks'
+ gap=a.gap if a.gap is not None else preset['FitClearanceMm'];factor=a.scale if a.scale is not None else preset['OutputScaleFactor']
+ from parameter_rules import production_parameters
+ production_parameters(gap,factor,preset.get('BlindDepthAllowanceMm',0))
  assert preset.get('BlindDepthAllowanceMm',0)==0,'No blind interface registered for these assemblies; use PIN coupon or explicitly register the joint first'
  name=a.name or a.profile+'-custom';assert name not in ['gap020','research'],'reserved catalogue identifier; choose a custom name';assert re.fullmatch('[A-Za-z0-9_-]{1,50}',name),'output name must be a short ASCII identifier'
  assert_research_unchanged();reg=json.loads((ROOT/'data/production/interfaces'/f'{a.assembly}.json').read_text())
@@ -28,7 +30,11 @@ def main():
   d,objects=open_saved(ROOT/'production'/a.assembly/f'{a.assembly}-production.FCStd',reg)
   assert d.PrintProfile.InterfaceRegistrySHA256==current['registry_sha256'],'Production CAD registry stamp is stale'
   folder=stage
-  case=inspect_case(d,objects,reg,gap,factor);d.saveAs(str(folder/f'{a.assembly}-{name}.FCStd'));source=App.openDocument(str(ROOT/'assemblies'/a.assembly/f'{a.assembly}.FCStd'));rebind_nominal(d,source,reg);d.save();compound=Part.makeCompound([o.Shape for o in objects.values()]);export_step(compound,folder/f'{a.assembly}.step');(folder/'parts').mkdir(exist_ok=True)
+  case=inspect_case(d,objects,reg,gap,factor)
+  from regional_fit_checks import validate as validate_regions
+  regional=validate_regions(d,objects,reg,gap,factor)
+  if regional:case['regional_checks']=regional
+  d.saveAs(str(folder/f'{a.assembly}-{name}.FCStd'));source=App.openDocument(str(ROOT/'assemblies'/a.assembly/f'{a.assembly}.FCStd'));rebind_nominal(d,source,reg);d.save();compound=Part.makeCompound([o.Shape for o in objects.values()]);export_step(compound,folder/f'{a.assembly}.step');(folder/'parts').mkdir(exist_ok=True)
   for k,o in objects.items():
    mesh=MeshPart.meshFromShape(Shape=o.Shape,LinearDeflection=.04,AngularDeflection=.15,Relative=False);assert mesh.isSolid();mesh.write(str(folder/'parts'/f'{k}.stl'))
   render(compound,folder/'views.png',a.assembly+' | '+name+' | clearance '+str(gap)+' mm')

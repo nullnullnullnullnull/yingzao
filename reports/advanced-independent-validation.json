@@ -33,11 +33,11 @@
         "parameter": "MmPerFen",
         "value": 2,
         "bounds_mm": [
-          46.0,
+          46.00000000000001,
           20.000000000000007,
           30.000000000000004
         ],
-        "volume_mm3": 15640.0,
+        "volume_mm3": 15640.000000000004,
         "closed_solids": 1,
         "fully_constrained_sketches": 1
       },
@@ -45,11 +45,11 @@
         "parameter": "LengthFen",
         "value": 23,
         "bounds_mm": [
-          46.0,
+          46.00000000000001,
           20.000000000000007,
           30.000000000000004
         ],
-        "volume_mm3": 15640.0,
+        "volume_mm3": 15640.000000000004,
         "closed_solids": 1,
         "fully_constrained_sketches": 1
       },
@@ -57,11 +57,11 @@
         "parameter": "ThicknessFen",
         "value": 8,
         "bounds_mm": [
-          46.0,
+          46.00000000000001,
           16.000000000000007,
           30.000000000000004
         ],
-        "volume_mm3": 12512.0,
+        "volume_mm3": 12512.000000000004,
         "closed_solids": 1,
         "fully_constrained_sketches": 1
       },
@@ -69,11 +69,11 @@
         "parameter": "ThicknessFen",
         "value": 10,
         "bounds_mm": [
-          46.0,
+          46.00000000000001,
           20.000000000000007,
           30.000000000000004
         ],
-        "volume_mm3": 15640.0,
+        "volume_mm3": 15640.000000000004,
         "closed_solids": 1,
         "fully_constrained_sketches": 1
       },
@@ -81,11 +81,11 @@
         "parameter": "HeightFen",
         "value": 15,
         "bounds_mm": [
-          46.0,
+          46.00000000000001,
           20.000000000000007,
           30.000000000000004
         ],
-        "volume_mm3": 15640.0,
+        "volume_mm3": 15640.000000000004,
         "closed_solids": 1,
         "fully_constrained_sketches": 1
       },
@@ -93,11 +93,11 @@
         "parameter": "TipFen",
         "value": 2,
         "bounds_mm": [
-          46.0,
+          46.00000000000001,
           20.000000000000007,
           30.000000000000004
         ],
-        "volume_mm3": 15640.0,
+        "volume_mm3": 15640.000000000004,
         "closed_solids": 1,
         "fully_constrained_sketches": 1
       }
@@ -240,7 +240,7 @@
           20.000000000000004,
           30.0
         ],
-        "volume_mm3": 12765.000000000002,
+        "volume_mm3": 12765.0,
         "closed_solids": 1,
         "fully_constrained_sketches": 9
       }
@@ -832,7 +832,7 @@
         "value": 2,
         "bounds_mm": [
           130.0,
-          20.00000000000003,
+          20.000000000000025,
           112.0
         ],
         "volume_mm3": 74400.0,
@@ -868,10 +868,10 @@
         "value": 9,
         "bounds_mm": [
           130.0,
-          20.00000000000003,
+          20.000000000000025,
           112.0
         ],
-        "volume_mm3": 74399.99999999999,
+        "volume_mm3": 74400.0,
         "closed_solids": 1,
         "fully_constrained_sketches": 1
       },
@@ -880,10 +880,10 @@
         "value": 6,
         "bounds_mm": [
           130.0,
-          20.00000000000003,
+          20.000000000000025,
           112.0
         ],
-        "volume_mm3": 74399.99999999999,
+        "volume_mm3": 74400.0,
         "closed_solids": 1,
         "fully_constrained_sketches": 1
       },

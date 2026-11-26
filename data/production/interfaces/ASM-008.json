@@ -2862,7 +2862,22 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "D2O",
+        "male_face": 16,
+        "female_face": 14,
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "candidate_male": "HuaHead",
+      "candidate_female": "D2O",
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0069",
@@ -2897,7 +2912,22 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "D2O",
+        "male_face": 15,
+        "female_face": 15,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "candidate_male": "HuaHead",
+      "candidate_female": "D2O",
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0070",
@@ -2932,7 +2962,22 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "D2O",
+        "male_face": 15,
+        "female_face": 18,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "candidate_male": "HuaHead",
+      "candidate_female": "D2O",
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0071",
@@ -2967,7 +3012,22 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "D2O",
+        "male_face": 16,
+        "female_face": 19,
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "candidate_male": "HuaHead",
+      "candidate_female": "D2O",
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0072",
@@ -3008,9 +3068,9 @@
       "b": "Ang1",
       "face_a": 15,
       "face_b": 6,
-      "status": "pending_native_boolean_limit",
-      "male": null,
-      "female": null,
+      "status": "supported_planar_transverse_wall",
+      "male": "Ang1",
+      "female": "D2O",
       "male_face": 6,
       "female_face": 15,
       "normal": [
@@ -3038,7 +3098,19 @@
       "gap_definition": "single wall: full total",
       "candidate_male": "Ang1",
       "candidate_female": "D2O",
-      "reason": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
+      "automatic_assignment": {
+        "male": "Ang1",
+        "female": "D2O",
+        "male_face": 6,
+        "female_face": 15,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0074",
@@ -3411,7 +3483,22 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "Cross2O",
+        "male_face": 16,
+        "female_face": 7,
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "candidate_male": "HuaHead",
+      "candidate_female": "Cross2O",
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0085",
@@ -3479,7 +3566,22 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "Cross2O",
+        "male_face": 8,
+        "female_face": 9,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "candidate_male": "HuaHead",
+      "candidate_female": "Cross2O",
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0087",
@@ -3547,7 +3649,22 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 0.5,
-      "gap_definition": "opposed walls: half total per side"
+      "gap_definition": "opposed walls: half total per side",
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "Cross2O",
+        "male_face": 15,
+        "female_face": 11,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "candidate_male": "HuaHead",
+      "candidate_female": "Cross2O",
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0089",
@@ -3751,7 +3868,22 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 1,
-      "gap_definition": "single wall: full total"
+      "gap_definition": "single wall: full total",
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "Ang1",
+        "male_face": 8,
+        "female_face": 8,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "candidate_male": "HuaHead",
+      "candidate_female": "Ang1",
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
     },
     {
       "id": "J0095",
@@ -3760,14 +3892,14 @@
       "face_a": 8,
       "face_b": 21,
       "status": "supported_planar_transverse_wall",
-      "male": "HuaHead",
-      "female": "Ang1",
-      "male_face": 8,
-      "female_face": 21,
+      "male": "Ang1",
+      "female": "HuaHead",
+      "male_face": 21,
+      "female_face": 8,
       "normal": [
-        0.0,
-        1.0,
-        0.0
+        -0.0,
+        -1.0,
+        -0.0
       ],
       "sample": [
         70.93762526,
@@ -3786,7 +3918,22 @@
       "insertion_axis": "X",
       "classification_basis": "opposed planar contact; local transverse axis from saved instance rotation; needs physical trial",
       "clearance_fraction": 1,
-      "gap_definition": "single wall: full total"
+      "gap_definition": "single wall: full total",
+      "automatic_assignment": {
+        "male": "HuaHead",
+        "female": "Ang1",
+        "male_face": 8,
+        "female_face": 21,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "candidate_male": "Ang1",
+      "candidate_female": "HuaHead",
+      "compensation_method": "rounded_patch",
+      "machining_reason": "原自动优先级选择会切断华头子；同一内部搭接界面改加工昂侧，保持原单侧总间隙及原始分配追溯"
     },
     {
       "id": "J0096",
@@ -4647,10 +4794,9 @@
     }
   ],
   "summary": {
-    "supported_planar_transverse_wall": 71,
+    "supported_planar_transverse_wall": 72,
     "protected_bearing_or_inclined_seat": 45,
-    "protected_axial_stop_or_unclassified": 3,
-    "pending_native_boolean_limit": 1
+    "protected_axial_stop_or_unclassified": 3
   },
   "fit_clearance_default_mm": 0,
   "blind_interfaces": [],

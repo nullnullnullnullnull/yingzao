@@ -1,17 +1,13 @@
 {
   "disabled_males": {
-    "ASM-006": {
-      "HuaHead": "缩尺0.5且总间隙0.2mm时，华头子补偿后未保持单一闭合实体；保留研究形状，待接口专项建模"
-    },
-    "ASM-008": {
-      "Ang1": "复杂互扣昂身的合并补偿工具未通过原生布尔稳定性检查；保留研究形状，待专项接口建模，不能视为已补偿"
-    },
+    "ASM-006": {},
+    "ASM-008": {},
     "ASM-009": {}
   },
   "disabled_interfaces": {
-    "ASM-009": {
-      "J0075": "0.3mm时最近材料间隙0.13691mm小于要求0.15mm；微小斜边接触区需专门切口，不认定补偿完成"
-    }
+    "ASM-009": {},
+    "ASM-006": {},
+    "ASM-008": {}
   },
   "regional_source_files": {
     "ASM-009": {
@@ -36,6 +32,143 @@
       "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd": "2fdc4a9e1491a308aecb47d920b4c76a93f39796d85672650fe51fe8a95a36e9",
       "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd": "3ac2ad592c2770f3bc3d1892be2d23e90fdd4fbcde5ba9847264d6ed226cc478",
       "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
+    },
+    "ASM-006": {
+      "assemblies/ASM-006/ASM-006.FCStd": "853fe5a6a243efe235dbfb092da96867f2ecbba81993f65d2784c5159625a81e",
+      "models/ZG-ANG1/ZG-ANG1.FCStd": "4323cedb19fafe19a0b88aa7265612a5e69674c6095125446ddb00e11ba92b63",
+      "models/ZG-ANG2/ZG-ANG2.FCStd": "0d185240b6e9ef8a098c6190f1d6b1e230057767bab5979f1f47fe44b306b61c",
+      "models/ZG-FANG/ZG-FANG.FCStd": "0ab2a659d80bcc6b0d7efd9820b7b29098d7025cf21cd218d807426b99a6086e",
+      "models/ZG-HUA1/ZG-HUA1.FCStd": "83ea4f3bfa67c8264e64dfb3c0726857e089fc88e4e1caa918a7d0cf5b98dd7a",
+      "models/ZG-HUA2/ZG-HUA2.FCStd": "a6152b0f02a28275288975cc48a3686c38746ecc2b66a1aeae8745217fb11cc2",
+      "models/ZG-HUAHEAD/ZG-HUAHEAD.FCStd": "803a0f94fbe23fbba577438b5b4cf2a196d3da50c3766859574524c58224e532",
+      "models/ZG-LING/ZG-LING.FCStd": "12b7a52f29ff2eee3d72e069bcd5e51fe1d940b37475eade81b130a6ff333d51",
+      "models/ZG-MUD/ZG-MUD.FCStd": "95fd01ee60b8cf4fb9e8ffc8affd9a97b78a2427093248e6a4c018deb621cd37",
+      "models/ZG-ROOT/ZG-ROOT.FCStd": "c729900e1145ddbea6cf41a14ee6e23dd65c4bd87c6a58ef1f9ab3ad28a8b182",
+      "models/ZG-SHUA/ZG-SHUA.FCStd": "014a46fb27a6525194eefee6b3161b0f5e9fc4680ebf65603ceb58a2fe5a4788",
+      "models/ZG-SLOW/ZG-SLOW.FCStd": "6daf6d8ce68e33a8c965ef3ab5713a5f9747bac1e793f16ef6edd13b56fd43a4",
+      "models/ZG-SMALL/ZG-SMALL.FCStd": "4c2f4dfe51e11e9c9c9aa9c8b747a8682a4ba967a92d4d9ebc254bbd8ef8c08c",
+      "models/ZG-SUPPORT/ZG-SUPPORT.FCStd": "0bdc3f21dc803af29c3dc780a78187ad8fb4ebcd02298077625b66fb9fd7b9cf",
+      "models/ZG-TI/ZG-TI.FCStd": "7b61d2bcebfe7c4e6e9ef7c5a01aad9b8ce9285935eb866b228c1b97c638f4c5",
+      "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd": "a053e405207174a67afd6831d7df5681f1359c639b091ac4f89d4b3906b54707",
+      "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "2c9e5fbc4f8e48e76fa5ce2b7c1f98eac68df84ddf171c58c9155431c9263cb2",
+      "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd": "52bf1240c212e10e2c4a017790e99f0da827d09a844960add890d2fd57cd6b65",
+      "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd": "2fdc4a9e1491a308aecb47d920b4c76a93f39796d85672650fe51fe8a95a36e9",
+      "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd": "3ac2ad592c2770f3bc3d1892be2d23e90fdd4fbcde5ba9847264d6ed226cc478",
+      "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
+    },
+    "ASM-008": {
+      "assemblies/ASM-008/ASM-008.FCStd": "f6effab71406657491dd7d0ec028f7195c25ea366c551f220f9b7b94dbb646f5",
+      "models/BG-ANG1/BG-ANG1.FCStd": "60926d627fd3c68d33dceecd48c72050f2dd4347eec25e0836120b30d99a3563",
+      "models/BG-ANG2/BG-ANG2.FCStd": "75d32a1944efbb4863cd59e9f60d7d00c1149e9d296ab72c34fe0fdb53b47fc5",
+      "models/BG-FANG/BG-FANG.FCStd": "752a00ca665866be91e40f0260be58d06018e9a0c4c8aa0f5304d54407c2e286",
+      "models/BG-HUA1/BG-HUA1.FCStd": "7bfec29e1d78b499bf7b5a5f2df1092ca6a0c7d148fdeae9a2131993733681ba",
+      "models/BG-HUA2/BG-HUA2.FCStd": "1987f9f41907fc8e46783bc07fa93946322df9e9d4666e7643e5463c5106459e",
+      "models/BG-HUAHEAD/BG-HUAHEAD.FCStd": "55b36da82edbde4a632186b424d11f8954eece7210f47db6423bfdf33db7d3fc",
+      "models/BG-LING/BG-LING.FCStd": "369b5849c01545c7ca303d8015676095e0f49fb2e90bd01be11bb198d0a3068c",
+      "models/BG-MUD/BG-MUD.FCStd": "70b5757749bcef773745b884b6e62caed31db508759a198537aa18ecb2efdb16",
+      "models/BG-ROOT/BG-ROOT.FCStd": "ce0c2be4b7edbe837dcb4726d473607b56be6b6461835bf2d484b5ad4f3c6631",
+      "models/BG-SHUA/BG-SHUA.FCStd": "f0a00c3b96f95fd3b55acf1352fe53ff1724a1f3350139ee1914f824f4d46898",
+      "models/BG-SLOW/BG-SLOW.FCStd": "39083b856e9ab807912a5fe2748f11f0e5c91f7e3b1d18cc7990f295706f54ba",
+      "models/BG-SMALL/BG-SMALL.FCStd": "f9cbb4b79e4820b86dd5fcc8d6891434b1a0df566730f8db95fdba9cba897874",
+      "models/BG-SUPPORT/BG-SUPPORT.FCStd": "44164adfcab04f80bac48d5040d57b5e2b773ac1bf276d2d22a63ad3a82766c8",
+      "models/BG-TI/BG-TI.FCStd": "06bacec286e21e1b4ce3d2132685ed64ab96b989c38ddd074057b923c56f9bb8",
+      "models/templates/STD-ANG-LONG/STD-ANG-LONG.FCStd": "a053e405207174a67afd6831d7df5681f1359c639b091ac4f89d4b3906b54707",
+      "models/templates/STD-DOU-CROSS/STD-DOU-CROSS.FCStd": "2c9e5fbc4f8e48e76fa5ce2b7c1f98eac68df84ddf171c58c9155431c9263cb2",
+      "models/templates/STD-DOU-LOBED/STD-DOU-LOBED.FCStd": "5e2fef33c2a1b01dcf09f1d45ad8b6fbad7274c84269f4307a99cb35169487cc",
+      "models/templates/STD-GONG-FLAT/STD-GONG-FLAT.FCStd": "52bf1240c212e10e2c4a017790e99f0da827d09a844960add890d2fd57cd6b65",
+      "models/templates/STD-GONG-RAISED/STD-GONG-RAISED.FCStd": "2fdc4a9e1491a308aecb47d920b4c76a93f39796d85672650fe51fe8a95a36e9",
+      "models/templates/STD-HUAHEAD-FRONT/STD-HUAHEAD-FRONT.FCStd": "3ac2ad592c2770f3bc3d1892be2d23e90fdd4fbcde5ba9847264d6ed226cc478",
+      "models/templates/STD-TIMBER/STD-TIMBER.FCStd": "7777e469addced26c4d49c2f41b474670ceebd54aae53231caf8f05c3919771b"
+    }
+  },
+  "interface_overrides": {
+    "ASM-006": {
+      "J0058": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0059": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0060": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0061": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0073": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0075": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0077": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0086": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0087": {
+        "method": "rounded_patch",
+        "reason": "原自动优先级选择会切断华头子；同一内部搭接界面改加工昂侧，保持原单侧总间隙及原始分配追溯",
+        "machining_part": "Ang1"
+      }
+    },
+    "ASM-008": {
+      "J0073": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0068": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0069": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0070": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0071": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0084": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0086": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0088": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0094": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      },
+      "J0095": {
+        "method": "rounded_patch",
+        "reason": "原自动优先级选择会切断华头子；同一内部搭接界面改加工昂侧，保持原单侧总间隙及原始分配追溯",
+        "machining_part": "Ang1"
+      }
+    },
+    "ASM-009": {
+      "J0075": {
+        "method": "rounded_patch",
+        "reason": "原生面拉伸+边条+圆柱形成受控圆角偏移；最终毫米，零值旁路"
+      }
     }
   }
 }

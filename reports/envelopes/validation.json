@@ -5023,8 +5023,9 @@
   "candidate_zips_reopened": [],
   "research_assembly_zips_reopened": [],
   "production_assembly_zips_reopened": [],
-  "browser_interaction_tested": false,
-  "browser_limitation": "Only list_pages tool available; static and HTTP tests are separate",
+  "browser_interaction_in_this_command": false,
+  "browser_validation_report": "reports/issues/16.json",
+  "browser_scope": "Native geometry/package checks here; actual browser operations are verified separately",
   "printed": false,
   "historical_shapes_verified": false
 }

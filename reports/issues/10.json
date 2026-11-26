@@ -1,0 +1,47 @@
+{
+  "issue": "10",
+  "status": "partial",
+  "current_specs_checked": 95,
+  "invalid_cli_cases": [
+    {
+      "gap": "nan",
+      "scale": "1",
+      "rejected": true
+    },
+    {
+      "gap": "inf",
+      "scale": "1",
+      "rejected": true
+    },
+    {
+      "gap": "-.1",
+      "scale": "1",
+      "rejected": true
+    },
+    {
+      "gap": "1.01",
+      "scale": "1",
+      "rejected": true
+    },
+    {
+      "gap": ".2",
+      "scale": "nan",
+      "rejected": true
+    },
+    {
+      "gap": ".2",
+      "scale": ".09",
+      "rejected": true
+    },
+    {
+      "gap": ".2",
+      "scale": "10.01",
+      "rejected": true
+    }
+  ],
+  "no_invalid_output_written": true,
+  "necessary_constraints_only": true,
+  "gui_arbitrary_edits_guarded": false,
+  "continuous_domain_certified": false,
+  "remaining": "GUI arbitrary edits and all family shape controls require native recomputation; historical detail variations not finalized"
+}

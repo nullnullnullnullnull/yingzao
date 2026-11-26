@@ -70,10 +70,19 @@ for(const code of ['ZG','DL']){
   }
  });
 }
-test('292 locked shared, research and production assets remain byte-identical',async()=>{
+test('292 core assets retain their isolation baseline or recorded main production updates',async()=>{
  const base=await read('../reports/buildings/ZG-DL-baseline.json');
+ const integration=await read('../reports/buildings/ZG-DL-main-integration.json');
  assert.equal(Object.keys(base.locked_assets).length,292);
- for(const [p,h] of Object.entries(base.locked_assets))assert.equal(hash(await bytes('../'+p)),h,p);
+ for(const [p,change] of Object.entries(integration.approvedMainOverrides)){
+  assert.equal(change.previousSha256,base.locked_assets[p],p);
+ }
+ for(const [p,h] of Object.entries(base.locked_assets)){
+  assert.equal(hash(await bytes('../'+p)),integration.approvedMainOverrides[p]?.mainSha256 || h,p);
+ }
+ const catalog=await read('generated/catalog.json');
+ delete catalog.buildings;
+ assert.equal(hash(Buffer.from(JSON.stringify(catalog))),integration.catalogNonBuildingSha256);
 });
 
 test('frozen v0.1 authoritative assets retain exact hashes and archived web sources',async()=>{

@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node server.mjs",
-    "check": "node --check app.js && node --check viewer.js && node --check buildings.js && node --test tests/*.test.mjs"
+    "check": "node --check app.js && node --check viewer.js && node --check buildings.js && node --test tests/*.test.mjs",
+    "check:browser": "node ../scripts/browser_operations.mjs"
   }
 }

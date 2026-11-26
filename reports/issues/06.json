@@ -1,29 +1,17 @@
 {
   "issue": "06",
-  "status": "partial",
-  "restored_regions": 14,
-  "remaining_regions": 11,
-  "validated_states_per_affected_assembly": 6,
-  "remaining": [
-    {
-      "assembly": "ASM-006",
-      "instance": "HuaHead",
-      "regions": 9,
-      "reason": "Disconnected microscopic offcuts at factor .5"
-    },
-    {
-      "assembly": "ASM-008",
-      "instance": "Ang1",
-      "regions": 1,
-      "reason": "Native cut stability"
-    },
-    {
-      "assembly": "ASM-009",
-      "instance": "Ang1",
-      "regions": 1,
-      "reason": "0.13691 mm < 0.15 mm requested"
-    }
-  ],
+  "status": "resolved_within_audited_scope",
+  "restored_regions": 25,
+  "remaining_regions": 0,
+  "validated_states_per_affected_assembly": 22,
+  "remaining": [],
   "nominal_research_modified": false,
-  "checks": "All six parameter states passed in isolated copies; promoted native CAD, interface registry and source stamps verified"
+  "checks": "Original recovery: six states. ASM-006 nine-region repair: twelve primary combinations, ten supplementary/reversal states, dense patches, protected cores, serialized reopen and six legacy assembly checks. ASM-008: same 22 states plus serialized reopen and six legacy checks; nine existing HuaHead regions included by user approval. ASM-009: 22 states, saved reopen and six legacy states; dense J0075 clearance meets requested allocation.",
+  "repair_stage_receipts": {
+    "ASM-006": "reports/issues/06-repair/ASM-006-validation.json",
+    "ASM-008": "reports/issues/06-repair/ASM-008-validation.json",
+    "ASM-009": "reports/issues/06-repair/ASM-009-validation.json"
+  },
+  "supplemental_existing_regions_reworked": 9,
+  "physical_printing_verified": false
 }

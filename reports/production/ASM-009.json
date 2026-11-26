@@ -10,7 +10,6 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0,
       "additional_relief_regions": [],
-      "disconnected_offcuts": [],
       "instance_count": 30
     },
     {
@@ -22,7 +21,6 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.04999999999998295,
       "additional_relief_regions": [],
-      "disconnected_offcuts": [],
       "instance_count": 30
     },
     {
@@ -34,7 +32,6 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0999999999999801,
       "additional_relief_regions": [],
-      "disconnected_offcuts": [],
       "instance_count": 30
     },
     {
@@ -46,7 +43,6 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.14999999999998792,
       "additional_relief_regions": [],
-      "disconnected_offcuts": [],
       "instance_count": 30
     },
     {
@@ -58,7 +54,6 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.09999999999999387,
       "additional_relief_regions": [],
-      "disconnected_offcuts": [],
       "instance_count": 30
     },
     {
@@ -70,7 +65,6 @@
       "bearing_elevations_preserved": true,
       "minimum_measured_wall_clearance_mm": 0.0999999999999659,
       "additional_relief_regions": [],
-      "disconnected_offcuts": [],
       "instance_count": 30
     }
   ],
@@ -407,7 +401,9 @@
     "BearingI": 6.299999999999997,
     "BearingO": 6.300000000000011
   },
-  "wall_assessment": "Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.",
+  "wall_assessment": "Legacy opposed-planar material samples, not global minimum. Supplementary inward-normal FDM screening is in reports/issues/08.json; slicing and curved/pointed features still need review.",
+  "continuous_path_report": "reports/issues/07.json",
+  "feature_screening_report": "reports/issues/08.json",
   "original_files_unchanged": 653,
   "source_files": {
     "assemblies/ASM-009/ASM-009.FCStd": "7415e5f1e02cc8a59d7b16cca4b3cceda138e72d04cdd2142bcb1e5011f9342a",

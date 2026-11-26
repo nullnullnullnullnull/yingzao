@@ -49,7 +49,15 @@ def export_candidates(parts,assemblies):
 def sync_documents(catalog):
  from update_status import update
  update(ROOT)
- for path,title in [('docs/envelopes-and-proxies.md','耍头候选与关系辅助对象'),('docs/open-issues.md','统一问题台账'),('docs/current-status.md','当前登记汇总'),('docs/rebuild-workflow.md','初始化与日常重建'),('reports/rebuild-workflow-validation.json','防覆盖与隔离重建检查'),('reports/envelopes/validation.json','候选接触与支承检查')]:
+ from export_printing import process_assets,calibration_package
+ catalog['printing'].update(process_assets());calibration_package()
+ extra_docs=[('reports/issues/06-repair/final-validation.json','06专项最终检查'),('docs/production/fit06-repair.md','11个区域补偿修复与验收'),('docs/remaining-issues.md','本轮剩余问题完整清单'),('docs/production/assembly-paths.md','连续路径复查'),('docs/production/feature-screening.md','薄壁与最小特征筛查'),('docs/production/fdm-calibration.md','FDM暂定工艺与实测校准'),('docs/production/parameter-boundaries.md','参数边界'),('docs/basic-detail-review.md','基础细部与八等材'),('docs/cases/evidence-review.md','四案例证据复核'),('docs/cases/head-and-tail-review.md','耍头与昂尾复核'),('docs/ang-joint-review.md','上昂与长昂口径')]
+ for path,title in [('reports/full-project-validation.json','全项目检查汇总'),('reports/issues/16.json','实际浏览器检查'),('reports/print-envelope-screening.json','生产件精确包络')]:
+  if (ROOT/path).exists():extra_docs.append((path,title))
+ for path,title in extra_docs:
+  url=copy_asset(ROOT/path)
+  if not any(d['url']==url for d in catalog['docs']):catalog['docs'].append(dict(title=title,url=url))
+ for path,title in [('docs/envelopes-and-proxies.md','耍头候选与关系辅助对象'),('docs/open-issues.md','统一问题台账'),('docs/buildings/intersection-review.md','整殿全范围交叠普查'),('reports/issues/15.json','整殿扩展普查汇总'),('docs/current-status.md','当前登记汇总'),('docs/rebuild-workflow.md','初始化与日常重建'),('reports/rebuild-workflow-validation.json','防覆盖与隔离重建检查'),('reports/envelopes/validation.json','候选接触与支承检查')]:
   url=copy_asset(ROOT/path)
   if not any(d['url']==url for d in catalog['docs']):catalog['docs'].append(dict(title=title,url=url))
  # Production packages include the complete documentation tree; rebuild their

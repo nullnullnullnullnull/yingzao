@@ -1,0 +1,142 @@
+{
+  "issue": "16",
+  "status": "verified",
+  "browser": "Chrome/158.0.8127.37",
+  "renderer": "SwiftShader, actual WebGL",
+  "isolated_profile": true,
+  "checks": [
+    {
+      "name": "role filter: four envelopes"
+    },
+    {
+      "name": "role filter: four proxies"
+    },
+    {
+      "name": "WebGL assembly ASM-001",
+      "meshes": 10,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    {
+      "name": "WebGL assembly ASM-002",
+      "meshes": 5,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    {
+      "name": "WebGL assembly ASM-003",
+      "meshes": 54,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    {
+      "name": "WebGL assembly ASM-004",
+      "meshes": 68,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    {
+      "name": "WebGL assembly ASM-005",
+      "meshes": 90,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    {
+      "name": "WebGL assembly ASM-006",
+      "meshes": 33,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    {
+      "name": "WebGL assembly ASM-007",
+      "meshes": 23,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    {
+      "name": "WebGL assembly ASM-008",
+      "meshes": 33,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    {
+      "name": "WebGL assembly ASM-009",
+      "meshes": 33,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    {
+      "name": "auxiliary visibility changes actual meshes"
+    },
+    {
+      "name": "show-all respects helper switch"
+    },
+    {
+      "name": "baseline/D1/D2 ASM-006"
+    },
+    {
+      "name": "baseline/D1/D2 ASM-007"
+    },
+    {
+      "name": "baseline/D1/D2 ASM-008"
+    },
+    {
+      "name": "baseline/D1/D2 ASM-009"
+    },
+    {
+      "name": "production excludes envelope/proxies",
+      "meshes": 30
+    },
+    {
+      "name": "regional machining table ASM-006",
+      "regions": 9
+    },
+    {
+      "name": "regional machining table ASM-008",
+      "regions": 10
+    },
+    {
+      "name": "regional machining table ASM-009",
+      "regions": 1
+    },
+    {
+      "name": "explosion moves actual meshes"
+    },
+    {
+      "name": "BOM visibility and show-all"
+    },
+    {
+      "name": "instance opens linked source component"
+    },
+    {
+      "name": "named trial015 loads"
+    },
+    {
+      "name": "actual browser ZIP download",
+      "file": "ASM-001-production-FreeCAD.zip",
+      "bytes": 1351788
+    },
+    {
+      "name": "390px candidate interaction without page overflow"
+    },
+    {
+      "name": "building clipping actual materials"
+    },
+    {
+      "name": "two building versions WebGL",
+      "members": 1175
+    },
+    {
+      "name": "building version switch and difference highlight"
+    },
+    {
+      "name": "390px building clipping controls"
+    }
+  ],
+  "uncaught_exceptions": [],
+  "console_errors": [],
+  "http_errors": [],
+  "physical_printing_verified": false,
+  "source_sha256": {
+    "scripts/browser_operations.mjs": "22958f0518dc70d33ea20198f313a54c885715f085f4c97af044a58bd2401f35",
+    "web/app.js": "f5e8c26d737418e1af7ea16cff1ebf85c7112d090bcf658c4e65eddd98d1e0ed",
+    "web/viewer.js": "f5154ff7f9553edf99f468690508bd3d1532277853fbd2ae0794e377341c6eeb",
+    "web/buildings.js": "d60fca601bb2e56aa6f3953b99f3b7ff5c5d8504845e121196785384177fb696",
+    "web/index.html": "a3dcd60181c90bfab4627c26e7e2b330aa8e552fb626f257f2b63d2af2dd0fd4",
+    "web/buildings.html": "17b0693d89e437151d00106075fc08be78246bc176fa84f448a9c976aeb675a2",
+    "web/styles.css": "072cc38c5cc03d2d0178506ec733b17672b74998aca63e58624490ba921c2bcd",
+    "web/buildings.css": "bfe6b5bf6b895278b942e8f1aa9c9b684d25c72ccb3af473a95a64a5f2d81c63"
+  },
+  "temporary_profile_removed": true
+}

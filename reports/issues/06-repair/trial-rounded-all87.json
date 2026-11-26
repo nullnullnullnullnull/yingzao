@@ -1,0 +1,1473 @@
+[
+  {
+    "assembly": "ASM-006",
+    "method": "rounded-all87",
+    "cases": [
+      {
+        "gap": 0,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 2.220446049250313e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0059",
+            "actual": 1.3322676295501878e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0060",
+            "actual": 1.3322676295501878e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0061",
+            "actual": 2.220446049250313e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0073",
+            "actual": 2.220446049250313e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.0,
+            "target": 0.0
+          },
+          {
+            "interface": "J0077",
+            "actual": 1.3322676295501878e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.0,
+            "target": 0
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.0,
+            "target": 0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.050000000000000044,
+            "target": 0.05
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.050000000000000266,
+            "target": 0.05
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.050000000000000044,
+            "target": 0.05
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.050000000000000044,
+            "target": 0.05
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.050000000000000044,
+            "target": 0.05
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.05,
+            "target": 0.05
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.050000000000000266,
+            "target": 0.05
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.09999999999999999,
+            "target": 0.1
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.09999999999999999,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "HuaHead",
+            "interface": "J0057",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 3.069562499999998,
+            "lost_area": 0.005000000000000187
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0062",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 20.719546875000002,
+            "lost_area": 0.16918749999999966
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0074",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 7.315312499999997,
+            "lost_area": 0.3874999999999976
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0076",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 3.93941634281912,
+            "lost_area": 0.21098255387289544
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0078",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 3.657656249999997,
+            "lost_area": 0.19125000000000167
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0082",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 0.8697093749999744,
+            "lost_area": 0.045474999999998884
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0083",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 0.6063611429633452,
+            "lost_area": 0.03420515780200676
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0084",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 0.5629921874999974,
+            "lost_area": 0.031937499999999966
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.560414443597555,
+            "lost_area": 0.0050000000000000365
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.747757812500005,
+            "lost_area": 0.06987499999999927
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.560414443597555,
+            "lost_area": 1.0227667682926829
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.747757812500005,
+            "lost_area": 1.0325625000000012
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0089",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 0.7403274554872807,
+            "lost_area": 0.038709932313060705
+          }
+        ]
+      },
+      {
+        "gap": 0.2,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.10000000000000009,
+            "target": 0.1
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.09999999999999987,
+            "target": 0.1
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.09999999999999964,
+            "target": 0.1
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.10000000000000009,
+            "target": 0.1
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.10000000000000009,
+            "target": 0.1
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.10000000000000002,
+            "target": 0.1
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.09999999999999987,
+            "target": 0.1
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.19999999999999998,
+            "target": 0.2
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.20000000000000004,
+            "target": 0.2
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "HuaHead",
+            "interface": "J0057",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 3.069562499999998,
+            "lost_area": 0.020000000000000503
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0062",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 20.719546875000002,
+            "lost_area": 0.3583749999999989
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0074",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 7.315312499999997,
+            "lost_area": 0.784999999999997
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0076",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 3.93941634281912,
+            "lost_area": 0.43196510774578756
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0078",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 3.657656249999997,
+            "lost_area": 0.3825000000000008
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0082",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 0.8697093749999744,
+            "lost_area": 0.09094999999999757
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0083",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 0.6063611429633452,
+            "lost_area": 0.07341031560401229
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0084",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 0.5629921874999974,
+            "lost_area": 0.06887500000000002
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.560414443597555,
+            "lost_area": 0.019999999999999823
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.747757812500005,
+            "lost_area": 0.14974999999999863
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.560414443597555,
+            "lost_area": 2.045533536585367
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.747757812500005,
+            "lost_area": 2.0651249999999997
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0089",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 0.7403274554872807,
+            "lost_area": 0.07741986462612106
+          }
+        ]
+      },
+      {
+        "gap": 0.3,
+        "scale": 0.5,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.15000000000000302,
+            "target": 0.15
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.15000000000000124,
+            "target": 0.15
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.15000000000000124,
+            "target": 0.15
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.15000000000000302,
+            "target": 0.15
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.15000000000000302,
+            "target": 0.15
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.14999999999999994,
+            "target": 0.15
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.15000000000000124,
+            "target": 0.15
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.30000000000000004,
+            "target": 0.3
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.3,
+            "target": 0.3
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "HuaHead",
+            "interface": "J0057",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 3.069562499999998,
+            "lost_area": 0.04500000000000071
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0062",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 20.719546875000002,
+            "lost_area": 0.5675625000000033
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0074",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 7.315312499999997,
+            "lost_area": 1.19250000000001
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0076",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 3.93941634281912,
+            "lost_area": 0.6629476616186858
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0078",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 3.657656249999997,
+            "lost_area": 0.5737500000000024
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0082",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 0.8697093749999744,
+            "lost_area": 0.13642499999999605
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0083",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 0.6063611429633452,
+            "lost_area": 0.11761547340601743
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0084",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 0.5629921874999974,
+            "lost_area": 0.11081250000000009
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.560414443597555,
+            "lost_area": 0.0450000000000005
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.747757812500005,
+            "lost_area": 0.23962499999999798
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.560414443597555,
+            "lost_area": 3.0683003048780466
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 19.747757812500005,
+            "lost_area": 3.0976875000000015
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0089",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 0.7403274554872807,
+            "lost_area": 0.1161297969391815
+          }
+        ]
+      },
+      {
+        "gap": 0,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 4.440892098500626e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0059",
+            "actual": 2.6645352591003757e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0060",
+            "actual": 2.6645352591003757e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0061",
+            "actual": 4.440892098500626e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0073",
+            "actual": 4.440892098500626e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.0,
+            "target": 0.0
+          },
+          {
+            "interface": "J0077",
+            "actual": 2.6645352591003757e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.0,
+            "target": 0
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.0,
+            "target": 0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.050000000000000266,
+            "target": 0.05
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.04999999999999982,
+            "target": 0.05
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.04999999999999938,
+            "target": 0.05
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.050000000000000266,
+            "target": 0.05
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.050000000000000266,
+            "target": 0.05
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.049999999999999996,
+            "target": 0.05
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.04999999999999982,
+            "target": 0.05
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.09999999999999998,
+            "target": 0.1
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.1,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "HuaHead",
+            "interface": "J0057",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 12.278249999999993,
+            "lost_area": 0.0049999999999999645
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0062",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 82.8781875,
+            "lost_area": 0.32837499999999675
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0074",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 29.26124999999999,
+            "lost_area": 0.7699999999999954
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0076",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 15.75766537127648,
+            "lost_area": 0.41696510774578843
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0078",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 14.630624999999988,
+            "lost_area": 0.38250000000000334
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0082",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 3.47883749999989,
+            "lost_area": 0.09094999999999798
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0083",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 2.425444571853381,
+            "lost_area": 0.0659103156040175
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0084",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 2.2519687499999894,
+            "lost_area": 0.061375000000000346
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.24165777439022,
+            "lost_area": 0.0049999999999999975
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.99103125000002,
+            "lost_area": 0.13474999999999726
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.24165777439022,
+            "lost_area": 2.0455335365853635
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.99103125000002,
+            "lost_area": 2.0651250000000023
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0089",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 2.961309821949123,
+            "lost_area": 0.07741986462612192
+          }
+        ]
+      },
+      {
+        "gap": 0.2,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.10000000000000009,
+            "target": 0.1
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.10000000000000053,
+            "target": 0.1
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.10000000000000009,
+            "target": 0.1
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.10000000000000009,
+            "target": 0.1
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.10000000000000009,
+            "target": 0.1
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.1,
+            "target": 0.1
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.10000000000000053,
+            "target": 0.1
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.19999999999999998,
+            "target": 0.2
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.19999999999999998,
+            "target": 0.2
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "HuaHead",
+            "interface": "J0057",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 12.278249999999993,
+            "lost_area": 0.02000000000000048
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0062",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 82.8781875,
+            "lost_area": 0.6767499999999977
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0074",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 29.26124999999999,
+            "lost_area": 1.5499999999999905
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0076",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 15.75766537127648,
+            "lost_area": 0.8439302154915818
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0078",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 14.630624999999988,
+            "lost_area": 0.7650000000000067
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0082",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 3.47883749999989,
+            "lost_area": 0.18189999999999515
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0083",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 2.425444571853381,
+            "lost_area": 0.13682063120802704
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0084",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 2.2519687499999894,
+            "lost_area": 0.12774999999999986
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.24165777439022,
+            "lost_area": 0.020000000000000146
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.99103125000002,
+            "lost_area": 0.2794999999999971
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.24165777439022,
+            "lost_area": 4.0910670731707315
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.99103125000002,
+            "lost_area": 4.130250000000005
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0089",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 2.961309821949123,
+            "lost_area": 0.15483972925224282
+          }
+        ]
+      },
+      {
+        "gap": 0.3,
+        "scale": 1,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.1500000000000008,
+            "target": 0.15
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.14999999999999947,
+            "target": 0.15
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.14999999999999902,
+            "target": 0.15
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.1500000000000008,
+            "target": 0.15
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.1500000000000008,
+            "target": 0.15
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.15000000000000002,
+            "target": 0.15
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.14999999999999947,
+            "target": 0.15
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.30000000000000004,
+            "target": 0.3
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.2999999999999999,
+            "target": 0.3
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "HuaHead",
+            "interface": "J0057",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 12.278249999999993,
+            "lost_area": 0.04499999999999982
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0062",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 82.8781875,
+            "lost_area": 1.045124999999996
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0074",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 29.26124999999999,
+            "lost_area": 2.34
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0076",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 15.75766537127648,
+            "lost_area": 1.2808953232373619
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0078",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 14.630624999999988,
+            "lost_area": 1.1475000000000015
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0082",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 3.47883749999989,
+            "lost_area": 0.27284999999999193
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0083",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 2.425444571853381,
+            "lost_area": 0.21273094681203664
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0084",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 2.2519687499999894,
+            "lost_area": 0.19912500000000072
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.24165777439022,
+            "lost_area": 0.04499999999999944
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.99103125000002,
+            "lost_area": 0.43424999999999475
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.24165777439022,
+            "lost_area": 6.1366006097560915
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 78.99103125000002,
+            "lost_area": 6.195374999999998
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0089",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 2.961309821949123,
+            "lost_area": 0.23225959387836337
+          }
+        ]
+      },
+      {
+        "gap": 0,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 8.881784197001252e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0059",
+            "actual": 5.329070518200751e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0060",
+            "actual": 5.329070518200751e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0061",
+            "actual": 8.881784197001252e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0073",
+            "actual": 8.881784197001252e-16,
+            "target": 0.0
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.0,
+            "target": 0.0
+          },
+          {
+            "interface": "J0077",
+            "actual": 5.329070518200751e-15,
+            "target": 0.0
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.0,
+            "target": 0
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.0,
+            "target": 0
+          }
+        ],
+        "lost_footprints": []
+      },
+      {
+        "gap": 0.1,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.0500000000000016,
+            "target": 0.05
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.04999999999999982,
+            "target": 0.05
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.049999999999998934,
+            "target": 0.05
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.0500000000000016,
+            "target": 0.05
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.0500000000000016,
+            "target": 0.05
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.05,
+            "target": 0.05
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.04999999999999982,
+            "target": 0.05
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.1,
+            "target": 0.1
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.1,
+            "target": 0.1
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "HuaHead",
+            "interface": "J0057",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 49.11299999999997,
+            "lost_area": 0.005000000000000142
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0062",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 331.51275000000004,
+            "lost_area": 0.646749999999991
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0074",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 117.04499999999996,
+            "lost_area": 1.5349999999999913
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0076",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 63.03066148510592,
+            "lost_area": 0.8289302154915843
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0078",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 58.52249999999995,
+            "lost_area": 0.7650000000000168
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0082",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 13.91534999999959,
+            "lost_area": 0.18189999999999718
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0083",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 9.701778287413523,
+            "lost_area": 0.12932063120804568
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0084",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 9.007874999999958,
+            "lost_area": 0.12025000000000083
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 312.9666310975609,
+            "lost_area": 0.0049999999999996315
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 315.9641250000001,
+            "lost_area": 0.26449999999999185
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 312.9666310975609,
+            "lost_area": 4.091067073170718
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 315.9641250000001,
+            "lost_area": 4.130249999999986
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0089",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 11.845239287796545,
+            "lost_area": 0.15483972925224593
+          }
+        ]
+      },
+      {
+        "gap": 0.2,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.10000000000000053,
+            "target": 0.1
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.09999999999999964,
+            "target": 0.1
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.09999999999999876,
+            "target": 0.1
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.10000000000000053,
+            "target": 0.1
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.10000000000000053,
+            "target": 0.1
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.09999999999999999,
+            "target": 0.1
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.09999999999999964,
+            "target": 0.1
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.19999999999999996,
+            "target": 0.2
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.2,
+            "target": 0.2
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "HuaHead",
+            "interface": "J0057",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 49.11299999999997,
+            "lost_area": 0.020000000000000392
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0062",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 331.51275000000004,
+            "lost_area": 1.3134999999999883
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0074",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 117.04499999999996,
+            "lost_area": 3.0799999999999814
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0076",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 63.03066148510592,
+            "lost_area": 1.6678604309831566
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0078",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 58.52249999999995,
+            "lost_area": 1.5300000000000133
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0082",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 13.91534999999959,
+            "lost_area": 0.3637999999999927
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0083",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 9.701778287413523,
+            "lost_area": 0.26364126241607
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0084",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 9.007874999999958,
+            "lost_area": 0.24550000000000138
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 312.9666310975609,
+            "lost_area": 0.01999999999999999
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 315.9641250000001,
+            "lost_area": 0.538999999999989
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 312.9666310975609,
+            "lost_area": 8.182134146341454
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 315.9641250000001,
+            "lost_area": 8.26050000000001
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0089",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 11.845239287796545,
+            "lost_area": 0.3096794585044891
+          }
+        ]
+      },
+      {
+        "gap": 0.3,
+        "scale": 2,
+        "errors": [],
+        "measurements": [
+          {
+            "interface": "J0058",
+            "actual": 0.14999999999999503,
+            "target": 0.15
+          },
+          {
+            "interface": "J0059",
+            "actual": 0.14999999999999591,
+            "target": 0.15
+          },
+          {
+            "interface": "J0060",
+            "actual": 0.14999999999999503,
+            "target": 0.15
+          },
+          {
+            "interface": "J0061",
+            "actual": 0.14999999999999503,
+            "target": 0.15
+          },
+          {
+            "interface": "J0073",
+            "actual": 0.14999999999999503,
+            "target": 0.15
+          },
+          {
+            "interface": "J0075",
+            "actual": 0.14999999999999997,
+            "target": 0.15
+          },
+          {
+            "interface": "J0077",
+            "actual": 0.14999999999999591,
+            "target": 0.15
+          },
+          {
+            "interface": "J0086",
+            "actual": 0.3,
+            "target": 0.3
+          },
+          {
+            "interface": "J0087",
+            "actual": 0.3,
+            "target": 0.3
+          }
+        ],
+        "lost_footprints": [
+          {
+            "part": "HuaHead",
+            "interface": "J0057",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 49.11299999999997,
+            "lost_area": 0.04500000000000168
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0062",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 331.51275000000004,
+            "lost_area": 2.0002499999999226
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0074",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 117.04499999999996,
+            "lost_area": 4.634999999999904
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0076",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 63.03066148510592,
+            "lost_area": 2.5167906464747065
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0078",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 58.52249999999995,
+            "lost_area": 2.2949999999999893
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0082",
+            "status": "protected_axial_stop_or_unclassified",
+            "old_area": 13.91534999999959,
+            "lost_area": 0.5456999999999866
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0083",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 9.701778287413523,
+            "lost_area": 0.4029618936240849
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0084",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 9.007874999999958,
+            "lost_area": 0.3757500000000005
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 312.9666310975609,
+            "lost_area": 0.04499999999999855
+          },
+          {
+            "part": "HuaHead",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 315.9641250000001,
+            "lost_area": 0.82349999999999
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0085",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 312.9666310975609,
+            "lost_area": 12.273201219512174
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0088",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 315.9641250000001,
+            "lost_area": 12.390749999999995
+          },
+          {
+            "part": "Ang1",
+            "interface": "J0089",
+            "status": "protected_bearing_or_inclined_seat",
+            "old_area": 11.845239287796545,
+            "lost_area": 0.4645191877567309
+          }
+        ]
+      }
+    ],
+    "all_numeric_pass": true
+  }
+]

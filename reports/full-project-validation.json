@@ -1,0 +1,302 @@
+{
+  "current_validation": true,
+  "baseline_native_checks_reused_for_unchanged_sources": true,
+  "current_production_package_reopen_report": "reports/shared-templates-package-validation.json",
+  "fit06_scope_audit": {
+    "all_passed": true,
+    "research_lock_files_unchanged": 653,
+    "baseline_files_outside_repair_scope_unchanged": 975,
+    "receipts": {
+      "ASM-006": {
+        "states": 22,
+        "outputs": 37,
+        "recovered": [
+          "J0058",
+          "J0059",
+          "J0060",
+          "J0061",
+          "J0073",
+          "J0075",
+          "J0077",
+          "J0086",
+          "J0087"
+        ],
+        "additional_existing": []
+      },
+      "ASM-008": {
+        "states": 22,
+        "outputs": 37,
+        "recovered": [
+          "J0073"
+        ],
+        "additional_existing": [
+          "J0068",
+          "J0069",
+          "J0070",
+          "J0071",
+          "J0084",
+          "J0086",
+          "J0088",
+          "J0094",
+          "J0095"
+        ]
+      },
+      "ASM-009": {
+        "states": 22,
+        "outputs": 37,
+        "recovered": [
+          "J0075"
+        ],
+        "additional_existing": []
+      }
+    },
+    "recovered_regions": 11,
+    "reworked_existing_regions": 9,
+    "supported_regions": 900,
+    "pending_native_boolean_regions": 0,
+    "export_guard_cases": 9,
+    "temporary_named_export_verified": true,
+    "continuous_paths_remaining": 35,
+    "thin_feature_warning_instances": 8,
+    "physical_printing_verified": false,
+    "continuous_parameter_domain_certified": false
+  },
+  "repair_receipts": {
+    "ASM-006": "reports/issues/06-repair/ASM-006-validation.json",
+    "ASM-008": "reports/issues/06-repair/ASM-008-validation.json",
+    "ASM-009": "reports/issues/06-repair/ASM-009-validation.json"
+  },
+  "additional_regional_states": 66,
+  "all_delivered_zip_count": 101,
+  "scope": "Ledger review with current fit06 repair receipts and current dependent audits; physical and historical limits remain.",
+  "processed_issue_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "closed_issue_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    16
+  ],
+  "remaining_issue_numbers": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "http_validation_report": "reports/production-web-validation.json",
+  "native_checks": {
+    "checks": [
+      {
+        "script": "audit_all_assets.py",
+        "exit_code": 0,
+        "elapsed_seconds": 2.44,
+        "log": "tmp/full-project/audit_all_assets.py.log"
+      },
+      {
+        "script": "test_envelope_contacts.py",
+        "exit_code": 0,
+        "elapsed_seconds": 0.23,
+        "log": "tmp/full-project/test_envelope_contacts.py.log"
+      },
+      {
+        "script": "validate_models.py",
+        "exit_code": 0,
+        "elapsed_seconds": 2.39,
+        "log": "tmp/full-project/validate_models.py.log"
+      },
+      {
+        "script": "validate_advanced.py",
+        "exit_code": 0,
+        "elapsed_seconds": 1.68,
+        "log": "tmp/full-project/validate_advanced.py.log"
+      },
+      {
+        "script": "validate_doukou.py",
+        "exit_code": 0,
+        "elapsed_seconds": 2.68,
+        "log": "tmp/full-project/validate_doukou.py.log"
+      },
+      {
+        "script": "validate_upper_node.py",
+        "exit_code": 0,
+        "elapsed_seconds": 2.35,
+        "log": "tmp/full-project/validate_upper_node.py.log"
+      },
+      {
+        "script": "validate_complex.py",
+        "exit_code": 0,
+        "elapsed_seconds": 110.02,
+        "log": "tmp/full-project/validate_complex.py.log"
+      },
+      {
+        "script": "validate_historic.py",
+        "exit_code": 0,
+        "elapsed_seconds": 23.93,
+        "log": "tmp/full-project/validate_historic.py.log"
+      },
+      {
+        "script": "validate_production.py",
+        "exit_code": 0,
+        "elapsed_seconds": 752.76,
+        "log": "tmp/full-project/validate_production.py.log"
+      },
+      {
+        "script": "validate_fit_coupons.py",
+        "exit_code": 0,
+        "elapsed_seconds": 4.79,
+        "log": "tmp/full-project/validate_fit_coupons.py.log"
+      },
+      {
+        "script": "validate_buildings.py",
+        "exit_code": 0,
+        "elapsed_seconds": 27.24,
+        "log": "tmp/full-project/validate_buildings.py.log"
+      },
+      {
+        "script": "validate_rebuild_workflow.py",
+        "exit_code": 0,
+        "elapsed_seconds": 15.31,
+        "log": "tmp/full-project/validate_rebuild_workflow.py.log"
+      }
+    ],
+    "all_passed": true,
+    "complete": true
+  },
+  "software_checks": {
+    "checks": [
+      {
+        "command": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "scripts/test_workflow_metadata.py"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.27
+      },
+      {
+        "command": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "scripts/test_production_context.py"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.37
+      },
+      {
+        "command": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "scripts/test_parameter_rules.py"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.04
+      },
+      {
+        "command": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "scripts/test_calibration_inputs.py"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.05
+      },
+      {
+        "command": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "scripts/test_cai_grades.py"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.02
+      },
+      {
+        "command": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "scripts/validate_calibration_inputs.py"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.03
+      },
+      {
+        "command": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "-m",
+          "compileall",
+          "-q",
+          "scripts"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.06
+      },
+      {
+        "command": [
+          "npm",
+          "--prefix",
+          "web",
+          "run",
+          "check"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.61
+      }
+    ],
+    "all_passed": true,
+    "unit_test_cases": 31,
+    "web_test_cases": 18,
+    "cai_grade_checks": 8,
+    "blank_measurement_rows": 48,
+    "physical_printing_verified": false
+  },
+  "largest_saved_axis_part_envelope_mm": 586.0000002,
+  "device_build_volume_verified": false,
+  "source_models_checked": 95,
+  "canonical_families_checked": 7,
+  "research_assemblies": 9,
+  "research_instances": 349,
+  "production_instances": 339,
+  "production_parameter_states": 54,
+  "calibration_pairs": 16,
+  "calibration_scale_states": 32,
+  "browser_checks": 31,
+  "browser_errors": 0,
+  "shared_specification_packages": 47,
+  "research_assembly_packages": 9,
+  "production_assembly_packages": 9,
+  "candidate_packages": 16,
+  "building_packages": 2,
+  "calibration_package_native_files": 16,
+  "research_lock_files": 653,
+  "retained_d1_files": 32,
+  "original_research_geometry_files": 659,
+  "remaining_compensation_regions": 0,
+  "remaining_continuous_pair_paths": 35,
+  "thin_feature_warning_instances": 8,
+  "whole_building_cross_member_intersections": {
+    "FG-2007": 3327,
+    "FG-TALK": 3333
+  },
+  "physical_printing_verified": false,
+  "printer_and_material_calibrated": false,
+  "all_historical_details_finalized": false,
+  "all_issues_resolved": false,
+  "remaining_report": "docs/remaining-issues.md"
+}

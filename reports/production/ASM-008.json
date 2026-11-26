@@ -246,6 +246,19 @@
       "global_assembly_order_proven": false
     },
     {
+      "male": "Ang1",
+      "female": "D2O",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
       "male": "BearingI",
       "female": "DCrossN1N1",
       "status": "sampled_pair_path_clear",
@@ -296,6 +309,19 @@
     {
       "male": "HuaHead",
       "female": "Ang1",
+      "status": "sampled_pair_path_clear",
+      "withdrawal_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": 12,
+      "continuous_path_proven": false,
+      "global_assembly_order_proven": false
+    },
+    {
+      "male": "Ang1",
+      "female": "HuaHead",
       "status": "sampled_pair_path_clear",
       "withdrawal_direction": [
         0.0,
@@ -381,7 +407,7 @@
     "Cross2O": 5.374999999999993,
     "DCross1N1": 2.6249999999999987,
     "DCross11": 2.6249999999999987,
-    "HuaHead": 2.17499999999999,
+    "HuaHead": 1.024999999999999,
     "Ang1": 2.174999999999994,
     "DAng1": 2.625,
     "Ang2": 2.1750000000000185,
@@ -392,7 +418,9 @@
     "BearingI": 4.350000000000001,
     "BearingO": 4.349999999999994
   },
-  "wall_assessment": "Opposed planar material samples only; not global minimum feature size. No technology threshold specified; curved/pointed details still need review.",
+  "wall_assessment": "Legacy opposed-planar material samples, not global minimum. Supplementary inward-normal FDM screening is in reports/issues/08.json; slicing and curved/pointed features still need review.",
+  "continuous_path_report": "reports/issues/07.json",
+  "feature_screening_report": "reports/issues/08.json",
   "original_files_unchanged": 653,
   "source_files": {
     "assemblies/ASM-008/ASM-008.FCStd": "f6effab71406657491dd7d0ec028f7195c25ea366c551f220f9b7b94dbb646f5",

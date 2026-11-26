@@ -84,7 +84,7 @@ ASM-006镇国寺33实例、ASM-007独乐寺山门23实例、ASM-008保国寺33�
 
 专题支持并排版本比较与同步视角、8层显隐、FreeCAD原生分层位移、南半部视图剖切、D级推断形状高亮、版本坐标/体积差异高亮、点击逐件证据与下载。默认展示主要木构，椽列、平闇门窗和围护可单独打开。比较依据与缺口始终可读；3D不可用时回退为FreeCAD导出投影。
 
-两版均含推断和简化。未加工交叠见每版报告，检查范围排除了铺作内部及其接头、椽列和平闇围护交口，不能宣称整殿零干涉或传统榫卯完成。下载STEP/STL均为研究版，不是加工生产包。完整FCStd包内置全部CAD依赖，附参数、来源与检查记录。
+两版均含推断和简化。未加工交叠见每版报告，原226对报告仅检查主体木构；编号15已扩展至全部跨实例，分别检出3327/3333对，按围护/椽/铺作/平闇/主体分流；铺作复合件内部仍未逐实体检查，不能宣称整殿零干涉或传统榫卯完成。下载STEP/STL均为研究版，不是加工生产包。完整FCStd包内置全部CAD依赖，附参数、来源与检查记录。
 
 在FreeCAD内置Python环境依次运行：
 
@@ -105,6 +105,12 @@ npm --prefix web run check
 
 对象角色筛选可分别浏览构件研究、未确认包络、关系辅助对象。ZG/DL/BG/FG-SHUA 及 ASM-006…009 可切换原包络和独立D级参数候选；候选只做研究对照。装配辅助对象默认隐藏，可在详情中打开蓝色半透明关系块；“显示全部”保留辅助开关状态。分角色清单与默认生产排除明细可下载。
 
-生产版本共339个实例，研究场景349个；完整依赖ZIP内的研究资产不代表都应打印。检查新增候选、原研究资产及八个候选包：FreeCAD Python 运行 `scripts/validate_envelopes.py --packages`；再执行 `npm --prefix web run check` 与 `python3 scripts/validate_printing_web.py --http`。浏览器工具不可操作时，不宣称已经完成交互验收。
+生产版本共339个实例，研究场景349个；完整依赖ZIP内的研究资产不代表都应打印。检查新增候选、原研究资产及16个新旧候选包：FreeCAD Python 运行 `scripts/validate_envelopes.py --packages`；再执行 `npm --prefix web run check` 与 `python3 scripts/validate_printing_web.py --http`。浏览器工具不可操作时，不宣称已经完成交互验收。
 
-BG-SHUA/FG-SHUA及ASM-008/009保留D1，并新增D2支承保护对照。D1标记接触待核；D2保留原接触足迹，仍为D级研究版本，不进入默认生产。候选预览、下载及网格按版本分别导出，默认仍显示原包络。接触报告链接位于资料列表；运行`validate_envelopes.py --require-protected --packages`检查12个新旧候选包及两个尺度。
+四案SHUA及ASM-006至009均保留D1，并新增D2支承保护对照。D1标记接触待核；D2保留原接触足迹，仍为D级研究版本，不进入默认生产。候选预览、下载及网格按版本分别导出，默认仍显示原包络。接触报告链接位于资料列表；运行`validate_envelopes.py --require-protected --packages`检查16个新旧候选包及两个尺度。
+
+## 实际浏览器回归
+
+先启动本地服务，再运行`node scripts/browser_operations.mjs`（需本机Chrome，或YINGZAO_CHROME指定可执行文件）。使用临时独立配置、真实WebGL及鼠标/键盘事件，不接触日常浏览器资料。可设置YINGZAO_TEST_URL切换本地服务。测试包含九组装配、对象角色、四案D1/D2、辅助显隐、生产子集、分层、BOM关联、命名配置、实际ZIP下载字节校验、390px页面与整殿比较/剖切。报告reports/issues/16.json；截图reports/browser/。
+
+原生下拉选择由测试设置值并发送change事件；其余操作使用Chrome输入事件。SwiftShader用于自动化WebGL，不能据此认证特定显卡性能或触控手势。

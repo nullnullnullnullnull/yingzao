@@ -243,6 +243,8 @@ def card(spec):
 
 
 def build(spec):
+    from parameter_rules import validate_parameters
+    validate_parameters(spec)
     ident = spec["id"]
     if spec.get("shared_template"):
         from shared_templates import rebuild_variant
@@ -302,6 +304,9 @@ def main():
     if args.only:
         unknown=set(args.only)-{s["id"] for s in specs}
         if unknown:raise ValueError(f"Unknown component IDs: {unknown}")
+    from parameter_rules import validate_parameters
+    for spec in specs:
+        if not args.only or spec["id"] in args.only:validate_parameters(spec)
     report=[]
     for spec in specs:
         if args.only and spec["id"] not in args.only:continue

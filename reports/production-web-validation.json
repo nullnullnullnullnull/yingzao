@@ -1,13 +1,13 @@
 {
   "research_models": 95,
   "assemblies": 9,
-  "local_assets": 1844,
-  "http_assets_checked": 1844,
+  "local_assets": 1941,
+  "http_assets_checked": 1941,
   "production_instance_stls_payload_matched": 349,
   "packaged_cad_payloads_matched": 176,
   "calibration_native_files": 16,
   "research_files_sha256_unchanged": 653,
-  "native_zip_reopening": "See reports/envelopes/validation.json for affected research, production and candidate ZIPs; unchanged packages in reports/shared-templates-package-validation.json",
+  "native_zip_reopening": "Actual ZIP reopen: reports/shared-templates-package-validation.json, reports/candidate-package-validation.json and reports/building-package-validation.json",
   "printed": false,
   "calibrated": false
 }
